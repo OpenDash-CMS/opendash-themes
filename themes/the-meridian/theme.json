@@ -142,6 +142,13 @@
             "type": "text",
             "max_chars": 24,
             "acl": { "min_view_role": "editor", "min_edit_role": "editor", "public_exposure": "public" }
+          },
+          {
+            "key": "summary",
+            "label": "Editorial Standfirst",
+            "type": "textarea",
+            "max_chars": 400,
+            "acl": { "min_view_role": "editor", "min_edit_role": "editor", "public_exposure": "public" }
           }
         ]
       }

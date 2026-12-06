@@ -16,12 +16,12 @@
 
   <section class="border-b border-[#C5C6CE] bg-[#F9F8F5] py-12 lg:py-16">
     <div class="vl-container">
-      <nav aria-label="{{ __('Breadcrumb', 'vanguard-legal') }}" class="flex flex-wrap items-center gap-2 text-xs text-[#44474D] mb-6">
-        <a class="hover:text-[#000616] no-underline py-1" href="/">{{ __("Home", "vanguard-legal") }}</a>
-        <span class="text-[#75777E]" aria-hidden="true">/</span>
-        <a class="hover:text-[#000616] no-underline py-1" href="/practices">{{ __("Practice Areas", "vanguard-legal") }}</a>
-        <span class="text-[#75777E]" aria-hidden="true">/</span>
-        <span class="text-[#000616] font-medium">{{ entry.title }}</span>
+      <nav aria-label="{{ __('Breadcrumb', 'vanguard-legal') }}" class="vl-breadcrumbs flex flex-wrap items-center gap-2 text-xs text-[#44474D] mb-6 leading-tight">
+        <a class="inline-flex items-center hover:text-[#000616] no-underline py-1" href="/">{{ __("Home", "vanguard-legal") }}</a>
+        <span class="inline-flex items-center text-[#75777E] leading-none" aria-hidden="true">/</span>
+        <a class="inline-flex items-center hover:text-[#000616] no-underline py-1" href="/practices">{{ __("Practice Areas", "vanguard-legal") }}</a>
+        <span class="inline-flex items-center text-[#75777E] leading-none" aria-hidden="true">/</span>
+        <span class="inline-flex items-center text-[#000616] font-medium">{{ entry.title }}</span>
       </nav>
 
       <div class="flex flex-wrap items-center gap-3 mb-4">
@@ -113,14 +113,21 @@
           {% for item in rel_posts %}
             <article class="vl-practice-card">
               <div>
-                {% if item.published_at %}
-                  <time class="text-xs text-[#44474D] block mb-2" datetime="{{ item.published_at }}">{{ item.published_at | date_format("%d %b %Y") }}</time>
-                {% endif %}
+                <div class="flex flex-wrap items-center gap-2 text-xs text-[#44474D] mb-2">
+                  {% if item.published_at %}
+                    <time datetime="{{ item.published_at }}">{{ item.published_at | date_format("%d %b %Y") }}</time>
+                  {% endif %}
+                  {% if item.fields and item.fields.author %}
+                    {% if item.published_at %}<span aria-hidden="true">&middot;</span>{% endif %}
+                    <span>{{ item.fields.author }}</span>
+                  {% endif %}
+                </div>
                 <h3 class="text-base font-bold text-[#000616] m-0 mb-2.5">
                   <a class="no-underline text-inherit hover:text-[#755A31]" href="{{ item.url }}">{{ item.title }}</a>
                 </h3>
-                {% if item.excerpt %}
-                  <p class="text-xs sm:text-sm text-[#44474D] leading-relaxed m-0 mb-4">{{ item.excerpt }}</p>
+                {% set brief_summary = item.fields.executive_summary if (item.fields and item.fields.executive_summary) else (item.fields.excerpt if (item.fields and item.fields.excerpt) else item.excerpt) %}
+                {% if brief_summary %}
+                  <p class="text-xs sm:text-sm text-[#44474D] leading-relaxed m-0 mb-4">{{ brief_summary }}</p>
                 {% endif %}
               </div>
               <a class="vl-btn-link text-sm font-medium text-[#000616] hover:text-[#755A31] no-underline" href="{{ item.url }}">{{ __("Read Briefing", "vanguard-legal") }} &rarr;</a>

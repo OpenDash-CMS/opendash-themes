@@ -183,6 +183,12 @@ img {
   margin-inline: auto;
 }
 
+.od-section-inner.max-w-screen-2xl,
+.od-section-inner.max-w-7xl {
+  max-width: calc(var(--ml-container) + 64px);
+  padding-inline: 32px;
+}
+
 .ml-main {
   min-height: 62vh;
 }
@@ -479,6 +485,16 @@ dialog[data-od-menu-drawer="1"] ul a:hover {
 .od-section[data-surface="brand"] h4,
 .od-section[data-surface="brand"] .od-heading {
   color: #FFFFFF !important;
+}
+
+.ml-band-emerald .ml-hero-price {
+  color: #E5C18A !important;
+}
+
+@media (min-width: 1024px) and (max-width: 1279px) {
+  .ml-hero-specs {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
 }
 
 .bg-od-primary p,
@@ -1036,5 +1052,22 @@ dialog[data-od-menu-drawer="1"] ul a:hover {
   }
   .ml-prose blockquote p {
     font-size: 20px;
+  }
+}
+
+@media (max-width: 639px) {
+  .od-gallery [class*="grid-cols-"] {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+  .od-tablist {
+    flex-wrap: wrap !important;
+    overflow-x: visible !important;
+    gap: 4px;
+  }
+  .od-tablist .od-tab {
+    flex: 1 1 auto;
+    justify-content: center;
+    white-space: normal !important;
+    text-align: center;
   }
 }

@@ -297,7 +297,8 @@
         "issue_badge": "Cover Essay · Issue 48",
         "photo_credit": "The Meridian Editorial Studio — Winter Edition 2026",
         "read_time_override": "8",
-        "body": "<p class=\"tm-drop-cap\">For nearly two decades, independent publications surrendered their archives to fragile chains of external stylesheets, remote asset buckets, and proprietary hosting tiers. Every minor platform migration broke citations; every silent deprecation eroded the typography editors had painstakingly tuned.</p><p>Across studios in Zurich, Kyoto, and Montreal, a quieter counter-movement has taken root. Instead of assembling pages from dozens of third-party scripts, small newsrooms are treating digital publishing like print production: self-contained, local-first, and inspectable down to the last font subset.</p><h2>Why Software Architecture Shapes Editorial Trust</h2><p>Reader confidence begins long before a headline lands in an inbox. It lives in predictable URLs, zero layout shift, and pages that open cleanly over low-bandwidth rail links without fetching forty analytics beacons.</p><blockquote>\"A broadsheet lasts on newsprint because every column width, ink weight, and rule is locked at press time. Self-hosted web editions deserve that exact structural permanence.\"</blockquote><h2>Single-Binary Craft &amp; Portable Archives</h2><p>Modern local-first publishing engines compile routing, search indexing, and SQLite snapshots into one portable binary. An entire issue directory—HTML templates, OFL WOFF2 fonts, and WebP plates—fits inside a single version-controlled archive.</p><pre><code>[Editorial Draft (Markdown / Block AST)]\n        |\n        v  static sanitization + token bridge\n[SQLite Content Store + Search Index]\n        |\n        v  zero-CDN asset bundle\n[Static Broadsheet Route + Print Archive]</code></pre><h2>Designing for Multi-Decade Legibility</h2><p>When a magazine owns its typography stack locally, Newsreader display serifs and Source Sans body copy remain crisp long after commercial font CDNs change pricing or Sunset URLs. Editors gain something even rarer: calm focus during production week.</p>"
+        "body": "<p class=\"tm-drop-cap\">For nearly two decades, independent publications surrendered their archives to fragile chains of external stylesheets, remote asset buckets, and proprietary hosting tiers. Every minor platform migration broke citations; every silent deprecation eroded the typography editors had painstakingly tuned.</p><p>Across studios in Zurich, Kyoto, and Montreal, a quieter counter-movement has taken root. Instead of assembling pages from dozens of third-party scripts, small newsrooms are treating digital publishing like print production: self-contained, local-first, and inspectable down to the last font subset.</p><h2>Why Software Architecture Shapes Editorial Trust</h2><p>Reader confidence begins long before a headline lands in an inbox. It lives in predictable URLs, zero layout shift, and pages that open cleanly over low-bandwidth rail links without fetching forty analytics beacons.</p><blockquote>\"A broadsheet lasts on newsprint because every column width, ink weight, and rule is locked at press time. Self-hosted web editions deserve that exact structural permanence.\"</blockquote><h2>Single-Binary Craft &amp; Portable Archives</h2><p>Modern local-first publishing engines compile routing, search indexing, and SQLite snapshots into one portable binary. An entire issue directory—HTML templates, OFL WOFF2 fonts, and WebP plates—fits inside a single version-controlled archive.</p><pre><code>[Editorial Draft (Markdown / Block AST)]\n        |\n        v  static sanitization + token bridge\n[SQLite Content Store + Search Index]\n        |\n        v  zero-CDN asset bundle\n[Static Broadsheet Route + Print Archive]</code></pre><h2>Designing for Multi-Decade Legibility</h2><p>When a magazine owns its typography stack locally, Newsreader display serifs and Source Sans body copy remain crisp long after commercial font CDNs change pricing or Sunset URLs. Editors gain something even rarer: calm focus during production week.</p>",
+        "summary": "How small editorial studios are abandoning real-time feeds for self-hosted, single-binary publishing tools built to endure a decade without dependency rot."
       }
     },
     {
@@ -326,7 +327,8 @@
         "issue_badge": "Field Dispatch",
         "photo_credit": "Nakagyo Ward, Kyoto — Archival Field Survey",
         "read_time_override": "6",
-        "body": "<p class=\"tm-drop-cap\">Tucked two blocks north of Karasuma Oike, a twelve-seat timber bookshop announces itself only with an indigo noren curtain and six spine-out architectural monographs on a cedar ledge.</p><h2>Daylight Filtered Through Paper Screens</h2><p>Rather than overhead track spotlights, proprietors lean on north-facing shoji panels that eliminate glare on coated photography stock and allow unhurried inspection across overcast afternoons.</p><h2>Curation Without Algorithmic Urgency</h2><p>Every shelf carries at most forty titles sorted by material discipline rather than seasonal release date, demonstrating how spatial restraint amplifies attention.</p>"
+        "body": "<p class=\"tm-drop-cap\">Tucked two blocks north of Karasuma Oike, a twelve-seat timber bookshop announces itself only with an indigo noren curtain and six spine-out architectural monographs on a cedar ledge.</p><h2>Daylight Filtered Through Paper Screens</h2><p>Rather than overhead track spotlights, proprietors lean on north-facing shoji panels that eliminate glare on coated photography stock and allow unhurried inspection across overcast afternoons.</p><h2>Curation Without Algorithmic Urgency</h2><p>Every shelf carries at most forty titles sorted by material discipline rather than seasonal release date, demonstrating how spatial restraint amplifies attention.</p>",
+        "summary": "Cedar shelving, shoji light diffusers, and disciplined monograph curation reveal spatial lessons missing from most commercial retail interiors."
       }
     },
     {
@@ -355,7 +357,8 @@
         "issue_badge": "Craft Note",
         "photo_credit": "Proof Bench, District 3 Studio",
         "read_time_override": "7",
-        "body": "<p class=\"tm-drop-cap\">Setting Vietnamese editorial prose cleanly requires orchestrating both base vowel geometry and double-stacked tone diacritics without crowding adjacent ascenders. Poor optical compensation collapses paragraph rhythm.</p><h2>Vertical Breathing Room &amp; Optical Ink Traps</h2><p>Generous leading paired with tapered circumflex crowns preserves open counters even at ten-point print sizes and fourteen-pixel mobile viewports.</p><h2>Self-Hosted Subset Discipline</h2><p>Packaging dedicated Vietnamese, Latin-Extended, and Latin WOFF2 slices guarantees diacritics never fall back to mismatched system sans glyphs.</p>"
+        "body": "<p class=\"tm-drop-cap\">Setting Vietnamese editorial prose cleanly requires orchestrating both base vowel geometry and double-stacked tone diacritics without crowding adjacent ascenders. Poor optical compensation collapses paragraph rhythm.</p><h2>Vertical Breathing Room &amp; Optical Ink Traps</h2><p>Generous leading paired with tapered circumflex crowns preserves open counters even at ten-point print sizes and fourteen-pixel mobile viewports.</p><h2>Self-Hosted Subset Discipline</h2><p>Packaging dedicated Vietnamese, Latin-Extended, and Latin WOFF2 slices guarantees diacritics never fall back to mismatched system sans glyphs.</p>",
+        "summary": "Stacked tone marks push letterpress punches and digital serif metrics to their limits. Typographers in Saigon and Zurich compare solutions."
       }
     },
     {
@@ -383,7 +386,8 @@
         "byline": "Lukas Weber, Zurich Desk",
         "issue_badge": "Exhibition Review",
         "read_time_override": "5",
-        "body": "<p class=\"tm-drop-cap\">Walk past a wall of 1958 Tonhalle concert posters and the first sensation is silence: crisp black hairline divisions holding empty cream paper in taut equilibrium.</p><h2>Hierarchy Through Scale Ratios</h2><p>By restricting ink choices to charcoal and one deliberate accent, designers forced typographic proportion and gutter precision to supply every beat of tension.</p>"
+        "body": "<p class=\"tm-drop-cap\">Walk past a wall of 1958 Tonhalle concert posters and the first sensation is silence: crisp black hairline divisions holding empty cream paper in taut equilibrium.</p><h2>Hierarchy Through Scale Ratios</h2><p>By restricting ink choices to charcoal and one deliberate accent, designers forced typographic proportion and gutter precision to supply every beat of tension.</p>",
+        "summary": "Re-examining mid-century Zurich exhibition posters reveals that hairline structural divisions carry emotion just as forcefully as color."
       }
     },
     {
@@ -407,7 +411,8 @@
         "byline": "Haruka Sato, Cultural Essayist",
         "issue_badge": "Culture Notebook",
         "read_time_override": "6",
-        "body": "<p class=\"tm-drop-cap\">Long before smart playlists optimized background ambience, Tokyo's kissaten keepers engineered small timber rooms as precision listening instruments dedicated to full album sides.</p><h2>Walnut Baffles and Tactile Controls</h2><p>Weighted aluminum attenuators and hand-soldered tube stages resist planned obsolescence precisely because every component sits exposed for periodic calibration.</p>"
+        "body": "<p class=\"tm-drop-cap\">Long before smart playlists optimized background ambience, Tokyo's kissaten keepers engineered small timber rooms as precision listening instruments dedicated to full album sides.</p><h2>Walnut Baffles and Tactile Controls</h2><p>Weighted aluminum attenuators and hand-soldered tube stages resist planned obsolescence precisely because every component sits exposed for periodic calibration.</p>",
+        "summary": "Inside six-tatami jazz kissaten bars built around walnut horn loudspeakers, vacuum amplifiers, and unhurried conversation norms."
       }
     },
     {
@@ -431,7 +436,8 @@
         "byline": "Martin Lindholm, Infrastructure Desk",
         "issue_badge": "Systems Dispatch",
         "read_time_override": "7",
-        "body": "<p class=\"tm-drop-cap\">Forty meters inside a limestone ridge above Graubunden, brushed stainless headers channel glacial meltwater through three stages of gravity filtration without a single boost pump.</p><h2>Graceful Degradation Under Power Loss</h2><p>Mechanical brass gauges and gravity overflow weirs ensure operators can read reservoir head pressure and throttle sluices manually even during prolonged grid outages.</p>"
+        "body": "<p class=\"tm-drop-cap\">Forty meters inside a limestone ridge above Graubunden, brushed stainless headers channel glacial meltwater through three stages of gravity filtration without a single boost pump.</p><h2>Graceful Degradation Under Power Loss</h2><p>Mechanical brass gauges and gravity overflow weirs ensure operators can read reservoir head pressure and throttle sluices manually even during prolonged grid outages.</p>",
+        "summary": "Why hydraulic engineers still pair digital telemetry buses with spring-loaded Bourdon pressure dials along mountain aqueducts."
       }
     },
     {
@@ -459,7 +465,8 @@
         "byline": "Elena Vance, Urbanism Editor",
         "issue_badge": "Cities Report",
         "read_time_override": "5",
-        "body": "<p class=\"tm-drop-cap\">When municipal planners banned through-traffic along St. Jakob's Square five autumns ago, merchants braced for decline. Instead, shaded plane trees and wide granite aprons doubled linger times by spring.</p><h2>Microclimate &amp; Acoustic Relief</h2><p>Permeable cobblestone joints cool midday pavements while cutting peak ambient street noise by more than twelve decibels.</p>"
+        "body": "<p class=\"tm-drop-cap\">When municipal planners banned through-traffic along St. Jakob's Square five autumns ago, merchants braced for decline. Instead, shaded plane trees and wide granite aprons doubled linger times by spring.</p><h2>Microclimate &amp; Acoustic Relief</h2><p>Permeable cobblestone joints cool midday pavements while cutting peak ambient street noise by more than twelve decibels.</p>",
+        "summary": "How removing four lanes of surface asphalt restored acoustic calm and neighborly commerce across mid-sized European civic squares."
       }
     },
     {
@@ -483,7 +490,8 @@
         "byline": "Julian Mercer, Object Studies",
         "issue_badge": "Archive Essay",
         "read_time_override": "5",
-        "body": "<p class=\"tm-drop-cap\">Hold a 1971 travel alarm clock beside a modern mobile dashboard and the contrast is immediate: one communicates state at three meters in half a second, while the other hides urgency beneath glossy cards.</p><h2>Honest Materials, Clear Affordances</h2><p>High-contrast sans numerals on matte off-white faces need no glow effects to guide the eye reliably across decades.</p>"
+        "body": "<p class=\"tm-drop-cap\">Hold a 1971 travel alarm clock beside a modern mobile dashboard and the contrast is immediate: one communicates state at three meters in half a second, while the other hides urgency beneath glossy cards.</p><h2>Honest Materials, Clear Affordances</h2><p>High-contrast sans numerals on matte off-white faces need no glow effects to guide the eye reliably across decades.</p>",
+        "summary": "Uncluttered dials, matte polycarbonate housings, and legible yellow second hands offer an antidote to ornamental software chrome."
       }
     },
     {
@@ -515,7 +523,8 @@
         "byline": "Nora Bellamy, Managing Editor",
         "issue_badge": "Long Read",
         "read_time_override": "9",
-        "body": "<p class=\"tm-drop-cap\">Every Tuesday evening at seven, rollers hum inside an unheated brick bay in Montreal as four editors lock magnesium plates onto a restored 1962 Vandercook SP-15 cylinder press.</p><h2>Tactile Feedback for Line Editing</h2><p>Pulling physical galley proofs forces a different scrutiny: padded phrasing sticks out immediately when ink meets seventy-pound cotton newsprint.</p>"
+        "body": "<p class=\"tm-drop-cap\">Every Tuesday evening at seven, rollers hum inside an unheated brick bay in Montreal as four editors lock magnesium plates onto a restored 1962 Vandercook SP-15 cylinder press.</p><h2>Tactile Feedback for Line Editing</h2><p>Pulling physical galley proofs forces a different scrutiny: padded phrasing sticks out immediately when ink meets seventy-pound cotton newsprint.</p>",
+        "summary": "Inside three cooperative print shops balancing archival letterpress runs with clean digital companion editions."
       }
     },
     {
@@ -539,7 +548,8 @@
         "byline": "Arthur Pendelton, Culture Desk",
         "issue_badge": "Field Essay",
         "read_time_override": "6",
-        "body": "<p class=\"tm-drop-cap\">No subscription coworking lounge has ever replicated the subtle social contract of a municipal reading room, where heavy oak tables and individual green-shaded task lamps anchor deep solitary concentration.</p><h2>Shared Quiet as Civic Infrastructure</h2><p>Maintaining unmonetized reading halls remains one of the highest-return cultural investments a city council can fund.</p>"
+        "body": "<p class=\"tm-drop-cap\">No subscription coworking lounge has ever replicated the subtle social contract of a municipal reading room, where heavy oak tables and individual green-shaded task lamps anchor deep solitary concentration.</p><h2>Shared Quiet as Civic Infrastructure</h2><p>Maintaining unmonetized reading halls remains one of the highest-return cultural investments a city council can fund.</p>",
+        "summary": "Why quiet civic interiors built from enduring timber and north light continue to draw writers away from home offices."
       }
     },
     {
@@ -567,7 +577,8 @@
         "byline": "Bram van der Berg, Northern Europe Desk",
         "issue_badge": "Civic Design",
         "read_time_override": "5",
-        "body": "<p class=\"tm-drop-cap\">Pre-fabricated in a shipyard workshop twenty kilometers north of the ring canal, the forty-meter larch footbridge floated into position before dawn and opened to cyclists by noon.</p><h2>Sacrificial Wearing Decks</h2><p>By sizing deck planks as easily unbolted sacrificial cassettes, bridge stewards can renew foot surfaces over a weekend without closing canal waterways.</p>"
+        "body": "<p class=\"tm-drop-cap\">Pre-fabricated in a shipyard workshop twenty kilometers north of the ring canal, the forty-meter larch footbridge floated into position before dawn and opened to cyclists by noon.</p><h2>Sacrificial Wearing Decks</h2><p>By sizing deck planks as easily unbolted sacrificial cassettes, bridge stewards can renew foot surfaces over a weekend without closing canal waterways.</p>",
+        "summary": "Laminated European larch spans show how modular pedestrian engineering replaces heavy steel crossings without disrupting boat traffic."
       }
     },
     {
@@ -595,7 +606,8 @@
         "byline": "Martin Lindholm, Systems Editor",
         "issue_badge": "Systems Lead · Issue 48",
         "read_time_override": "8",
-        "body": "<p class=\"tm-drop-cap\">Built in 1967 with poured board-formed concrete walls eighty centimeters thick, the municipal filtration gallery stands like a subterranean cathedral of slow-sand basins and steel inspection catwalks.</p><h2>Civil Engineering Designed for Seventy-Year Spans</h2><p>Clear geometry between wet basins and dry inspection galleries lets a two-person night crew service every valve manifold without specialized cranes.</p>"
+        "body": "<p class=\"tm-drop-cap\">Built in 1967 with poured board-formed concrete walls eighty centimeters thick, the municipal filtration gallery stands like a subterranean cathedral of slow-sand basins and steel inspection catwalks.</p><h2>Civil Engineering Designed for Seventy-Year Spans</h2><p>Clear geometry between wet basins and dry inspection galleries lets a two-person night crew service every valve manifold without specialized cranes.</p>",
+        "summary": "Monumental post-war concrete turbine halls still purify millions of liters daily using passive hydraulic head and zero chemical pumps."
       }
     },
     {
@@ -619,7 +631,8 @@
         "byline": "Soren Lindqvist, Infrastructure Desk",
         "issue_badge": "Systems Report",
         "read_time_override": "7",
-        "body": "<p class=\"tm-drop-cap\">At 05:30 in winter, rail traction substations awaken thirty minutes before residential espresso machines, drawing sharp geometric steps across the main dispatch mimic board.</p><h2>Dual Analog and Digital Verification</h2><p>Maintaining an independent copper relay readout beside automated SCADA software eliminates single-point visualization failures during winter storms.</p>"
+        "body": "<p class=\"tm-drop-cap\">At 05:30 in winter, rail traction substations awaken thirty minutes before residential espresso machines, drawing sharp geometric steps across the main dispatch mimic board.</p><h2>Dual Analog and Digital Verification</h2><p>Maintaining an independent copper relay readout beside automated SCADA software eliminates single-point visualization failures during winter storms.</p>",
+        "summary": "Behind curved walls of cobalt telemetry readouts, grid controllers still cross-check morning demand spikes against physical logbooks."
       }
     },
     {
@@ -643,7 +656,8 @@
         "byline": "Nadia Al-Mansoor, Networks Correspondent",
         "issue_badge": "Systems Field Note",
         "read_time_override": "6",
-        "body": "<p class=\"tm-drop-cap\">Beneath limestone utility lids, thousands of color-coded microducts thread cleanly through shared nineteenth-century masonry galleries built to outlast proprietary telecom monopolies.</p><h2>Open Neutral Carrier Architecture</h2><p>Standardized brass patch trays and public GIS schematics allow libraries, schools, and local clinics to lease fiber pairs transparently.</p>"
+        "body": "<p class=\"tm-drop-cap\">Beneath limestone utility lids, thousands of color-coded microducts thread cleanly through shared nineteenth-century masonry galleries built to outlast proprietary telecom monopolies.</p><h2>Open Neutral Carrier Architecture</h2><p>Standardized brass patch trays and public GIS schematics allow libraries, schools, and local clinics to lease fiber pairs transparently.</p>",
+        "summary": "How municipal dark-fiber co-ops preserve shared conduit records on plain open schemas to avoid tearing up century-old stonework."
       }
     },
     {
@@ -667,7 +681,8 @@
         "byline": "Soren Lindqvist, Systems Desk",
         "issue_badge": "Architecture & Systems",
         "read_time_override": "6",
-        "body": "<p class=\"tm-drop-cap\">Replacing windowless tilt-up concrete bunkers with steep cross-laminated timber halls lets waste heat vent naturally upward through acoustic louvers for nine months of the year.</p><h2>District Heat Recovery</h2><p>Winter exhaust warms adjacent university greenhouses and ceramic workshops across the campus courtyard.</p>"
+        "body": "<p class=\"tm-drop-cap\">Replacing windowless tilt-up concrete bunkers with steep cross-laminated timber halls lets waste heat vent naturally upward through acoustic louvers for nine months of the year.</p><h2>District Heat Recovery</h2><p>Winter exhaust warms adjacent university greenhouses and ceramic workshops across the campus courtyard.</p>",
+        "summary": "Nordic research clusters cut mechanical cooling loads by eighty percent using tall convective chimneys and mass-timber thermal buffers."
       }
     },
     {
@@ -691,7 +706,8 @@
         "byline": "Martin Lindholm, Transit & Systems",
         "issue_badge": "Systems Dispatch",
         "read_time_override": "7",
-        "body": "<p class=\"tm-drop-cap\">Across central Europe, thousands of regional junctions still rely on Domino-panel interlocking consoles whose physical relay rooms make contradictory route commands mechanically impossible.</p><h2>Tactile Confirmation Under Fog</h2><p>Two-hand push-turn buttons enforce deliberate dispatcher intent when diverting overnight freight past commuter platforms.</p>"
+        "body": "<p class=\"tm-drop-cap\">Across central Europe, thousands of regional junctions still rely on Domino-panel interlocking consoles whose physical relay rooms make contradictory route commands mechanically impossible.</p><h2>Tactile Confirmation Under Fog</h2><p>Two-hand push-turn buttons enforce deliberate dispatcher intent when diverting overnight freight past commuter platforms.</p>",
+        "summary": "Inspecting hybrid signal boxes where fail-safe electromagnetic relays prevent conflicting switch throws faster than visual guesswork."
       }
     },
     {
@@ -711,7 +727,8 @@
         "byline": "Bram van der Berg, Coastal Engineering Desk",
         "issue_badge": "Systems Survey",
         "read_time_override": "6",
-        "body": "<p class=\"tm-drop-cap\">Twice every lunar cycle at dead low tide, maintenance crews descend forty steps along salt-crusted concrete piers to inspect brass bronze bearings holding forty-ton sluice leaves.</p><h2>Simplicity Under Saltwater Corrosion</h2><p>Open-deck counterweight mechanisms outlast submerged electronics whenever winter gales lash coastal dikes.</p>"
+        "body": "<p class=\"tm-drop-cap\">Twice every lunar cycle at dead low tide, maintenance crews descend forty steps along salt-crusted concrete piers to inspect brass bronze bearings holding forty-ton sluice leaves.</p><h2>Simplicity Under Saltwater Corrosion</h2><p>Open-deck counterweight mechanisms outlast submerged electronics whenever winter gales lash coastal dikes.</p>",
+        "summary": "Quarterly inspections inside North Sea surge barriers balance century-scale sea walls with fish migration passages."
       }
     },
     {
@@ -739,7 +756,8 @@
         "byline": "Clara Vance, Hardware & Systems",
         "issue_badge": "Craft & Systems",
         "read_time_override": "5",
-        "body": "<p class=\"tm-drop-cap\">Glued battery slabs turn routine switch wear into e-waste; open-schematic aluminum frames let any technician swap a controller daughterboard in five minutes with a hex driver.</p><h2>Documentation as Durability</h2><p>When a tool ships with clean QMK source files and silkscreened pin labels, longevity stops depending on manufacturer survival.</p>"
+        "body": "<p class=\"tm-drop-cap\">Glued battery slabs turn routine switch wear into e-waste; open-schematic aluminum frames let any technician swap a controller daughterboard in five minutes with a hex driver.</p><h2>Documentation as Durability</h2><p>When a tool ships with clean QMK source files and silkscreened pin labels, longevity stops depending on manufacturer survival.</p>",
+        "summary": "How socketed microcontrollers, published Gerber blueprints, and matte keycaps turn input tools into thirty-year instruments."
       }
     },
     {
@@ -759,7 +777,8 @@
         "byline": "Lukas Weber, Mountain Telemetry Desk",
         "issue_badge": "Field Engineering",
         "read_time_override": "5",
-        "body": "<p class=\"tm-drop-cap\">Anchored three thousand meters above valley transit corridors, bare anodized aluminum tripods survive sixty-knot spindrift gales without external power lines.</p><h2>Event-Driven Packet Transmission</h2><p>By sleeping radio transceivers between barometric threshold interrupts, a single lithium iron phosphate cell spans five winters.</p>"
+        "body": "<p class=\"tm-drop-cap\">Anchored three thousand meters above valley transit corridors, bare anodized aluminum tripods survive sixty-knot spindrift gales without external power lines.</p><h2>Event-Driven Packet Transmission</h2><p>By sleeping radio transceivers between barometric threshold interrupts, a single lithium iron phosphate cell spans five winters.</p>",
+        "summary": "Sub-watt LoRaWAN relay masts mounted on granite ridges monitor avalanche shear layers through ninety-day midwinter storms."
       }
     },
     {
@@ -787,7 +806,8 @@
         "byline": "Astrid Holm, Architecture Critic",
         "issue_badge": "Long Read",
         "read_time_override": "8",
-        "body": "<p class=\"tm-drop-cap\">Inside the central timber atrium at dusk, spruce trusses span twenty-four clear meters without suspended gypsum ceilings, revealing every steel knife plate as honest structure.</p><h2>Generational Craftsmanship</h2><p>Dry-bolted timber joints permit disassembly and adaptive reuse a century after opening day.</p>"
+        "body": "<p class=\"tm-drop-cap\">Inside the central timber atrium at dusk, spruce trusses span twenty-four clear meters without suspended gypsum ceilings, revealing every steel knife plate as honest structure.</p><h2>Generational Craftsmanship</h2><p>Dry-bolted timber joints permit disassembly and adaptive reuse a century after opening day.</p>",
+        "summary": "Public halls engineered from acoustic spruce beams cut embodied construction carbon while grounding winter civic life in warm daylight."
       }
     },
     {

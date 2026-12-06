@@ -387,6 +387,18 @@ dialog[data-od-menu-drawer="1"] ul a[aria-current="page"] {
   margin-inline: auto;
 }
 
+.aura-hero-badge,
+.od-badge {
+  width: fit-content !important;
+  max-width: 100%;
+  align-self: flex-start;
+}
+
+.text-center .od-badge,
+.items-center > .od-badge {
+  align-self: center;
+}
+
 .aura-hero-badge {
   background-color: var(--aura-secondary-soft) !important;
   color: var(--aura-secondary-ink) !important;
@@ -754,4 +766,33 @@ dialog[data-od-menu-drawer="1"] ul a[aria-current="page"] {
   .aura-footer .od-menu ul {
     justify-content: flex-start;
   }
+}
+
+/* High-contrast CTA button inside dark-teal Banner cards */
+.od-block-banner.bg-od-primary h1,
+.od-block-banner.bg-od-primary h2,
+.od-block-banner.bg-od-primary h3,
+.od-block-banner.bg-od-primary .od-heading {
+  color: #FFFFFF !important;
+}
+
+.od-block-banner.bg-od-primary p,
+.od-block-banner.bg-od-primary .od-text {
+  color: rgba(255, 255, 255, 0.92) !important;
+}
+
+[data-od-node="col-treat-cta"] .od-btn,
+.od-block-banner .od-btn {
+  background-color: #FFFFFF !important;
+  color: var(--aura-primary) !important;
+  border: 1px solid #FFFFFF !important;
+  font-weight: 600;
+  min-height: 44px;
+}
+
+[data-od-node="col-treat-cta"] .od-btn:hover,
+.od-block-banner .od-btn:hover {
+  background-color: var(--aura-surface-low) !important;
+  border-color: var(--aura-surface-low) !important;
+  color: var(--aura-primary-hover) !important;
 }

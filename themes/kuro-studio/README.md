@@ -14,9 +14,9 @@ Dark neo-editorial creative and digital agency showcase theme (`kuro-studio`) wi
   - Portfolio & case study routes: `archive-project.html` (`/work`), `taxonomy-work_category.html` (`/work-category/<slug>`), `single-project.html` (`/work/<slug>`)
   - Journal & utility routes: `archive-post.html`, `archive.html`, `taxonomy.html`, `single-post.html`, `single.html`, `search.html` (`/?s=...`), `404.html`
 - **Core Block Reuse & Custom Studio Blocks:**
-  - `template-part/header.html` uses `core/section`, `core/stack`, and `core/menu` (`mobile_drawer: true`, `mobile_style: "drawer_right"`) paired with `kuro-studio/header-brand` and `kuro-studio/header-cta`.
-  - `template-part/footer.html` uses `core/section`, `core/row`, `core/column`, `kuro-studio/footer-brand`, `kuro-studio/footer-links`, and `kuro-studio/footer-meta` (`"Powered by OpenDash CMS"`).
-  - Editorial landing, practice/brief, journal archive, and loop-item blocks under `blocks/*/`.
+  - `template-part/header.html` uses `core/section`, `core/stack`, `core/menu` (`mobile_drawer: true`, `mobile_style: "drawer_right"`), `core/button`, and `kuro-studio/header-brand`.
+  - `template-part/footer.html` uses `core/section`, `core/row`, `core/column`, `core/text` (`"Powered by OpenDash CMS"`), and `kuro-studio/footer-brand`.
+  - Static editorial bands (`manifesto`, `project CTA`) compose cleanly from `core/{section,row,column,stack,text,button}`, while `11` specialized domain/loop blocks live under `blocks/*/`.
 
 ## Companion Blueprint Seed (`blueprints/kuro-studio/`)
 

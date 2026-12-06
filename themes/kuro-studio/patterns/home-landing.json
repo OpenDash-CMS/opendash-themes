@@ -28,8 +28,71 @@
     },
     {
       "id": "pat-home-manifesto",
-      "block_id": "kuro-studio/manifesto-band",
-      "props": {}
+      "block_id": "core/section",
+      "props": {
+        "tag": "section",
+        "content_width": "full",
+        "padding": { "top": 0, "right": 0, "bottom": 0, "left": 0 }
+      },
+      "meta": { "class_name": "kuro-core-band kuro-band-manifesto" },
+      "children": [
+        {
+          "id": "pat-home-manifesto-row",
+          "block_id": "core/row",
+          "props": { "columns": 1, "gap": 0 },
+          "meta": { "class_name": "kuro-container" },
+          "children": [
+            {
+              "id": "pat-home-manifesto-col",
+              "block_id": "core/column",
+              "props": { "span": 12 },
+              "meta": { "class_name": "max-w-5xl" },
+              "children": [
+                {
+                  "id": "pat-home-manifesto-body",
+                  "block_id": "core/text",
+                  "props": {
+                    "content": "<p class=\"kuro-eyebrow\">Studio Thesis</p><blockquote><p>“Clarity is not the removal of complexity, but the disciplined organization of purpose until only the essential remains.”</p></blockquote>",
+                    "font_size": "base"
+                  }
+                },
+                {
+                  "id": "pat-home-manifesto-foot",
+                  "block_id": "core/stack",
+                  "props": {
+                    "direction": { "desktop": "row", "tablet": "row", "mobile": "column" },
+                    "justify": "between",
+                    "align": "start",
+                    "gap": 24
+                  },
+                  "meta": { "class_name": "kuro-manifesto-bar pt-2 w-full" },
+                  "children": [
+                    {
+                      "id": "pat-home-manifesto-attr",
+                      "block_id": "core/text",
+                      "props": {
+                        "content": "<span class=\"font-mono text-xs uppercase tracking-[0.16em] text-[#9A968E]\">Kuro Studio Practice — Tokyo, Zurich, New York</span>",
+                        "font_size": "sm"
+                      }
+                    },
+                    {
+                      "id": "pat-home-manifesto-cta",
+                      "block_id": "core/button",
+                      "props": {
+                        "link_source": "custom",
+                        "cta": { "url": "/practice", "label": "Explore Our Studio", "new_tab": false, "nofollow": false },
+                        "variant": "outline",
+                        "size": "md"
+                      },
+                      "meta": { "class_name": "kuro-cta-ghost-btn" }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "pat-home-journal",
@@ -40,8 +103,59 @@
     },
     {
       "id": "pat-home-cta",
-      "block_id": "kuro-studio/project-cta-band",
-      "props": {}
+      "block_id": "core/section",
+      "props": {
+        "tag": "section",
+        "content_width": "full",
+        "padding": { "top": 0, "right": 0, "bottom": 0, "left": 0 }
+      },
+      "meta": { "class_name": "kuro-core-band kuro-band-cta" },
+      "children": [
+        {
+          "id": "pat-home-cta-row",
+          "block_id": "core/row",
+          "props": { "layout_mode": "grid_12", "stack_below": "lg", "v_align": "end", "h_align": "between", "gap": 40 },
+          "meta": { "class_name": "kuro-container" },
+          "children": [
+            {
+              "id": "pat-home-cta-left",
+              "block_id": "core/column",
+              "props": { "span": { "desktop": 8, "tablet": 12, "mobile": 12 } },
+              "children": [
+                {
+                  "id": "pat-home-cta-copy",
+                  "block_id": "core/text",
+                  "props": {
+                    "content": "<div class=\"max-w-3xl\"><p class=\"kuro-eyebrow\">New Commissions</p><h2 class=\"kuro-display text-3xl sm:text-5xl lg:text-6xl text-[#F5F3EE] leading-[1.04]\">Have a bold vision? Let's build something enduring.</h2><p class=\"text-base md:text-lg text-[#9A968E] leading-relaxed max-w-xl m-0\">Currently scheduling brand architecture and flagship product commissions.</p></div>",
+                    "font_size": "base"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "pat-home-cta-right",
+              "block_id": "core/column",
+              "props": { "span": { "desktop": 4, "tablet": 12, "mobile": 12 } },
+              "meta": { "class_name": "lg:items-end" },
+              "children": [
+                {
+                  "id": "pat-home-cta-btn",
+                  "block_id": "core/button",
+                  "props": {
+                    "link_source": "custom",
+                    "cta": { "url": "/practice#project-brief", "label": "Initiate a Project Brief", "new_tab": false, "nofollow": false },
+                    "icon": "arrow-right",
+                    "icon_pos": "right",
+                    "variant": "primary",
+                    "size": "md"
+                  },
+                  "meta": { "class_name": "kuro-cta-primary-btn" }
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }

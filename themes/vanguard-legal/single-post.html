@@ -16,11 +16,11 @@
   <!-- Briefing Header -->
   <section class="w-full pt-12 pb-10 border-b border-[#C5C6CE]/70 bg-[#F9F8F5]">
     <div class="vl-container">
-      <nav aria-label="{{ __('Breadcrumb', 'vanguard-legal') }}" class="flex flex-wrap items-center gap-2 text-xs text-[#44474D] mb-6">
-        <a class="hover:text-[#000616] no-underline py-1" href="/insights">{{ __("Insights", "vanguard-legal") }}</a>
+      <nav aria-label="{{ __('Breadcrumb', 'vanguard-legal') }}" class="vl-breadcrumbs flex flex-wrap items-center gap-2 text-xs text-[#44474D] mb-6 leading-tight">
+        <a class="inline-flex items-center hover:text-[#000616] no-underline py-1" href="/insights">{{ __("Insights", "vanguard-legal") }}</a>
         {% if topic %}
-          <span class="text-[#75777E]" aria-hidden="true">/</span>
-          <a class="hover:text-[#000616] no-underline py-1" href="{{ topic.url }}">{{ topic.name }}</a>
+          <span class="inline-flex items-center text-[#75777E] leading-none" aria-hidden="true">/</span>
+          <a class="inline-flex items-center hover:text-[#000616] no-underline py-1" href="{{ topic.url }}">{{ topic.name }}</a>
         {% endif %}
       </nav>
 

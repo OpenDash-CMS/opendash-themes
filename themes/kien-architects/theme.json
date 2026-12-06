@@ -330,6 +330,9 @@
   ],
   "assets": [
     "assets/fonts/FONT-LICENSES.txt",
+    "assets/fonts/eb-garamond-latin-ext-normal-400-02.woff2",
+    "assets/fonts/eb-garamond-latin-normal-400-03.woff2",
+    "assets/fonts/eb-garamond-vietnamese-normal-400-01.woff2",
     "assets/fonts/eb-garamond-latin-ext-italic-400-02.woff2",
     "assets/fonts/eb-garamond-latin-italic-400-03.woff2",
     "assets/fonts/eb-garamond-vietnamese-italic-400-01.woff2",

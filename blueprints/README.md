@@ -19,3 +19,5 @@ opendash --site runtime/<slug> init --port 18801 --origin http://127.0.0.1:18801
 # 2. Apply the blueprint with local seed-media resolution
 opendash --site runtime/<slug> blueprint apply blueprints/<slug>/blueprint.json --assets-dir blueprints/<slug> --mode upsert
 ```
+
+> **Locale & Site Title Note:** Offline `opendash init` defaults to locale `vi` and reads `site_title` / `tagline` from `site_general_settings_locales`. For English showcase demos after offline seeding, ensure `content_language: "en"` (`PUT /api/admin/settings/public`) and save General Settings (`PUT /api/admin/settings/general` with `site.title`, `site.tagline`, `cms_locale: "en"`), then save Permalinks and run FTS5 Search Reindex in OpenDash Admin (see [docs/2026-12-06-cms-feedback-and-theme-dev-retrospective.md](../docs/2026-12-06-cms-feedback-and-theme-dev-retrospective.md)).

@@ -902,7 +902,7 @@
                       "props": {
                         "link_source": "custom",
                         "cta": { "url": "/showroom#appointment-form", "label": "Schedule Showroom Visit", "new_tab": false, "nofollow": false },
-                        "variant": "secondary",
+                        "variant": "primary",
                         "size": "md",
                         "radius": "md",
                         "full_width": true

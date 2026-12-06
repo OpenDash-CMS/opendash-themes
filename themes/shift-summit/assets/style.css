@@ -873,6 +873,15 @@ dialog.od-popup-dialog ul a:hover {
   font-weight: 700;
   color: var(--od-token-color-primary);
 }
+.od-countdown [data-od-cd-grid] > div > div:last-child {
+  font-family: var(--od-token-font-mono);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--od-token-color-muted);
+  margin-top: 2px;
+}
 
 /* === Core Tabs (Schedule Preview & /schedule) === */
 .od-tabs {
@@ -1348,4 +1357,32 @@ dialog.od-popup-dialog ul a:hover {
 }
 .od-button .od-btn {
   width: fit-content !important;
+}
+
+/* High-contrast dark ink on #C8FF3D lime primary core/button CTAs */
+.od-btn.bg-od-primary,
+[data-block-id="core/button"] .bg-od-primary {
+  background-color: var(--od-token-color-primary) !important;
+  color: #0E0B1A !important;
+  border: 1px solid var(--od-token-color-primary) !important;
+  font-weight: 700;
+}
+
+.od-btn.bg-od-primary:hover,
+[data-block-id="core/button"] .bg-od-primary:hover {
+  background-color: #D8FF6B !important;
+  border-color: #D8FF6B !important;
+  color: #0E0B1A !important;
+}
+
+/* Narrow-mobile 2x2 Countdown Grid (320px-479px) */
+@media (max-width: 479px) {
+  .od-countdown [data-od-cd-grid] {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    width: 100%;
+  }
+  .od-countdown [data-od-cd-grid] > div {
+    min-width: 0;
+  }
 }

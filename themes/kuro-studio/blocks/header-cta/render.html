@@ -1,5 +1,0 @@
-{% set _cta_label = label if (label is defined and label) else (options.header_cta_label if (options.header_cta_label is defined and options.header_cta_label) else "Start a Project") %}
-{% set _cta_url = url if (url is defined and url) else (options.header_cta_url if (options.header_cta_url is defined and options.header_cta_url) else "/practice#project-brief") %}
-<div class="hidden md:flex items-center shrink-0">
-  <a href="{{ _cta_url }}" class="kuro-btn-header">{{ _cta_label }}</a>
-</div>

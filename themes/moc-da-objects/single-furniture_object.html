@@ -93,8 +93,9 @@
             <h1 class="font-headline text-2xl md:text-3xl font-semibold tracking-tight text-[#3B2F2F]">{{ entry.title }}</h1>
           </div>
 
-          {% if entry.excerpt %}
-            <p class="font-body text-sm leading-relaxed text-[#4E4444]">{{ entry.excerpt }}</p>
+          {% set full_excerpt = (entry.fields.excerpt if (entry.fields and entry.fields.excerpt) else entry.excerpt) %}
+          {% if full_excerpt %}
+            <p class="font-body text-sm leading-relaxed text-[#4E4444]">{{ full_excerpt }}</p>
           {% endif %}
 
           <!-- Interactive Finish Swatches -->

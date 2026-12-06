@@ -6,6 +6,7 @@ Official collection of **10 showcase and demo themes** (`Theme Format V1` + `Sit
 - **Theme Package Layout:** [themes/README.md](themes/README.md)
 - **Demo Blueprints Layout:** [blueprints/README.md](blueprints/README.md)
 - **Full 10-Theme & 46-Screen Stitch Catalog:** [docs/2026-12-06-ten-stitch-demo-themes.md](docs/2026-12-06-ten-stitch-demo-themes.md)
+- **CMS Feedback & Theme Dev Retrospective:** [docs/2026-12-06-cms-feedback-and-theme-dev-retrospective.md](docs/2026-12-06-cms-feedback-and-theme-dev-retrospective.md)
 - **Upstream CMS Research Record:** [docs/research/2026-12-06-ten-stitch-demo-themes.md](https://github.com/thientran2359/opendash-cms/blob/main/docs/research/2026-12-06-ten-stitch-demo-themes.md)
 
 ## Showcase Themes Catalog (10 Themes · 46 Screens)

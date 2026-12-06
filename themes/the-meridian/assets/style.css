@@ -1010,8 +1010,17 @@ img {
   background: var(--tm-surface) !important;
 }
 @media (min-width: 768px) {
-  .tm-archive-lead-grid .od-archive-loop .od-loop-item:first-child {
+  .tm-archive-lead-grid:not(.tm-cat-grid-uniform) .od-archive-loop .od-loop-item:first-child {
     grid-column: 1 / -1;
+  }
+}
+
+@media (min-width: 1024px) {
+  #col-cat-rail .tm-archive-rail {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: start;
+    gap: 24px;
   }
 }
 

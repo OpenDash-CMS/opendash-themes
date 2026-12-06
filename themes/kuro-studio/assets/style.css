@@ -1122,3 +1122,184 @@ dialog.od-lightbox-dialog::backdrop {
 .od-section-block {
   position: relative;
 }
+
+/* Header CTA via core/button (exact parity with .kuro-btn-header) */
+.kuro-header .kuro-header-cta-btn {
+  display: none;
+}
+
+@media (min-width: 768px) {
+  .kuro-header .kuro-header-cta-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    min-height: 44px;
+    min-width: 44px;
+    padding: 0.625rem 1.25rem;
+    border-radius: var(--kuro-radius);
+    background-color: var(--kuro-ink);
+    color: var(--kuro-canvas);
+    border: 0;
+    font-size: 0.8125rem;
+    font-weight: 600;
+    letter-spacing: 0.03em;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: background-color 0.2s ease, color 0.2s ease;
+  }
+
+  .kuro-header .kuro-header-cta-btn:hover {
+    background-color: var(--kuro-accent);
+    color: var(--kuro-ink);
+    opacity: 1;
+  }
+}
+
+/* Static core/* bands & footer core/text isolation from .od-prose */
+.kuro-footer .od-prose > * + *,
+.kuro-core-band .od-prose > * + * {
+  margin-top: 0;
+}
+
+.kuro-footer .od-prose h3,
+.kuro-core-band .od-prose h2,
+.kuro-core-band .od-prose h3 {
+  margin-top: 0;
+}
+
+.kuro-footer .od-prose ul {
+  padding-left: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.125rem;
+}
+
+.kuro-footer .od-prose a.kuro-footer-link {
+  color: var(--kuro-ink);
+  text-decoration: none;
+}
+
+.kuro-footer .od-prose a.kuro-footer-link:hover {
+  color: var(--kuro-accent);
+}
+
+.kuro-band-manifesto {
+  background-color: var(--kuro-surface);
+  border-bottom: 1px solid var(--kuro-border);
+  padding-block: 6rem;
+}
+
+.kuro-band-cta {
+  background-color: var(--kuro-surface);
+  border-top: 1px solid var(--kuro-border);
+  border-bottom: 1px solid var(--kuro-border);
+  padding-block: 5rem;
+}
+
+@media (min-width: 768px) {
+  .kuro-band-manifesto {
+    padding-block: 8rem;
+  }
+
+  .kuro-band-cta {
+    padding-block: 7rem;
+  }
+}
+
+.kuro-core-band .od-prose p {
+  margin-bottom: 0;
+}
+
+.kuro-core-band .od-prose p.kuro-eyebrow {
+  margin-bottom: 1rem;
+}
+
+.kuro-band-manifesto .od-prose p.kuro-eyebrow {
+  margin-bottom: 2rem;
+}
+
+.kuro-core-band .od-prose h2.kuro-display {
+  margin-bottom: 1.25rem;
+}
+
+.kuro-band-manifesto .od-prose blockquote {
+  margin: 0 0 2.5rem 0;
+  padding: 0 0 0 1.5rem;
+  border-left: 2px solid var(--kuro-accent);
+  font-family: var(--kuro-font-display);
+}
+
+@media (min-width: 768px) {
+  .kuro-band-manifesto .od-prose blockquote {
+    padding-left: 2.5rem;
+  }
+}
+
+.kuro-band-manifesto .od-prose blockquote p {
+  font-size: clamp(1.5rem, 4vw, 3rem);
+  line-height: 1.16;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  color: var(--kuro-ink);
+}
+
+.kuro-manifesto-bar {
+  align-items: flex-start;
+}
+
+@media (min-width: 768px) {
+  .kuro-manifesto-bar {
+    align-items: center;
+  }
+}
+
+.kuro-core-band .kuro-cta-primary-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.625rem;
+  min-height: 48px;
+  min-width: 44px;
+  padding: 0.75rem 1.75rem;
+  border-radius: var(--kuro-radius);
+  background-color: var(--kuro-accent) !important;
+  border: 1px solid var(--kuro-accent) !important;
+  color: #0B0C0E !important;
+  font-size: 0.875rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.kuro-core-band .kuro-cta-primary-btn:hover {
+  background-color: #ff693d !important;
+  border-color: #ff693d !important;
+  opacity: 1;
+}
+
+.kuro-core-band .kuro-cta-ghost-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 48px;
+  min-width: 44px;
+  padding: 0.75rem 1.25rem;
+  border-radius: var(--kuro-radius);
+  border: 1px solid var(--kuro-border) !important;
+  background-color: transparent !important;
+  color: var(--kuro-ink) !important;
+  font-size: 0.875rem;
+  font-weight: 500;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.kuro-core-band .kuro-cta-ghost-btn:hover {
+  border-color: var(--kuro-accent) !important;
+  color: var(--kuro-accent) !important;
+  background-color: transparent !important;
+}

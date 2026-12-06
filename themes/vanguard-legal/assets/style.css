@@ -1020,6 +1020,20 @@ dialog[data-od-menu-drawer="1"] ul a:hover {
     min-height: 44px;
     min-width: 44px;
   }
+
+  nav a,
+  .od-breadcrumbs a {
+    display: inline-flex;
+    align-items: center;
+  }
+}
+
+.od-breadcrumbs ol,
+.vl-breadcrumbs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  line-height: 1.25;
 }
 
 /* Narrow 320px Reflow */
