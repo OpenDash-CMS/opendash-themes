@@ -53,4 +53,21 @@ opendash pack theme themes/<slug> --out dist/<slug>.zip
 opendash check theme dist/<slug>.zip
 ```
 
-When using Antigravity outside the core `opendash-cms` checkout, install the bundled [`opendash-theme-kit`](https://github.com/thientran2359/opendash-cms/tree/main/cms/packages/opendash-theme-kit) plugin so all four authoring & QA skills (`opendash-stitch-to-theme`, `opendash-theme-authoring`, `opendash-theme-qa`, `opendash-plugin-authoring`) remain available directly inside this workspace.
+## Installing & Updating opendash-theme-kit (Antigravity Skills)
+
+When opening `opendash-themes` in Antigravity outside the core `opendash-cms` checkout, install [`opendash-theme-kit`](https://github.com/thientran2359/opendash-cms/tree/main/cms/packages/opendash-theme-kit) into your global Antigravity plugins folder so all four authoring and QA skills (`opendash-stitch-to-theme`, `opendash-theme-authoring`, `opendash-theme-qa`, `opendash-plugin-authoring`) are available automatically.
+
+Run the export command from the `opendash-cms` repository root (after merging skill updates, or from a skill feature worktree when testing changes early):
+
+```bash
+# macOS / Linux (first-time install or update)
+python3 cms/packages/opendash-theme-kit/pack-plugin.py --out ~/.gemini/config/plugins/opendash-theme-kit
+```
+
+```powershell
+# Windows PowerShell (first-time install or update)
+python cms/packages/opendash-theme-kit/pack-plugin.py --out "$HOME/.gemini/config/plugins/opendash-theme-kit"
+```
+
+- **Worktree & Workspace Precedence:** Inside `opendash-cms` or any of its linked worktrees, `.agents/skills/` takes precedence over `~/.gemini/config/plugins/opendash-theme-kit`. Editing skills in a core worktree never gets shadowed by an older global copy; once those skill updates are ready (or merged to `main`), re-running `pack-plugin.py --out ...` refreshes `opendash-themes` and all other external workspaces.
+- **Overwrite Warning:** `pack-plugin.py` deletes and recreates the target plugin folder on every run. Do not store personal rules or custom local files (such as `AGENTS.local.md`) inside `~/.gemini/config/plugins/opendash-theme-kit`.
