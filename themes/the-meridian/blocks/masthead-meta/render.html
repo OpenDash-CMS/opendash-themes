@@ -1,0 +1,5 @@
+<div class="tm-masthead-meta">
+  <a class="tm-skip" href="#main-content">{{ __("Skip to content", "the-meridian") }}</a>
+  {% set label = custom_dateline if (dateline_source == "custom" and custom_dateline) else (options.issue_dateline | default("ISSUE 48 · WINTER 2026", true)) %}
+  <span class="tm-dateline">{{ label }}</span>
+</div>

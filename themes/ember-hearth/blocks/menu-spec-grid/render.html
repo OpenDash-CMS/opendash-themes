@@ -1,0 +1,27 @@
+{% set grid_cls = "grid-cols-1" if columns == "1" else "grid-cols-1 md:grid-cols-2" %}
+<div class="eh-menu-spec-grid grid {{ grid_cls }} gap-x-12 gap-y-7 text-left">
+  {% for row in items %}
+    <div class="eh-dish-row">
+      <div class="min-w-0">
+        <div class="flex flex-wrap items-center gap-2">
+          <h3 class="font-od-heading text-lg font-semibold text-[var(--eh-text)] m-0 leading-snug">{{ row.label }}</h3>
+          {% if row.dietary %}
+            {% set diet = row.dietary | upper %}
+            {% if "V" in diet %}
+              <span class="eh-badge-v">V</span>
+            {% endif %}
+            {% if "GF" in diet %}
+              <span class="eh-badge-gf">GF</span>
+            {% endif %}
+          {% endif %}
+        </div>
+        {% if row.detail %}
+          <p class="text-sm text-[var(--eh-muted)] mt-1 mb-0 leading-relaxed">{{ row.detail }}</p>
+        {% endif %}
+      </div>
+      {% if row.price %}
+        <span class="font-od-heading text-lg font-semibold text-[var(--eh-text)] shrink-0">{{ row.price }}</span>
+      {% endif %}
+    </div>
+  {% endfor %}
+</div>

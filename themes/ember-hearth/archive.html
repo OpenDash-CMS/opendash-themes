@@ -1,0 +1,40 @@
+<!doctype html>
+<html class="scroll-smooth" lang="{{ locale.language_tag }}" dir="{{ locale.direction }}" data-theme-locale="{{ locale.code }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  {{ od_head() }}
+</head>
+<body>
+  <a class="eh-skip" href="#main-content">{{ __("Skip to main content", "ember-hearth") }}</a>
+  {{ od_part("header") }}
+  <main id="main-content" class="eh-main eh-shell">
+    <!-- od:layout {"key":"main"} -->
+    <!-- od:core/section {"id":"eh-arch-head","props":{"tag":"section","content_width":"boxed","padding":{"top":48,"right":24,"bottom":16,"left":24}}} -->
+    <!-- od:core/row {"id":"eh-arch-head-row","props":{"columns":1,"gap":12}} -->
+    <!-- od:core/column {"id":"eh-arch-head-col","props":{"span":12}} -->
+    <!-- od:core/breadcrumbs {"id":"eh-arch-crumbs","props":{"separator":"chevron","hide_on_home":true}} /-->
+    <!-- od:core/archive-title {"id":"eh-arch-title","props":{"tag":"h1","size":"4xl"}} /-->
+    <!-- od:core/archive-description {"id":"eh-arch-desc","props":{"font_size":"lg"}} /-->
+    <!-- /od:core/column -->
+    <!-- /od:core/row -->
+    <!-- /od:core/section -->
+    <!-- od:core/section {"id":"eh-arch-grid","props":{"tag":"section","content_width":"boxed","padding":{"top":16,"right":24,"bottom":80,"left":24}}} -->
+    <!-- od:core/row {"id":"eh-arch-grid-row","props":{"columns":1,"gap":24}} -->
+    <!-- od:core/column {"id":"eh-arch-grid-col","props":{"span":12}} -->
+    <!-- od:core/archive-loop {"id":"eh-arch-loop","props":{"columns":{"desktop":3,"tablet":2,"mobile":1},"gap":{"desktop":24,"tablet":20,"mobile":16},"empty_message":"No entries published in this archive yet."}} -->
+    <!-- od:core/loop-item {"id":"eh-arch-item","props":{"surface_style":"bordered","padding":{"top":20,"right":20,"bottom":20,"left":20},"card_link_to_entry":true}} -->
+    <!-- od:core/entry-title {"id":"eh-arch-card-title","props":{"tag":"h2","size":"lg","link_to_entry":true}} /-->
+    <!-- od:core/entry-excerpt {"id":"eh-arch-card-excerpt","props":{"max_chars":160,"font_size":"sm"}} /-->
+    <!-- /od:core/loop-item -->
+    <!-- /od:core/archive-loop -->
+    <!-- od:core/archive-pagination {"id":"eh-arch-pagination","props":{"style":"numbers","appearance":"outlined"}} /-->
+    <!-- /od:core/column -->
+    <!-- /od:core/row -->
+    <!-- /od:core/section -->
+    <!-- /od:layout -->
+  </main>
+  {{ od_part("footer") }}
+  {{ od_footer() }}
+</body>
+</html>

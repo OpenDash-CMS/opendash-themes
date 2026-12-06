@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="{{ locale | default('en') }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page_title | default(entry.title | default(site.name | default('Kuro Studio'))) }}</title>
+  {{ od_head() }}
+  {% include "partials/tailwind-theme.html" %}
+</head>
+<body class="bg-[#0B0C0E] text-[#F5F3EE] antialiased">
+  <a href="#main-content" class="kuro-skip">Skip to content</a>
+  {{ od_part("header") }}
+  <main id="main-content" class="bg-[#0B0C0E] text-[#F5F3EE]">
+    <!-- od:layout {"key":"main"} -->
+    <!-- od:core/entry-content {"id":"layout-landing-content"} /-->
+    <!-- /od:layout -->
+  </main>
+  {{ od_part("footer") }}
+  {{ od_footer() }}
+</body>
+</html>

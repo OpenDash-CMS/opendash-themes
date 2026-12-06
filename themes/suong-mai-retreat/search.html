@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="{{ locale.language_tag }}" dir="{{ locale.direction }}" data-theme-locale="{{ locale.code }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  {{ od_head() }}
+  {% include "partials/head-tailwind.html" %}
+</head>
+<body class="bg-surface text-on-surface font-body font-light antialiased">
+  {{ od_part("header") }}
+  <main id="main-content" class="smr-main smr-container py-12 md:py-20">
+    <!-- od:layout {"key":"main"} -->
+    <!-- od:core/section {"id":"section-search-head","props":{"tag":"section","content_width":"narrow","padding":{"top":0,"right":0,"bottom":32,"left":0}}} -->
+    <!-- od:core/row {"id":"row-search-head","props":{"columns":1,"gap":12}} -->
+    <!-- od:core/column {"id":"column-search-head","props":{"span":12}} -->
+    <!-- od:core/breadcrumbs {"id":"element-search-breadcrumbs","props":{"separator":"slash","hide_on_home":true}} /-->
+    <!-- od:core/text {"id":"eyebrow-search","props":{"content":"<p class=\"smr-eyebrow\">SANCTUARY DIRECTORY</p>","font_size":"sm"}} /-->
+    <!-- od:core/heading {"id":"heading-search-title","props":{"level":"h1","text":"Search Suong Mai Retreat","size":"4xl","weight":"normal"}} /-->
+    <!-- od:core/search-form {"id":"element-search-form","props":{"submit_label":"Search","show_type_filter":true,"preserve_type_filter":true,"label":"Search villas, rituals, and seasonal notes","placeholder":"Search villas, cedar, pool, tea, rituals..."}} /-->
+    <!-- /od:core/column -->
+    <!-- /od:core/row -->
+    <!-- /od:core/section -->
+    <!-- od:core/section {"id":"section-search-results","props":{"tag":"section","content_width":"narrow","padding":{"top":0,"right":0,"bottom":0,"left":0}}} -->
+    <!-- od:core/row {"id":"row-search-results","props":{"columns":1,"gap":16}} -->
+    <!-- od:core/column {"id":"column-search-results","props":{"span":12}} -->
+    <!-- od:core/search-results {"id":"element-search-results","props":{"show_facets":true,"show_excerpt":true,"pagination_style":"numbers","empty_message":"No matching sanctuaries, rituals, or notes were found."}} /-->
+    <!-- /od:core/column -->
+    <!-- /od:core/row -->
+    <!-- /od:core/section -->
+    <!-- /od:layout -->
+  </main>
+  {{ od_part("footer") }}
+  {{ od_footer() }}
+</body>
+</html>

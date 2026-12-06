@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "id": "shift-summit/schedule-spotlight",
+  "title": "Keynote Session Spotlight",
+  "category": "marketing",
+  "icon": "sparkles",
+  "render": "render.html",
+  "allowed_contexts": ["*", "!loop_item"],
+  "fields": [
+    {
+      "type": "text",
+      "key": "badge",
+      "label": "Spotlight Badge",
+      "max_chars": 64,
+      "default": "KEYNOTE SPOTLIGHT · MAIN HALL"
+    },
+    {
+      "type": "text",
+      "key": "time_label",
+      "label": "Time & Day Label",
+      "max_chars": 64,
+      "default": "10:45 – 11:35 SGT · DAY 01"
+    },
+    {
+      "type": "text",
+      "key": "track_label",
+      "label": "Track Label",
+      "max_chars": 48,
+      "default": "Interface Craft"
+    },
+    {
+      "type": "text",
+      "key": "title",
+      "label": "Session Headline",
+      "max_chars": 160,
+      "default": "10:45 · Design Tokens as Living Compilers"
+    },
+    {
+      "type": "textarea",
+      "key": "abstract_text",
+      "label": "Session Abstract",
+      "rows": 4,
+      "max_chars": 600,
+      "default": "Static JSON token files are yesterday's abstraction. In this keynote, Henrik Lindqvist and our systems faculty examine how modern design systems treat tokens as typed, reactive ASTs compiling directly into CSS custom properties, SwiftUI modifiers, and WebGPU uniforms."
+    },
+    {
+      "type": "repeater",
+      "key": "takeaways",
+      "label": "Key Takeaways",
+      "min_items": 1,
+      "max_items": 5,
+      "default": [
+        { "text": "Architecting multi-platform token pipelines using typed ASTs instead of fragile regex scripts." },
+        { "text": "Enforcing WCAG APCA perceptual contrast automatically at build time across dark and light modes." },
+        { "text": "Shipping live theme mutations to production in under 40ms without full-page style recalculation." }
+      ],
+      "fields": [
+        { "type": "text", "key": "text", "label": "Takeaway", "required": true, "default": "Key takeaway" }
+      ]
+    },
+    {
+      "type": "text",
+      "key": "speaker_slug",
+      "label": "Linked Speaker Slug",
+      "max_chars": 80,
+      "default": "henrik-lindqvist"
+    },
+    {
+      "type": "text",
+      "key": "speaker_name",
+      "label": "Fallback Speaker Name",
+      "max_chars": 80,
+      "default": "Henrik Lindqvist"
+    },
+    {
+      "type": "text",
+      "key": "speaker_role",
+      "label": "Fallback Speaker Role",
+      "max_chars": 100,
+      "default": "Staff Frontend Architect, Linear"
+    },
+    {
+      "type": "textarea",
+      "key": "speaker_bio",
+      "label": "Speaker Bio",
+      "rows": 3,
+      "max_chars": 420,
+      "default": "Henrik leads frontend systems architecture in Stockholm, building deterministic design token compilers and local-first sync primitives."
+    },
+    {
+      "type": "text",
+      "key": "speaker_city",
+      "label": "Speaker Location",
+      "max_chars": 48,
+      "default": "STOCKHOLM, SE"
+    },
+    {
+      "type": "text",
+      "key": "speaker_handle",
+      "label": "Speaker Handle",
+      "max_chars": 48,
+      "default": "@henriklindqvist"
+    }
+  ]
+}

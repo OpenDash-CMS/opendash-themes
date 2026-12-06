@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="{{ locale.language_tag }}" dir="{{ locale.direction }}" data-theme-locale="{{ locale.code }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  {{ od_head() }}
+  {% include "partials/head-assets.html" %}
+</head>
+<body class="bg-[#F8F7F4] text-[#1A1C1A] antialiased">
+  <a class="moc-skip-link" href="#main-content">{{ __("Skip to content", "moc-da-objects") }}</a>
+  {{ od_part("header") }}
+  <main id="main-content" class="moc-frame moc-container py-14 md:py-20">
+    <!-- od:layout {"key":"main"} -->
+    <!-- od:core/section {"id":"sec-404","props":{"tag":"section","content_width":"full","padding":{"top":32,"right":32,"bottom":32,"left":32}},"meta":{"class_name":"border border-[#DCD8CF] bg-white"}} -->
+    <!-- od:core/row {"id":"row-404","props":{"columns":1,"gap":20}} -->
+    <!-- od:core/column {"id":"col-404","props":{"span":12}} -->
+    <!-- od:core/badge {"id":"badge-404","props":{"text":"404 · ARCHIVE ENTRY NOT FOUND","variant":"outline","tone":"primary","size":"sm"}} /-->
+    <!-- od:core/heading {"id":"heading-404","props":{"level":"h1","text":"404 — Object or page not found","size":"4xl","weight":"semibold"}} /-->
+    <!-- od:core/text {"id":"text-404","props":{"content":"<p class=\"font-body text-base text-[#4E4444] max-w-xl\">The specification sheet or showroom page you requested is unavailable. Search the archive or return to the object catalogue.</p>","font_size":"base"}} /-->
+    <!-- od:core/search-form {"id":"search-404","props":{"submit_label":"Search","show_type_filter":true,"placeholder":"Search ash, basalt, MD-01..."}} /-->
+    <!-- od:core/stack {"id":"stack-404-links","props":{"direction":"row","wrap":true,"gap":12,"align":"center"}} -->
+    <!-- od:core/button {"id":"btn-404-home","props":{"link_source":"custom","cta":{"url":"/","label":"Back Home","new_tab":false,"nofollow":false},"variant":"primary","size":"md","radius":"md"}} /-->
+    <!-- od:core/button {"id":"btn-404-catalogue","props":{"link_source":"custom","cta":{"url":"/catalogue","label":"Browse Catalogue","new_tab":false,"nofollow":false},"variant":"outline","size":"md","radius":"md"}} /-->
+    <!-- od:core/button {"id":"btn-404-showroom","props":{"link_source":"custom","cta":{"url":"/showroom","label":"Private Showroom","new_tab":false,"nofollow":false},"variant":"outline","size":"md","radius":"md"}} /-->
+    <!-- /od:core/stack -->
+    <!-- /od:core/column -->
+    <!-- /od:core/row -->
+    <!-- /od:core/section -->
+    <!-- /od:layout -->
+  </main>
+  {{ od_part("footer") }}
+  {{ od_footer() }}
+</body>
+</html>

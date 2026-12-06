@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "the-meridian/archive-rail",
+  "title": "Editorial Archive Rail",
+  "category": "content",
+  "icon": "list",
+  "render": "render.html",
+  "allowed_contexts": ["*"],
+  "fields": [
+    {
+      "type": "text",
+      "key": "heading",
+      "label": "Rail Heading",
+      "default": "From Across the Newsroom",
+      "max_chars": 80
+    },
+    {
+      "type": "boolean",
+      "key": "show_pitch_box",
+      "label": "Show Pitch Card",
+      "default": true
+    }
+  ]
+}

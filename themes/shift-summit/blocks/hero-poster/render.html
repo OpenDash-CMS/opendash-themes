@@ -1,0 +1,41 @@
+{% set ev_dates = options.event_dates if options is defined and options.event_dates is defined and options.event_dates else meta_dates %}
+{% set ev_venue = options.venue_name if options is defined and options.venue_name is defined and options.venue_name else meta_venue %}
+<div class="shift-poster-hero">
+  <div class="shift-poster-lines" aria-hidden="true">
+    <div></div><div></div><div></div><div></div>
+  </div>
+  <div class="shift-container relative py-14 md:py-24">
+    <div class="flex flex-wrap items-center gap-3 mb-7">
+      {% if eyebrow_primary %}<span class="shift-eyebrow">{{ eyebrow_primary }}</span>{% endif %}
+      {% if eyebrow_secondary %}<span class="font-label text-xs text-[var(--od-token-color-muted)] tracking-widest uppercase">{{ eyebrow_secondary }}</span>{% endif %}
+    </div>
+    <h1 class="shift-hero-title max-w-6xl mb-10">{{ headline }}</h1>
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end pt-6 border-t border-[var(--od-token-color-border)]">
+      <div class="lg:col-span-5">
+        <p class="font-body text-[var(--od-token-color-muted)] text-base md:text-lg leading-relaxed max-w-xl m-0">{{ lead }}</p>
+      </div>
+      <div class="lg:col-span-7 flex flex-wrap gap-3">
+        {% if primary_cta and primary_cta.url %}
+          <a class="shift-btn shift-btn-primary" href="{{ primary_cta.url }}"{% if primary_cta.new_tab %} target="_blank" rel="noopener noreferrer"{% endif %}>{{ primary_cta.label }}</a>
+        {% endif %}
+        {% if secondary_cta and secondary_cta.url %}
+          <a class="shift-btn shift-btn-outline" href="{{ secondary_cta.url }}"{% if secondary_cta.new_tab %} target="_blank" rel="noopener noreferrer"{% endif %}>{{ secondary_cta.label }}</a>
+        {% endif %}
+      </div>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-px bg-[var(--od-token-color-border)] border border-[var(--od-token-color-border)] rounded-lg overflow-hidden mt-12">
+      <div class="bg-[var(--od-token-color-surface-alt)] p-5 flex flex-wrap items-center justify-between gap-2">
+        <span class="font-label text-xs text-[var(--od-token-color-muted)]">FORMAT</span>
+        <span class="font-label text-sm font-bold text-[var(--od-token-color-primary)]">{{ meta_format }}</span>
+      </div>
+      <div class="bg-[var(--od-token-color-surface-alt)] p-5 flex flex-wrap items-center justify-between gap-2">
+        <span class="font-label text-xs text-[var(--od-token-color-muted)]">VENUE</span>
+        <span class="font-label text-sm font-bold text-[var(--od-token-color-text)]">{{ ev_venue }}</span>
+      </div>
+      <div class="bg-[var(--od-token-color-surface-alt)] p-5 flex flex-wrap items-center justify-between gap-2">
+        <span class="font-label text-xs text-[var(--od-token-color-muted)]">DATES</span>
+        <span class="font-label text-sm font-bold text-[var(--od-token-color-text)]">{{ ev_dates }}</span>
+      </div>
+    </div>
+  </div>
+</div>

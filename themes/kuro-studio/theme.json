@@ -1,0 +1,258 @@
+{
+  "manifest_version": 1,
+  "theme_id": "kuro-studio",
+  "name": "Kuro Studio",
+  "version": "1.0.0",
+  "description": "Dark neo-editorial agency showcase and studio case-study theme with high-contrast typography and international orange accents.",
+  "author": "OpenDash Themes",
+  "screenshot": "assets/screenshot.webp",
+  "tailwind": "runtime",
+  "templates": [
+    { "kind": "index", "file": "index.html" },
+    { "kind": "page", "file": "page.html" },
+    { "kind": "single", "file": "single.html" },
+    { "kind": "archive", "file": "archive.html" },
+    { "kind": "taxonomy", "file": "taxonomy.html" },
+    { "kind": "search", "file": "search.html" },
+    { "kind": "not_found", "file": "404.html" },
+    { "kind": "single", "content_type": "post", "file": "single-post.html" },
+    { "kind": "archive", "content_type": "post", "file": "archive-post.html" },
+    { "kind": "single", "content_type": "project", "file": "single-project.html" },
+    { "kind": "archive", "content_type": "project", "file": "archive-project.html" },
+    { "kind": "taxonomy", "taxonomy": "work_category", "file": "taxonomy-work_category.html" }
+  ],
+  "parts": {
+    "header": "template-part/header.html",
+    "footer": "template-part/footer.html"
+  },
+  "design_tokens": {
+    "colors": {
+      "accent": "#FF4D1C",
+      "canvas": "#0B0C0E",
+      "surface": "#141619",
+      "surface_alt": "#1B1E23",
+      "ink": "#F5F3EE",
+      "muted": "#9A968E",
+      "border": "#26292E"
+    },
+    "fonts": {
+      "display": "'Bricolage Grotesque', ui-sans-serif, system-ui, sans-serif",
+      "sans": "'Inter', ui-sans-serif, system-ui, sans-serif",
+      "mono": "'JetBrains Mono', ui-monospace, SFMono-Regular, monospace"
+    },
+    "radii": {
+      "none": "0px",
+      "sm": "2px",
+      "md": "4px",
+      "lg": "8px",
+      "full": "9999px"
+    },
+    "spacing": {
+      "container": "1440px",
+      "section": "7rem",
+      "gutter": "1.5rem"
+    },
+    "shadows": {
+      "card": "0 20px 50px -15px rgba(0, 0, 0, 0.55)",
+      "accent": "0 12px 32px -12px rgba(255, 77, 28, 0.35)"
+    }
+  },
+  "part_formats": {
+    "header": "blocks",
+    "footer": "blocks"
+  },
+  "part_editor": {
+    "header": {
+      "label": "Site Header",
+      "group": "primary",
+      "data_context": "site"
+    },
+    "footer": {
+      "label": "Site Footer",
+      "group": "primary",
+      "data_context": "site"
+    }
+  },
+  "page_layouts": [
+    {
+      "key": "default",
+      "label": "Default Page",
+      "file": "page-layouts/default.html"
+    },
+    {
+      "key": "full_width",
+      "label": "Full Width",
+      "file": "page-layouts/full-width.html"
+    },
+    {
+      "key": "landing",
+      "label": "Editorial Landing",
+      "file": "page-layouts/landing.html"
+    }
+  ],
+  "patterns": [
+    {
+      "key": "home_landing",
+      "title": "Kuro Editorial Home",
+      "category": "marketing",
+      "file": "patterns/home-landing.json"
+    },
+    {
+      "key": "studio_overview",
+      "title": "Kuro Studio Overview",
+      "category": "marketing",
+      "file": "patterns/studio-overview.json"
+    }
+  ],
+  "menus": [
+    "primary"
+  ],
+  "options": [
+    {
+      "key": "brand_mark",
+      "type": "text",
+      "label": "Header Brand Mark",
+      "default": "KURO."
+    },
+    {
+      "key": "studio_tagline",
+      "type": "text",
+      "label": "Footer Tagline",
+      "default": "Architecture for digital products and cultural institutions."
+    },
+    {
+      "key": "header_cta_label",
+      "type": "text",
+      "label": "Header CTA Label",
+      "default": "Start a Project"
+    },
+    {
+      "key": "header_cta_url",
+      "type": "url",
+      "label": "Header CTA URL",
+      "default": "/practice#project-brief"
+    },
+    {
+      "key": "studio_email",
+      "type": "text",
+      "label": "Studio Contact Email",
+      "default": "hello@kurostudio.example"
+    },
+    {
+      "key": "studio_locations",
+      "type": "text",
+      "label": "Studio Cities",
+      "default": "Tokyo • Zurich • New York"
+    }
+  ],
+  "styles": [
+    {
+      "handle": "kuro-studio-style",
+      "src": "assets/style.css"
+    }
+  ],
+  "assets": [
+    "assets/fonts/FONT-LICENSES.txt",
+    "assets/fonts/bricolage-grotesque-latin-ext-normal-400-02.woff2",
+    "assets/fonts/bricolage-grotesque-latin-normal-400-03.woff2",
+    "assets/fonts/bricolage-grotesque-vietnamese-normal-400-01.woff2",
+    "assets/fonts/inter-latin-ext-italic-400-02.woff2",
+    "assets/fonts/inter-latin-ext-normal-400-05.woff2",
+    "assets/fonts/inter-latin-italic-400-03.woff2",
+    "assets/fonts/inter-latin-normal-400-06.woff2",
+    "assets/fonts/inter-vietnamese-italic-400-01.woff2",
+    "assets/fonts/inter-vietnamese-normal-400-04.woff2",
+    "assets/fonts/jetbrains-mono-latin-ext-normal-400-02.woff2",
+    "assets/fonts/jetbrains-mono-latin-normal-400-03.woff2",
+    "assets/fonts/jetbrains-mono-vietnamese-normal-400-01.woff2",
+    "assets/screenshot.webp",
+    "assets/site.mjs",
+    "assets/style.css"
+  ],
+  "scripts": [
+    {
+      "handle": "kuro-studio-site",
+      "src": "assets/site.mjs",
+      "module": true,
+      "strategy": "defer"
+    }
+  ],
+  "declarations": {
+    "content_types": [
+      {
+        "key": "project",
+        "label": "Projects",
+        "singular_label": "Project",
+        "rewrite_base": "work",
+        "taxonomies": [
+          "work_category"
+        ],
+        "settings": {
+          "public": true,
+          "has_archive": true,
+          "publication": "draft_publish",
+          "supports": [
+            "editor",
+            "builder",
+            "featured_image",
+            "excerpt",
+            "menu_order"
+          ],
+          "archive_per_page": 6,
+          "default_sort": "menu_order_asc"
+        }
+      }
+    ],
+    "taxonomy_definitions": [
+      {
+        "key": "work_category",
+        "label": "Work Categories",
+        "hierarchical": true,
+        "public": true,
+        "rewrite_base": "work-category"
+      }
+    ],
+    "field_groups": [
+      {
+        "local_key": "project_details",
+        "title": "Project Details",
+        "location": [
+          [
+            {
+              "param": "content_type",
+              "op": "eq",
+              "value": "project"
+            }
+          ]
+        ],
+        "fields": [
+          {
+            "key": "client",
+            "type": "text",
+            "label": "Client"
+          },
+          {
+            "key": "year",
+            "type": "text",
+            "label": "Year"
+          },
+          {
+            "key": "services",
+            "type": "text",
+            "label": "Services"
+          },
+          {
+            "key": "summary_quote",
+            "type": "textarea",
+            "label": "Editorial Pull Quote"
+          },
+          {
+            "key": "gallery",
+            "type": "gallery",
+            "label": "Case Study Gallery"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+{% set brand_label = options.brand_title | default("The Meridian", true) if (not site.title or site.title == "OpenDash") else site.title %}
+<div class="tm-footer-brand">
+  <a class="tm-footer-brand-title tm-tap-target" href="{{ locale.home_url | default('/', true) }}">{{ brand_label }}</a>
+  {% set summary = custom_summary if (summary_source == "custom" and custom_summary) else (options.footer_summary | default("An independent print and digital broadsheet covering design, cities, open systems, and contemporary culture.", true)) %}
+  {% if summary %}
+  <p class="text-sm text-[#434655] max-w-md leading-relaxed m-0">{{ summary }}</p>
+  {% endif %}
+</div>

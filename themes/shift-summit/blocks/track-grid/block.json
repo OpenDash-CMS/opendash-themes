@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "id": "shift-summit/track-grid",
+  "title": "Program Tracks Grid",
+  "category": "marketing",
+  "icon": "grid",
+  "render": "render.html",
+  "allowed_contexts": ["*", "!loop_item"],
+  "fields": [
+    {
+      "type": "text",
+      "key": "eyebrow",
+      "label": "Eyebrow",
+      "max_chars": 80,
+      "default": "CONFERENCE ARCHITECTURE"
+    },
+    {
+      "type": "text",
+      "key": "heading",
+      "label": "Section Title",
+      "max_chars": 120,
+      "default": "THREE PROGRAM TRACKS"
+    },
+    {
+      "type": "textarea",
+      "key": "subtitle",
+      "label": "Subtitle",
+      "rows": 2,
+      "max_chars": 240,
+      "default": "Curated single-room deep dives and hands-on workshops structured across three core disciplines."
+    },
+    {
+      "type": "repeater",
+      "key": "tracks",
+      "label": "Program Tracks",
+      "min_items": 1,
+      "max_items": 6,
+      "default": [
+        {
+          "number": "TRACK 01",
+          "session_badge": "INTERFACE CRAFT",
+          "title": "Track 01: Interface Craft",
+          "description": "Micro-interactions, Swiss typographic grids on the web, GPU-accelerated motion, and tactile spatial interfaces built for 120fps responsiveness.",
+          "stage": "MAIN AUDITORIUM",
+          "tone": "lime",
+          "url": "/tracks/interface-craft"
+        },
+        {
+          "number": "TRACK 02",
+          "session_badge": "RESILIENT SYSTEMS",
+          "title": "Track 02: Resilient Systems",
+          "description": "Multi-brand design tokens, zero-runtime CSS architectures, accessibility-first component primitives, and long-term governance at scale.",
+          "stage": "HARBOR HALL B",
+          "tone": "magenta",
+          "url": "/tracks/resilient-systems"
+        },
+        {
+          "number": "TRACK 03",
+          "session_badge": "HUMAN-CENTERED AI",
+          "title": "Track 03: Human-Centered AI",
+          "description": "Generative UI patterns, deterministic agent workflows, local-first inference in the browser, and transparent human-in-the-loop controls.",
+          "stage": "STUDIO LAB C",
+          "tone": "indigo",
+          "url": "/tracks/human-centered-ai"
+        }
+      ],
+      "fields": [
+        { "type": "text", "key": "number", "label": "Track Label", "default": "TRACK 01" },
+        { "type": "text", "key": "session_badge", "label": "Track Tag", "default": "CORE TRACK" },
+        { "type": "text", "key": "title", "label": "Track Title", "required": true, "default": "Track Title" },
+        { "type": "textarea", "key": "description", "label": "Description", "default": "Track summary" },
+        { "type": "text", "key": "stage", "label": "Stage Name", "default": "MAIN AUDITORIUM" },
+        {
+          "type": "select",
+          "key": "tone",
+          "label": "Accent Color",
+          "options": [
+            { "value": "lime", "label": "Acid Lime (#C8FF3D)" },
+            { "value": "magenta", "label": "Hot Magenta (#FF3D8A)" },
+            { "value": "indigo", "label": "Indigo (#6366F1)" }
+          ],
+          "default": "lime"
+        },
+        { "type": "url", "key": "url", "label": "Track Archive URL", "default": "/tracks/interface-craft" }
+      ]
+    }
+  ]
+}

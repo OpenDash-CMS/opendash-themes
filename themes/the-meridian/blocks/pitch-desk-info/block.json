@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "id": "the-meridian/pitch-desk-info",
+  "title": "Pitch Newsroom Guidelines & Desk Info",
+  "category": "content",
+  "icon": "mail",
+  "render": "render.html",
+  "allowed_contexts": ["*"],
+  "fields": [
+    {
+      "type": "text",
+      "key": "eyebrow",
+      "label": "Eyebrow",
+      "max_chars": 48,
+      "default": "EDITORIAL DESK"
+    },
+    {
+      "type": "text",
+      "key": "heading",
+      "label": "Heading",
+      "max_chars": 120,
+      "default": "Pitch a Story / Contact the Newsroom"
+    },
+    {
+      "type": "textarea",
+      "key": "intro",
+      "label": "Intro Copy",
+      "max_chars": 320,
+      "default": "We commission original reporting, critical essays, and technical dispatches from writers, designers, and researchers worldwide. Please review our desk formats before submitting."
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{% set brand = brand_label | default("SHIFT '26", true) %}
+{% set opt_badge = options.header_badge if options is defined and options.header_badge is defined else "DEC 18–19 · SINGAPORE" %}
+{% set badge_val = custom_badge if badge_source is defined and badge_source == "custom" else opt_badge %}
+<div class="shift-brand-wrap">
+  <a class="shift-brand-link" href="/">{{ brand }}</a>
+  {% if show_badge and badge_val %}
+    <span class="shift-date-pill">{{ badge_val }}</span>
+  {% endif %}
+</div>

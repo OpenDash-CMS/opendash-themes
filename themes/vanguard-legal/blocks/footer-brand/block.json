@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "vanguard-legal/footer-brand",
+  "title": "Footer Brand & Notice",
+  "category": "template",
+  "icon": "shield",
+  "render": "render.html",
+  "allowed_contexts": ["part:footer", "part", "template"],
+  "allowed_parents": ["core/column"],
+  "fields": [
+    {
+      "type": "text",
+      "key": "firm_name",
+      "label": "Firm Name",
+      "max_chars": 80,
+      "default": "Vanguard Legal"
+    }
+  ]
+}

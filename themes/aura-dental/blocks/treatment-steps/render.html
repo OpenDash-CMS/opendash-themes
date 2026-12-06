@@ -1,0 +1,23 @@
+{% set steps = entry.fields.steps if (entry is defined and entry and entry.fields is defined and entry.fields.steps is defined and entry.fields.steps) else [] %}
+{% if steps | length > 0 %}
+<section aria-labelledby="what-to-expect-heading" class="space-y-8">
+  <div class="space-y-2">
+    <h2 class="font-headline text-2xl sm:text-3xl font-bold text-on-surface tracking-tight" id="what-to-expect-heading">{{ heading | default("What to Expect", true) }}</h2>
+    {% if subtitle %}<p class="font-body text-on-surface-variant text-base max-w-2xl">{{ subtitle }}</p>{% endif %}
+  </div>
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+    {% for step in steps %}
+    <article class="aura-card p-6 flex flex-col justify-between space-y-4">
+      <div class="space-y-4">
+        <div class="flex items-center justify-between">
+          <span class="inline-flex items-center justify-center w-10 h-10 rounded-xl bg-primary-fixed text-on-primary-fixed font-headline font-bold text-sm">{{ step.step_number | default("0" ~ loop.index, true) }}</span>
+          <span class="text-primary-container">{{ od_icon("check-circle", "w-5 h-5") }}</span>
+        </div>
+        <h3 class="font-headline text-lg font-semibold text-on-surface leading-snug">{{ step.title }}</h3>
+        {% if step.description %}<p class="font-body text-sm text-on-surface-variant leading-relaxed">{{ step.description }}</p>{% endif %}
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+{% endif %}

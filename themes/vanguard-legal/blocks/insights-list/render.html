@@ -1,0 +1,61 @@
+{% set max_items = limit | default(3, true) %}
+{% set briefings = od_query(type="post", sort="published_at_desc", limit=max_items) %}
+<section class="py-16 lg:py-20 bg-[#F4F3F0]" id="insights">
+  <div class="vl-container">
+    <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+      <div class="space-y-2.5">
+        {% if eyebrow %}
+          <p class="vl-eyebrow m-0">{{ eyebrow }}</p>
+        {% endif %}
+        <h2 class="text-2xl sm:text-3xl font-bold text-[#000616] tracking-tight m-0">
+          {{ heading | default("Legal Insights & Regulatory Briefings", true) }}
+        </h2>
+      </div>
+      <a class="vl-btn-link text-sm font-medium text-[#000616] hover:text-[#755A31] no-underline" href="/insights">
+        {{ __("All Briefings", "vanguard-legal") }} &rarr;
+      </a>
+    </div>
+
+    {% if briefings | length > 0 %}
+      <div class="bg-white border border-[#C5C6CE] rounded divide-y divide-[#E3E2E0]">
+        {% for post in briefings %}
+          {% set topic = (post.terms.insight_topic | first) if (post.terms is defined and post.terms.insight_topic) else none %}
+          <article class="p-6 lg:p-8 flex flex-col lg:flex-row lg:items-center justify-between gap-5 hover:bg-[#FAF9F6] transition-colors">
+            <div class="flex flex-col sm:flex-row sm:items-center gap-4 lg:gap-8 min-w-0">
+              <time class="text-xs font-medium text-[#44474D] w-28 shrink-0" datetime="{{ post.published_at | default('', true) }}">
+                {% if post.published_at %}{{ post.published_at | date_format("%d %b %Y") }}{% else %}{{ __("Briefing", "vanguard-legal") }}{% endif %}
+              </time>
+              {% if topic %}
+                <a class="vl-badge shrink-0 w-fit" href="{{ topic.url }}">{{ topic.name }}</a>
+              {% endif %}
+              <div class="space-y-1 min-w-0">
+                <h3 class="text-base lg:text-lg font-bold text-[#000616] leading-snug m-0">
+                  <a class="no-underline text-inherit hover:text-[#755A31] transition-colors" href="{{ post.url }}">
+                    {{ post.title }}
+                  </a>
+                </h3>
+                {% if post.fields.author %}
+                  <p class="text-xs text-[#44474D] m-0">By {{ post.fields.author }}</p>
+                {% endif %}
+              </div>
+            </div>
+            <a class="vl-btn-link inline-flex items-center gap-1.5 text-sm font-medium text-[#000616] hover:text-[#755A31] shrink-0 no-underline" href="{{ post.url }}">
+              <span>{{ __("Read Briefing", "vanguard-legal") }}</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"/>
+                <path d="m12 5 7 7-7 7"/>
+              </svg>
+            </a>
+          </article>
+        {% endfor %}
+      </div>
+    {% else %}
+      <div class="vl-card p-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <p class="text-sm text-[#44474D] m-0">
+          {{ __("Regulatory briefings and legal insights will appear here once published.", "vanguard-legal") }}
+        </p>
+        <a class="vl-btn vl-btn-outline" href="/insights">{{ __("Browse Legal Insights", "vanguard-legal") }}</a>
+      </div>
+    {% endif %}
+  </div>
+</section>

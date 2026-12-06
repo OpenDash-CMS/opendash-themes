@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "kien-architects/hero-project",
+  "title": "Architectural Hero Monograph",
+  "category": "marketing",
+  "render": "render.html",
+  "supports_children": false,
+  "allowed_contexts": ["*", "!loop_item"],
+  "fields": [
+    {
+      "key": "eyebrow",
+      "label": "Eyebrow Caption",
+      "type": "text",
+      "default": "Residential Architecture · Hanoi, 2024"
+    },
+    {
+      "key": "heading",
+      "label": "Hero Heading",
+      "type": "text",
+      "default": "Courtyard House IV"
+    },
+    {
+      "key": "caption",
+      "label": "Architectural Summary",
+      "type": "textarea",
+      "default": "Timber and basalt residence organized around an open rain court and filtered tropical daylight."
+    },
+    {
+      "key": "cta_label",
+      "label": "Action Label",
+      "type": "text",
+      "default": "View Project Monograph"
+    },
+    {
+      "key": "cta_url",
+      "label": "Action URL",
+      "type": "text",
+      "default": "/projects/courtyard-house-iv"
+    },
+    {
+      "key": "bg_image",
+      "label": "Hero Photograph",
+      "type": "media",
+      "media_kind": "image"
+    },
+    {
+      "key": "bg_alt",
+      "label": "Photograph Alt Text",
+      "type": "text",
+      "default": "Courtyard House IV sunlit gallery corridor framed in pale oak and basalt stone"
+    }
+  ]
+}

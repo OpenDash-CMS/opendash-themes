@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="{{ locale.language_tag }}" dir="{{ locale.direction }}" data-theme-locale="{{ locale.code }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  {{ od_head() }}
+  {% include "partials/head-tailwind.html" %}
+</head>
+<body class="bg-surface text-on-surface font-body font-light antialiased">
+  {{ od_part("header") }}
+  <main id="main-content" class="smr-main smr-container py-12 md:py-20">
+    <article class="max-w-4xl mx-auto">
+      {% if breadcrumbs %}
+      <nav aria-label="Breadcrumb" class="od-breadcrumbs mb-8 flex flex-wrap items-center gap-2 text-xs font-body tracking-wider text-on-surface-variant">
+        {% for crumb in breadcrumbs %}
+          {% if not loop.first %}<span aria-hidden="true">/</span>{% endif %}
+          {% if crumb.is_current or not crumb.url %}
+            <span aria-current="page" class="text-on-surface font-medium">{{ crumb.name }}</span>
+          {% else %}
+            <a class="hover:text-secondary transition-colors" href="{{ crumb.url }}">{{ crumb.name }}</a>
+          {% endif %}
+        {% endfor %}
+      </nav>
+      {% endif %}
+
+      <header class="mb-10">
+        {% if entry.primary_category %}
+        <p class="smr-eyebrow">{{ entry.primary_category.name }}</p>
+        {% endif %}
+        <h1 class="font-headline text-3xl md:text-5xl text-primary leading-tight tracking-wide font-normal mb-5">{{ entry.title }}</h1>
+        <div class="flex flex-wrap items-center gap-4 text-xs tracking-wider text-on-surface-variant">
+          {% if entry.published_at %}
+          <time>{{ entry.published_at | date_format("%B %d, %Y") }}</time>
+          {% endif %}
+          {% if entry.reading_time_minutes %}
+          <span aria-hidden="true">·</span>
+          <span>{{ entry.reading_time_minutes }} min read</span>
+          {% endif %}
+        </div>
+      </header>
+
+      {% if entry.cover_media is defined and entry.cover_media %}
+      <div class="aspect-[16/9] w-full overflow-hidden rounded bg-surface-container mb-10">
+        {{ od_image(entry.cover_media, alt=entry.title, class="w-full h-full object-cover", loading="eager") }}
+      </div>
+      {% elif entry.cover_url %}
+      <div class="aspect-[16/9] w-full overflow-hidden rounded bg-surface-container mb-10">
+        <img src="{{ entry.cover_url }}" alt="{{ entry.title }}" class="w-full h-full object-cover" loading="eager">
+      </div>
+      {% endif %}
+
+      <div class="od-prose max-w-none">
+        {{ od_content() }}
+      </div>
+
+      {% if related_entries %}
+      <section class="mt-20 pt-12 border-t border-outline-variant/40">
+        <p class="smr-eyebrow">CONTINUE READING</p>
+        <h2 class="font-headline text-2xl md:text-3xl text-primary font-normal mb-8">Seasonal Notes &amp; Dispatches</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+          {% for rel in related_entries %}
+          <article class="smr-villa-card p-6 md:p-8 flex flex-col justify-between gap-4">
+            <div>
+              {% if rel.primary_category %}
+              <p class="smr-eyebrow">{{ rel.primary_category.name }}</p>
+              {% endif %}
+              <h3 class="font-headline text-xl text-primary font-normal mb-2">
+                {% if rel.url %}
+                <a class="hover:text-secondary transition-colors" href="{{ rel.url }}">{{ rel.title }}</a>
+                {% else %}
+                {{ rel.title }}
+                {% endif %}
+              </h3>
+              {% if rel.excerpt %}
+              <p class="text-sm text-on-surface-variant leading-relaxed">{{ rel.excerpt }}</p>
+              {% endif %}
+            </div>
+            {% if rel.url %}
+            <a class="inline-flex items-center gap-2 text-sm font-medium text-primary hover:text-secondary transition-colors" href="{{ rel.url }}">
+              <span>Read Note</span>
+              <span aria-hidden="true">→</span>
+            </a>
+            {% endif %}
+          </article>
+          {% endfor %}
+        </div>
+      </section>
+      {% endif %}
+    </article>
+  </main>
+  {{ od_part("footer") }}
+  {{ od_footer() }}
+</body>
+</html>

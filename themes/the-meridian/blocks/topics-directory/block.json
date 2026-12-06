@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "the-meridian/topics-directory",
+  "title": "Topics & Desks Directory",
+  "category": "content",
+  "icon": "grid",
+  "render": "render.html",
+  "allowed_contexts": ["*"],
+  "fields": [
+    {
+      "type": "text",
+      "key": "heading",
+      "label": "Heading",
+      "default": "Topics & Archive Desks",
+      "max_chars": 80
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "id": "kuro-studio/team-grid",
+  "title": "Kuro Leadership Directory",
+  "category": "content",
+  "render": "render.html",
+  "fields": [
+    {
+      "key": "eyebrow",
+      "type": "text",
+      "label": "Eyebrow",
+      "default": "Practice Leadership"
+    },
+    {
+      "key": "heading",
+      "type": "text",
+      "label": "Heading",
+      "default": "Partners & Directors"
+    },
+    {
+      "key": "members",
+      "type": "repeater",
+      "label": "Leadership Members",
+      "fields": [
+        { "key": "name", "type": "text", "label": "Full Name" },
+        { "key": "role", "type": "text", "label": "Role" },
+        { "key": "location", "type": "text", "label": "City" },
+        { "key": "image", "type": "media", "media_kind": "image", "label": "Portrait" }
+      ]
+    }
+  ]
+}

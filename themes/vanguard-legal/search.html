@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="{{ locale.language_tag }}" dir="{{ locale.direction }}" data-theme-locale="{{ locale.code }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+{{ od_head() }}
+</head>
+<body class="bg-[#F9F8F5] text-[#1A1C1A]">
+{{ od_part("header") }}
+<main id="main-content" class="min-h-[60vh] vl-container py-12 lg:py-16">
+<!-- od:layout {"key":"main"} -->
+<!-- od:core/section {"id":"sec-search-head","props":{"tag":"section","content_width":"full","padding":{"top":0,"right":0,"bottom":24,"left":0}}} -->
+<!-- od:core/row {"id":"row-search-head","props":{"columns":1,"gap":8}} -->
+<!-- od:core/column {"id":"col-search-head","props":{"span":12}} -->
+<!-- od:core/breadcrumbs {"id":"bc-search","props":{"separator":"slash","hide_on_home":true}} /-->
+<!-- od:core/heading {"id":"hd-search","props":{"level":"h1","text":"Search Practice Areas & Legal Briefings","size":"4xl"}} /-->
+<!-- od:core/search-form {"id":"form-search","props":{"submit_label":"Search","show_type_filter":true,"preserve_type_filter":true,"label":"Search insights, practice capabilities, and regional advisories","placeholder":"Search Decree 13, M&A, FDI, arbitration, or data..."}} /-->
+<!-- /od:core/column -->
+<!-- /od:core/row -->
+<!-- /od:core/section -->
+<!-- od:core/section {"id":"sec-search-results","props":{"tag":"section","content_width":"full","padding":{"top":0,"right":0,"bottom":0,"left":0}}} -->
+<!-- od:core/row {"id":"row-search-results","props":{"columns":1,"gap":0}} -->
+<!-- od:core/column {"id":"col-search-results","props":{"span":12}} -->
+<!-- od:core/search-results {"id":"results-search","props":{"show_facets":true,"show_excerpt":true,"pagination_style":"numbers","empty_message":"No matching published practice areas or briefings were found."}} /-->
+<!-- /od:core/column -->
+<!-- /od:core/row -->
+<!-- /od:core/section -->
+<!-- /od:layout -->
+</main>
+{{ od_part("footer") }}
+{{ od_footer() }}
+</body>
+</html>

@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="{{ locale.language_tag }}" dir="{{ locale.direction }}" data-theme-locale="{{ locale.code }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+{{ od_head() }}
+</head>
+<body class="bg-[#F9F8F5] text-[#1A1C1A] min-h-screen flex flex-col">
+{{ od_part("header") }}
+<main id="main-content" class="flex-1 w-full">
+  {% set num = entry.fields.practice_number | default("01", true) %}
+  {% set lead_partner = entry.fields.lead_partner | default("", true) %}
+  {% set jurisdiction = entry.fields.jurisdiction | default("Vietnam & Singapore", true) %}
+  {% set caps_raw = entry.fields.capabilities | default("", true) %}
+  {% set topic_slug = entry.fields.topic_slug | default("", true) %}
+
+  <section class="border-b border-[#C5C6CE] bg-[#F9F8F5] py-12 lg:py-16">
+    <div class="vl-container">
+      <nav aria-label="{{ __('Breadcrumb', 'vanguard-legal') }}" class="flex flex-wrap items-center gap-2 text-xs text-[#44474D] mb-6">
+        <a class="hover:text-[#000616] no-underline py-1" href="/">{{ __("Home", "vanguard-legal") }}</a>
+        <span class="text-[#75777E]" aria-hidden="true">/</span>
+        <a class="hover:text-[#000616] no-underline py-1" href="/practices">{{ __("Practice Areas", "vanguard-legal") }}</a>
+        <span class="text-[#75777E]" aria-hidden="true">/</span>
+        <span class="text-[#000616] font-medium">{{ entry.title }}</span>
+      </nav>
+
+      <div class="flex flex-wrap items-center gap-3 mb-4">
+        <span class="vl-badge">{{ __("PRACTICE", "vanguard-legal") }} {{ num }}</span>
+        {% if jurisdiction %}
+          <span class="text-xs text-[#44474D]">{{ jurisdiction }}</span>
+        {% endif %}
+      </div>
+
+      <h1 class="text-3xl sm:text-4xl lg:text-[42px] font-bold text-[#000616] leading-tight max-w-4xl m-0 mb-5">
+        {{ entry.title }}
+      </h1>
+      {% if entry.excerpt %}
+        <p class="text-base lg:text-lg text-[#44474D] leading-relaxed max-w-3xl m-0">
+          {{ entry.excerpt }}
+        </p>
+      {% endif %}
+    </div>
+  </section>
+
+  <section class="py-12 lg:py-16">
+    <div class="vl-container">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+        <div class="lg:col-span-8 space-y-8 min-w-0">
+          {% if caps_raw %}
+            <div class="bg-white border border-[#C5C6CE] border-t-2 border-t-[#9A7B4F] rounded p-6 sm:p-8">
+              <h2 class="text-xl font-bold text-[#000616] m-0 mb-5">{{ __("Core Mandate Capabilities", "vanguard-legal") }}</h2>
+              <ul class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 text-sm text-[#44474D] list-none p-0 m-0">
+                {% for line in caps_raw | split("\n") %}
+                  {% set clean_line = line | trim %}
+                  {% if clean_line %}
+                    <li class="flex items-start gap-2.5">
+                      <span class="w-1.5 h-1.5 rounded-full bg-[#9A7B4F] mt-2 shrink-0" aria-hidden="true"></span>
+                      <span>{{ clean_line }}</span>
+                    </li>
+                  {% endif %}
+                {% endfor %}
+              </ul>
+            </div>
+          {% endif %}
+
+          <div class="vl-prose">
+            {{ od_content() }}
+          </div>
+        </div>
+
+        <aside class="lg:col-span-4 lg:sticky lg:top-[100px] space-y-6">
+          <div class="bg-white border border-[#C5C6CE] rounded p-6 space-y-5">
+            <h3 class="text-base font-bold text-[#000616] pb-3 border-b border-[#E3E2E0] m-0">
+              {{ __("Practice Leadership", "vanguard-legal") }}
+            </h3>
+            {% if lead_partner %}
+              <div>
+                <div class="text-xs text-[#44474D]">{{ __("Lead Partner", "vanguard-legal") }}</div>
+                <div class="text-base font-bold text-[#000616] mt-0.5">{{ lead_partner }}</div>
+              </div>
+            {% endif %}
+            {% if jurisdiction %}
+              <div>
+                <div class="text-xs text-[#44474D]">{{ __("Jurisdiction Coverage", "vanguard-legal") }}</div>
+                <div class="text-sm font-medium text-[#1A1C1A] mt-0.5">{{ jurisdiction }}</div>
+              </div>
+            {% endif %}
+            <div class="pt-3 border-t border-[#E3E2E0] space-y-3">
+              <a class="vl-btn vl-btn-primary w-full" href="/contact#confidential-inquiry">
+                {{ __("Initiate Mandate Inquiry", "vanguard-legal") }}
+              </a>
+              {% if topic_slug %}
+                <a class="vl-btn vl-btn-outline w-full" href="/topics/{{ topic_slug }}">
+                  {{ __("Read Practice Briefings", "vanguard-legal") }} &rarr;
+                </a>
+              {% endif %}
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  {% set rel_posts = od_query(type="post", taxonomy="insight_topic", term=topic_slug, limit=3) if topic_slug else od_query(type="post", limit=3) %}
+  {% if rel_posts | length > 0 %}
+    <section class="py-14 bg-[#F4F3F0] border-t border-[#E3E2E0]">
+      <div class="vl-container">
+        <div class="flex flex-wrap items-center justify-between gap-4 mb-8">
+          <h2 class="text-2xl font-bold text-[#000616] m-0">{{ __("Related Briefings & Commentary", "vanguard-legal") }}</h2>
+          <a class="vl-btn-link text-sm font-medium text-[#755A31] hover:text-[#000616] no-underline" href="/insights">{{ __("All Briefings", "vanguard-legal") }} &rarr;</a>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          {% for item in rel_posts %}
+            <article class="vl-practice-card">
+              <div>
+                {% if item.published_at %}
+                  <time class="text-xs text-[#44474D] block mb-2" datetime="{{ item.published_at }}">{{ item.published_at | date_format("%d %b %Y") }}</time>
+                {% endif %}
+                <h3 class="text-base font-bold text-[#000616] m-0 mb-2.5">
+                  <a class="no-underline text-inherit hover:text-[#755A31]" href="{{ item.url }}">{{ item.title }}</a>
+                </h3>
+                {% if item.excerpt %}
+                  <p class="text-xs sm:text-sm text-[#44474D] leading-relaxed m-0 mb-4">{{ item.excerpt }}</p>
+                {% endif %}
+              </div>
+              <a class="vl-btn-link text-sm font-medium text-[#000616] hover:text-[#755A31] no-underline" href="{{ item.url }}">{{ __("Read Briefing", "vanguard-legal") }} &rarr;</a>
+            </article>
+          {% endfor %}
+        </div>
+      </div>
+    </section>
+  {% endif %}
+</main>
+{{ od_part("footer") }}
+{{ od_footer() }}
+</body>
+</html>

@@ -1,0 +1,172 @@
+{
+  "schema_version": 1,
+  "title": "Included With Every Stay",
+  "category": "hospitality",
+  "description": "Three-column numbered sanctuary rituals strip on warm sand.",
+  "blocks": [
+    {
+      "id": "pat-inc-sec",
+      "block_id": "core/section",
+      "props": {
+        "tag": "section",
+        "content_width": "boxed",
+        "surface": "alt",
+        "spacing_y": "lg"
+      },
+      "children": [
+        {
+          "id": "pat-inc-head-row",
+          "block_id": "core/row",
+          "props": { "layout_mode": "grid_12", "gap": 24, "v_align": "end" },
+          "children": [
+            {
+              "id": "pat-inc-head-left",
+              "block_id": "core/column",
+              "props": { "span": 7 },
+              "children": [
+                {
+                  "id": "pat-inc-eyebrow",
+                  "block_id": "core/text",
+                  "props": {
+                    "content": "<p class=\"smr-eyebrow\">SANCTUARY RITUALS</p>",
+                    "font_size": "sm"
+                  }
+                },
+                {
+                  "id": "pat-inc-title",
+                  "block_id": "core/heading",
+                  "props": {
+                    "level": "h2",
+                    "text": "Included With Every Stay",
+                    "size": "3xl",
+                    "weight": "normal"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "pat-inc-head-right",
+              "block_id": "core/column",
+              "props": { "span": 5 },
+              "children": [
+                {
+                  "id": "pat-inc-sub",
+                  "block_id": "core/text",
+                  "props": {
+                    "content": "<p>Thoughtful daily rhythms designed to ground your arrival and attune you to the quiet pace of the highlands.</p>",
+                    "font_size": "sm",
+                    "tone": "muted"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pat-inc-cards-row",
+          "block_id": "core/row",
+          "props": {
+            "layout_mode": "equal",
+            "columns": { "desktop": 3, "tablet": 2, "mobile": 1 },
+            "gap": { "desktop": 28, "tablet": 20, "mobile": 16 }
+          },
+          "children": [
+            {
+              "id": "pat-inc-col-1",
+              "block_id": "core/column",
+              "props": {
+                "span": 4,
+                "surface": "flat",
+                "radius": "sm",
+                "padding": { "top": 28, "right": 28, "bottom": 28, "left": 28 }
+              },
+              "children": [
+                {
+                  "id": "pat-inc-num-1",
+                  "block_id": "core/text",
+                  "props": { "content": "<p class=\"font-headline text-2xl text-secondary\">01</p>" }
+                },
+                {
+                  "id": "pat-inc-h-1",
+                  "block_id": "core/heading",
+                  "props": { "level": "h3", "text": "Daily Harvest Breakfast", "size": "xl", "weight": "normal" }
+                },
+                {
+                  "id": "pat-inc-p-1",
+                  "block_id": "core/text",
+                  "props": {
+                    "content": "<p>Seasonal highland produce, artisanal sourdough, and single-origin Vietnamese coffee served in-villa or at the pavilion.</p>",
+                    "font_size": "sm",
+                    "tone": "muted"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "pat-inc-col-2",
+              "block_id": "core/column",
+              "props": {
+                "span": 4,
+                "surface": "flat",
+                "radius": "sm",
+                "padding": { "top": 28, "right": 28, "bottom": 28, "left": 28 }
+              },
+              "children": [
+                {
+                  "id": "pat-inc-num-2",
+                  "block_id": "core/text",
+                  "props": { "content": "<p class=\"font-headline text-2xl text-secondary\">02</p>" }
+                },
+                {
+                  "id": "pat-inc-h-2",
+                  "block_id": "core/heading",
+                  "props": { "level": "h3", "text": "Botanical Tea Ritual", "size": "xl", "weight": "normal" }
+                },
+                {
+                  "id": "pat-inc-p-2",
+                  "block_id": "core/text",
+                  "props": {
+                    "content": "<p>An afternoon infusion of wild-foraged mountain herbs and roasted oolong prepared tableside in handcrafted stoneware.</p>",
+                    "font_size": "sm",
+                    "tone": "muted"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "pat-inc-col-3",
+              "block_id": "core/column",
+              "props": {
+                "span": 4,
+                "surface": "flat",
+                "radius": "sm",
+                "padding": { "top": 28, "right": 28, "bottom": 28, "left": 28 }
+              },
+              "children": [
+                {
+                  "id": "pat-inc-num-3",
+                  "block_id": "core/text",
+                  "props": { "content": "<p class=\"font-headline text-2xl text-secondary\">03</p>" }
+                },
+                {
+                  "id": "pat-inc-h-3",
+                  "block_id": "core/heading",
+                  "props": { "level": "h3", "text": "Guided Dawn Walk", "size": "xl", "weight": "normal" }
+                },
+                {
+                  "id": "pat-inc-p-3",
+                  "block_id": "core/text",
+                  "props": {
+                    "content": "<p>A quiet morning circuit through ancient pine trails and granite overlooks led by our resident naturalist.</p>",
+                    "font_size": "sm",
+                    "tone": "muted"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

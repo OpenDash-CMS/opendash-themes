@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "id": "moc-da-objects/object-card",
+  "title": "Catalogue Object Card",
+  "category": "template",
+  "icon": "folder",
+  "render": "render.html",
+  "supports_children": false,
+  "allowed_contexts": ["loop_item", "*"],
+  "allowed_parents": ["core/loop-item"],
+  "fields": [
+    {
+      "type": "select",
+      "key": "heading_tag",
+      "label": "Heading Tag",
+      "options": [
+        { "value": "h2", "label": "h2" },
+        { "value": "h3", "label": "h3" }
+      ],
+      "default": "h3"
+    },
+    {
+      "type": "text",
+      "key": "cta_label",
+      "label": "Action Link Label",
+      "max_chars": 48,
+      "default": "View Spec & Inquire ->"
+    },
+    {
+      "type": "boolean",
+      "key": "show_swatches",
+      "label": "Show Material Swatches",
+      "default": true
+    }
+  ]
+}

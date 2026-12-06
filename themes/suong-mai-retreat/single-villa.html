@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="{{ locale.language_tag }}" dir="{{ locale.direction }}" data-theme-locale="{{ locale.code }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  {{ od_head() }}
+  {% include "partials/head-tailwind.html" %}
+</head>
+<body class="bg-surface text-on-surface font-body font-light antialiased">
+  {{ od_part("header") }}
+  <main id="main-content" class="smr-main pt-10 md:pt-14 pb-24">
+    <section class="max-w-7xl mx-auto px-6 md:px-12">
+      <nav aria-label="Breadcrumb" class="od-breadcrumbs mb-6 flex flex-wrap items-center gap-2 text-xs font-body tracking-wide text-on-surface-variant">
+        <a class="hover:text-secondary transition-colors" href="/">Home</a>
+        <span class="text-outline-variant" aria-hidden="true">/</span>
+        <a class="hover:text-secondary transition-colors" href="/villas">Villas &amp; Suites</a>
+        <span class="text-outline-variant" aria-hidden="true">/</span>
+        <span aria-current="page" class="text-on-surface font-medium">{{ entry.title }}</span>
+      </nav>
+
+      <div id="smr-hero-stage" class="relative w-full aspect-[16/9] max-h-[680px] overflow-hidden rounded bg-surface-container">
+        {% if entry.cover_media is defined and entry.cover_media %}
+          {{ od_image(entry.cover_media, alt=entry.title, class="w-full h-full object-cover", loading="eager") }}
+        {% elif entry.cover_url %}
+          <img src="{{ entry.cover_url }}" alt="{{ entry.title }}" class="w-full h-full object-cover" loading="eager">
+        {% endif %}
+      </div>
+
+      {% if entry.fields.gallery %}
+      <div class="grid grid-cols-3 gap-4 md:gap-6 mt-4 md:mt-6" aria-label="Villa gallery views">
+        {% for img in entry.fields.gallery | batch(3) | first %}
+        <button
+          type="button"
+          class="smr-gallery-thumb group relative aspect-[16/10] {% if loop.first %}is-active{% endif %}"
+          data-smr-gallery-thumb
+          data-smr-src="{{ img.url }}"
+          data-smr-alt="{{ img.alt or entry.title }}"
+          aria-pressed="{% if loop.first %}true{% else %}false{% endif %}"
+          aria-label="View gallery photo {{ loop.index }} for {{ entry.title }}"
+        >
+          {{ od_image(img, alt=img.alt or entry.title, class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500", loading="eager") }}
+        </button>
+        {% endfor %}
+      </div>
+      {% endif %}
+    </section>
+
+    <section class="max-w-7xl mx-auto px-6 md:px-12 mt-14 md:mt-20">
+      <div class="mb-10">
+        <p class="smr-eyebrow">{{ entry.fields.tagline_label | default("PRIVATE SANCTUARY RESIDENCE", true) }}</p>
+        <h1 class="font-headline text-4xl md:text-5xl text-on-surface tracking-wide font-normal">{{ entry.title }}</h1>
+      </div>
+
+      <div class="border-y border-secondary/40 py-6 grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8 mb-16">
+        <div class="flex flex-col gap-1">
+          <span class="text-xs font-body tracking-wide text-on-surface-variant">Dimensions</span>
+          <span class="font-headline text-xl text-on-surface">{{ entry.fields.area | default("145 m² Interior & Deck", true) }}</span>
+        </div>
+        <div class="flex flex-col gap-1 md:border-l md:border-outline-variant/40 md:pl-8">
+          <span class="text-xs font-body tracking-wide text-on-surface-variant">Occupancy</span>
+          <span class="font-headline text-xl text-on-surface">{{ entry.fields.occupancy | default("Up to 2 Guests", true) }}</span>
+        </div>
+        <div class="flex flex-col gap-1 md:border-l md:border-outline-variant/40 md:pl-8">
+          <span class="text-xs font-body tracking-wide text-on-surface-variant">Water Feature</span>
+          <span class="font-headline text-xl text-on-surface">{{ entry.fields.water_feature | default("Private Thermal Pool", true) }}</span>
+        </div>
+        <div class="flex flex-col gap-1 md:border-l md:border-outline-variant/40 md:pl-8">
+          <span class="text-xs font-body tracking-wide text-on-surface-variant">Nightly Tariff</span>
+          <span class="font-headline text-xl text-secondary">{{ entry.fields.nightly_tariff | default("Upon Inquiry", true) }}</span>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+        <div class="lg:col-span-7 space-y-12 min-w-0">
+          <div class="od-prose max-w-none space-y-6">
+            {{ od_content() }}
+          </div>
+
+          {% if entry.fields.amenities %}
+          <div class="pt-8 border-t border-outline-variant/40">
+            <h2 class="font-headline text-2xl text-on-surface tracking-wide mb-8 font-normal">In-Villa Amenities &amp; Materials</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-10 gap-y-6">
+              {% for item in entry.fields.amenities %}
+              <div class="flex items-start gap-3.5">
+                <span class="text-secondary mt-0.5 shrink-0">
+                  {% if item.icon == "sun" %}
+                    {{ od_icon("sun", "w-5 h-5") }}
+                  {% elif item.icon == "home" %}
+                    {{ od_icon("home", "w-5 h-5") }}
+                  {% elif item.icon == "moon" %}
+                    {{ od_icon("moon", "w-5 h-5") }}
+                  {% elif item.icon == "heart" %}
+                    {{ od_icon("heart", "w-5 h-5") }}
+                  {% elif item.icon == "shield" %}
+                    {{ od_icon("shield", "w-5 h-5") }}
+                  {% else %}
+                    {{ od_icon("sparkles", "w-5 h-5") }}
+                  {% endif %}
+                </span>
+                <div>
+                  <h3 class="font-body font-medium text-sm text-on-surface">{{ item.title }}</h3>
+                  {% if item.description %}
+                  <p class="font-body font-light text-xs text-on-surface-variant mt-1 leading-relaxed">{{ item.description }}</p>
+                  {% endif %}
+                </div>
+              </div>
+              {% endfor %}
+            </div>
+          </div>
+          {% endif %}
+        </div>
+
+        <aside class="lg:col-span-5 lg:sticky lg:top-28 min-w-0" id="inquiry-card">
+          <div class="smr-inquiry-card p-8 md:p-10">
+            <p class="text-xs font-body tracking-wider text-on-surface-variant mb-4 pb-4 border-b border-outline-variant/30">
+              Selected Sanctuary: <strong class="font-medium text-primary">{{ entry.title }}</strong>
+            </p>
+            {{ od_part("villa-inquiry") }}
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    {% set other_villas = od_query(type="villa", exclude_ids=[entry.id], sort="menu_order_asc", limit=2) %}
+    {% if other_villas %}
+    <section class="max-w-7xl mx-auto px-6 md:px-12 mt-24 pt-16 border-t border-outline-variant/40">
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+        <div>
+          <p class="smr-eyebrow">CONTINUE EXPLORING</p>
+          <h2 class="font-headline text-3xl text-on-surface tracking-wide font-normal">Other Sanctuaries</h2>
+        </div>
+        <a class="text-sm font-body text-on-surface-variant hover:text-secondary transition-colors min-h-11 inline-flex items-center" href="/villas">View All Villas &amp; Suites</a>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+        {% for item in other_villas %}
+        <article class="smr-villa-card group">
+          {% if item.cover_media is defined and item.cover_media %}
+          <div class="aspect-[16/10] overflow-hidden bg-surface-container">
+            {{ od_image(item.cover_media, alt=item.title, class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700", loading="eager") }}
+          </div>
+          {% elif item.cover_url %}
+          <div class="aspect-[16/10] overflow-hidden bg-surface-container">
+            <img src="{{ item.cover_url }}" alt="{{ item.title }}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" loading="eager">
+          </div>
+          {% endif %}
+          <div class="p-8">
+            <div class="flex flex-wrap items-baseline justify-between gap-4 mb-2">
+              <h3 class="font-headline text-2xl text-on-surface font-normal">{{ item.title }}</h3>
+              {% if item.fields.nightly_tariff %}
+              <span class="text-sm font-body text-secondary">{{ item.fields.nightly_tariff }}</span>
+              {% endif %}
+            </div>
+            <p class="font-body font-light text-sm text-on-surface-variant mb-6">
+              {{ item.fields.area | default("", true) }}{% if item.fields.occupancy %} · {{ item.fields.occupancy }}{% endif %}{% if item.fields.water_feature %} · {{ item.fields.water_feature }}{% endif %}
+            </p>
+            {% if item.url %}
+            <a class="inline-flex items-center gap-2 text-sm font-body font-medium text-primary hover:text-secondary transition-colors" href="{{ item.url }}">
+              <span>Explore Suite</span>
+              <span aria-hidden="true">→</span>
+            </a>
+            {% endif %}
+          </div>
+        </article>
+        {% endfor %}
+      </div>
+    </section>
+    {% endif %}
+  </main>
+  {{ od_part("footer") }}
+  {{ od_footer() }}
+</body>
+</html>

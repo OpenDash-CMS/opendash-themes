@@ -1,0 +1,38 @@
+Kuro Studio Self-Hosted Font Licenses
+======================================
+
+All font subsets bundled in this directory are licensed under the
+SIL Open Font License, Version 1.1 (OFL-1.1).
+
+1. Bricolage Grotesque
+   Copyright (c) 2022 Mathieu Triay & contributors
+   License: SIL Open Font License 1.1
+   Bundled files:
+   - bricolage-grotesque-vietnamese-normal-400-01.woff2
+   - bricolage-grotesque-latin-ext-normal-400-02.woff2
+   - bricolage-grotesque-latin-normal-400-03.woff2
+
+2. Inter
+   Copyright (c) 2016 The Inter Project Authors
+   License: SIL Open Font License 1.1
+   Bundled files:
+   - inter-vietnamese-italic-400-01.woff2
+   - inter-latin-ext-italic-400-02.woff2
+   - inter-latin-italic-400-03.woff2
+   - inter-vietnamese-normal-400-04.woff2
+   - inter-latin-ext-normal-400-05.woff2
+   - inter-latin-normal-400-06.woff2
+
+3. JetBrains Mono
+   Copyright (c) 2020 JetBrains s.r.o.
+   License: SIL Open Font License 1.1
+   Bundled files:
+   - jetbrains-mono-vietnamese-normal-400-01.woff2
+   - jetbrains-mono-latin-ext-normal-400-02.woff2
+   - jetbrains-mono-latin-normal-400-03.woff2
+
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of the Font Software, to use, study, copy, merge, embed, modify, redistribute,
+and sell modified and unmodified copies of the Font Software, subject to the
+conditions of the SIL Open Font License 1.1.

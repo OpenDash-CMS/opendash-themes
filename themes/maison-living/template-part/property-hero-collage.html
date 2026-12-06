@@ -1,0 +1,21 @@
+{% set gallery_items = entry.fields.gallery if entry is defined and entry and entry.fields is defined and entry.fields.gallery else [] %}
+{% if entry is defined and entry and entry.cover_media %}
+<section class="ml-container pt-6 pb-8">
+  <div class="grid grid-cols-1 lg:grid-cols-12 gap-3 rounded-lg overflow-hidden">
+    <div class="{% if gallery_items and gallery_items | length > 0 %}lg:col-span-7{% else %}lg:col-span-12{% endif %} aspect-[16/10] bg-[#F3F3F4] overflow-hidden">
+      {{ od_image(entry.cover_media, alt=entry.title, class="w-full h-full object-cover", loading="eager") }}
+    </div>
+    {% if gallery_items and gallery_items | length > 0 %}
+    <div class="lg:col-span-5 grid grid-cols-2 gap-3">
+      {% for media_item in gallery_items %}
+      {% if loop.index <= 4 %}
+      <div class="aspect-[4/3] bg-[#F3F3F4] overflow-hidden">
+        {{ od_image(media_item, alt=entry.title ~ " architectural view " ~ loop.index, class="w-full h-full object-cover", loading="eager") }}
+      </div>
+      {% endif %}
+      {% endfor %}
+    </div>
+    {% endif %}
+  </div>
+</section>
+{% endif %}

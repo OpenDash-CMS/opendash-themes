@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="{{ locale | default('en') }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page_title | default('404 Not Found — Kuro Studio') }}</title>
+  {{ od_head() }}
+  {% include "partials/tailwind-theme.html" %}
+</head>
+<body class="bg-[#0B0C0E] text-[#F5F3EE] antialiased">
+  <a href="#main-content" class="kuro-skip">Skip to content</a>
+  {{ od_part("header") }}
+  <main id="main-content" class="bg-[#0B0C0E] text-[#F5F3EE]">
+    <section class="py-24 md:py-32 border-b border-[#26292E]">
+      <div class="kuro-container">
+        <div class="max-w-3xl">
+          <p class="kuro-eyebrow mb-4">Error 404 — Unindexed Route</p>
+          <h1 class="kuro-display text-4xl sm:text-6xl lg:text-7xl text-[#F5F3EE] leading-[1.02] mb-6">
+            Nothing occupies these coordinates.
+          </h1>
+          <p class="text-base md:text-lg text-[#9A968E] leading-relaxed mb-10">
+            The requested case study, dispatch, or studio page may have moved or been archived.
+          </p>
+
+          <div class="mb-10">
+            <!-- od:core/search-form {"id":"not-found-search-form","props":{"show_type_filter":false,"placeholder":"Search case studies or essays...","submit_label":"Search"}} /-->
+          </div>
+
+          <div class="flex flex-wrap items-center gap-4">
+            <a href="/" class="kuro-btn-primary">Return Home</a>
+            <a href="/work" class="kuro-btn-ghost">Explore Selected Work</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  {{ od_part("footer") }}
+  {{ od_footer() }}
+</body>
+</html>

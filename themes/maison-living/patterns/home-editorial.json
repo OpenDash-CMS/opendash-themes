@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "blocks": [
+    {
+      "id": "pattern-home-hero",
+      "block_id": "core/section",
+      "props": {
+        "tag": "section",
+        "content_width": "full",
+        "padding": { "top": 0, "right": 0, "bottom": 0, "left": 0 }
+      },
+      "children": [
+        {
+          "id": "pattern-home-hero-row",
+          "block_id": "core/row",
+          "props": { "columns": 1, "gap": 0 },
+          "children": [
+            {
+              "id": "pattern-home-hero-col",
+              "block_id": "core/column",
+              "props": { "span": 12 },
+              "children": [
+                {
+                  "id": "pattern-home-hero-part",
+                  "block_id": "core/template-part",
+                  "props": { "part_key": "home-featured-residence" }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pattern-home-portfolio",
+      "block_id": "core/section",
+      "props": {
+        "tag": "section",
+        "content_width": "full",
+        "padding": { "top": 0, "right": 0, "bottom": 0, "left": 0 }
+      },
+      "children": [
+        {
+          "id": "pattern-home-portfolio-row",
+          "block_id": "core/row",
+          "props": { "columns": 1, "gap": 0 },
+          "children": [
+            {
+              "id": "pattern-home-portfolio-col",
+              "block_id": "core/column",
+              "props": { "span": 12 },
+              "children": [
+                {
+                  "id": "pattern-home-portfolio-part",
+                  "block_id": "core/template-part",
+                  "props": { "part_key": "home-portfolio-grid" }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pattern-home-journal",
+      "block_id": "core/section",
+      "props": {
+        "tag": "section",
+        "content_width": "full",
+        "padding": { "top": 0, "right": 0, "bottom": 0, "left": 0 }
+      },
+      "children": [
+        {
+          "id": "pattern-home-journal-row",
+          "block_id": "core/row",
+          "props": { "columns": 1, "gap": 0 },
+          "children": [
+            {
+              "id": "pattern-home-journal-col",
+              "block_id": "core/column",
+              "props": { "span": 12 },
+              "children": [
+                {
+                  "id": "pattern-home-journal-part",
+                  "block_id": "core/template-part",
+                  "props": { "part_key": "home-journal-band" }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

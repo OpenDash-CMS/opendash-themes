@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="{{ locale.language_tag }}" dir="{{ locale.direction }}" data-theme-locale="{{ locale.code }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  {{ od_head() }}
+  {% include "partials/head-assets.html" %}
+</head>
+<body class="bg-[#F8F7F4] text-[#1A1C1A] antialiased">
+  <a class="moc-skip-link" href="#main-content">{{ __("Skip to content", "moc-da-objects") }}</a>
+  {{ od_part("header") }}
+  <main id="main-content" class="moc-frame">
+    <!-- od:layout {"key":"main"} -->
+    <!-- od:core/section {"id":"sec-index-hero","props":{"tag":"section","content_width":"full","padding":{"top":0,"right":0,"bottom":0,"left":0}},"meta":{"class_name":"border-b border-[#DCD8CF]"}} -->
+    <!-- od:core/row {"id":"row-index-hero","props":{"layout_mode":"grid_12","gap":0,"stack_below":"lg","v_align":"stretch"}} -->
+    <!-- od:core/column {"id":"col-index-hero-media","props":{"span":8,"padding":{"top":40,"right":32,"bottom":40,"left":32}},"meta":{"class_name":"bg-[#F4F3F0] border-b lg:border-b-0 lg:border-r border-[#DCD8CF] justify-between min-h-[320px] lg:min-h-[520px]"}} -->
+    <!-- od:core/badge {"id":"badge-index-fig","props":{"text":"FIG. 01 — SOLID ASH & VOLCANIC BASALT","variant":"outline","tone":"neutral","size":"sm"}} /-->
+    <!-- od:core/text {"id":"text-index-studio-note","props":{"content":"<p class=\"font-body text-sm text-[#4E4444] max-w-md\">Architectural furniture and sculptural vessels crafted in Ho Chi Minh City from kiln-dried ash, smoked oak, and Quang Ngai basalt.</p>","font_size":"sm"}} /-->
+    <!-- /od:core/column -->
+    <!-- od:core/column {"id":"col-index-hero-panel","props":{"span":4,"padding":{"top":40,"right":32,"bottom":40,"left":32}},"meta":{"class_name":"bg-white justify-between gap-6"}} -->
+    <!-- od:core/badge {"id":"badge-index-collection","props":{"text":"COLLECTION 04 · 2026","variant":"outline","tone":"primary","size":"sm"}} /-->
+    <!-- od:core/heading {"id":"heading-index-title","props":{"level":"h1","text":"Honest joinery in solid ash, smoked oak, and volcanic basalt.","size":"3xl","weight":"semibold"}} /-->
+    <!-- od:core/text {"id":"text-index-lead","props":{"content":"<p class=\"font-body text-base leading-relaxed text-[#4E4444]\">Each object in Collection 04 is milled from sustainably felled timber and quarried stone, celebrating mortise-and-tenon permanence without concealed hardware or synthetic lacquer.</p>","font_size":"base"}} /-->
+    <!-- od:core/button {"id":"btn-index-catalogue","props":{"link_source":"custom","cta":{"url":"/catalogue","label":"Browse Full Catalogue ->","new_tab":false,"nofollow":false},"variant":"primary","size":"md","radius":"md","full_width":true}} /-->
+    <!-- /od:core/column -->
+    <!-- /od:core/row -->
+    <!-- /od:core/section -->
+    <!-- od:core/section {"id":"sec-index-catalogue","props":{"tag":"section","content_width":"full","padding":{"top":0,"right":0,"bottom":0,"left":0}},"meta":{"class_name":"border-b border-[#DCD8CF]"}} -->
+    <!-- od:core/row {"id":"row-index-catalogue-head","props":{"columns":1,"gap":0}} -->
+    <!-- od:core/column {"id":"col-index-catalogue-head","props":{"span":12}} -->
+    <!-- od:core/text {"id":"text-index-catalogue-bar","props":{"content":"<div class=\"moc-section-bar\"><div class=\"flex items-center gap-3\"><span class=\"font-label text-xs text-[#B4532A] font-medium\">01 /</span><h2 class=\"font-headline text-lg font-semibold tracking-tight text-[#3B2F2F]\">Collection Index</h2></div><span class=\"font-label text-xs text-[#4E4444]\">ARCHITECTURAL OBJECTS · MILLIMETER SPECIFICATIONS</span></div>","font_size":"sm"}} /-->
+    <!-- /od:core/column -->
+    <!-- /od:core/row -->
+    <!-- od:core/row {"id":"row-index-catalogue-list","props":{"columns":1,"gap":0},"meta":{"class_name":"moc-catalogue-grid"}} -->
+    <!-- od:core/column {"id":"col-index-catalogue-list","props":{"span":12}} -->
+    <!-- od:core/list {"id":"list-index-objects","props":{"query_mode":"dynamic","type_key":"furniture_object","sort":"menu_order_asc","page_size":8,"layout":"grid","columns":{"desktop":4,"tablet":2,"mobile":1},"gap":0,"show_pagination":false}} -->
+    <!-- od:core/loop-item {"id":"loop-index-object","props":{"surface_style":"unstyled","padding":{"top":0,"right":0,"bottom":0,"left":0}}} -->
+    <!-- od:moc-da-objects/object-card {"id":"card-index-object","props":{"heading_tag":"h3","cta_label":"View Spec & Inquire ->","show_swatches":true}} /-->
+    <!-- /od:core/loop-item -->
+    <!-- /od:core/list -->
+    <!-- /od:core/column -->
+    <!-- /od:core/row -->
+    <!-- /od:core/section -->
+    <!-- od:core/section {"id":"sec-index-materials","props":{"tag":"section","content_width":"full","padding":{"top":0,"right":0,"bottom":0,"left":0}},"meta":{"class_name":"border-b border-[#DCD8CF]"}} -->
+    <!-- od:core/row {"id":"row-index-materials-head","props":{"columns":1,"gap":0}} -->
+    <!-- od:core/column {"id":"col-index-materials-head","props":{"span":12}} -->
+    <!-- od:core/text {"id":"text-index-materials-bar","props":{"content":"<div class=\"moc-section-bar\"><div class=\"flex items-center gap-3\"><span class=\"font-label text-xs text-[#B4532A] font-medium\">02 /</span><h2 class=\"font-headline text-lg font-semibold tracking-tight text-[#3B2F2F]\">Material Anatomy</h2></div><span class=\"font-label text-xs text-[#4E4444]\">PROVENANCE &amp; SURFACE TREATMENT</span></div>","font_size":"sm"}} /-->
+    <!-- /od:core/column -->
+    <!-- /od:core/row -->
+    <!-- od:core/row {"id":"row-index-materials-grid","props":{"columns":3,"gap":0,"stack_below":"md","v_align":"stretch"}} -->
+    <!-- od:core/column {"id":"col-index-mat-1","props":{"span":4,"padding":{"top":32,"right":32,"bottom":32,"left":32}},"meta":{"class_name":"bg-white border-b md:border-b-0 md:border-r border-[#DCD8CF]"}} -->
+    <!-- od:core/text {"id":"text-index-mat-1","props":{"content":"<span class=\"font-label text-[11px] text-[#B4532A] tracking-wider block mb-2\">TIMBER · 01</span><h3 class=\"font-headline text-lg font-semibold text-[#3B2F2F] mb-3\">Kiln-Dried Ash Timber</h3><p class=\"font-body text-sm leading-relaxed text-[#4E4444] mb-4\">Quarter-sawn European and northern ash dried to 8% moisture content for structural stability across seasonal humidity shifts.</p><span class=\"font-label text-[11px] text-[#7A7267]\">DENSITY: 690 KG/M³ · FSC CERTIFIED</span>","font_size":"sm"}} /-->
+    <!-- /od:core/column -->
+    <!-- od:core/column {"id":"col-index-mat-2","props":{"span":4,"padding":{"top":32,"right":32,"bottom":32,"left":32}},"meta":{"class_name":"bg-white border-b md:border-b-0 md:border-r border-[#DCD8CF]"}} -->
+    <!-- od:core/text {"id":"text-index-mat-2","props":{"content":"<span class=\"font-label text-[11px] text-[#B4532A] tracking-wider block mb-2\">STONE · 02</span><h3 class=\"font-headline text-lg font-semibold text-[#3B2F2F] mb-3\">Honed Quang Ngai Basalt</h3><p class=\"font-body text-sm leading-relaxed text-[#4E4444] mb-4\">Dense volcanic stone quarried in central Vietnam, diamond-honed to a velvety matte finish that resists staining without glossy sealers.</p><span class=\"font-label text-[11px] text-[#7A7267]\">DENSITY: 2,850 KG/M³ · HAND-HONED</span>","font_size":"sm"}} /-->
+    <!-- /od:core/column -->
+    <!-- od:core/column {"id":"col-index-mat-3","props":{"span":4,"padding":{"top":32,"right":32,"bottom":32,"left":32}},"meta":{"class_name":"bg-white"}} -->
+    <!-- od:core/text {"id":"text-index-mat-3","props":{"content":"<span class=\"font-label text-[11px] text-[#B4532A] tracking-wider block mb-2\">FINISH · 03</span><h3 class=\"font-headline text-lg font-semibold text-[#3B2F2F] mb-3\">Hand-Rubbed Linseed Finish</h3><p class=\"font-body text-sm leading-relaxed text-[#4E4444] mb-4\">Cold-pressed flaxseed oil and beeswax applied in three hand-rubbed coats, allowing the timber to breathe and develop a rich patina.</p><span class=\"font-label text-[11px] text-[#7A7267]\">VOC: 0.0 G/L · PLANT-BASED</span>","font_size":"sm"}} /-->
+    <!-- /od:core/column -->
+    <!-- /od:core/row -->
+    <!-- /od:core/section -->
+    <!-- od:core/section {"id":"sec-index-showroom","props":{"tag":"section","content_width":"full","padding":{"top":32,"right":32,"bottom":32,"left":32}},"meta":{"class_name":"bg-white"}} -->
+    <!-- od:core/row {"id":"row-index-showroom","props":{"layout_mode":"grid_12","gap":24,"stack_below":"lg","v_align":"center"}} -->
+    <!-- od:core/column {"id":"col-index-showroom-copy","props":{"span":8}} -->
+    <!-- od:core/text {"id":"text-index-showroom","props":{"content":"<span class=\"font-label text-xs text-[#B4532A] font-medium tracking-wider block mb-2\">03 / TRADE &amp; PRIVATE VIEWINGS</span><h2 class=\"font-headline text-2xl font-semibold tracking-tight text-[#3B2F2F] mb-3\">Specify for residential &amp; hospitality projects.</h2><p class=\"font-body text-sm leading-relaxed text-[#4E4444]\">Partner with our Thao Dien studio for specification packets, physical material sample boxes, and bespoke millimeter adjustments.</p>","font_size":"sm"}} /-->
+    <!-- /od:core/column -->
+    <!-- od:core/column {"id":"col-index-showroom-cta","props":{"span":4}} -->
+    <!-- od:core/button {"id":"btn-index-showroom","props":{"link_source":"custom","cta":{"url":"/showroom","label":"Materials & Private Showroom","new_tab":false,"nofollow":false},"variant":"secondary","size":"md","radius":"md","full_width":true}} /-->
+    <!-- /od:core/column -->
+    <!-- /od:core/row -->
+    <!-- /od:core/section -->
+    <!-- /od:layout -->
+  </main>
+  {{ od_part("footer") }}
+  {{ od_footer() }}
+</body>
+</html>

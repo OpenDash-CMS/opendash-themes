@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="{{ locale.language_tag }}" dir="{{ locale.direction }}" data-theme-locale="{{ locale.code }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  {{ od_head() }}
+  {% include "partials/head-assets.html" %}
+</head>
+<body class="bg-[#F8F7F4] text-[#1A1C1A] antialiased">
+  <a class="moc-skip-link" href="#main-content">{{ __("Skip to content", "moc-da-objects") }}</a>
+  {{ od_part("header") }}
+  <main id="main-content" class="moc-frame moc-container py-10 md:py-12">
+    {% set cat_terms = od_terms("object_category", limit=16) %}
+    {% set mat_terms = od_terms("material", limit=16) %}
+
+    <section class="mb-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 pb-8 border-b border-[#DCD8CF]">
+        <div>
+          <p class="font-label text-xs text-[#B4532A] tracking-widest mb-3">CATEGORY ARCHIVE</p>
+          <h1 class="font-headline text-3xl md:text-4xl font-semibold tracking-tight text-[#3B2F2F]">
+            {{ term.name | default("Object Category", true) }}
+          </h1>
+        </div>
+        {% if term.description %}
+          <p class="font-body text-sm text-[#4E4444] max-w-md leading-relaxed">{{ term.description }}</p>
+        {% endif %}
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 border-b border-[#DCD8CF] bg-white">
+        <div class="lg:col-span-7 p-4 lg:border-r border-[#DCD8CF] flex flex-wrap items-center gap-2">
+          <span class="font-label text-[11px] text-[#4E4444] mr-2">CATEGORY:</span>
+          <a class="moc-filter-link inline-flex items-center font-headline text-xs px-3.5 py-2 rounded-[4px] text-[#4E4444] hover:text-[#B4532A] hover:bg-[#F4F3F0] no-underline" href="/catalogue">All</a>
+          {% for t in cat_terms %}
+            <a class="moc-filter-link inline-flex items-center font-headline text-xs px-3.5 py-2 rounded-[4px] no-underline {% if term and t.slug == term.slug %}bg-[#3B2F2F] text-white font-medium{% else %}text-[#4E4444] hover:text-[#B4532A] hover:bg-[#F4F3F0]{% endif %}" href="{{ t.url }}">{{ t.name }}</a>
+          {% endfor %}
+        </div>
+        <div class="lg:col-span-5 p-4 border-t lg:border-t-0 border-[#DCD8CF] flex flex-wrap items-center gap-2">
+          <span class="font-label text-[11px] text-[#4E4444] mr-2">MATERIAL:</span>
+          {% for m in mat_terms %}
+            <a class="moc-filter-link inline-flex items-center font-label text-[11px] px-3 py-2 rounded-[4px] border border-[#DCD8CF] text-[#4E4444] hover:border-[#B4532A] hover:text-[#B4532A] no-underline" href="{{ m.url }}">{{ m.name }}</a>
+          {% endfor %}
+        </div>
+      </div>
+    </section>
+
+    <section aria-label="Category Objects Grid" class="mb-12 moc-catalogue-grid">
+      <!-- od:layout {"key":"main"} -->
+      <!-- od:core/section {"id":"sec-tax-cat-grid","props":{"tag":"section","content_width":"full","padding":{"top":0,"right":0,"bottom":0,"left":0}}} -->
+      <!-- od:core/row {"id":"row-tax-cat-grid","props":{"columns":1,"gap":0}} -->
+      <!-- od:core/column {"id":"col-tax-cat-grid","props":{"span":12}} -->
+      <!-- od:core/archive-loop {"id":"loop-tax-cat","props":{"columns":{"desktop":4,"tablet":2,"mobile":1},"gap":0,"empty_message":"No objects found in this category."}} -->
+      <!-- od:core/loop-item {"id":"item-tax-cat","props":{"surface_style":"unstyled","padding":{"top":0,"right":0,"bottom":0,"left":0}}} -->
+      <!-- od:moc-da-objects/object-card {"id":"card-tax-cat","props":{"heading_tag":"h2","cta_label":"View Spec & Inquire ->","show_swatches":true}} /-->
+      <!-- /od:core/loop-item -->
+      <!-- /od:core/archive-loop -->
+      <!-- od:core/archive-pagination {"id":"pag-tax-cat","props":{"style":"numbers","appearance":"outlined"}} /-->
+      <!-- /od:core/column -->
+      <!-- /od:core/row -->
+      <!-- /od:core/section -->
+      <!-- /od:layout -->
+    </section>
+  </main>
+  {{ od_part("footer") }}
+  {{ od_footer() }}
+</body>
+</html>

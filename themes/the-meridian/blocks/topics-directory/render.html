@@ -1,0 +1,36 @@
+{% set sections = od_terms("category", hide_empty=true, limit=12) %}
+{% set topic_tags = od_terms("tag", hide_empty=true, limit=24) %}
+<section class="tm-topics-directory" aria-labelledby="tm-topics-heading">
+  <div class="tm-topics-head">
+    <h2 id="tm-topics-heading" class="tm-topics-title">{{ heading | default("Topics & Archive Desks", true) }}</h2>
+    {% set home_base = locale.home_url | default("/", true) %}
+    {% set posts_href = "/posts" if home_base == "/" else "/" ~ (home_base | trim("/")) ~ "/posts" %}
+    <a class="tm-rail-desk-link" href="{{ posts_href }}">{{ __("Browse All Dispatches", "the-meridian") }}</a>
+  </div>
+
+  {% if (sections | length) > 0 %}
+  <div class="tm-desks-grid">
+    {% for sec in sections %}
+    <a class="tm-desk-card" href="{{ sec.url }}">
+      <span class="tm-desk-kicker">{{ __("SECTION DESK", "the-meridian") }}</span>
+      <span class="tm-desk-name">{{ sec.name }}</span>
+    </a>
+    {% endfor %}
+  </div>
+  {% endif %}
+
+  {% if (topic_tags | length) > 0 %}
+  <div class="tm-tags-directory">
+    <h3 class="tm-rail-heading">{{ __("Topic Index", "the-meridian") }}</h3>
+    <div class="tm-tags-wrap">
+      {% for tag in topic_tags %}
+      <a class="tm-topic-pill" href="{{ tag.url }}">#{{ tag.name }}</a>
+      {% endfor %}
+    </div>
+  </div>
+  {% endif %}
+
+  {% if (sections | length) == 0 and (topic_tags | length) == 0 %}
+  <p class="tm-rail-empty">{{ __("Section desks and topic tags will populate once taxonomy terms are published.", "the-meridian") }}</p>
+  {% endif %}
+</section>

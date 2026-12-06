@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "kuro-studio/footer-brand",
+  "title": "Kuro Footer Brand",
+  "category": "template",
+  "render": "render.html",
+  "fields": [
+    {
+      "key": "tagline",
+      "type": "textarea",
+      "label": "Studio Tagline Override"
+    }
+  ]
+}

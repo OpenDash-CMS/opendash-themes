@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "vanguard-legal/consultation-cta",
+  "title": "Confidential Consultation Band",
+  "category": "marketing",
+  "icon": "lock",
+  "render": "render.html",
+  "allowed_contexts": ["*", "!loop_item"],
+  "fields": [
+    {
+      "type": "text",
+      "key": "eyebrow",
+      "label": "Eyebrow",
+      "max_chars": 64,
+      "default": "CLIENT INTAKE"
+    },
+    {
+      "type": "text",
+      "key": "heading",
+      "label": "Heading",
+      "max_chars": 160,
+      "default": "Initiate a Confidential Consultation"
+    },
+    {
+      "type": "textarea",
+      "key": "summary",
+      "label": "Intake Guidance",
+      "max_chars": 400,
+      "default": "To discuss a prospective transaction, regulatory matter, or cross-border mandate, contact our partner desk directly. All inquiries are treated in strict confidence."
+    },
+    {
+      "type": "text",
+      "key": "cta_label",
+      "label": "CTA Button Label",
+      "max_chars": 64,
+      "default": "Request a Consultation"
+    },
+    {
+      "type": "text",
+      "key": "cta_url",
+      "label": "CTA URL",
+      "max_chars": 160,
+      "default": "/contact#confidential-inquiry"
+    }
+  ]
+}

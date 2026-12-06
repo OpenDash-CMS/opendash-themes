@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="{{ locale.language_tag }}" dir="{{ locale.direction }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {{ od_head() }}
+</head>
+<body>
+  <a class="ml-skip" href="#main-content">{{ __("Skip to content", "maison-living") }}</a>
+  {{ od_part("header") }}
+  <main id="main-content" class="ml-main">
+    <!-- od:layout {"key":"main"} -->
+    <!-- od:core/section {"id":"post-sec-head","props":{"tag":"section","content_width":"wide","spacing_y":"lg"}} -->
+    <!-- od:core/row {"id":"post-row-head","props":{"columns":1,"gap":0}} -->
+    <!-- od:core/column {"id":"post-col-head","props":{"span":12}} -->
+    <!-- od:core/breadcrumbs {"id":"post-breadcrumbs","props":{"separator":"chevron","hide_on_home":true}} /-->
+    <!-- od:core/entry-field {"id":"post-eyebrow","props":{"field_key":"eyebrow","label_mode":"hide","hide_if_empty":true},"meta":{"class_name":"ml-eyebrow mt-4 mb-2"}} /-->
+    <!-- od:core/entry-title {"id":"post-title","props":{"tag":"h1","size":"4xl"}} /-->
+    <!-- od:core/entry-meta {"id":"post-meta","props":{"items":["author","published_date","reading_time"]}} /-->
+    <!-- od:core/entry-featured-image {"id":"post-featured-img","props":{"aspect_ratio":"16_9","radius":"md","hide_if_empty":true},"meta":{"class_name":"mt-8"}} /-->
+    <!-- /od:core/column -->
+    <!-- /od:core/row -->
+    <!-- /od:core/section -->
+
+    <!-- od:core/section {"id":"post-sec-body","props":{"tag":"section","content_width":"wide","spacing_y":"lg"}} -->
+    <!-- od:core/row {"id":"post-row-body","props":{"layout_mode":"grid_12","gap":{"desktop":40,"tablet":28,"mobile":24},"v_align":"start"}} -->
+    <!-- od:core/column {"id":"post-col-main","props":{"span":{"desktop":8,"tablet":8,"mobile":12}}} -->
+    <!-- od:core/entry-content {"id":"post-content","props":{"prose_style":"none"},"meta":{"class_name":"ml-prose"}} /-->
+    <!-- od:core/template-part {"id":"post-part-diptych","props":{"part_key":"journal-diptych"}} /-->
+    <!-- od:core/entry-terms {"id":"post-terms","props":{"taxonomy_key":"category","style":"pill"},"meta":{"class_name":"mt-8"}} /-->
+    <!-- od:core/entry-nav {"id":"post-nav","props":{"style":"cards"},"meta":{"class_name":"mt-8"}} /-->
+    <!-- /od:core/column -->
+    <!-- od:core/column {"id":"post-col-rail","props":{"span":{"desktop":4,"tablet":4,"mobile":12}},"meta":{"class_name":"lg:sticky lg:top-24"}} -->
+    <!-- od:core/template-part {"id":"post-part-sidebar","props":{"part_key":"journal-sidebar"}} /-->
+    <!-- /od:core/column -->
+    <!-- /od:core/row -->
+    <!-- /od:core/section -->
+
+    <!-- od:core/section {"id":"post-sec-related","props":{"tag":"section","content_width":"wide","surface":"alt","spacing_y":"xl"}} -->
+    <!-- od:core/row {"id":"post-row-related","props":{"columns":1,"gap":0}} -->
+    <!-- od:core/column {"id":"post-col-related","props":{"span":12}} -->
+    <!-- od:core/entry-related {"id":"post-related","props":{"heading":"More From The Living Journal","limit":3,"columns":{"desktop":3,"tablet":2,"mobile":1}}} -->
+    <!-- od:core/loop-item {"id":"post-related-item","props":{"layout":"vertical","surface_style":"bordered","card_link_to_entry":true}} -->
+    <!-- od:core/entry-featured-image {"id":"post-rel-img","props":{"aspect_ratio":"4_3","radius":"md","link_to_entry":true,"hide_if_empty":true}} /-->
+    <!-- od:core/entry-title {"id":"post-rel-title","props":{"tag":"h3","size":"xl","link_to_entry":true}} /-->
+    <!-- od:core/entry-excerpt {"id":"post-rel-excerpt","props":{"max_chars":150,"max_lines":"2"}} /-->
+    <!-- /od:core/loop-item -->
+    <!-- /od:core/entry-related -->
+    <!-- /od:core/column -->
+    <!-- /od:core/row -->
+    <!-- /od:core/section -->
+    <!-- /od:layout -->
+  </main>
+  {{ od_part("footer") }}
+  {{ od_footer() }}
+</body>
+</html>

@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "id": "aura-dental/header-brand",
+  "title": "Aura Header Brand",
+  "category": "template",
+  "icon": "sparkles",
+  "render": "render.html",
+  "allowed_contexts": ["part:header", "part", "template"],
+  "allowed_parents": ["core/column"],
+  "fields": [
+    {
+      "type": "select",
+      "key": "title_source",
+      "label": "Title Source",
+      "options": [
+        { "value": "site", "label": "Site Title" },
+        { "value": "custom", "label": "Custom Title" }
+      ],
+      "default": "site"
+    },
+    {
+      "type": "text",
+      "key": "custom_title",
+      "label": "Custom Brand Title",
+      "max_chars": 80,
+      "default": "Aura Dental",
+      "conditions": [[{ "field": "title_source", "op": "eq", "value": "custom" }]]
+    }
+  ]
+}

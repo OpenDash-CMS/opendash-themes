@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "id": "aura-dental/treatment-hero",
+  "title": "Treatment Detail Hero Card",
+  "category": "content",
+  "icon": "sparkles",
+  "render": "render.html",
+  "allowed_contexts": ["*", "single", "single_custom", "template"],
+  "fields": [
+    {
+      "type": "text",
+      "key": "cta_label",
+      "label": "Booking CTA Label",
+      "max_chars": 48,
+      "default": "Book This Visit"
+    },
+    {
+      "type": "text",
+      "key": "insurance_note",
+      "label": "Insurance Footnote",
+      "max_chars": 80,
+      "default": "Most PPO insurance plans accepted"
+    }
+  ]
+}

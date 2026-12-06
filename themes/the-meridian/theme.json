@@ -1,0 +1,249 @@
+{
+  "manifest_version": 1,
+  "theme_id": "the-meridian",
+  "name": "The Meridian",
+  "version": "1.0.0",
+  "default_locale": "en",
+  "text_domain": "the-meridian",
+  "description": "High-contrast modern print broadsheet and online newsroom theme with Newsreader serif headlines, Source Sans 3 prose, JetBrains Mono timestamps, and 1px hairline grid rules.",
+  "license": "MIT",
+  "tags": ["magazine", "editorial", "broadsheet", "newsroom", "blog"],
+  "screenshot": "assets/screenshot.webp",
+  "tailwind": "runtime",
+  "recent_posts_limit": 12,
+  "templates": [
+    { "kind": "index", "file": "index.html" },
+    { "kind": "page", "file": "page.html" },
+    { "kind": "single", "file": "single.html" },
+    { "kind": "single", "content_type": "post", "file": "single-post.html" },
+    { "kind": "archive", "file": "archive.html" },
+    { "kind": "archive", "content_type": "post", "file": "archive-post.html" },
+    { "kind": "taxonomy", "file": "taxonomy.html" },
+    { "kind": "taxonomy", "taxonomy": "category", "file": "taxonomy-category.html" },
+    { "kind": "search", "file": "search.html" },
+    { "kind": "not_found", "file": "404.html" }
+  ],
+  "parts": {
+    "header": "template-part/header.html",
+    "footer": "template-part/footer.html"
+  },
+  "part_formats": {
+    "header": "blocks",
+    "footer": "blocks"
+  },
+  "part_editor": {
+    "header": {
+      "label": "Broadsheet Header & Masthead",
+      "group": "primary",
+      "data_context": "site",
+      "preview_target": "index"
+    },
+    "footer": {
+      "label": "Publication Footer",
+      "group": "primary",
+      "data_context": "site",
+      "preview_target": "index"
+    }
+  },
+  "page_layouts": [
+    { "key": "default", "label": "Default Broadsheet", "file": "page-layouts/default.html" },
+    { "key": "full_width", "label": "Full Width", "file": "page-layouts/full-width.html" },
+    { "key": "landing", "label": "Landing Broadsheet", "file": "page-layouts/landing.html" }
+  ],
+  "patterns": [
+    {
+      "key": "editorial_dossier_band",
+      "title": "Special Editorial Dossier Band",
+      "category": "editorial",
+      "description": "High-contrast dark broadsheet band featuring a 3-column essay series showcase.",
+      "file": "patterns/editorial-dossier-band.json"
+    },
+    {
+      "key": "newsroom_masthead_grid",
+      "title": "Editorial Mission & Masthead Directory",
+      "category": "editorial",
+      "description": "2-column editorial independence charter paired with a 3-column hairline newsroom masthead grid.",
+      "file": "patterns/newsroom-masthead-grid.json"
+    }
+  ],
+  "menus": [
+    "primary"
+  ],
+  "design_tokens": {
+    "colors": {
+      "primary": "#111111",
+      "primary_text": "#FBFBF9",
+      "secondary": "#1D4ED8",
+      "secondary_text": "#FFFFFF",
+      "tertiary": "#B91C1C",
+      "accent": "#1D4ED8",
+      "surface": "#FBFBF9",
+      "surface_alt": "#F4F4F2",
+      "surface_card": "#FFFFFF",
+      "text": "#111111",
+      "muted": "#434655",
+      "border": "#D6D5D0",
+      "rule": "#111111",
+      "contrast": "#111111",
+      "contrast_text": "#FBFBF9"
+    },
+    "fonts": {
+      "heading": "'Newsreader', Georgia, serif",
+      "body": "'Source Sans 3', system-ui, -apple-system, sans-serif",
+      "mono": "'JetBrains Mono', ui-monospace, monospace"
+    },
+    "radii": {
+      "card": "4px",
+      "button": "4px",
+      "pill": "2px"
+    },
+    "spacing": {
+      "container": "1440px",
+      "prose": "680px"
+    },
+    "shadows": {
+      "card": "none"
+    }
+  },
+  "declarations": {
+    "field_groups": [
+      {
+        "local_key": "meridian_editorial_meta",
+        "title": "Editorial Byline & Issue Metadata",
+        "default_region": "sidebar",
+        "location": [
+          [{ "param": "content_type", "op": "eq", "value": "post" }]
+        ],
+        "fields": [
+          {
+            "key": "byline",
+            "label": "Byline Author",
+            "type": "text",
+            "max_chars": 80,
+            "acl": { "min_view_role": "editor", "min_edit_role": "editor", "public_exposure": "public" }
+          },
+          {
+            "key": "issue_badge",
+            "label": "Issue / Kicker Label",
+            "type": "text",
+            "max_chars": 48,
+            "acl": { "min_view_role": "editor", "min_edit_role": "editor", "public_exposure": "public" }
+          },
+          {
+            "key": "photo_credit",
+            "label": "Photo Credit",
+            "type": "text",
+            "max_chars": 80,
+            "acl": { "min_view_role": "editor", "min_edit_role": "editor", "public_exposure": "public" }
+          },
+          {
+            "key": "read_time_override",
+            "label": "Read Time Label",
+            "type": "text",
+            "max_chars": 24,
+            "acl": { "min_view_role": "editor", "min_edit_role": "editor", "public_exposure": "public" }
+          }
+        ]
+      }
+    ]
+  },
+  "options": [
+    {
+      "key": "issue_dateline",
+      "label": "Masthead Issue Dateline",
+      "type": "text",
+      "public": true,
+      "translatable": true,
+      "max_chars": 64,
+      "default": "ISSUE 48 · WINTER 2026"
+    },
+    {
+      "key": "footer_summary",
+      "label": "Footer Publication Summary",
+      "type": "textarea",
+      "public": true,
+      "translatable": true,
+      "max_chars": 320,
+      "default": "An independent print and digital broadsheet covering design, cities, open systems, and contemporary culture. Published quarterly in print and daily online."
+    },
+    {
+      "key": "footer_copyright",
+      "label": "Footer Copyright Line",
+      "type": "text",
+      "public": true,
+      "translatable": true,
+      "max_chars": 140,
+      "default": "© 2026 The Meridian. Independent Print & Digital Broadsheet."
+    },
+    {
+      "key": "newsroom_email",
+      "label": "Direct Newsroom Email",
+      "type": "text",
+      "public": true,
+      "max_chars": 120,
+      "default": "editorial@themeridian.press"
+    },
+    {
+      "key": "dossier_title",
+      "label": "Featured Dossier Title",
+      "type": "text",
+      "public": true,
+      "translatable": true,
+      "max_chars": 120,
+      "default": "SERIES: ARCHITECTURE OF DAILY WORK"
+    },
+    {
+      "key": "dossier_tag_slug",
+      "label": "Featured Dossier Tag Slug",
+      "type": "text",
+      "public": true,
+      "max_chars": 64,
+      "default": "architecture-of-daily-work"
+    },
+    {
+      "key": "enable_toc",
+      "label": "Show Article Table of Contents",
+      "type": "boolean",
+      "public": true,
+      "default": true
+    }
+  ],
+  "styles": [
+    {
+      "handle": "meridian-style",
+      "src": "assets/style.css",
+      "conditions": ["all"]
+    }
+  ],
+  "scripts": [
+    {
+      "handle": "meridian-site",
+      "src": "assets/site.mjs",
+      "location": "footer",
+      "strategy": "defer",
+      "module": true,
+      "conditions": ["all"]
+    }
+  ],
+  "assets": [
+    "assets/fonts/FONT-LICENSES.txt",
+    "assets/fonts/jetbrains-mono-latin-ext-normal-400-02.woff2",
+    "assets/fonts/jetbrains-mono-latin-normal-400-03.woff2",
+    "assets/fonts/jetbrains-mono-vietnamese-normal-400-01.woff2",
+    "assets/fonts/newsreader-latin-ext-italic-400-02.woff2",
+    "assets/fonts/newsreader-latin-ext-normal-400-05.woff2",
+    "assets/fonts/newsreader-latin-italic-400-03.woff2",
+    "assets/fonts/newsreader-latin-normal-400-06.woff2",
+    "assets/fonts/newsreader-vietnamese-italic-400-01.woff2",
+    "assets/fonts/newsreader-vietnamese-normal-400-04.woff2",
+    "assets/fonts/source-sans-3-latin-ext-italic-400-02.woff2",
+    "assets/fonts/source-sans-3-latin-ext-normal-400-05.woff2",
+    "assets/fonts/source-sans-3-latin-italic-400-03.woff2",
+    "assets/fonts/source-sans-3-latin-normal-400-06.woff2",
+    "assets/fonts/source-sans-3-vietnamese-italic-400-01.woff2",
+    "assets/fonts/source-sans-3-vietnamese-normal-400-04.woff2",
+    "assets/screenshot.webp",
+    "assets/site.mjs",
+    "assets/style.css"
+  ]
+}

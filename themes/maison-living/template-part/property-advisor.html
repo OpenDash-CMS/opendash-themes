@@ -1,0 +1,33 @@
+{% set adv_slug = entry.fields.assigned_advisor_slug if entry is defined and entry and entry.fields is defined and entry.fields.assigned_advisor_slug else "" %}
+{% set advisors = od_query(type="advisor", limit=10, sort="menu_order_asc") %}
+{% set ns = namespace(assigned=none) %}
+{% if advisors and advisors | length > 0 %}
+  {% for adv in advisors %}
+    {% if adv_slug and adv.slug == adv_slug and ns.assigned is none %}
+      {% set ns.assigned = adv %}
+    {% endif %}
+  {% endfor %}
+  {% if ns.assigned is none %}
+    {% set ns.assigned = advisors[0] %}
+  {% endif %}
+{% endif %}
+
+{% if ns.assigned %}
+<div class="flex items-center gap-4 pb-6 mb-6 border-b border-[#E2E2E2]">
+  {% if ns.assigned.cover_media %}
+  <div class="w-16 h-16 rounded-full overflow-hidden shrink-0 bg-[#F3F3F4] border border-[#C1C8C5]">
+    {{ od_image(ns.assigned.cover_media, alt=ns.assigned.title, class="w-full h-full object-cover", loading="eager") }}
+  </div>
+  {% endif %}
+  <div class="min-w-0">
+    <span class="block text-[11px] font-semibold uppercase tracking-[0.12em] text-[#845326]">{{ __("LEAD PROPERTY ADVISOR", "maison-living") }}</span>
+    <h2 class="font-od-heading text-lg font-semibold text-[#00241F] m-0">{{ ns.assigned.title }}</h2>
+    {% if ns.assigned.fields and ns.assigned.fields.role_title %}
+    <p class="text-xs text-[#414846] m-0 mt-0.5">{{ ns.assigned.fields.role_title }}</p>
+    {% endif %}
+    {% if ns.assigned.fields and ns.assigned.fields.phone %}
+    <a href="/advisors#private-valuation" class="inline-flex items-center min-h-[44px] text-xs font-semibold text-[#163A34] no-underline mt-1">{{ ns.assigned.fields.phone }}</a>
+    {% endif %}
+  </div>
+</div>
+{% endif %}

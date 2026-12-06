@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "maison-living/header-cta",
+  "title": "Header Consultation CTA",
+  "category": "marketing",
+  "icon": "arrow-right",
+  "render": "render.html",
+  "supports_children": false,
+  "allowed_contexts": ["*"],
+  "fields": [
+    {
+      "key": "label_override",
+      "label": "Button Label Override",
+      "type": "text",
+      "default": ""
+    }
+  ]
+}

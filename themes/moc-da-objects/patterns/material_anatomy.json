@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "title": "Material Anatomy 3-Column Strip",
+  "category": "features",
+  "description": "Three-column bordered material provenance grid with density and VOC specifications.",
+  "blocks": [
+    {
+      "id": "pat-mat-sec",
+      "block_id": "core/section",
+      "props": {
+        "tag": "section",
+        "content_width": "full",
+        "padding": { "top": 0, "right": 0, "bottom": 0, "left": 0 }
+      },
+      "meta": { "class_name": "border-b border-[#DCD8CF]" },
+      "children": [
+        {
+          "id": "pat-mat-head",
+          "block_id": "core/text",
+          "props": {
+            "content": "<div class=\"moc-section-bar\"><div class=\"flex items-center gap-3\"><span class=\"font-label text-xs text-[#B4532A] font-medium\">02 /</span><h2 class=\"font-headline text-lg font-semibold tracking-tight text-[#3B2F2F]\">Material Anatomy</h2></div><span class=\"font-label text-xs text-[#4E4444]\">PROVENANCE &amp; SURFACE TREATMENT</span></div>",
+            "font_size": "sm"
+          }
+        },
+        {
+          "id": "pat-mat-row",
+          "block_id": "core/row",
+          "props": { "columns": 3, "gap": 0, "stack_below": "md", "v_align": "stretch" },
+          "children": [
+            {
+              "id": "pat-mat-c1",
+              "block_id": "core/column",
+              "props": { "span": 4, "padding": { "top": 32, "right": 32, "bottom": 32, "left": 32 } },
+              "meta": { "class_name": "bg-white border-b md:border-b-0 md:border-r border-[#DCD8CF]" },
+              "children": [
+                {
+                  "id": "pat-mat-t1",
+                  "block_id": "core/text",
+                  "props": {
+                    "content": "<span class=\"font-label text-[11px] text-[#B4532A] tracking-wider block mb-2\">TIMBER · 01</span><h3 class=\"font-headline text-lg font-semibold text-[#3B2F2F] mb-3\">Kiln-Dried Ash Timber</h3><p class=\"font-body text-sm leading-relaxed text-[#4E4444] mb-4\">Quarter-sawn European and northern ash dried to 8% moisture content for structural stability across seasonal humidity shifts.</p><span class=\"font-label text-[11px] text-[#7A7267]\">DENSITY: 690 KG/M³ · FSC CERTIFIED</span>",
+                    "font_size": "sm"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "pat-mat-c2",
+              "block_id": "core/column",
+              "props": { "span": 4, "padding": { "top": 32, "right": 32, "bottom": 32, "left": 32 } },
+              "meta": { "class_name": "bg-white border-b md:border-b-0 md:border-r border-[#DCD8CF]" },
+              "children": [
+                {
+                  "id": "pat-mat-t2",
+                  "block_id": "core/text",
+                  "props": {
+                    "content": "<span class=\"font-label text-[11px] text-[#B4532A] tracking-wider block mb-2\">STONE · 02</span><h3 class=\"font-headline text-lg font-semibold text-[#3B2F2F] mb-3\">Honed Quang Ngai Basalt</h3><p class=\"font-body text-sm leading-relaxed text-[#4E4444] mb-4\">Dense volcanic stone quarried in central Vietnam, diamond-honed to a velvety matte finish that resists staining without glossy sealers.</p><span class=\"font-label text-[11px] text-[#7A7267]\">DENSITY: 2,850 KG/M³ · HAND-HONED</span>",
+                    "font_size": "sm"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "pat-mat-c3",
+              "block_id": "core/column",
+              "props": { "span": 4, "padding": { "top": 32, "right": 32, "bottom": 32, "left": 32 } },
+              "meta": { "class_name": "bg-white" },
+              "children": [
+                {
+                  "id": "pat-mat-t3",
+                  "block_id": "core/text",
+                  "props": {
+                    "content": "<span class=\"font-label text-[11px] text-[#B4532A] tracking-wider block mb-2\">FINISH · 03</span><h3 class=\"font-headline text-lg font-semibold text-[#3B2F2F] mb-3\">Hand-Rubbed Linseed Finish</h3><p class=\"font-body text-sm leading-relaxed text-[#4E4444] mb-4\">Cold-pressed flaxseed oil and beeswax applied in three hand-rubbed coats, allowing the timber to breathe and develop a rich patina.</p><span class=\"font-label text-[11px] text-[#7A7267]\">VOC: 0.0 G/L · PLANT-BASED</span>",
+                    "font_size": "sm"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

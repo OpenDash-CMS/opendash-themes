@@ -1,0 +1,46 @@
+{% set property_types = od_terms("property_type") %}
+{% set districts = od_terms("district") %}
+{% set current_slug = term.slug if term is defined and term else "" %}
+
+<div class="bg-[#F6F4EF] border-b border-[#C1C8C5]/60 py-8">
+  <div class="ml-container space-y-6">
+    <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-5">
+      <div>
+        <span class="ml-eyebrow mb-2">{{ __("PORTFOLIO DIRECTORY", "maison-living") }}</span>
+        {% if term is defined and term %}
+        <h1 class="font-od-heading text-3xl lg:text-4xl font-semibold text-[#00241F] m-0">{{ term.name }}</h1>
+        {% else %}
+        <h1 class="font-od-heading text-3xl lg:text-4xl font-semibold text-[#00241F] m-0">{{ __("Curated Architectural Properties", "maison-living") }}</h1>
+        {% endif %}
+      </div>
+      <form class="od-search-form w-full lg:w-auto lg:min-w-[380px]" action="/" method="get" role="search">
+        <label class="sr-only" for="ml-directory-search">{{ __("Search residences", "maison-living") }}</label>
+        <input id="ml-directory-search" type="search" name="s" placeholder="{{ __('Search residence or district...', 'maison-living') }}">
+        <input type="hidden" name="type" value="property">
+        <button type="submit">{{ __("Search", "maison-living") }}</button>
+      </form>
+    </div>
+
+    {% if (property_types and property_types | length > 0) or (districts and districts | length > 0) %}
+    <div class="space-y-3 pt-2 border-t border-[#C1C8C5]/60">
+      {% if property_types and property_types | length > 0 %}
+      <nav aria-label="{{ __('Property Typologies', 'maison-living') }}" class="ml-pill-row">
+        <a class="ml-pill{% if not current_slug %} is-active{% endif %}" href="/properties">{{ __("All Residences", "maison-living") }}</a>
+        {% for t in property_types %}
+        <a class="ml-pill{% if current_slug == t.slug %} is-active{% endif %}" href="{{ t.url }}">{{ t.name }}</a>
+        {% endfor %}
+      </nav>
+      {% endif %}
+
+      {% if districts and districts | length > 0 %}
+      <nav aria-label="{{ __('Districts', 'maison-living') }}" class="ml-pill-row">
+        <span class="text-xs font-semibold uppercase tracking-[0.12em] text-[#414846] mr-1">{{ __("Districts:", "maison-living") }}</span>
+        {% for d in districts %}
+        <a class="ml-pill{% if current_slug == d.slug %} is-active{% endif %}" href="{{ d.url }}">{{ d.name }}</a>
+        {% endfor %}
+      </nav>
+      {% endif %}
+    </div>
+    {% endif %}
+  </div>
+</div>

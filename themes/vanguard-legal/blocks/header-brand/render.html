@@ -1,0 +1,13 @@
+<div class="vl-header-brand">
+  <a class="vl-skip" href="#main-content">{{ __("Skip to main content", "vanguard-legal") }}</a>
+  <a class="vl-brand-link" href="{{ locale.home_url | default('/', true) }}">
+    <span class="vl-brand-name">{{ custom_title | default(site.title, true) | default("Vanguard Legal", true) }}</span>
+    {% if show_descriptor is not defined or show_descriptor %}
+      {% set tag_txt = options.brand_tagline | default("LEGAL & ADVISORY", true) %}
+      {% if tag_txt %}
+        <span class="vl-brand-sep" aria-hidden="true"></span>
+        <span class="vl-brand-tag">{{ tag_txt }}</span>
+      {% endif %}
+    {% endif %}
+  </a>
+</div>

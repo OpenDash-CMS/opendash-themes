@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="{{ locale.language_tag }}" dir="{{ locale.direction }}" data-theme-locale="{{ locale.code }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  {{ od_head() }}
+  {% include "partials/head-tailwind.html" %}
+</head>
+<body class="bg-surface text-on-surface font-body font-light antialiased">
+  {{ od_part("header") }}
+  <main id="main-content" class="smr-main">
+    <!-- od:layout {"key":"main"} -->
+    <!-- od:core/section {"id":"section-index-hero","props":{"tag":"section","content_width":"narrow","surface":"brand","spacing_y":"xl","text_scheme":"light"}} -->
+    <!-- od:core/row {"id":"row-index-hero","props":{"columns":1,"gap":16}} -->
+    <!-- od:core/column {"id":"col-index-hero","props":{"span":12,"text_align":"center"}} -->
+    <!-- od:core/text {"id":"txt-index-eyebrow","props":{"content":"<p class=\"smr-eyebrow\" style=\"color:#E5C18A;\">CENTRAL HIGHLANDS &amp; BAY SANCTUARY</p>","align":"center","font_size":"sm"}} /-->
+    <!-- od:core/heading {"id":"hd-index-title","props":{"level":"h1","text":"Where morning mist meets unhurried stillness.","size":"display","weight":"normal","align":"center","color":"#FFFFFF"}} /-->
+    <!-- od:core/text {"id":"txt-index-sub","props":{"content":"<p style=\"color:#B5CBC4;\">Eighteen private residences shaped by reclaimed cedar, hand-dressed granite, and mountain air.</p>","font_size":"lg","align":"center"}} /-->
+    <!-- od:core/stack {"id":"stack-index-cta","props":{"direction":"row","justify":"center","align":"center","gap":16}} -->
+    <!-- od:core/button {"id":"btn-index-villas","props":{"cta":{"url":"/villas","label":"Discover the Villas","new_tab":false,"nofollow":false},"variant":"secondary","size":"lg"}} /-->
+    <!-- od:core/button {"id":"btn-index-experiences","props":{"cta":{"url":"/experiences","label":"Sanctuary Rituals","new_tab":false,"nofollow":false},"variant":"outline","size":"lg"}} /-->
+    <!-- /od:core/stack -->
+    <!-- /od:core/column -->
+    <!-- /od:core/row -->
+    <!-- /od:core/section -->
+    <!-- od:core/section {"id":"section-index-villas","props":{"tag":"section","content_width":"boxed","surface":"surface","spacing_y":"xl"}} -->
+    <!-- od:core/row {"id":"row-index-villas","props":{"columns":1,"gap":24}} -->
+    <!-- od:core/column {"id":"col-index-villas","props":{"span":12}} -->
+    <!-- od:core/text {"id":"txt-index-villas-eyebrow","props":{"content":"<p class=\"smr-eyebrow\">SIGNATURE RESIDENCES</p>","font_size":"sm"}} /-->
+    <!-- od:core/heading {"id":"hd-index-villas","props":{"level":"h2","text":"Villas & Suites","size":"3xl","weight":"normal"}} /-->
+    <!-- od:core/list {"id":"list-index-villas","props":{"type_key":"villa","sort":"menu_order_asc","page_size":3,"layout":"grid","columns":{"desktop":3,"tablet":2,"mobile":1},"show_image":true,"show_date":false,"show_excerpt":true,"show_taxonomy":true,"readmore_label":"Explore Suite"}} /-->
+    <!-- /od:core/column -->
+    <!-- /od:core/row -->
+    <!-- /od:core/section -->
+    <!-- od:core/section {"id":"section-index-notes","props":{"tag":"section","content_width":"boxed","surface":"alt","spacing_y":"lg"}} -->
+    <!-- od:core/row {"id":"row-index-notes","props":{"columns":1,"gap":24}} -->
+    <!-- od:core/column {"id":"col-index-notes","props":{"span":12}} -->
+    <!-- od:core/text {"id":"txt-index-notes-eyebrow","props":{"content":"<p class=\"smr-eyebrow\">SEASONAL JOURNAL</p>","font_size":"sm"}} /-->
+    <!-- od:core/heading {"id":"hd-index-notes","props":{"level":"h2","text":"Dispatches from the Highlands","size":"3xl","weight":"normal"}} /-->
+    <!-- od:core/list {"id":"list-index-posts","props":{"type_key":"post","sort":"published_at_desc","page_size":2,"layout":"grid","columns":{"desktop":2,"tablet":2,"mobile":1},"show_image":false,"show_date":true,"show_excerpt":true,"show_taxonomy":true,"readmore_label":"Read Dispatch"}} /-->
+    <!-- /od:core/column -->
+    <!-- /od:core/row -->
+    <!-- /od:core/section -->
+    <!-- /od:layout -->
+  </main>
+  {{ od_part("footer") }}
+  {{ od_footer() }}
+</body>
+</html>

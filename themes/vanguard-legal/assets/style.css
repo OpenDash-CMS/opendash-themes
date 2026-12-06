@@ -1,0 +1,1040 @@
+/* Self-hosted OFL fonts (Merriweather & IBM Plex Sans) — zero external requests */
+@font-face {
+  font-family: 'Merriweather';
+  font-style: italic;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url('./fonts/merriweather-vietnamese-italic-400-01.woff2') format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+@font-face {
+  font-family: 'Merriweather';
+  font-style: italic;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url('./fonts/merriweather-latin-ext-italic-400-02.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Merriweather';
+  font-style: italic;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url('./fonts/merriweather-latin-italic-400-03.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Merriweather';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url('./fonts/merriweather-vietnamese-normal-400-04.woff2') format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+@font-face {
+  font-family: 'Merriweather';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url('./fonts/merriweather-latin-ext-normal-400-05.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Merriweather';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url('./fonts/merriweather-latin-normal-400-06.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Merriweather';
+  font-style: normal;
+  font-weight: 700;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url('./fonts/merriweather-vietnamese-normal-400-04.woff2') format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+@font-face {
+  font-family: 'Merriweather';
+  font-style: normal;
+  font-weight: 700;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url('./fonts/merriweather-latin-ext-normal-400-05.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Merriweather';
+  font-style: normal;
+  font-weight: 700;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url('./fonts/merriweather-latin-normal-400-06.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'IBM Plex Sans';
+  font-style: italic;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url('./fonts/ibm-plex-sans-vietnamese-italic-400-01.woff2') format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+@font-face {
+  font-family: 'IBM Plex Sans';
+  font-style: italic;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url('./fonts/ibm-plex-sans-latin-ext-italic-400-02.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'IBM Plex Sans';
+  font-style: italic;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url('./fonts/ibm-plex-sans-latin-italic-400-03.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'IBM Plex Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url('./fonts/ibm-plex-sans-vietnamese-normal-400-04.woff2') format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+@font-face {
+  font-family: 'IBM Plex Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url('./fonts/ibm-plex-sans-latin-ext-normal-400-05.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'IBM Plex Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url('./fonts/ibm-plex-sans-latin-normal-400-06.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'IBM Plex Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url('./fonts/ibm-plex-sans-vietnamese-normal-400-04.woff2') format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+@font-face {
+  font-family: 'IBM Plex Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url('./fonts/ibm-plex-sans-latin-ext-normal-400-05.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'IBM Plex Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url('./fonts/ibm-plex-sans-latin-normal-400-06.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'IBM Plex Sans';
+  font-style: normal;
+  font-weight: 600;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url('./fonts/ibm-plex-sans-vietnamese-normal-400-04.woff2') format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+@font-face {
+  font-family: 'IBM Plex Sans';
+  font-style: normal;
+  font-weight: 600;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url('./fonts/ibm-plex-sans-latin-ext-normal-400-05.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'IBM Plex Sans';
+  font-style: normal;
+  font-weight: 600;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url('./fonts/ibm-plex-sans-latin-normal-400-06.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'IBM Plex Sans';
+  font-style: normal;
+  font-weight: 700;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url('./fonts/ibm-plex-sans-vietnamese-normal-400-04.woff2') format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+@font-face {
+  font-family: 'IBM Plex Sans';
+  font-style: normal;
+  font-weight: 700;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url('./fonts/ibm-plex-sans-latin-ext-normal-400-05.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'IBM Plex Sans';
+  font-style: normal;
+  font-weight: 700;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url('./fonts/ibm-plex-sans-latin-normal-400-06.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+:root {
+  --vl-primary: var(--od-color-primary, #0F1F38);
+  --vl-primary-deep: var(--od-color-primary-deep, #000616);
+  --vl-primary-text: var(--od-color-primary-text, #FFFFFF);
+  --vl-secondary: var(--od-color-secondary, #9A7B4F);
+  --vl-secondary-ink: var(--od-color-secondary-ink, #755A31);
+  --vl-secondary-soft: var(--od-color-secondary-soft, #E5C18F);
+  --vl-tertiary: var(--od-color-tertiary, #475569);
+  --vl-surface: var(--od-color-surface, #F9F8F5);
+  --vl-surface-alt: var(--od-color-surface-alt, #F4F3F0);
+  --vl-surface-card: var(--od-color-surface-card, #FFFFFF);
+  --vl-surface-container: var(--od-color-surface-container, #EFEEEB);
+  --vl-text: var(--od-color-text, #1A1C1A);
+  --vl-ink: var(--od-color-ink, #334155);
+  --vl-muted: var(--od-color-muted, #44474D);
+  --vl-border: var(--od-color-border, #C5C6CE);
+  --vl-border-subtle: var(--od-color-border-subtle, #E3E2E0);
+  --vl-navy-muted: var(--od-color-navy-muted, #B8C7E7);
+  --vl-font-heading: var(--od-font-heading, 'Merriweather', Georgia, serif);
+  --vl-font-body: var(--od-font-body, 'IBM Plex Sans', system-ui, -apple-system, sans-serif);
+  --vl-radius: var(--od-radius-card, 4px);
+  --vl-container: var(--od-spacing-container, 1280px);
+  scroll-padding-top: 92px;
+  color-scheme: light;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: clip;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--vl-surface);
+  color: var(--vl-text);
+  font-family: var(--vl-font-body);
+  font-size: 16px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  overflow-wrap: break-word;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--vl-font-heading);
+  color: var(--vl-primary-deep);
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+summary:focus-visible {
+  outline: 2px solid var(--vl-secondary);
+  outline-offset: 2px;
+}
+
+.vl-container {
+  width: 100%;
+  max-width: var(--vl-container);
+  margin-inline: auto;
+  padding-inline: 2rem;
+}
+
+.vl-skip {
+  position: fixed;
+  left: 16px;
+  top: -120px;
+  z-index: 90;
+  background: var(--vl-surface-card);
+  color: var(--vl-primary);
+  border: 2px solid var(--vl-secondary);
+  border-radius: var(--vl-radius);
+  padding: 10px 16px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.vl-skip:focus {
+  top: 12px;
+}
+
+.vl-eyebrow {
+  font-family: var(--vl-font-body);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--vl-secondary-ink);
+}
+
+.vl-eyebrow-on-dark {
+  font-family: var(--vl-font-body);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--vl-secondary-soft);
+}
+
+/* Sticky Corporate Header */
+.vl-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  width: 100%;
+  min-height: 76px;
+  background-color: var(--vl-surface-card);
+  border-bottom: 1px solid var(--vl-border-subtle);
+}
+
+.vl-header .od-section-inner,
+.vl-header > .od-section-inner {
+  max-width: 100%;
+  padding-inline: 0;
+}
+
+.vl-header-row {
+  width: 100%;
+  max-width: var(--vl-container);
+  margin-inline: auto;
+  padding-inline: 2rem;
+  min-height: 76px;
+  display: flex !important;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+
+.vl-header-row > .od-column {
+  min-width: 0;
+}
+
+.vl-header-brand-col {
+  flex: 0 1 auto;
+}
+
+.vl-header-nav-col {
+  flex: 1 1 auto;
+  display: flex;
+  justify-content: center;
+}
+
+.vl-header-actions-col {
+  flex: 0 0 auto;
+}
+
+.vl-brand-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.875rem;
+  min-height: 44px;
+  min-width: 44px;
+  text-decoration: none;
+  color: var(--vl-primary-deep);
+}
+
+.vl-brand-name {
+  font-family: var(--vl-font-heading);
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--vl-primary-deep);
+  white-space: nowrap;
+}
+
+.vl-brand-sep {
+  display: inline-block;
+  width: 1px;
+  height: 1rem;
+  background-color: var(--vl-secondary);
+  flex-shrink: 0;
+}
+
+.vl-brand-tag {
+  font-family: var(--vl-font-body);
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--vl-muted);
+  white-space: nowrap;
+}
+
+.vl-header .od-menu > ul {
+  align-items: center;
+  gap: 2rem;
+}
+
+.vl-header .od-menu > ul > li > a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--vl-muted);
+  text-decoration: none;
+  border-bottom: 2px solid transparent;
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+.vl-header .od-menu > ul > li > a:hover,
+.vl-header .od-menu > ul > li > a.font-semibold {
+  color: var(--vl-primary-deep);
+}
+
+.vl-header .od-menu > ul > li > a.font-semibold {
+  border-bottom-color: var(--vl-secondary);
+}
+
+.vl-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.vl-search-icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  min-height: 44px;
+  border: 1px solid var(--vl-border-subtle);
+  border-radius: var(--vl-radius);
+  background-color: var(--vl-surface);
+  color: var(--vl-primary);
+  text-decoration: none;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.vl-search-icon-btn:hover {
+  border-color: var(--vl-secondary);
+  background-color: var(--vl-surface-card);
+}
+
+.vl-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 44px;
+  min-width: 44px;
+  padding: 0.625rem 1.375rem;
+  border-radius: var(--vl-radius);
+  font-family: var(--vl-font-body);
+  font-size: 0.875rem;
+  font-weight: 500;
+  text-decoration: none;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+  white-space: nowrap;
+}
+
+.vl-btn-primary {
+  background-color: var(--vl-primary);
+  color: var(--vl-primary-text);
+}
+
+.vl-btn-primary:hover {
+  background-color: var(--vl-primary-deep);
+}
+
+.vl-btn-outline {
+  background-color: var(--vl-surface-card);
+  color: var(--vl-primary);
+  border-color: var(--vl-border);
+}
+
+.vl-btn-outline:hover {
+  border-color: var(--vl-secondary);
+  background-color: var(--vl-surface-alt);
+}
+
+.vl-btn-link {
+  background: transparent;
+  color: var(--vl-primary-deep);
+  padding: 0.5rem 0.25rem;
+  min-height: 44px;
+  min-width: 44px;
+}
+
+.vl-btn-link:hover {
+  color: var(--vl-secondary-ink);
+}
+
+/* Mobile Drawer Dialog (core/menu) */
+.vl-header button[data-od-popup-trigger] {
+  min-width: 44px;
+  min-height: 44px;
+  border-radius: var(--vl-radius);
+  border-color: var(--vl-border);
+  background-color: var(--vl-surface-card);
+  color: var(--vl-primary);
+}
+
+dialog[data-od-menu-drawer="1"] .od-popup-surface {
+  background-color: var(--vl-surface-card);
+  color: var(--vl-primary-deep);
+}
+
+dialog[data-od-menu-drawer="1"] [data-od-popup-close] {
+  min-width: 44px;
+  min-height: 44px;
+  border-radius: var(--vl-radius);
+  border-color: var(--vl-border);
+  color: var(--vl-primary);
+}
+
+dialog[data-od-menu-drawer="1"] ul a {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  min-width: 44px;
+  padding: 0.625rem 0.75rem;
+  border-radius: var(--vl-radius);
+  font-size: 0.9375rem;
+  font-weight: 500;
+  color: var(--vl-primary-deep);
+  text-decoration: none;
+  border-bottom: 1px solid var(--vl-border-subtle);
+}
+
+dialog[data-od-menu-drawer="1"] ul a:hover {
+  background-color: var(--vl-surface-alt);
+  color: var(--vl-secondary-ink);
+}
+
+/* Cards & Surfaces */
+.vl-card {
+  background-color: var(--vl-surface-card);
+  border: 1px solid var(--vl-border-subtle);
+  border-radius: var(--vl-radius);
+  box-shadow: var(--od-shadow-card, 0 1px 2px rgba(15, 31, 56, 0.04));
+}
+
+.vl-practice-card {
+  background-color: var(--vl-surface-card);
+  border: 1px solid var(--vl-border);
+  border-top: 2px solid var(--vl-secondary);
+  border-radius: var(--vl-radius);
+  padding: 1.75rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: border-color 0.15s ease;
+}
+
+.vl-practice-card:hover {
+  border-color: var(--vl-primary);
+  border-top-color: var(--vl-secondary);
+}
+
+.vl-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.25rem 0.625rem;
+  border-radius: var(--vl-radius);
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  background-color: var(--vl-surface-alt);
+  color: var(--vl-secondary-ink);
+  border: 1px solid var(--vl-border);
+  text-decoration: none;
+}
+
+.vl-navy-band {
+  background-color: var(--vl-primary);
+  color: var(--vl-primary-text);
+}
+
+.vl-navy-band h2,
+.vl-navy-band h3 {
+  color: #FFFFFF;
+}
+
+/* Editorial Prose & Article Tables */
+.vl-prose {
+  font-family: var(--vl-font-body);
+  color: var(--vl-ink);
+  font-size: 1rem;
+  line-height: 1.75;
+  overflow-wrap: anywhere;
+}
+
+.vl-prose h2 {
+  font-family: var(--vl-font-heading);
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--vl-primary-deep);
+  margin: 2.25rem 0 0.875rem;
+  line-height: 1.3;
+}
+
+.vl-prose h3 {
+  font-family: var(--vl-font-heading);
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--vl-primary-deep);
+  margin: 1.75rem 0 0.75rem;
+}
+
+.vl-prose p {
+  margin: 0 0 1.125rem;
+}
+
+.vl-prose ul,
+.vl-prose ol {
+  margin: 0 0 1.25rem;
+  padding-left: 1.375rem;
+}
+
+.vl-prose ul {
+  list-style-type: disc;
+}
+
+.vl-prose li {
+  margin: 0.5rem 0;
+}
+
+.vl-prose li::marker {
+  color: var(--vl-secondary);
+}
+
+.vl-prose strong {
+  color: var(--vl-primary-deep);
+  font-weight: 600;
+}
+
+.vl-prose a {
+  color: var(--vl-primary);
+  text-decoration: underline;
+  text-decoration-color: var(--vl-secondary);
+  text-underline-offset: 3px;
+}
+
+.vl-prose a:hover {
+  color: var(--vl-secondary-ink);
+}
+
+.vl-table-scroll {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  background-color: var(--vl-surface-card);
+  border: 1px solid var(--vl-border);
+  border-radius: var(--vl-radius);
+  margin: 1.25rem 0;
+}
+
+.vl-prose table {
+  width: 100%;
+  min-width: 560px;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 0.875rem;
+}
+
+.vl-prose th {
+  padding: 0.875rem 1.25rem;
+  background-color: var(--vl-surface-alt);
+  border-bottom: 1px solid var(--vl-border);
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--vl-primary-deep);
+  letter-spacing: 0.03em;
+}
+
+.vl-prose td {
+  padding: 1rem 1.25rem;
+  border-bottom: 1px solid var(--vl-border-subtle);
+  color: var(--vl-muted);
+  vertical-align: top;
+}
+
+.vl-prose tr:last-child td {
+  border-bottom: 0;
+}
+
+/* Partner directory frame sizing */
+.vl-partner-frame picture {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+/* Core Contact Form Styling (Confidential Inquiry) */
+.builder-contact-form {
+  width: 100%;
+  background-color: var(--vl-surface-card);
+  border: 1px solid var(--vl-border);
+  border-radius: var(--vl-radius);
+  padding: 2rem;
+  box-shadow: 0 1px 2px rgba(15, 31, 56, 0.04);
+}
+
+.builder-contact-grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.builder-contact-field label {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--vl-primary-deep);
+  margin-bottom: 0.5rem;
+}
+
+.builder-contact-field input[type="text"],
+.builder-contact-field input[type="email"],
+.builder-contact-field select,
+.builder-contact-field textarea {
+  width: 100%;
+  min-height: 44px;
+  padding: 0.625rem 0.875rem;
+  border: 1px solid var(--vl-border);
+  border-radius: var(--vl-radius);
+  background-color: var(--vl-surface-card);
+  color: var(--vl-text);
+  font-family: var(--vl-font-body);
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+.builder-contact-field textarea {
+  min-height: 112px;
+}
+
+.builder-contact-field input:focus,
+.builder-contact-field select:focus,
+.builder-contact-field textarea:focus {
+  border-color: var(--vl-primary);
+  outline: 2px solid rgba(15, 31, 56, 0.14);
+  outline-offset: 0;
+}
+
+.builder-contact-form button[type="submit"],
+.od-search-form button[type="submit"] {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  min-width: 44px;
+  padding: 0.75rem 1.75rem;
+  margin-top: 1.25rem;
+  border: 0;
+  border-radius: var(--vl-radius);
+  background-color: var(--vl-primary);
+  color: var(--vl-primary-text);
+  font-family: var(--vl-font-body);
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.builder-contact-form button[type="submit"]:hover,
+.od-search-form button[type="submit"]:hover {
+  background-color: var(--vl-primary-deep);
+}
+
+.builder-contact-status {
+  margin-top: 1rem;
+  padding: 0.875rem 1rem;
+  border-radius: var(--vl-radius);
+  border: 1px solid var(--vl-secondary);
+  background-color: var(--vl-surface);
+  color: var(--vl-primary-deep);
+  font-size: 0.875rem;
+}
+
+/* Search Form & Results */
+.od-search-form {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}
+
+.od-search-form input[type="search"],
+.od-search-form select {
+  min-height: 44px;
+  padding: 0.625rem 0.875rem;
+  border: 1px solid var(--vl-border);
+  border-radius: var(--vl-radius);
+  background-color: var(--vl-surface-card);
+  color: var(--vl-text);
+  font-size: 0.9375rem;
+}
+
+.od-search-form input[type="search"] {
+  flex: 1 1 260px;
+}
+
+.od-search-form button[type="submit"] {
+  margin-top: 0;
+}
+
+/* Pagination */
+.vl-pagination a,
+.vl-pagination span,
+.od-archive-pagination a,
+.od-archive-pagination span[aria-current="page"] {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0 0.875rem;
+  border-radius: var(--vl-radius);
+  font-size: 0.8125rem;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+/* Navy Footer */
+.vl-footer {
+  background-color: var(--vl-primary);
+  color: var(--vl-primary-text);
+  border-top: 1px solid var(--vl-secondary);
+  padding-block: 3rem;
+}
+
+.vl-footer .od-section-inner {
+  max-width: var(--vl-container);
+  margin-inline: auto;
+  padding-inline: 2rem;
+}
+
+.vl-footer-row {
+  display: flex !important;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 2rem;
+}
+
+.vl-footer-brand-title {
+  font-family: var(--vl-font-heading);
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: #FFFFFF;
+}
+
+.vl-footer-meta {
+  font-size: 0.75rem;
+  line-height: 1.6;
+  color: var(--vl-navy-muted);
+  margin-top: 0.625rem;
+}
+
+.vl-footer .od-menu > ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+}
+
+.vl-footer .od-menu a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  min-width: 44px;
+  font-size: 0.75rem;
+  color: var(--vl-navy-muted);
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+
+.vl-footer .od-menu a:hover,
+.vl-footer .od-menu a.font-semibold {
+  color: #FFFFFF;
+}
+
+.vl-footer .od-lang-switcher a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  min-height: 44px;
+  color: var(--vl-navy-muted);
+}
+
+/* Filter pills */
+.vl-filter-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  min-width: 44px;
+  padding: 0.5rem 1rem;
+  border-radius: var(--vl-radius);
+  font-size: 0.75rem;
+  font-weight: 500;
+  text-decoration: none;
+  border: 1px solid var(--vl-border);
+  background-color: var(--vl-surface-card);
+  color: var(--vl-muted);
+  transition: border-color 0.15s ease, color 0.15s ease, background-color 0.15s ease;
+}
+
+.vl-filter-pill:hover {
+  border-color: var(--vl-secondary);
+  color: var(--vl-primary-deep);
+}
+
+.vl-filter-pill.is-active {
+  background-color: var(--vl-primary);
+  color: #FFFFFF;
+  border-color: var(--vl-primary);
+}
+
+/* Tablet Breakpoint (<= 1120px) */
+@media (max-width: 1120px) {
+  .vl-header-row {
+    gap: 1rem;
+  }
+  .vl-brand-tag,
+  .vl-brand-sep {
+    display: none;
+  }
+}
+
+/* Mobile Breakpoint (<= 768px) */
+@media (max-width: 768px) {
+  .vl-container,
+  .vl-header-row,
+  .vl-footer .od-section-inner {
+    padding-inline: 1.25rem;
+  }
+
+  .vl-header-row {
+    min-height: 68px;
+    gap: 0.75rem;
+  }
+
+  .vl-header-nav-col {
+    order: 3;
+    flex: 0 0 auto;
+    justify-content: flex-end;
+  }
+
+  .vl-header-actions-col {
+    order: 2;
+    margin-left: auto;
+  }
+
+  .vl-header-cta {
+    display: none !important;
+  }
+
+  .vl-brand-name {
+    font-size: 1.125rem;
+  }
+
+  .vl-footer-row {
+    flex-direction: column;
+  }
+
+  .vl-footer .od-menu > ul {
+    justify-content: flex-start;
+    gap: 0.25rem 0.75rem;
+  }
+
+  .builder-contact-form {
+    padding: 1.25rem;
+  }
+
+  .builder-contact-field {
+    grid-column: span 12 !important;
+  }
+
+  header a,
+  header button,
+  nav a,
+  nav button,
+  footer a,
+  footer button,
+  button,
+  [role="button"],
+  input[type="submit"],
+  summary {
+    min-height: 44px;
+    min-width: 44px;
+  }
+}
+
+/* Narrow 320px Reflow */
+@media (max-width: 420px) {
+  .vl-container,
+  .vl-header-row,
+  .vl-footer .od-section-inner {
+    padding-inline: 1rem;
+  }
+
+  .vl-brand-name {
+    font-size: 1rem;
+  }
+
+  .vl-practice-card {
+    padding: 1.25rem;
+  }
+}

@@ -1,0 +1,1381 @@
+{
+  "blueprint_version": 1,
+  "site": {
+    "title": "Aura Dental",
+    "tagline": "Gentle, Transparent Preventive Dental Studio",
+    "timezone": "UTC"
+  },
+  "theme": {
+    "activate": "folder:aura-dental",
+    "options": {
+      "clinic_phone": "(555) 234-5678",
+      "book_cta_link": {
+        "url": "/locations#appointment-form",
+        "label": "Book a Visit",
+        "new_tab": false,
+        "nofollow": false
+      },
+      "clinic_hours": "Mon–Sat 08:30–20:00 · Sun 09:00–17:00",
+      "hero_eyebrow": "Preventive & Restorative Studio",
+      "insurance_banner_text": "Every visit includes an upfront written fee estimate and itemized CDT insurance receipt."
+    }
+  },
+  "media": [
+    {
+      "key": "doc_elena_loc",
+      "file": "seed-media/img-01.webp",
+      "title": "Dr. Elena Lin Studio Portrait",
+      "alt": "Editorial portrait of Dr. Elena Lin, DDS wearing a deep teal clinical coat in a sunlit minimalist dental studio."
+    },
+    {
+      "key": "doc_marcus_loc",
+      "file": "seed-media/img-02.webp",
+      "title": "Dr. Marcus Vance Studio Portrait",
+      "alt": "Natural daylight portrait of Dr. Marcus Vance, DMD in a serene modern dental studio with soft mint tones."
+    },
+    {
+      "key": "doc_priya_loc",
+      "file": "seed-media/img-03.webp",
+      "title": "Dr. Priya Patel Studio Portrait",
+      "alt": "Welcoming portrait of Dr. Priya Patel, DDS wearing a deep teal medical jacket in a bright pediatric studio."
+    },
+    {
+      "key": "doc_noah_loc",
+      "file": "seed-media/img-04.webp",
+      "title": "Dr. Noah Kim Studio Portrait",
+      "alt": "Sunlit portrait of Dr. Noah Kim, DDS wearing a deep teal clinical coat in a calm dental studio."
+    },
+    {
+      "key": "studio_district1",
+      "file": "seed-media/img-05.webp",
+      "title": "Aura Dental District 1 Studio",
+      "alt": "Bright daylight interior of Aura Dental District 1 Studio with white curved seating, soft mint walls, and oak accents."
+    },
+    {
+      "key": "studio_thao_dien",
+      "file": "seed-media/img-06.webp",
+      "title": "Aura Dental Thao Dien Studio",
+      "alt": "Daylight interior of Aura Dental Thao Dien Studio featuring a serene treatment suite and garden-view lounge."
+    },
+    {
+      "key": "hero_lounge",
+      "file": "seed-media/img-07.webp",
+      "title": "Aura Dental Reception Lounge",
+      "alt": "Minimalist dental studio reception area bathed in morning sunlight with natural oak wood paneling and lush plants."
+    },
+    {
+      "key": "doc_elena_home",
+      "file": "seed-media/img-08.webp",
+      "title": "Dr. Elena Lin Portrait",
+      "alt": "Warm portrait of smiling female dentist Dr. Elena Lin in deep teal scrubs inside a sunlit studio."
+    },
+    {
+      "key": "doc_marcus_home",
+      "file": "seed-media/img-09.webp",
+      "title": "Dr. Marcus Vance Portrait",
+      "alt": "Friendly portrait of orthodontist Dr. Marcus Vance in a clean white coat over a soft mint shirt."
+    },
+    {
+      "key": "doc_priya_home",
+      "file": "seed-media/img-10.webp",
+      "title": "Dr. Priya Patel Portrait",
+      "alt": "Approachable portrait of pediatric dentist Dr. Priya Patel in soft sage scrubs."
+    },
+    {
+      "key": "doc_noah_home",
+      "file": "seed-media/img-11.webp",
+      "title": "Dr. Noah Kim Portrait",
+      "alt": "Calm portrait of restorative dentist Dr. Noah Kim wearing deep teal clinical attire."
+    },
+    {
+      "key": "treatment_room",
+      "file": "seed-media/img-12.webp",
+      "title": "Sunlit Dental Treatment Suite",
+      "alt": "Sunlit modern dental treatment room with soft mint green accents, oak cabinetry, and ergonomic cream dental chair."
+    },
+    {
+      "key": "specialist_female",
+      "file": "seed-media/img-13.webp",
+      "title": "Preventive Specialist Portrait",
+      "alt": "Smiling preventive dentist in crisp deep teal scrubs against a soft mint studio background."
+    },
+    {
+      "key": "specialist_male",
+      "file": "seed-media/img-14.webp",
+      "title": "Restorative Specialist Portrait",
+      "alt": "Friendly restorative dentist in deep teal clinical scrubs against a bright mint backdrop."
+    }
+  ],
+  "contact_forms": [
+    {
+      "slug": "appointment-request",
+      "title": "Appointment Request",
+      "status": "active",
+      "schema": {
+        "version": 1,
+        "reply_to_field": "email",
+        "fields": [
+          {
+            "key": "full_name",
+            "label": "Full Name",
+            "kind": "text",
+            "required": true,
+            "placeholder": "e.g., Alex Morgan",
+            "col_span": 6
+          },
+          {
+            "key": "email",
+            "label": "Email",
+            "kind": "email",
+            "required": true,
+            "placeholder": "alex@example.com",
+            "col_span": 6
+          },
+          {
+            "key": "phone",
+            "label": "Phone",
+            "kind": "text",
+            "required": true,
+            "placeholder": "(555) 019-2834",
+            "col_span": 6
+          },
+          {
+            "key": "preferred_studio",
+            "label": "Preferred Studio",
+            "kind": "select",
+            "required": true,
+            "options": [
+              "District 1 Studio",
+              "Thao Dien Studio"
+            ],
+            "default_value": "District 1 Studio",
+            "col_span": 6
+          },
+          {
+            "key": "treatment_interest",
+            "label": "Treatment Interest",
+            "kind": "select",
+            "required": true,
+            "options": [
+              "Routine Exam & Gentle Clean",
+              "Digital Low-Dose X-Rays & Scan",
+              "Ceramic Crowns & Onlays",
+              "Clear Aligner Orthodontics",
+              "Natural Shade Whitening",
+              "Tooth-Colored Restorations",
+              "Pediatric Preventive Visits",
+              "Same-Day Emergency Relief"
+            ],
+            "default_value": "Routine Exam & Gentle Clean",
+            "col_span": 6
+          },
+          {
+            "key": "time_window",
+            "label": "Preferred Day & Time Window",
+            "kind": "select",
+            "required": true,
+            "options": [
+              "Weekday Morning (08:30–12:00)",
+              "Weekday Evening (17:00–20:00)",
+              "Saturday (08:30–20:00)",
+              "Sunday (09:00–17:00)"
+            ],
+            "default_value": "Weekday Morning (08:30–12:00)",
+            "col_span": 6
+          },
+          {
+            "key": "comfort_notes",
+            "label": "Comfort Preferences / Notes",
+            "kind": "textarea",
+            "required": false,
+            "placeholder": "Let us know about any tooth sensitivity, numbing preferences, preferred doctor, or questions you may have...",
+            "col_span": 12
+          }
+        ]
+      }
+    }
+  ],
+  "terms": [
+    { "taxonomy": "treatment_category", "slug": "preventive", "name": "Preventive" },
+    { "taxonomy": "treatment_category", "slug": "restorative", "name": "Restorative" },
+    { "taxonomy": "treatment_category", "slug": "orthodontics", "name": "Orthodontics" },
+    { "taxonomy": "treatment_category", "slug": "pediatric", "name": "Pediatric" }
+  ],
+  "entries": [
+    {
+      "content_type": "doctor",
+      "slug": "elena-lin",
+      "title": "Dr. Elena Lin, DDS",
+      "status": "published",
+      "excerpt": "Believes in conservative, minimally invasive dentistry that preserves natural tooth structure while keeping every visit calm and conversational.",
+      "fields": {
+        "featured_image": "$media:doc_elena_home",
+        "role_title": "Lead Preventive Dentist",
+        "languages_spoken": "EN · VI",
+        "specialty_badge": "Preventive & Ceramic Care",
+        "accent_tone": "teal",
+        "body": "<p>Dr. Elena Lin leads preventive and minimally invasive care at Aura Dental's District 1 Studio. She takes time to review digital wellness scans side-by-side with patients and writes clear, pressure-free care plans.</p>"
+      }
+    },
+    {
+      "content_type": "doctor",
+      "slug": "marcus-vance",
+      "title": "Dr. Marcus Vance, DMD",
+      "status": "published",
+      "excerpt": "Focuses on digital smile planning and gentle orthodontic alignment, taking time to walk patients through 3D scans without any pressure.",
+      "fields": {
+        "featured_image": "$media:doc_marcus_home",
+        "role_title": "Orthodontics Specialist",
+        "languages_spoken": "EN · ES",
+        "specialty_badge": "Clear Aligners & Bite",
+        "accent_tone": "peach",
+        "body": "<p>Dr. Marcus Vance specializes in clear aligner orthodontics and functional bite balance using radiation-free 3D digital impressions in place of putty molds.</p>"
+      }
+    },
+    {
+      "content_type": "doctor",
+      "slug": "priya-patel",
+      "title": "Dr. Priya Patel, DDS",
+      "status": "published",
+      "excerpt": "Creates positive, fear-free first dental memories for children and anxious patients using tell-show-do pacing and quiet sensory rooms.",
+      "fields": {
+        "featured_image": "$media:doc_priya_home",
+        "role_title": "Pediatric & Family Care",
+        "languages_spoken": "EN · HI",
+        "specialty_badge": "Gentle Kids Dentistry",
+        "accent_tone": "teal",
+        "body": "<p>Dr. Priya Patel welcomes young patients and adults with dental anxiety at our Thao Dien Studio, using calm tell-show-do communication and sensory-friendly suites.</p>"
+      }
+    },
+    {
+      "content_type": "doctor",
+      "slug": "noah-kim",
+      "title": "Dr. Noah Kim, DDS",
+      "status": "published",
+      "excerpt": "Combines biomimetic bonding and natural-shade whitening to restore healthy, lifelike enamel with zero post-visit sensitivity.",
+      "fields": {
+        "featured_image": "$media:doc_noah_home",
+        "role_title": "Restorative & Whitening",
+        "languages_spoken": "EN · KO",
+        "specialty_badge": "Enamel & Aesthetics",
+        "accent_tone": "peach",
+        "body": "<p>Dr. Noah Kim focuses on enamel-preserving restorations, metal-free ceramic inlays, and low-sensitivity shade brightening tailored to natural tooth translucency.</p>"
+      }
+    },
+    {
+      "content_type": "treatment",
+      "slug": "routine-exam-and-clean",
+      "title": "Routine Exam & Gentle Clean",
+      "status": "published",
+      "excerpt": "Warm-water ultrasonic plaque removal, digital cavity screening, and a personalized preventive wellness plan.",
+      "terms": [{ "taxonomy": "treatment_category", "slug": "preventive" }],
+      "fields": {
+        "featured_image": "$media:treatment_room",
+        "duration": "45 min",
+        "fee_range": "$65 – $85",
+        "comfort_note": "Topical Numbing Available",
+        "icon_name": "tooth",
+        "accent_tone": "teal",
+        "steps": [
+          {
+            "step_number": "01",
+            "title": "Warm Welcome & Digital Scan",
+            "description": "We start with a relaxed chat about any sensitivity, followed by a quick, radiation-free 3D digital scan.",
+            "icon": "smile"
+          },
+          {
+            "step_number": "02",
+            "title": "Gentle Ultrasonic Cleaning",
+            "description": "Warm water and gentle ultrasonic vibrations lift plaque and tartar away without harsh scraping.",
+            "icon": "droplet"
+          },
+          {
+            "step_number": "03",
+            "title": "Gum & Enamel Check",
+            "description": "Your dentist gently checks gum health, existing fillings, and enamel strength using high-definition imaging.",
+            "icon": "shield"
+          },
+          {
+            "step_number": "04",
+            "title": "Clear Written Care Plan",
+            "description": "You leave with a transparent summary of your oral health, personalized home tips, and zero surprise fees.",
+            "icon": "file-text"
+          }
+        ],
+        "body": "<p>An unhurried, comfortable preventive visit designed to keep your teeth and gums healthy without rushing, lecturing, or discomfort. Before we begin, your hygienist checks your sensitivity preferences and adjusts water temperature accordingly.</p>"
+      }
+    },
+    {
+      "content_type": "treatment",
+      "slug": "ceramic-crowns",
+      "title": "Ceramic Restorations",
+      "status": "published",
+      "excerpt": "Metal-free, shade-matched porcelain inlays, onlays, and crowns crafted for natural strength and longevity.",
+      "terms": [{ "taxonomy": "treatment_category", "slug": "restorative" }],
+      "fields": {
+        "featured_image": "$media:treatment_room",
+        "duration": "60 min",
+        "fee_range": "From $180",
+        "comfort_note": "Precision Digital Fit",
+        "icon_name": "crown",
+        "accent_tone": "teal",
+        "steps": [
+          {
+            "step_number": "01",
+            "title": "Enamel Assessment & Estimate",
+            "description": "Review high-resolution intraoral photos and confirm your exact written restorative fee estimate.",
+            "icon": "file-text"
+          },
+          {
+            "step_number": "02",
+            "title": "Gentle Tooth Preparation",
+            "description": "Conservative shaping under thorough local comfort numbing preserves maximum healthy tooth structure.",
+            "icon": "shield"
+          },
+          {
+            "step_number": "03",
+            "title": "3D Optical Impression",
+            "description": "Digital optical scanning captures exact tooth contours and natural shade matching without putty trays.",
+            "icon": "scan"
+          },
+          {
+            "step_number": "04",
+            "title": "Seamless Ceramic Bonding",
+            "description": "Your custom porcelain restoration is bonded and bite-calibrated for comfortable everyday chewing.",
+            "icon": "check-circle"
+          }
+        ],
+        "body": "<p>Our biomimetic ceramic restorations strengthen worn or fractured teeth using biocompatible porcelain matched closely to your natural enamel.</p>"
+      }
+    },
+    {
+      "content_type": "treatment",
+      "slug": "clear-aligners",
+      "title": "Clear Aligner Orthodontics",
+      "status": "published",
+      "excerpt": "Discreet, removable aligners guided by 3D digital impressions—no messy putty molds required.",
+      "terms": [{ "taxonomy": "treatment_category", "slug": "orthodontics" }],
+      "fields": {
+        "featured_image": "$media:treatment_room",
+        "duration": "3D Scan",
+        "fee_range": "From $1,800",
+        "comfort_note": "Custom Digital Plan",
+        "icon_name": "aligners",
+        "accent_tone": "peach",
+        "steps": [
+          {
+            "step_number": "01",
+            "title": "3D Intraoral Scan",
+            "description": "A comfortable digital wand captures thousands of measurements per second with zero putty impressions.",
+            "icon": "scan"
+          },
+          {
+            "step_number": "02",
+            "title": "Animated Bite Simulation",
+            "description": "Preview each staged movement alongside Dr. Marcus Vance before deciding whether to start.",
+            "icon": "eye"
+          },
+          {
+            "step_number": "03",
+            "title": "Staged Aligner Trays",
+            "description": "Wear smooth, removable trays 20–22 hours daily while continuing normal brushing and meals.",
+            "icon": "check-circle"
+          },
+          {
+            "step_number": "04",
+            "title": "Retainer Maintenance",
+            "description": "Custom clear retainers protect your balanced bite alignment long-term.",
+            "icon": "shield"
+          }
+        ],
+        "body": "<p>Clear aligner therapy gently guides crowding, spacing, and bite alignment with transparent, removable trays checked every 6 to 8 weeks.</p>"
+      }
+    },
+    {
+      "content_type": "treatment",
+      "slug": "natural-whitening",
+      "title": "Natural Shade Whitening",
+      "status": "published",
+      "excerpt": "Low-sensitivity brightening formulated to lift surface stains while protecting tooth enamel.",
+      "terms": [{ "taxonomy": "treatment_category", "slug": "preventive" }],
+      "fields": {
+        "featured_image": "$media:treatment_room",
+        "duration": "50 min",
+        "fee_range": "From $220",
+        "comfort_note": "Desensitizing Enamel Shield",
+        "icon_name": "sun",
+        "accent_tone": "peach",
+        "steps": [
+          {
+            "step_number": "01",
+            "title": "Shade & Enamel Check",
+            "description": "Confirm baseline shade and check for exposed dentin or sensitivity zones first.",
+            "icon": "sun"
+          },
+          {
+            "step_number": "02",
+            "title": "Gum Barrier Protection",
+            "description": "A soft protective seal shields gums and lips completely throughout brightening.",
+            "icon": "shield"
+          },
+          {
+            "step_number": "03",
+            "title": "pH-Balanced Gel Cycles",
+            "description": "Gentle whitening cycles lift coffee, tea, and everyday staining evenly without harsh dehydration.",
+            "icon": "sparkles"
+          },
+          {
+            "step_number": "04",
+            "title": "Hydroxyapatite Finish",
+            "description": "Mineral-rich soothing gel seals enamel tubules to minimize post-visit sensitivity.",
+            "icon": "check-circle"
+          }
+        ],
+        "body": "<p>Designed for patients who want a noticeably brighter, natural-looking smile without sharp zingers or chalky over-bleaching.</p>"
+      }
+    },
+    {
+      "content_type": "treatment",
+      "slug": "pediatric-visits",
+      "title": "Pediatric Preventive Care",
+      "status": "published",
+      "excerpt": "Calm, kid-friendly checkups, gentle fluoride varnish, and sealants designed to build lifelong confidence.",
+      "terms": [{ "taxonomy": "treatment_category", "slug": "pediatric" }],
+      "fields": {
+        "featured_image": "$media:treatment_room",
+        "duration": "30–45 min",
+        "fee_range": "From $50",
+        "comfort_note": "Ages 2+ · Tell-Show-Do",
+        "icon_name": "pediatric",
+        "accent_tone": "teal",
+        "steps": [
+          {
+            "step_number": "01",
+            "title": "Playful Studio Tour",
+            "description": "Children meet their care team, count teeth on a mirror, and choose ceiling nature visuals.",
+            "icon": "smile"
+          },
+          {
+            "step_number": "02",
+            "title": "Gentle Brush & Polish",
+            "description": "Kid-paced brushing and warm-water rinsing keep visits upbeat and stress-free.",
+            "icon": "sparkles"
+          },
+          {
+            "step_number": "03",
+            "title": "Protective Fluoride & Sealants",
+            "description": "Quick mineral varnish and molar sealants shield growing teeth against cavities.",
+            "icon": "shield"
+          },
+          {
+            "step_number": "04",
+            "title": "Parent Care Briefing",
+            "description": "Practical brushing and nutrition tips shared clearly with parents before checkout.",
+            "icon": "file-text"
+          }
+        ],
+        "body": "<p>Our pediatric preventive visits help children feel safe and curious at every stage from first baby teeth through adolescence.</p>"
+      }
+    },
+    {
+      "content_type": "treatment",
+      "slug": "emergency-relief",
+      "title": "Emergency Same-Day Relief",
+      "status": "published",
+      "excerpt": "Prompt evaluation and gentle stabilization for sudden toothaches, chipped enamel, or lost fillings.",
+      "terms": [{ "taxonomy": "treatment_category", "slug": "restorative" }],
+      "fields": {
+        "featured_image": "$media:treatment_room",
+        "duration": "Same-Day",
+        "fee_range": "From $80",
+        "comfort_note": "Priority Comfort Triage",
+        "icon_name": "emergency",
+        "accent_tone": "peach",
+        "steps": [
+          {
+            "step_number": "01",
+            "title": "Same-Day Diagnostic Triage",
+            "description": "Focused digital imaging pinpoints fractures, nerve irritation, or loose restorations quickly.",
+            "icon": "scan"
+          },
+          {
+            "step_number": "02",
+            "title": "Immediate Comfort Relief",
+            "description": "Gentle numbing and soothing dressings calm acute sensitivity right away.",
+            "icon": "shield"
+          },
+          {
+            "step_number": "03",
+            "title": "Written Stabilization Plan",
+            "description": "Receive exact itemized options and fees before choosing definitive repair.",
+            "icon": "file-text"
+          },
+          {
+            "step_number": "04",
+            "title": "Smooth Protective Repair",
+            "description": "Stabilize chipped edges or replace lost fillings cleanly in the same visit.",
+            "icon": "check-circle"
+          }
+        ],
+        "body": "<p>We hold dedicated daily slots at both District 1 and Thao Dien Studios so unexpected dental pain is calmed promptly.</p>"
+      }
+    },
+    {
+      "content_type": "treatment",
+      "slug": "digital-xrays",
+      "title": "Digital Low-Dose X-Rays & Scan",
+      "status": "published",
+      "excerpt": "Ultra-low-radiation digital imaging and 3D intraoral scanning for clear, comfortable diagnostics.",
+      "terms": [{ "taxonomy": "treatment_category", "slug": "preventive" }],
+      "fields": {
+        "featured_image": "$media:treatment_room",
+        "duration": "20 min",
+        "fee_range": "From $40",
+        "comfort_note": "Soft Rounded Sensors",
+        "icon_name": "scan",
+        "accent_tone": "teal",
+        "steps": [
+          {
+            "step_number": "01",
+            "title": "Prior Record Review",
+            "description": "We check existing images first to avoid duplicating any recent diagnostic X-rays.",
+            "icon": "file-text"
+          },
+          {
+            "step_number": "02",
+            "title": "Low-Dose Digital Capture",
+            "description": "Rounded cushioned sensors capture crisp images in seconds with minimal exposure.",
+            "icon": "scan"
+          },
+          {
+            "step_number": "03",
+            "title": "Chairside Walkthrough",
+            "description": "See your high-definition tooth and bone images clearly on screen with plain explanations.",
+            "icon": "eye"
+          },
+          {
+            "step_number": "04",
+            "title": "Portable Digital Copy",
+            "description": "Take digital copies of your scans anytime for personal records or specialist care.",
+            "icon": "check-circle"
+          }
+        ],
+        "body": "<p>Clear digital diagnostics eliminate guesswork and help catch tiny enamel demineralization early when simple preventive steps work best.</p>"
+      }
+    },
+    {
+      "content_type": "treatment",
+      "slug": "tooth-colored-restorations",
+      "title": "Tooth-Colored Restorations",
+      "status": "published",
+      "excerpt": "BPA-free composite fillings matched seamlessly to your natural tooth shade.",
+      "terms": [{ "taxonomy": "treatment_category", "slug": "restorative" }],
+      "fields": {
+        "featured_image": "$media:treatment_room",
+        "duration": "45 min",
+        "fee_range": "From $90",
+        "comfort_note": "BPA-Free Composite",
+        "icon_name": "receipt",
+        "accent_tone": "teal",
+        "steps": [
+          {
+            "step_number": "01",
+            "title": "Shade Matching",
+            "description": "Select layered composite shades matched closely to natural enamel translucency.",
+            "icon": "sun"
+          },
+          {
+            "step_number": "02",
+            "title": "Topical & Local Comfort",
+            "description": "Numbing gel precedes gentle anesthesia so restoration feels effortless.",
+            "icon": "shield"
+          },
+          {
+            "step_number": "03",
+            "title": "Layered Bonding",
+            "description": "Conservative decay removal followed by durable, mercury-free composite layering.",
+            "icon": "check-circle"
+          },
+          {
+            "step_number": "04",
+            "title": "Precision Bite Polish",
+            "description": "Smooth high-gloss polishing leaves teeth feeling natural against your tongue.",
+            "icon": "sparkles"
+          }
+        ],
+        "body": "<p>Conservative tooth-colored fillings preserve healthy enamel and blend seamlessly into your smile.</p>"
+      }
+    },
+    {
+      "content_type": "page",
+      "slug": "home",
+      "title": "Aura Dental — Gentle, Transparent Preventive Dental Studio",
+      "status": "published",
+      "page_layout_key": "landing",
+      "excerpt": "Unhurried dental appointments, clear upfront pricing, and sunlit treatment rooms.",
+      "builder_blocks": [
+        {
+          "id": "home-sec-hero",
+          "block_id": "core/section",
+          "props": {
+            "tag": "section",
+            "content_width": "boxed",
+            "padding": { "desktop": { "top": 48, "right": 32, "bottom": 40, "left": 32 }, "mobile": { "top": 32, "right": 16, "bottom": 28, "left": 16 } }
+          },
+          "meta": { "class_name": "aura-hero-section max-w-7xl mx-auto" },
+          "children": [
+            {
+              "id": "home-row-hero",
+              "block_id": "core/row",
+              "props": { "layout_mode": "grid_12", "columns": 2, "gap": { "desktop": 48, "tablet": 32, "mobile": 24 }, "v_align": "center", "stack_below": "lg" },
+              "children": [
+                {
+                  "id": "home-col-hero-text",
+                  "block_id": "core/column",
+                  "props": { "span": { "desktop": 6, "tablet": 12, "mobile": 12 } },
+                  "children": [
+                    {
+                      "id": "home-hero-badge",
+                      "block_id": "core/badge",
+                      "props": { "text": "Preventive & Restorative Studio", "variant": "subtle", "tone": "warning", "size": "sm" },
+                      "meta": { "class_name": "aura-hero-badge" }
+                    },
+                    {
+                      "id": "home-hero-h1",
+                      "block_id": "core/heading",
+                      "props": { "level": "h1", "text": "Gentle, transparent dental care designed to feel calm.", "size": "4xl", "weight": "bold" },
+                      "meta": { "class_name": "aura-hero-heading mt-5" }
+                    },
+                    {
+                      "id": "home-hero-lead",
+                      "block_id": "core/text",
+                      "props": { "content": "<p>Unhurried appointments, clear upfront pricing, and quiet sunlit treatment rooms. We focus on preventive wellness so every visit feels predictable and comfortable.</p>", "font_size": "lg", "tone": "muted" },
+                      "meta": { "class_name": "mt-4 max-w-xl" }
+                    },
+                    {
+                      "id": "home-hero-ctas",
+                      "block_id": "core/stack",
+                      "props": { "direction": "row", "wrap": true, "gap": 12, "align": "center" },
+                      "meta": { "class_name": "pt-5" },
+                      "children": [
+                        {
+                          "id": "home-cta-book",
+                          "block_id": "core/button",
+                          "props": { "cta": { "url": "/locations#appointment-form", "label": "Request an Appointment", "new_tab": false, "nofollow": false }, "variant": "primary", "size": "lg", "radius": "lg" }
+                        },
+                        {
+                          "id": "home-cta-treat",
+                          "block_id": "core/button",
+                          "props": { "cta": { "url": "/treatments", "label": "Explore Treatments", "new_tab": false, "nofollow": false }, "variant": "outline", "size": "lg", "radius": "lg" }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "home-col-hero-img",
+                  "block_id": "core/column",
+                  "props": { "span": { "desktop": 6, "tablet": 12, "mobile": 12 } },
+                  "children": [
+                    {
+                      "id": "home-hero-img",
+                      "block_id": "core/image",
+                      "props": { "image": "$media:hero_lounge", "alt": "Minimalist sunlit dental reception area at Aura Dental", "aspect_ratio": "4_3", "object_fit": "cover", "radius": "xl" },
+                      "meta": { "class_name": "aura-hero-image" }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "home-sec-principles",
+          "block_id": "core/section",
+          "props": {
+            "tag": "section",
+            "content_width": "boxed",
+            "padding": { "desktop": { "top": 0, "right": 32, "bottom": 56, "left": 32 }, "mobile": { "top": 0, "right": 16, "bottom": 40, "left": 16 } }
+          },
+          "meta": { "class_name": "aura-principles max-w-7xl mx-auto" },
+          "children": [
+            {
+              "id": "home-row-principles",
+              "block_id": "core/row",
+              "props": { "columns": 1, "gap": 16 },
+              "children": [
+                {
+                  "id": "home-col-principles",
+                  "block_id": "core/column",
+                  "props": { "span": 12 },
+                  "children": [
+                    {
+                      "id": "home-principles-list",
+                      "block_id": "core/feature-list",
+                      "props": {
+                        "columns": { "desktop": 4, "tablet": 2, "mobile": 1 },
+                        "variant": "cards",
+                        "icon_default": "check-circle",
+                        "items": [
+                          { "icon": "file-text", "title": "Upfront Fee Estimates", "description": "" },
+                          { "icon": "shield", "title": "Digital Low-Dose Scans", "description": "" },
+                          { "icon": "clock", "title": "Unrushed 45-Min Visits", "description": "" },
+                          { "icon": "calendar", "title": "Evening & Weekend Hours", "description": "" }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "home-sec-treatments",
+          "block_id": "core/section",
+          "props": {
+            "tag": "section",
+            "content_width": "boxed",
+            "surface": "alt",
+            "padding": { "desktop": { "top": 64, "right": 32, "bottom": 64, "left": 32 }, "mobile": { "top": 40, "right": 16, "bottom": 40, "left": 16 } }
+          },
+          "meta": { "class_name": "aura-band-subtle" },
+          "children": [
+            {
+              "id": "home-row-treatments",
+              "block_id": "core/row",
+              "props": { "columns": 1, "gap": 24 },
+              "meta": { "class_name": "max-w-7xl mx-auto" },
+              "children": [
+                {
+                  "id": "home-col-treatments",
+                  "block_id": "core/column",
+                  "props": { "span": 12 },
+                  "children": [
+                    {
+                      "id": "home-treat-eye",
+                      "block_id": "core/badge",
+                      "props": { "text": "CLINICAL SERVICES", "variant": "eyebrow", "tone": "primary", "size": "sm" }
+                    },
+                    {
+                      "id": "home-treat-h2",
+                      "block_id": "core/heading",
+                      "props": { "level": "h2", "text": "Signature Treatments", "size": "3xl", "weight": "bold" }
+                    },
+                    {
+                      "id": "home-treat-sub",
+                      "block_id": "core/text",
+                      "props": { "content": "<p>Thoughtful, evidence-based care delivered with gentle techniques and transparent pricing before any procedure begins.</p>", "font_size": "base", "tone": "muted" },
+                      "meta": { "class_name": "max-w-2xl" }
+                    },
+                    {
+                      "id": "home-treat-list",
+                      "block_id": "core/list",
+                      "props": { "type_key": "treatment", "sort": "id_asc", "page_size": 6, "layout": "grid", "columns": { "desktop": 3, "tablet": 2, "mobile": 1 }, "gap": { "desktop": 24, "tablet": 20, "mobile": 16 }, "show_pagination": false },
+                      "children": [
+                        {
+                          "id": "home-treat-loop",
+                          "block_id": "core/loop-item",
+                          "props": { "surface_style": "unstyled", "padding": { "top": 0, "right": 0, "bottom": 0, "left": 0 } },
+                          "children": [
+                            { "id": "home-treat-card", "block_id": "aura-dental/treatment-card", "props": { "cta_label": "Treatment Details" } }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "home-sec-doctors",
+          "block_id": "core/section",
+          "props": {
+            "tag": "section",
+            "content_width": "boxed",
+            "padding": { "desktop": { "top": 64, "right": 32, "bottom": 64, "left": 32 }, "mobile": { "top": 40, "right": 16, "bottom": 40, "left": 16 } }
+          },
+          "meta": { "class_name": "max-w-7xl mx-auto" },
+          "children": [
+            {
+              "id": "home-row-doctors",
+              "block_id": "core/row",
+              "props": { "columns": 1, "gap": 24 },
+              "children": [
+                {
+                  "id": "home-col-doctors",
+                  "block_id": "core/column",
+                  "props": { "span": 12 },
+                  "children": [
+                    {
+                      "id": "home-doc-eye",
+                      "block_id": "core/badge",
+                      "props": { "text": "OUR DOCTORS", "variant": "eyebrow", "tone": "primary", "size": "sm" }
+                    },
+                    {
+                      "id": "home-doc-h2",
+                      "block_id": "core/heading",
+                      "props": { "level": "h2", "text": "Meet Your Clinical Team", "size": "3xl", "weight": "bold" }
+                    },
+                    {
+                      "id": "home-doc-sub",
+                      "block_id": "core/text",
+                      "props": { "content": "<p>Experienced clinicians who take the time to listen, explain every option clearly, and respect your pace.</p>", "font_size": "base", "tone": "muted" },
+                      "meta": { "class_name": "max-w-2xl" }
+                    },
+                    {
+                      "id": "home-doc-list",
+                      "block_id": "core/list",
+                      "props": { "type_key": "doctor", "sort": "id_asc", "page_size": 4, "layout": "grid", "columns": { "desktop": 4, "tablet": 2, "mobile": 1 }, "gap": { "desktop": 24, "tablet": 20, "mobile": 16 }, "show_pagination": false },
+                      "children": [
+                        {
+                          "id": "home-doc-loop",
+                          "block_id": "core/loop-item",
+                          "props": { "surface_style": "unstyled", "padding": { "top": 0, "right": 0, "bottom": 0, "left": 0 } },
+                          "children": [
+                            { "id": "home-doc-card", "block_id": "aura-dental/doctor-card", "props": { "show_bio": false } }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "home-sec-faq-loc",
+          "block_id": "core/section",
+          "props": {
+            "tag": "section",
+            "content_width": "boxed",
+            "surface": "alt",
+            "padding": { "desktop": { "top": 64, "right": 32, "bottom": 64, "left": 32 }, "mobile": { "top": 40, "right": 16, "bottom": 48, "left": 16 } }
+          },
+          "meta": { "class_name": "aura-band-subtle" },
+          "children": [
+            {
+              "id": "home-row-faq-loc",
+              "block_id": "core/row",
+              "props": { "layout_mode": "grid_12", "columns": 2, "gap": { "desktop": 40, "tablet": 28, "mobile": 24 }, "v_align": "start", "stack_below": "lg" },
+              "meta": { "class_name": "max-w-7xl mx-auto" },
+              "children": [
+                {
+                  "id": "home-col-faq",
+                  "block_id": "core/column",
+                  "props": { "span": { "desktop": 6, "tablet": 12, "mobile": 12 } },
+                  "children": [
+                    {
+                      "id": "home-faq-eye",
+                      "block_id": "core/badge",
+                      "props": { "text": "PATIENT FAQ", "variant": "eyebrow", "tone": "primary", "size": "sm" }
+                    },
+                    {
+                      "id": "home-faq-h2",
+                      "block_id": "core/heading",
+                      "props": { "level": "h2", "text": "Common Questions", "size": "2xl", "weight": "bold" }
+                    },
+                    {
+                      "id": "home-faq-sub",
+                      "block_id": "core/text",
+                      "props": { "content": "<p>Clear answers about your first visit, insurance paperwork, and how we keep care predictable.</p>", "font_size": "sm", "tone": "muted" }
+                    },
+                    {
+                      "id": "home-faq-acc",
+                      "block_id": "core/accordion",
+                      "props": { "style": "separated", "allow_multiple": false, "open_first": true },
+                      "children": [
+                        {
+                          "id": "home-faq-q1",
+                          "block_id": "core/accordion-item",
+                          "props": { "title": "What happens during my first 45-minute visit?", "open_by_default": true },
+                          "children": [
+                            { "id": "home-faq-a1", "block_id": "core/text", "props": { "content": "<p>We begin with a relaxed conversation about your goals and sensitivities, followed by low-dose digital scans, a thorough exam, and a gentle warm-water cleaning. You leave with a written, itemized wellness plan.</p>", "font_size": "sm" } }
+                          ]
+                        },
+                        {
+                          "id": "home-faq-q2",
+                          "block_id": "core/accordion-item",
+                          "props": { "title": "Do you provide itemized receipts for dental insurance?", "open_by_default": false },
+                          "children": [
+                            { "id": "home-faq-a2", "block_id": "core/text", "props": { "content": "<p>Yes. We submit claims electronically to most PPO plans on your behalf and provide detailed, coded itemized receipts for HSA/FSA or out-of-network reimbursement.</p>", "font_size": "sm" } }
+                          ]
+                        },
+                        {
+                          "id": "home-faq-q3",
+                          "block_id": "core/accordion-item",
+                          "props": { "title": "What sterilization and air quality standards do you follow?", "open_by_default": false },
+                          "children": [
+                            { "id": "home-faq-a3", "block_id": "core/text", "props": { "content": "<p>Every treatment room uses medical-grade HEPA-13 air filtration, hospital-grade autoclave sterilization for all instruments, and single-use biodegradable barriers between patients.</p>", "font_size": "sm" } }
+                          ]
+                        },
+                        {
+                          "id": "home-faq-q4",
+                          "block_id": "core/accordion-item",
+                          "props": { "title": "How does your transparent pricing work?", "open_by_default": false },
+                          "children": [
+                            { "id": "home-faq-a4", "block_id": "core/text", "props": { "content": "<p>Before any treatment is scheduled, we share an exact written fee estimate—including any estimated insurance coverage—so there are never surprise bills after your appointment.</p>", "font_size": "sm" } }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "home-col-loc",
+                  "block_id": "core/column",
+                  "props": { "span": { "desktop": 6, "tablet": 12, "mobile": 12 } },
+                  "children": [
+                    {
+                      "id": "home-loc-eye",
+                      "block_id": "core/badge",
+                      "props": { "text": "TWO STUDIOS", "variant": "eyebrow", "tone": "primary", "size": "sm" }
+                    },
+                    {
+                      "id": "home-loc-h2",
+                      "block_id": "core/heading",
+                      "props": { "level": "h2", "text": "Visit Aura Dental", "size": "2xl", "weight": "bold" }
+                    },
+                    {
+                      "id": "home-loc-cards",
+                      "block_id": "aura-dental/studio-locations",
+                      "props": { "variant": "compact" }
+                    },
+                    {
+                      "id": "home-book-card",
+                      "block_id": "core/card",
+                      "props": { "media_position": "none", "surface_style": "elevated", "tone": "default", "radius": "xl", "padding": { "desktop": { "top": 24, "right": 24, "bottom": 24, "left": 24 }, "mobile": { "top": 20, "right": 16, "bottom": 20, "left": 16 } } },
+                      "meta": { "class_name": "aura-card mt-4" },
+                      "children": [
+                        { "id": "home-book-h3", "block_id": "core/heading", "props": { "level": "h3", "text": "Quick Appointment Request", "size": "xl", "weight": "bold" } },
+                        { "id": "home-book-sub", "block_id": "core/text", "props": { "content": "<p>Share your preferred studio and we will confirm available times within 2 business hours.</p>", "font_size": "sm", "tone": "muted" } },
+                        { "id": "home-book-form", "block_id": "core/contact-form", "props": { "form_id": "$form:appointment-request", "submit_label": "Request Visit", "style": "compact" } }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "content_type": "page",
+      "slug": "locations",
+      "title": "Our Doctors & Studios",
+      "status": "published",
+      "page_layout_key": "full_width",
+      "excerpt": "Meet our clinicians, explore District 1 and Thao Dien studios, and request an appointment.",
+      "builder_blocks": [
+        {
+          "id": "loc-sec-head",
+          "block_id": "core/section",
+          "props": { "tag": "section", "content_width": "boxed", "padding": { "desktop": { "top": 56, "right": 32, "bottom": 32, "left": 32 }, "mobile": { "top": 36, "right": 16, "bottom": 24, "left": 16 } } },
+          "meta": { "class_name": "max-w-7xl mx-auto" },
+          "children": [
+            {
+              "id": "loc-row-head",
+              "block_id": "core/row",
+              "props": { "columns": 1, "gap": 16 },
+              "children": [
+                {
+                  "id": "loc-col-head",
+                  "block_id": "core/column",
+                  "props": { "span": 12 },
+                  "children": [
+                    { "id": "loc-head-badge", "block_id": "core/badge", "props": { "text": "Our Doctors & Studios", "variant": "subtle", "tone": "primary", "size": "sm" } },
+                    { "id": "loc-head-h1", "block_id": "core/heading", "props": { "level": "h1", "text": "Calm, unhurried care from clinicians who listen.", "size": "4xl", "weight": "bold" }, "meta": { "class_name": "max-w-3xl" } },
+                    { "id": "loc-head-p", "block_id": "core/text", "props": { "content": "<p>Meet the specialists behind Aura Dental and explore our two sunlit, sensory-friendly studios. Whether you are visiting for a routine checkup or a restorative consultation, we design every detail around your comfort.</p>", "font_size": "lg", "tone": "muted" }, "meta": { "class_name": "max-w-3xl" } }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "loc-sec-team",
+          "block_id": "core/section",
+          "props": { "tag": "section", "html_id": "clinical-team", "content_width": "boxed", "padding": { "desktop": { "top": 24, "right": 32, "bottom": 48, "left": 32 }, "mobile": { "top": 20, "right": 16, "bottom": 32, "left": 16 } } },
+          "meta": { "class_name": "max-w-7xl mx-auto" },
+          "children": [
+            {
+              "id": "loc-row-team",
+              "block_id": "core/row",
+              "props": { "columns": 1, "gap": 24 },
+              "children": [
+                {
+                  "id": "loc-col-team",
+                  "block_id": "core/column",
+                  "props": { "span": 12 },
+                  "children": [
+                    { "id": "loc-team-h2", "block_id": "core/heading", "props": { "level": "h2", "text": "Our Clinical Team", "size": "3xl", "weight": "bold" } },
+                    { "id": "loc-team-sub", "block_id": "core/text", "props": { "content": "<p>Board-certified dentists dedicated to gentle, transparent care.</p>", "font_size": "base", "tone": "muted" } },
+                    {
+                      "id": "loc-team-list",
+                      "block_id": "core/list",
+                      "props": { "type_key": "doctor", "sort": "id_asc", "page_size": 4, "layout": "grid", "columns": { "desktop": 4, "tablet": 2, "mobile": 1 }, "gap": { "desktop": 24, "tablet": 20, "mobile": 16 }, "show_pagination": false },
+                      "children": [
+                        {
+                          "id": "loc-team-loop",
+                          "block_id": "core/loop-item",
+                          "props": { "surface_style": "unstyled", "padding": { "top": 0, "right": 0, "bottom": 0, "left": 0 } },
+                          "children": [
+                            { "id": "loc-team-card", "block_id": "aura-dental/doctor-card", "props": { "show_bio": true } }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "loc-sec-studios",
+          "block_id": "core/section",
+          "props": { "tag": "section", "html_id": "studios", "content_width": "boxed", "padding": { "desktop": { "top": 24, "right": 32, "bottom": 48, "left": 32 }, "mobile": { "top": 20, "right": 16, "bottom": 32, "left": 16 } } },
+          "meta": { "class_name": "max-w-7xl mx-auto" },
+          "children": [
+            {
+              "id": "loc-row-studios",
+              "block_id": "core/row",
+              "props": { "columns": 1, "gap": 24 },
+              "children": [
+                {
+                  "id": "loc-col-studios",
+                  "block_id": "core/column",
+                  "props": { "span": 12 },
+                  "children": [
+                    { "id": "loc-studios-h2", "block_id": "core/heading", "props": { "level": "h2", "text": "Two Calm Studio Locations", "size": "3xl", "weight": "bold" } },
+                    { "id": "loc-studios-sub", "block_id": "core/text", "props": { "content": "<p>Thoughtfully designed spaces with natural light, acoustic privacy, and easy access.</p>", "font_size": "base", "tone": "muted" } },
+                    { "id": "loc-studios-cards", "block_id": "aura-dental/studio-locations", "props": { "variant": "full", "studio_one_image": "$media:studio_district1", "studio_two_image": "$media:studio_thao_dien" } }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "loc-sec-form",
+          "block_id": "core/section",
+          "props": { "tag": "section", "html_id": "appointment-form", "content_width": "boxed", "padding": { "desktop": { "top": 24, "right": 32, "bottom": 72, "left": 32 }, "mobile": { "top": 20, "right": 16, "bottom": 48, "left": 16 } } },
+          "meta": { "class_name": "max-w-4xl mx-auto" },
+          "children": [
+            {
+              "id": "loc-row-form",
+              "block_id": "core/row",
+              "props": { "columns": 1, "gap": 0 },
+              "children": [
+                {
+                  "id": "loc-col-form",
+                  "block_id": "core/column",
+                  "props": { "span": 12 },
+                  "children": [
+                    {
+                      "id": "loc-form-card",
+                      "block_id": "core/card",
+                      "props": { "media_position": "none", "surface_style": "elevated", "tone": "default", "radius": "xl", "padding": { "desktop": { "top": 40, "right": 40, "bottom": 40, "left": 40 }, "mobile": { "top": 24, "right": 16, "bottom": 24, "left": 16 } } },
+                      "meta": { "class_name": "aura-card" },
+                      "children": [
+                        { "id": "loc-form-h2", "block_id": "core/heading", "props": { "level": "h2", "text": "Request an Appointment", "size": "3xl", "weight": "bold" } },
+                        { "id": "loc-form-sub", "block_id": "core/text", "props": { "content": "<p>Share your preferred studio and time window. Our care coordinator will confirm your visit within 2 business hours.</p>", "font_size": "base", "tone": "muted" } },
+                        { "id": "loc-form-el", "block_id": "core/contact-form", "props": { "form_id": "$form:appointment-request", "submit_label": "Send Appointment Request", "style": "default" } }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "content_type": "page",
+      "slug": "faq",
+      "title": "Patient FAQ & First-Visit Guide",
+      "status": "published",
+      "page_layout_key": "full_width",
+      "excerpt": "Clear answers about your first dental visit, transparent fee estimates, insurance receipts, and sterilization standards.",
+      "builder_blocks": [
+        {
+          "id": "faq-sec-head",
+          "block_id": "core/section",
+          "props": { "tag": "section", "content_width": "boxed", "padding": { "desktop": { "top": 56, "right": 32, "bottom": 32, "left": 32 }, "mobile": { "top": 36, "right": 16, "bottom": 24, "left": 16 } } },
+          "meta": { "class_name": "max-w-7xl mx-auto" },
+          "children": [
+            {
+              "id": "faq-row-head",
+              "block_id": "core/row",
+              "props": { "columns": 1, "gap": 16 },
+              "children": [
+                {
+                  "id": "faq-col-head",
+                  "block_id": "core/column",
+                  "props": { "span": 12 },
+                  "children": [
+                    { "id": "faq-head-badge", "block_id": "core/badge", "props": { "text": "Patient FAQ & First-Visit Guide", "variant": "subtle", "tone": "primary", "size": "sm" } },
+                    { "id": "faq-head-h1", "block_id": "core/heading", "props": { "level": "h1", "text": "Answers designed to put your mind at ease.", "size": "4xl", "weight": "bold" }, "meta": { "class_name": "max-w-3xl" } },
+                    { "id": "faq-head-p", "block_id": "core/text", "props": { "content": "<p>We believe great dental care starts with unhurried conversations, clear expectations, and zero surprises. Here is everything you need to know before stepping into our studio.</p>", "font_size": "lg", "tone": "muted" }, "meta": { "class_name": "max-w-2xl" } },
+                    {
+                      "id": "faq-head-pills",
+                      "block_id": "core/html",
+                      "props": {
+                        "html": "<div class=\"flex flex-wrap items-center gap-2.5 pt-2\" role=\"group\" aria-label=\"Filter FAQ topics\"><button type=\"button\" data-aura-faq-filter=\"all\" aria-pressed=\"true\" class=\"min-h-[44px] px-4 py-2 rounded-full text-sm font-label font-medium bg-primary-container text-on-primary shadow-sm transition-all\">All Topics</button><button type=\"button\" data-aura-faq-filter=\"first-visit\" aria-pressed=\"false\" class=\"min-h-[44px] px-4 py-2 rounded-full text-sm font-label font-medium bg-surface-container-lowest text-on-surface-variant border border-outline-variant/50 transition-all\">First Visit</button><button type=\"button\" data-aura-faq-filter=\"pricing-insurance\" aria-pressed=\"false\" class=\"min-h-[44px] px-4 py-2 rounded-full text-sm font-label font-medium bg-surface-container-lowest text-on-surface-variant border border-outline-variant/50 transition-all\">Pricing &amp; Insurance</button><button type=\"button\" data-aura-faq-filter=\"gentle-care\" aria-pressed=\"false\" class=\"min-h-[44px] px-4 py-2 rounded-full text-sm font-label font-medium bg-surface-container-lowest text-on-surface-variant border border-outline-variant/50 transition-all\">Comfort &amp; Sterilization</button></div>"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "faq-sec-split",
+          "block_id": "core/section",
+          "props": { "tag": "section", "content_width": "boxed", "padding": { "desktop": { "top": 16, "right": 32, "bottom": 48, "left": 32 }, "mobile": { "top": 12, "right": 16, "bottom": 32, "left": 16 } } },
+          "meta": { "class_name": "max-w-7xl mx-auto" },
+          "children": [
+            {
+              "id": "faq-row-split",
+              "block_id": "core/row",
+              "props": { "layout_mode": "grid_12", "columns": 2, "gap": { "desktop": 40, "tablet": 28, "mobile": 24 }, "v_align": "start", "stack_below": "lg" },
+              "children": [
+                {
+                  "id": "faq-col-side",
+                  "block_id": "core/column",
+                  "props": { "span": { "desktop": 4, "tablet": 12, "mobile": 12 } },
+                  "children": [
+                    { "id": "faq-side-el", "block_id": "aura-dental/faq-sidebar", "props": {} }
+                  ]
+                },
+                {
+                  "id": "faq-col-groups",
+                  "block_id": "core/column",
+                  "props": { "span": { "desktop": 8, "tablet": 12, "mobile": 12 } },
+                  "children": [
+                    {
+                      "id": "faq-grp-first",
+                      "block_id": "core/stack",
+                      "props": { "direction": "column", "gap": 16 },
+                      "meta": { "html_id": "first-visit", "class_name": "mb-8 aura-faq-group" },
+                      "children": [
+                        { "id": "faq-g1-h2", "block_id": "core/heading", "props": { "level": "h2", "text": "Your First Visit", "size": "2xl", "weight": "bold" } },
+                        {
+                          "id": "faq-g1-acc",
+                          "block_id": "core/accordion",
+                          "props": { "style": "separated", "allow_multiple": true, "open_first": true },
+                          "children": [
+                            {
+                              "id": "faq-g1-q1",
+                              "block_id": "core/accordion-item",
+                              "props": { "title": "What happens during my first 60-minute appointment?", "open_by_default": true },
+                              "children": [
+                                { "id": "faq-g1-a1", "block_id": "core/text", "props": { "content": "<p>Your first visit is calm and unhurried. We begin with a warm welcome, discuss your goals and sensitivities, capture low-dose digital images, complete a gentle cleaning and exam, and review findings clearly before scheduling any treatment.</p>", "font_size": "sm" } }
+                              ]
+                            },
+                            {
+                              "id": "faq-g1-q2",
+                              "block_id": "core/accordion-item",
+                              "props": { "title": "Do I need to transfer my dental records before arriving?", "open_by_default": false },
+                              "children": [
+                                { "id": "faq-g1-a2", "block_id": "core/text", "props": { "content": "<p>If you have X-rays from the last 12 months, bringing or emailing them helps avoid repeat imaging. Otherwise we can request them for you with your permission.</p>", "font_size": "sm" } }
+                              ]
+                            },
+                            {
+                              "id": "faq-g1-q3",
+                              "block_id": "core/accordion-item",
+                              "props": { "title": "Do you see children, and what age should they start?", "open_by_default": false },
+                              "children": [
+                                { "id": "faq-g1-a3", "block_id": "core/text", "props": { "content": "<p>Yes, we welcome families! Following ADA guidelines, we recommend a child's first happy visit around their first birthday or within six months of their first tooth appearing.</p>", "font_size": "sm" } }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "faq-grp-price",
+                      "block_id": "core/stack",
+                      "props": { "direction": "column", "gap": 16 },
+                      "meta": { "html_id": "pricing-insurance", "class_name": "mb-8 aura-faq-group" },
+                      "children": [
+                        { "id": "faq-g2-h2", "block_id": "core/heading", "props": { "level": "h2", "text": "Transparent Pricing & Insurance Receipts", "size": "2xl", "weight": "bold" } },
+                        {
+                          "id": "faq-g2-acc",
+                          "block_id": "core/accordion",
+                          "props": { "style": "separated", "allow_multiple": true, "open_first": true },
+                          "children": [
+                            {
+                              "id": "faq-g2-q1",
+                              "block_id": "core/accordion-item",
+                              "props": { "title": "Will I know the exact cost before any treatment begins?", "open_by_default": true },
+                              "children": [
+                                { "id": "faq-g2-a1", "block_id": "core/text", "props": { "content": "<p>Always. We provide a clear, itemized written fee plan before any procedure starts and verify dental insurance benefits in advance so there are zero surprise bills.</p>", "font_size": "sm" } }
+                              ]
+                            },
+                            {
+                              "id": "faq-g2-q2",
+                              "block_id": "core/accordion-item",
+                              "props": { "title": "Which dental insurance plans do you accept?", "open_by_default": false },
+                              "children": [
+                                { "id": "faq-g2-a2", "block_id": "core/text", "props": { "content": "<p>We work with most major PPO plans and accept HSA/FSA cards, plus offer straightforward itemized receipts for out-of-network reimbursement.</p>", "font_size": "sm" } }
+                              ]
+                            },
+                            {
+                              "id": "faq-g2-q3",
+                              "block_id": "core/accordion-item",
+                              "props": { "title": "Can I get an itemized receipt for my HSA/FSA or employer?", "open_by_default": false },
+                              "children": [
+                                { "id": "faq-g2-a3", "block_id": "core/text", "props": { "content": "<p>Yes. Immediately after your visit, we email a clean itemized PDF receipt with standard ADA/CDT procedure codes and payment breakdowns.</p>", "font_size": "sm" } }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "faq-grp-care",
+                      "block_id": "core/stack",
+                      "props": { "direction": "column", "gap": 16 },
+                      "meta": { "html_id": "gentle-care", "class_name": "aura-faq-group" },
+                      "children": [
+                        { "id": "faq-g3-h2", "block_id": "core/heading", "props": { "level": "h2", "text": "Gentle Care & Sterilization", "size": "2xl", "weight": "bold" } },
+                        {
+                          "id": "faq-g3-acc",
+                          "block_id": "core/accordion",
+                          "props": { "style": "separated", "allow_multiple": true, "open_first": false },
+                          "children": [
+                            {
+                              "id": "faq-g3-q1",
+                              "block_id": "core/accordion-item",
+                              "props": { "title": "I feel anxious at the dentist. How do you make visits comfortable?", "open_by_default": false },
+                              "children": [
+                                { "id": "faq-g3-a1", "block_id": "core/text", "props": { "content": "<p>You stay in control at all times. We offer noise-canceling headphones, warm blankets, topical numbing gel before local anesthetic, and a simple raise-your-hand pause signal.</p>", "font_size": "sm" } }
+                              ]
+                            },
+                            {
+                              "id": "faq-g3-q2",
+                              "block_id": "core/accordion-item",
+                              "props": { "title": "What sterilization and air-quality standards do you follow?", "open_by_default": false },
+                              "children": [
+                                { "id": "faq-g3-a2", "block_id": "core/text", "props": { "content": "<p>Every suite features medical-grade HEPA-13 air filtration, hospital-grade autoclave sterilization with spore verification, and single-use barriers opened fresh for every visit.</p>", "font_size": "sm" } }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "faq-sec-checklist",
+          "block_id": "core/section",
+          "props": { "tag": "section", "content_width": "boxed", "padding": { "desktop": { "top": 16, "right": 32, "bottom": 48, "left": 32 }, "mobile": { "top": 12, "right": 16, "bottom": 32, "left": 16 } } },
+          "meta": { "class_name": "max-w-7xl mx-auto" },
+          "children": [
+            {
+              "id": "faq-row-checklist",
+              "block_id": "core/row",
+              "props": { "columns": 1, "gap": 24 },
+              "meta": { "class_name": "aura-card p-6 sm:p-10" },
+              "children": [
+                {
+                  "id": "faq-col-checklist",
+                  "block_id": "core/column",
+                  "props": { "span": 12 },
+                  "children": [
+                    { "id": "faq-check-eye", "block_id": "core/badge", "props": { "text": "BEFORE YOU ARRIVE", "variant": "eyebrow", "tone": "primary", "size": "sm" } },
+                    { "id": "faq-check-h2", "block_id": "core/heading", "props": { "level": "h2", "text": "Your 3-Step First-Visit Checklist", "size": "2xl", "weight": "bold" } },
+                    {
+                      "id": "faq-check-list",
+                      "block_id": "core/feature-list",
+                      "props": {
+                        "columns": { "desktop": 3, "tablet": 3, "mobile": 1 },
+                        "variant": "cards",
+                        "icon_default": "check-circle",
+                        "items": [
+                          { "icon": "file-text", "title": "1. Bring prior X-rays if available", "description": "Recent images from the last 12 months help save time and avoid repeat scans." },
+                          { "icon": "clock", "title": "2. Arrive 10 minutes early for tea", "description": "Settle in with herbal tea in our sunlit lounge while we confirm your comfort preferences." },
+                          { "icon": "check-circle", "title": "3. Receive a written fee plan first", "description": "Review your personalized care options and exact costs before any treatment begins." }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "faq-sec-cta",
+          "block_id": "core/section",
+          "props": { "tag": "section", "html_id": "closing-cta", "content_width": "boxed", "padding": { "desktop": { "top": 0, "right": 32, "bottom": 72, "left": 32 }, "mobile": { "top": 0, "right": 16, "bottom": 48, "left": 16 } } },
+          "meta": { "class_name": "max-w-7xl mx-auto" },
+          "children": [
+            {
+              "id": "faq-row-cta",
+              "block_id": "core/row",
+              "props": { "columns": 1, "gap": 0 },
+              "children": [
+                {
+                  "id": "faq-col-cta",
+                  "block_id": "core/column",
+                  "props": { "span": 12 },
+                  "children": [
+                    {
+                      "id": "faq-cta-banner",
+                      "block_id": "core/banner",
+                      "props": { "tone": "brand", "content_layout": "split", "radius": "xl", "padding": { "desktop": { "top": 48, "right": 48, "bottom": 48, "left": 48 }, "mobile": { "top": 32, "right": 20, "bottom": 32, "left": 20 } } },
+                      "children": [
+                        { "id": "faq-cta-h2", "block_id": "core/heading", "props": { "level": "h2", "text": "Ready for a calmer dental experience?", "size": "3xl", "weight": "bold" } },
+                        { "id": "faq-cta-p", "block_id": "core/text", "props": { "content": "<p>Book your first visit online in under two minutes, or call our friendly team at (555) 234-5678.</p>", "font_size": "base" } },
+                        { "id": "faq-cta-btn", "block_id": "core/button", "props": { "cta": { "url": "/locations#appointment-form", "label": "Request an Appointment", "new_tab": false, "nofollow": false }, "variant": "contrast", "size": "lg", "radius": "lg" } }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "content_type": "page",
+      "slug": "privacy",
+      "title": "Privacy & Patient Notice",
+      "status": "published",
+      "page_layout_key": "default",
+      "excerpt": "How Aura Dental protects appointment requests and patient inquiry privacy.",
+      "fields": {
+        "body": "<h2>Patient Privacy Commitment</h2><p>Aura Dental collects appointment request details strictly to coordinate your studio visit, verify dental insurance preferences, and confirm scheduling with you directly. Submitted details are stored locally inside this clinic CMS and never sold or shared with third-party advertisers.</p><h2>Questions About Your Records</h2><p>To request digital copies of prior scans or update your contact preferences, please speak with our coordinator at either our District 1 or Thao Dien studio.</p>"
+      }
+    }
+  ],
+  "menus": [
+    {
+      "key": "primary_nav",
+      "title": "Primary Navigation",
+      "slot": "primary",
+      "items": [
+        { "label": "Treatments", "url": "/treatments" },
+        { "label": "Our Doctors", "url": "/doctors" },
+        { "label": "Locations", "url": "/locations" },
+        { "label": "Patient FAQ", "url": "/faq" }
+      ]
+    }
+  ],
+  "reading": {
+    "home_page_slug": "home"
+  }
+}

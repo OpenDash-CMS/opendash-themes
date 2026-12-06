@@ -1,0 +1,44 @@
+<div class="space-y-6 lg:sticky lg:top-28">
+  <div class="aura-card p-6">
+    <h2 class="font-headline text-sm font-semibold text-on-surface uppercase tracking-wider mb-4">{{ __("Quick Jump", "aura-dental") }}</h2>
+    <nav aria-label="FAQ Sections" class="space-y-1.5">
+      <a class="flex items-center justify-between min-h-[44px] px-3.5 py-2.5 rounded-lg text-sm font-medium text-on-surface-variant hover:bg-surface-container-low hover:text-primary transition-colors" href="#first-visit">
+        <span>Your First Visit</span>
+        {{ od_icon("arrow-right", "w-4 h-4 text-outline") }}
+      </a>
+      <a class="flex items-center justify-between min-h-[44px] px-3.5 py-2.5 rounded-lg text-sm font-medium text-on-surface-variant hover:bg-surface-container-low hover:text-primary transition-colors" href="#pricing-insurance">
+        <span>Transparent Pricing &amp; Insurance</span>
+        {{ od_icon("arrow-right", "w-4 h-4 text-outline") }}
+      </a>
+      <a class="flex items-center justify-between min-h-[44px] px-3.5 py-2.5 rounded-lg text-sm font-medium text-on-surface-variant hover:bg-surface-container-low hover:text-primary transition-colors" href="#gentle-care">
+        <span>Gentle Care &amp; Sterilization</span>
+        {{ od_icon("arrow-right", "w-4 h-4 text-outline") }}
+      </a>
+    </nav>
+  </div>
+
+  <div class="bg-secondary-fixed rounded-xl p-6 border border-secondary-container/40">
+    <div class="w-10 h-10 rounded-full bg-surface-container-lowest flex items-center justify-center text-secondary mb-4 shadow-sm">
+      {{ od_icon("message-circle", "w-5 h-5") }}
+    </div>
+    <h3 class="font-headline text-lg font-semibold text-on-secondary-fixed mb-2">{{ card_heading | default("Still have a question?", true) }}</h3>
+    <p class="text-sm text-on-secondary-fixed-variant leading-relaxed mb-5">{{ card_body | default("Our patient care coordinators are happy to walk you through insurance, comfort options, or scheduling.", true) }}</p>
+    <div class="space-y-3">
+      {% if options.clinic_phone %}
+      <a class="flex items-center justify-center gap-2 min-h-[44px] w-full py-2.5 px-4 rounded-xl bg-surface-container-lowest text-on-secondary-fixed font-label font-semibold text-sm shadow-sm hover:bg-surface-container-low transition-colors" href="tel:{{ options.clinic_phone | replace(' ', '') | replace('(', '') | replace(')', '') | replace('-', '') }}">
+        {{ od_icon("phone", "w-4 h-4 text-secondary") }}
+        <span>Call {{ options.clinic_phone }}</span>
+      </a>
+      {% else %}
+      <a class="flex items-center justify-center gap-2 min-h-[44px] w-full py-2.5 px-4 rounded-xl bg-surface-container-lowest text-on-secondary-fixed font-label font-semibold text-sm shadow-sm hover:bg-surface-container-low transition-colors" href="tel:5552345678">
+        {{ od_icon("phone", "w-4 h-4 text-secondary") }}
+        <span>Call (555) 234-5678</span>
+      </a>
+      {% endif %}
+      <a class="flex items-center justify-center gap-2 min-h-[44px] w-full py-2.5 px-4 rounded-xl bg-secondary text-on-secondary font-label font-medium text-sm hover:opacity-95 transition-opacity" href="/locations#appointment-form">
+        {{ od_icon("mail", "w-4 h-4") }}
+        <span>Send a Message</span>
+      </a>
+    </div>
+  </div>
+</div>

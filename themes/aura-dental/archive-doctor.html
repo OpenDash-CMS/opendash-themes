@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="{{ locale.language_tag }}" dir="{{ locale.direction }}" data-aura-locale="{{ locale.code }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+{% include "partials/tailwind-theme.html" %}
+{{ od_head() }}
+</head>
+<body>
+{{ od_part("header") }}
+<main id="main-content" class="aura-main max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16 space-y-12">
+<!-- od:layout {"key":"main"} -->
+<!-- od:core/section {"id":"sec-docs-head","props":{"tag":"section","content_width":"full","padding":{"top":0,"right":0,"bottom":0,"left":0}}} -->
+<!-- od:core/row {"id":"row-docs-head","props":{"columns":1,"gap":12}} -->
+<!-- od:core/column {"id":"col-docs-head","props":{"span":12}} -->
+<!-- od:core/badge {"id":"el-docs-eye","props":{"text":"OUR CLINICAL TEAM","variant":"eyebrow","tone":"primary","size":"sm"}} /-->
+<!-- od:core/archive-title {"id":"el-docs-title","props":{"tag":"h1","size":"4xl"}} /-->
+<!-- od:core/text {"id":"el-docs-sub","props":{"content":"<p>Board-certified dentists dedicated to gentle, transparent care in unhurried sunlit studios.</p>","font_size":"lg","tone":"muted"},"meta":{"class_name":"max-w-2xl"}} /-->
+<!-- /od:core/column -->
+<!-- /od:core/row -->
+<!-- /od:core/section -->
+
+<!-- od:core/section {"id":"sec-docs-grid","props":{"tag":"section","content_width":"full","padding":{"top":0,"right":0,"bottom":0,"left":0}}} -->
+<!-- od:core/row {"id":"row-docs-grid","props":{"columns":1,"gap":24}} -->
+<!-- od:core/column {"id":"col-docs-grid","props":{"span":12}} -->
+<!-- od:core/archive-loop {"id":"loop-docs","props":{"columns":{"desktop":4,"tablet":2,"mobile":1},"gap":{"desktop":24,"tablet":20,"mobile":16},"empty_message":"No clinicians published yet."}} -->
+<!-- od:core/loop-item {"id":"item-docs","props":{"surface_style":"unstyled","padding":{"top":0,"right":0,"bottom":0,"left":0}}} -->
+<!-- od:aura-dental/doctor-card {"id":"card-docs","props":{"show_bio":true}} /-->
+<!-- /od:core/loop-item -->
+<!-- /od:core/archive-loop -->
+<!-- od:core/archive-pagination {"id":"pag-docs","props":{"style":"numbers","appearance":"outlined"}} /-->
+<!-- /od:core/column -->
+<!-- /od:core/row -->
+<!-- /od:core/section -->
+<!-- /od:layout -->
+</main>
+{{ od_part("footer") }}
+{{ od_footer() }}
+</body>
+</html>

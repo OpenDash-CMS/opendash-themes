@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "kien-architects/selected-works-grid",
+  "title": "Selected Works Asymmetrical Grid",
+  "category": "content",
+  "render": "render.html",
+  "supports_children": false,
+  "allowed_contexts": ["*", "!loop_item"],
+  "fields": [
+    {
+      "key": "eyebrow",
+      "label": "Section Eyebrow",
+      "type": "text",
+      "default": "Selected Works"
+    },
+    {
+      "key": "heading",
+      "label": "Section Heading",
+      "type": "text",
+      "default": "Architectural Monographs"
+    },
+    {
+      "key": "view_all_label",
+      "label": "Archive Link Label",
+      "type": "text",
+      "default": "View All Projects"
+    },
+    {
+      "key": "view_all_url",
+      "label": "Archive Link URL",
+      "type": "text",
+      "default": "/projects"
+    },
+    {
+      "key": "skip_first",
+      "label": "Skip Lead Hero Project",
+      "type": "boolean",
+      "default": true
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+<section aria-label="Insurance and Payment Clarity" class="bg-secondary-fixed/50 border border-secondary-fixed-dim/50 rounded-xl p-6 sm:p-8 lg:p-10">
+  <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+    <div class="flex items-start gap-4 max-w-3xl">
+      <div class="w-12 h-12 rounded-xl bg-surface-container-lowest text-secondary flex items-center justify-center shrink-0 shadow-sm">
+        {{ od_icon("file-text", "w-6 h-6") }}
+      </div>
+      <div>
+        <h2 class="font-headline text-xl font-bold text-on-surface mb-2">{{ title | default("Insurance Receipts & Payment Clarity", true) }}</h2>
+        <p class="text-on-surface-variant leading-relaxed text-sm sm:text-base">{{ description | default("We provide detailed, itemized insurance receipts with standard CDT procedure codes after every visit.", true) }}</p>
+      </div>
+    </div>
+    <div class="flex flex-wrap items-center gap-3 shrink-0">
+      <a class="aura-btn-secondary px-5 py-2.5 rounded-xl bg-surface-container-lowest text-on-surface font-label text-sm font-medium border border-outline-variant/60 hover:border-primary/40 hover:text-primary transition-colors" href="/faq">Read Billing FAQ</a>
+      <a class="aura-btn-primary px-5 py-2.5 rounded-xl bg-primary-container text-on-primary font-label text-sm font-medium shadow-sm hover:bg-primary transition-colors" href="/locations#appointment-form">Book a Visit</a>
+    </div>
+  </div>
+</section>

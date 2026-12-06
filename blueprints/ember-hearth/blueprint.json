@@ -1,0 +1,1941 @@
+{
+  "blueprint_version": 1,
+  "site": {
+    "title": "Ember & Hearth",
+    "tagline": "Bistro & Roastery",
+    "timezone": "Asia/Ho_Chi_Minh"
+  },
+  "theme": {
+    "activate": "folder:ember-hearth",
+    "options": {
+      "header_cta_link": {
+        "url": "/reserve#reserve-form",
+        "label": "Reserve a Table",
+        "new_tab": false,
+        "nofollow": false
+      },
+      "dining_hours": "Open Daily · 07:30 – 22:30",
+      "footer_copyright": "© 2026 Ember & Hearth Bistro & Roastery. All rights reserved.",
+      "private_dining_email": "events@emberandhearth.vn"
+    }
+  },
+  "media": [
+    {
+      "key": "hero_table",
+      "file": "seed-media/img-01.webp",
+      "title": "Hearth Table Spread",
+      "alt": "Artisan sourdough loaf, charred seasonal heirloom vegetables, and a ceramic pour-over coffee carafe on a weathered oak table."
+    },
+    {
+      "key": "roastery_beans",
+      "file": "seed-media/img-02.webp",
+      "title": "Single-Origin Arabica Beans",
+      "alt": "Freshly roasted single-origin highland Arabica coffee beans cooling in a brass-rimmed roaster tray."
+    },
+    {
+      "key": "market_harvest",
+      "file": "seed-media/img-03.webp",
+      "title": "Morning Market Harvest",
+      "alt": "Heirloom tomatoes, wild mushrooms, and fresh culinary herbs arranged in a woven basket on a wooden counter."
+    },
+    {
+      "key": "loc_d1_courtyard",
+      "file": "seed-media/img-04.webp",
+      "title": "District 1 Courtyard Dining Room",
+      "alt": "Saigon heritage courtyard bistro at dusk with terracotta brick arches, walnut tables, brass lamps, and open-air wood hearth."
+    },
+    {
+      "key": "loc_thao_dien",
+      "file": "seed-media/img-05.webp",
+      "title": "Thao Dien Garden House",
+      "alt": "Sunlit garden bistro in Thao Dien with louvered timber shutters, forest green accents, handmade ceramics, and tropical palms."
+    },
+    {
+      "key": "story_hearth_roast",
+      "file": "seed-media/img-06.webp",
+      "title": "Wood Hearth and Cooling Tray",
+      "alt": "Glowing wood embers inside a rustic brick hearth beside a cast-iron cooling tray filled with freshly roasted Arabica beans."
+    },
+    {
+      "key": "baker_portrait",
+      "file": "seed-media/img-07.webp",
+      "title": "Head Baker Minh Nguyen",
+      "alt": "Head Baker Minh Nguyen in a linen apron dusting flour over a country sourdough loaf beside the brick hearth oven."
+    },
+    {
+      "key": "roaster_portrait",
+      "file": "seed-media/img-08.webp",
+      "title": "Head Roaster Linh Tran",
+      "alt": "Head Roaster Linh Tran inspecting freshly roasted Arabica coffee beans on a brass cupping tray beside a drum roaster."
+    }
+  ],
+  "contact_forms": [
+    {
+      "slug": "table-reservation",
+      "title": "Table Reservation Request",
+      "status": "active",
+      "schema": {
+        "version": 1,
+        "reply_to_field": "email",
+        "fields": [
+          {
+            "key": "full_name",
+            "label": "Full Name *",
+            "kind": "text",
+            "required": true,
+            "placeholder": "e.g. Minh Nguyen",
+            "col_span": 6
+          },
+          {
+            "key": "email",
+            "label": "Email *",
+            "kind": "email",
+            "required": true,
+            "placeholder": "you@example.com",
+            "col_span": 6
+          },
+          {
+            "key": "phone",
+            "label": "Phone *",
+            "kind": "text",
+            "required": true,
+            "placeholder": "+84 90 123 4567",
+            "col_span": 6
+          },
+          {
+            "key": "dining_room",
+            "label": "Dining Room *",
+            "kind": "select",
+            "required": true,
+            "options": [
+              "District 1 Courtyard",
+              "Thao Dien Garden House"
+            ],
+            "default_value": "District 1 Courtyard",
+            "col_span": 6
+          },
+          {
+            "key": "preferred_date",
+            "label": "Preferred Date *",
+            "kind": "text",
+            "required": true,
+            "placeholder": "e.g. Friday, 18 December",
+            "col_span": 6
+          },
+          {
+            "key": "preferred_time",
+            "label": "Preferred Time *",
+            "kind": "select",
+            "required": true,
+            "options": [
+              "08:00",
+              "10:00",
+              "12:30",
+              "18:00",
+              "19:30",
+              "20:30"
+            ],
+            "default_value": "19:30",
+            "col_span": 3
+          },
+          {
+            "key": "party_size",
+            "label": "Party Size *",
+            "kind": "select",
+            "required": true,
+            "options": [
+              "1 Guest",
+              "2 Guests",
+              "3 Guests",
+              "4 Guests",
+              "5 Guests",
+              "6 Guests",
+              "7–10 Guests"
+            ],
+            "default_value": "2 Guests",
+            "col_span": 3
+          },
+          {
+            "key": "dietary_notes",
+            "label": "Dietary Notes or Occasion",
+            "kind": "textarea",
+            "required": false,
+            "placeholder": "Allergies, vegetarian preferences, anniversary, or courtyard seating request...",
+            "col_span": 12
+          }
+        ]
+      }
+    }
+  ],
+  "terms": [
+    { "taxonomy": "menu_section", "slug": "small-plates", "name": "Small Plates & Sourdough" },
+    { "taxonomy": "menu_section", "slug": "wood-fired-mains", "name": "Wood-Fired Mains" },
+    { "taxonomy": "menu_section", "slug": "morning-roastery", "name": "Morning Roastery & Pour-Over" },
+    { "taxonomy": "menu_section", "slug": "natural-wine-tea", "name": "Natural Wine & Botanical Teas" }
+  ],
+  "entries": [
+    {
+      "content_type": "menu_item",
+      "slug": "wood-fired-sourdough-cultured-butter",
+      "title": "Wood-Fired Sourdough & Cultured Butter",
+      "status": "published",
+      "excerpt": "48-hour fermented country loaf, smoked sea salt, whipped Normandy butter",
+      "terms": [{ "taxonomy": "menu_section", "slug": "small-plates" }],
+      "fields": {
+        "price": "$9",
+        "dietary": "V",
+        "origin": "In-House Brick Hearth · 48h Wild Fermentation",
+        "featured_image": "$media:hero_table",
+        "body": "<p>Baked fresh each morning on the floor of our wood-fired brick oven using heritage stone-ground wheat and served warm with cultured Normandy butter and smoked sea salt.</p>"
+      }
+    },
+    {
+      "content_type": "menu_item",
+      "slug": "charred-leeks-and-romesco",
+      "title": "Charred Leeks & Romesco",
+      "status": "published",
+      "excerpt": "Ember-blistered baby leeks, roasted hazelnut romesco, aged sherry vinegar",
+      "terms": [{ "taxonomy": "menu_section", "slug": "small-plates" }],
+      "fields": {
+        "price": "$13",
+        "dietary": "V · GF",
+        "origin": "Da Lat Highland Farms",
+        "featured_image": "$media:market_harvest",
+        "body": "<p>Tender young leeks blistered directly over glowing oak embers until sweet and smoky, finished with toasted hazelnut romesco and aged sherry vinegar.</p>"
+      }
+    },
+    {
+      "content_type": "menu_item",
+      "slug": "smoked-bone-marrow",
+      "title": "Smoked Bone Marrow",
+      "status": "published",
+      "excerpt": "Hearth-roasted canoe-cut marrow, parsley caper gremolata, grilled sourdough",
+      "terms": [{ "taxonomy": "menu_section", "slug": "small-plates" }],
+      "fields": {
+        "price": "$16",
+        "dietary": "",
+        "origin": "Oak & Longan Hearth",
+        "featured_image": "$media:hero_table",
+        "body": "<p>Canoe-cut beef marrow roasted over aromatic longan wood embers, topped with bright caper-parsley gremolata and thick slices of charred sourdough.</p>"
+      }
+    },
+    {
+      "content_type": "menu_item",
+      "slug": "crispy-duck-rillettes",
+      "title": "Crispy Duck Rillettes",
+      "status": "published",
+      "excerpt": "Slow-confit duck leg, pickled mustard seeds, cornichons, toasted brioche",
+      "terms": [{ "taxonomy": "menu_section", "slug": "small-plates" }],
+      "fields": {
+        "price": "$15",
+        "dietary": "",
+        "origin": "Mekong Heritage Farm",
+        "featured_image": "$media:hero_table",
+        "body": "<p>Free-range duck leg gently confited in warm hearth fat with thyme and cracked black pepper, served with house-pickled mustard seeds and grilled brioche.</p>"
+      }
+    },
+    {
+      "content_type": "menu_item",
+      "slug": "hearth-roasted-half-chicken",
+      "title": "Hearth-Roasted Half Chicken",
+      "status": "published",
+      "excerpt": "Free-range highland chicken, wild thyme jus, charred lemon, roasted garlic",
+      "terms": [{ "taxonomy": "menu_section", "slug": "wood-fired-mains" }],
+      "fields": {
+        "price": "$24",
+        "dietary": "GF",
+        "origin": "Highland Free-Range · Oak Ember Roast",
+        "featured_image": "$media:hero_table",
+        "body": "<p>Brined for 24 hours with lemongrass and wild mountain thyme, then roasted until crisp-skinned over glowing oak coals and served with roasted garlic jus.</p>"
+      }
+    },
+    {
+      "content_type": "menu_item",
+      "slug": "wood-fired-sea-bass",
+      "title": "Wood-Fired Sea Bass",
+      "status": "published",
+      "excerpt": "Line-caught sea bass, braised fennel, saffron beurre blanc, sea herbs",
+      "terms": [{ "taxonomy": "menu_section", "slug": "wood-fired-mains" }],
+      "fields": {
+        "price": "$29",
+        "dietary": "GF",
+        "origin": "Phan Thiet Day-Boat Catch",
+        "featured_image": "$media:market_harvest",
+        "body": "<p>Whole-filleted day-boat sea bass seared in cast iron inside the wood oven, paired with hearth-braised fennel bulb and saffron beurre blanc.</p>"
+      }
+    },
+    {
+      "content_type": "menu_item",
+      "slug": "dry-aged-ribeye-300g",
+      "title": "Dry-Aged Ribeye 300g",
+      "status": "published",
+      "excerpt": "35-day grass-fed ribeye, smoked marrow butter, black peppercorn jus",
+      "terms": [{ "taxonomy": "menu_section", "slug": "wood-fired-mains" }],
+      "fields": {
+        "price": "$36",
+        "dietary": "GF",
+        "origin": "35-Day Dry-Aged · Phu Quoc Black Peppercorn",
+        "featured_image": "$media:hero_table",
+        "body": "<p>Grilled over roaring white-oak embers for a caramelized crust, rested with whipped bone-marrow butter and reduced black peppercorn jus.</p>"
+      }
+    },
+    {
+      "content_type": "menu_item",
+      "slug": "charred-maitake-and-polenta",
+      "title": "Charred Maitake & Polenta",
+      "status": "published",
+      "excerpt": "Heirloom stone-ground polenta, aged parmesan, crispy sage, truffle oil",
+      "terms": [{ "taxonomy": "menu_section", "slug": "wood-fired-mains" }],
+      "fields": {
+        "price": "$21",
+        "dietary": "V · GF",
+        "origin": "Da Lat Forest Mushrooms",
+        "featured_image": "$media:market_harvest",
+        "body": "<p>Clusters of maitake mushroom blistered in cast iron over silky stone-ground heirloom corn polenta with aged parmigiano and browned butter sage.</p>"
+      }
+    },
+    {
+      "content_type": "menu_item",
+      "slug": "tamarind-glazed-pork-chop",
+      "title": "Tamarind-Glazed Pork Chop",
+      "status": "published",
+      "excerpt": "Heritage bone-in chop, smoked chili tamarind glaze, charred scallion",
+      "terms": [{ "taxonomy": "menu_section", "slug": "wood-fired-mains" }],
+      "fields": {
+        "price": "$26",
+        "dietary": "GF",
+        "origin": "Heritage Pork · Tamarind Wood Smoke",
+        "featured_image": "$media:hero_table",
+        "body": "<p>Thick-cut heritage pork chop basted with house-reduced sour tamarind and smoked chili glaze, finished beside charred spring onions.</p>"
+      }
+    },
+    {
+      "content_type": "menu_item",
+      "slug": "ember-baked-eggplant",
+      "title": "Ember-Baked Eggplant",
+      "status": "published",
+      "excerpt": "White miso glaze, toasted sesame, pickled ginger, crispy shallots",
+      "terms": [{ "taxonomy": "menu_section", "slug": "wood-fired-mains" }],
+      "fields": {
+        "price": "$18",
+        "dietary": "V · GF",
+        "origin": "Da Lat Organic Growers",
+        "featured_image": "$media:market_harvest",
+        "body": "<p>Slow-roasted heirloom eggplant finished over hot coals with caramelized white miso, toasted white sesame, and crisp shallots.</p>"
+      }
+    },
+    {
+      "content_type": "menu_item",
+      "slug": "smoked-duck-breast",
+      "title": "Smoked Duck Breast",
+      "status": "published",
+      "excerpt": "Star anise & honey lacquer, braised red cabbage, sour cherry reduction",
+      "terms": [{ "taxonomy": "menu_section", "slug": "wood-fired-mains" }],
+      "fields": {
+        "price": "$28",
+        "dietary": "GF",
+        "origin": "Highland Wildflower Honey & Anise",
+        "featured_image": "$media:hero_table",
+        "body": "<p>Rendered slowly until mahogany-crisp, lacquered with wildflower honey and star anise over slow-braised red cabbage.</p>"
+      }
+    },
+    {
+      "content_type": "menu_item",
+      "slug": "sourdough-flatbread-and-burrata",
+      "title": "Sourdough Flatbread & Burrata",
+      "status": "published",
+      "excerpt": "Blistered hearth dough, creamy burrata, heirloom tomato confit, basil oil",
+      "terms": [{ "taxonomy": "menu_section", "slug": "wood-fired-mains" }],
+      "fields": {
+        "price": "$19",
+        "dietary": "V",
+        "origin": "Wild-Yeast Hearth Dough · Da Lat Tomatoes",
+        "featured_image": "$media:market_harvest",
+        "body": "<p>Hand-stretched 48-hour sourdough flatbread blistered in 90 seconds on our brick hearth floor and crowned with fresh burrata and slow-roasted heirloom tomatoes.</p>"
+      }
+    },
+    {
+      "content_type": "menu_item",
+      "slug": "da-lat-single-origin-pour-over",
+      "title": "Da Lat Single-Origin Pour-Over",
+      "status": "published",
+      "excerpt": "Cau Dat highland Arabica, notes of roasted cacao, blood orange, cane sugar",
+      "terms": [{ "taxonomy": "menu_section", "slug": "morning-roastery" }],
+      "fields": {
+        "price": "$7",
+        "dietary": "V · GF",
+        "origin": "Cau Dat Highland · 1,550m Washed Roast",
+        "featured_image": "$media:roastery_beans",
+        "body": "<p>Roasted twice weekly in 12kg batches in our cast-iron drum roaster and brewed to order by hand via ceramic V60 pour-over.</p>"
+      }
+    },
+    {
+      "content_type": "menu_item",
+      "slug": "smoked-cinnamon-cortado",
+      "title": "Smoked Cinnamon Cortado",
+      "status": "published",
+      "excerpt": "Double ristretto, velvety steamed milk, torched cassia bark, raw honey",
+      "terms": [{ "taxonomy": "menu_section", "slug": "morning-roastery" }],
+      "fields": {
+        "price": "$6",
+        "dietary": "V · GF",
+        "origin": "Morning Hearth Espresso Blend · 1,450m",
+        "featured_image": "$media:roastery_beans",
+        "body": "<p>Equal parts syrupy Morning Hearth double ristretto and textured whole milk infused with toasted highland cassia cinnamon and wildflower honey.</p>"
+      }
+    },
+    {
+      "content_type": "menu_item",
+      "slug": "cold-brew-tonic",
+      "title": "Cold Brew Tonic",
+      "status": "published",
+      "excerpt": "18-hour slow-steeped espresso blend, botanical quinine tonic, rosemary sprig",
+      "terms": [{ "taxonomy": "menu_section", "slug": "morning-roastery" }],
+      "fields": {
+        "price": "$7",
+        "dietary": "V · GF",
+        "origin": "Langbiang Natural Roast · 1,650m",
+        "featured_image": "$media:roastery_beans",
+        "body": "<p>Bright berry-forward natural Arabica cold-steeped for 18 hours and layered over dry quinine botanical tonic with fresh garden rosemary.</p>"
+      }
+    },
+    {
+      "content_type": "menu_item",
+      "slug": "matcha-and-roasted-barley-latte",
+      "title": "Matcha & Roasted Barley Latte",
+      "status": "published",
+      "excerpt": "Ceremonial Uji matcha, toasted mugicha barley infusion, oat milk",
+      "terms": [{ "taxonomy": "menu_section", "slug": "morning-roastery" }],
+      "fields": {
+        "price": "$8",
+        "dietary": "V",
+        "origin": "Uji Stone-Milled Matcha & Roasted Barley",
+        "featured_image": "$media:roastery_beans",
+        "body": "<p>Whisked ceremonial Uji matcha poured over warm oat milk steeped with nutty roasted barley grain for comforting depth.</p>"
+      }
+    },
+    {
+      "content_type": "menu_item",
+      "slug": "skin-contact-orange-wine",
+      "title": "Skin-Contact Orange Wine",
+      "status": "published",
+      "excerpt": "Unfiltered Pinot Grigio, dried apricot, wild chamomile, gentle tannin",
+      "terms": [{ "taxonomy": "menu_section", "slug": "natural-wine-tea" }],
+      "fields": {
+        "price": "$14",
+        "dietary": "V · GF",
+        "origin": "Low-Intervention Cellar · Unfiltered",
+        "featured_image": "$media:hero_table",
+        "body": "<p>Amber-hued skin-macerated Pinot Grigio with aromatic dried apricot, wild chamomile blossom, and lively structure tailored for hearth-roasted plates.</p>"
+      }
+    },
+    {
+      "content_type": "menu_item",
+      "slug": "loire-valley-chenin-blanc",
+      "title": "Loire Valley Chenin Blanc",
+      "status": "published",
+      "excerpt": "Biodynamic old-vine cuvée, crisp quince, wet limestone, bright acidity",
+      "terms": [{ "taxonomy": "menu_section", "slug": "natural-wine-tea" }],
+      "fields": {
+        "price": "$15",
+        "dietary": "V · GF",
+        "origin": "Loire Valley · Biodynamic Vineyard",
+        "featured_image": "$media:hero_table",
+        "body": "<p>Dry, mineral-driven old-vine Chenin Blanc showing orchard quince and crisp salinity alongside wood-fired sea bass and burrata.</p>"
+      }
+    },
+    {
+      "content_type": "menu_item",
+      "slug": "smoked-oolong-and-chrysanthemum",
+      "title": "Smoked Oolong & Chrysanthemum",
+      "status": "published",
+      "excerpt": "Charcoal-roasted highland oolong, whole snow chrysanthemum blossoms",
+      "terms": [{ "taxonomy": "menu_section", "slug": "natural-wine-tea" }],
+      "fields": {
+        "price": "$8",
+        "dietary": "V · GF",
+        "origin": "Bao Loc High-Mountain Tea Gardens",
+        "featured_image": "$media:roastery_beans",
+        "body": "<p>Slow charcoal-baked highland oolong leaves steeped with delicate dried snow chrysanthemum blossoms in stoneware pots.</p>"
+      }
+    },
+    {
+      "content_type": "menu_item",
+      "slug": "wild-hibiscus-and-ginger-shrub",
+      "title": "Wild Hibiscus & Ginger Shrub",
+      "status": "published",
+      "excerpt": "House-fermented roselle vinegar, muddled highland ginger, sparkling water",
+      "terms": [{ "taxonomy": "menu_section", "slug": "natural-wine-tea" }],
+      "fields": {
+        "price": "$9",
+        "dietary": "V · GF",
+        "origin": "House Botanical Ferment",
+        "featured_image": "$media:market_harvest",
+        "body": "<p>Tart house-fermented roselle hibiscus drinking vinegar brightened with freshly muddled highland ginger and chilled mineral fizz.</p>"
+      }
+    },
+    {
+      "content_type": "page",
+      "slug": "home",
+      "title": "Ember & Hearth — Bistro & Roastery",
+      "status": "published",
+      "excerpt": "Slow embers, morning roasts, and honest local plates in Saigon.",
+      "page_layout_key": "landing",
+      "builder_blocks": [
+        {
+          "id": "home-sec-hero",
+          "block_id": "core/section",
+          "props": {
+            "tag": "section",
+            "content_width": "boxed",
+            "surface": "surface",
+            "spacing_y": "lg",
+            "padding": {
+              "desktop": { "top": 64, "right": 32, "bottom": 64, "left": 32 },
+              "mobile": { "top": 40, "right": 16, "bottom": 40, "left": 16 }
+            }
+          },
+          "children": [
+            {
+              "id": "home-row-hero",
+              "block_id": "core/row",
+              "props": {
+                "layout_mode": "grid_12",
+                "gap": { "desktop": 48, "tablet": 32, "mobile": 24 },
+                "v_align": "center"
+              },
+              "children": [
+                {
+                  "id": "home-col-hero-copy",
+                  "block_id": "core/column",
+                  "props": { "span": { "desktop": 6, "tablet": 12, "mobile": 12 } },
+                  "children": [
+                    {
+                      "id": "home-hero-eyebrow",
+                      "block_id": "core/text",
+                      "props": {
+                        "content": "<p class=\"eh-eyebrow\">SEASONAL WOOD-FIRED KITCHEN · OPEN DAILY</p>",
+                        "font_size": "sm"
+                      }
+                    },
+                    {
+                      "id": "home-hero-h1",
+                      "block_id": "core/heading",
+                      "props": {
+                        "level": "h1",
+                        "text": "Slow embers, morning roasts, and honest local plates.",
+                        "size": "5xl",
+                        "weight": "semibold",
+                        "line_height": "tight"
+                      }
+                    },
+                    {
+                      "id": "home-hero-lead",
+                      "block_id": "core/text",
+                      "props": {
+                        "content": "<p>From early morning single-origin pour-overs to evening dishes kissed by oak and tamarind wood, Ember &amp; Hearth gathers neighbors around a warm, unhurried table.</p>",
+                        "font_size": "lg",
+                        "tone": "muted"
+                      }
+                    },
+                    {
+                      "id": "home-hero-actions",
+                      "block_id": "core/stack",
+                      "props": { "direction": "row", "wrap": true, "gap": 16, "align": "center" },
+                      "children": [
+                        {
+                          "id": "home-btn-menu",
+                          "block_id": "core/button",
+                          "props": {
+                            "link_source": "custom",
+                            "cta": { "url": "/menu", "label": "Explore Menu", "new_tab": false, "nofollow": false },
+                            "variant": "primary",
+                            "size": "md",
+                            "radius": "lg"
+                          }
+                        },
+                        {
+                          "id": "home-btn-reserve",
+                          "block_id": "core/button",
+                          "props": {
+                            "link_source": "custom",
+                            "cta": { "url": "/reserve#reserve-form", "label": "Book a Table", "new_tab": false, "nofollow": false },
+                            "variant": "outline",
+                            "size": "md",
+                            "radius": "lg"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "home-col-hero-img",
+                  "block_id": "core/column",
+                  "props": { "span": { "desktop": 6, "tablet": 12, "mobile": 12 } },
+                  "children": [
+                    {
+                      "id": "home-hero-img",
+                      "block_id": "core/image",
+                      "props": {
+                        "image": "$media:hero_table",
+                        "alt": "Artisan sourdough bread, charred seasonal vegetables, and ceramic pour-over carafe on an oak table.",
+                        "aspect_ratio": "4_3",
+                        "object_fit": "cover",
+                        "radius": "lg"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "home-sec-menu",
+          "block_id": "core/section",
+          "props": {
+            "tag": "section",
+            "content_width": "boxed",
+            "surface": "alt",
+            "border": "both",
+            "spacing_y": "lg",
+            "padding": {
+              "desktop": { "top": 80, "right": 32, "bottom": 80, "left": 32 },
+              "mobile": { "top": 56, "right": 16, "bottom": 56, "left": 16 }
+            }
+          },
+          "meta": { "class_name": "eh-menu-tabs" },
+          "children": [
+            {
+              "id": "home-row-menu",
+              "block_id": "core/row",
+              "props": { "columns": 1, "gap": 24 },
+              "children": [
+                {
+                  "id": "home-col-menu",
+                  "block_id": "core/column",
+                  "props": { "span": 12, "text_align": "center" },
+                  "children": [
+                    {
+                      "id": "home-menu-eyebrow",
+                      "block_id": "core/text",
+                      "props": {
+                        "content": "<p class=\"eh-eyebrow\">FROM THE HEARTH &amp; BAR</p>",
+                        "align": "center",
+                        "font_size": "sm"
+                      }
+                    },
+                    {
+                      "id": "home-menu-title",
+                      "block_id": "core/heading",
+                      "props": {
+                        "level": "h2",
+                        "text": "Seasonal Menu",
+                        "size": "4xl",
+                        "weight": "semibold",
+                        "align": "center"
+                      }
+                    },
+                    {
+                      "id": "home-menu-tabs",
+                      "block_id": "core/tabs",
+                      "props": { "style": "pills", "default_tab": 1, "aria_label": "Seasonal Menu Categories" },
+                      "children": [
+                        {
+                          "id": "home-tab-mains",
+                          "block_id": "core/tab-panel",
+                          "props": { "title": "Wood-Fired Mains" },
+                          "children": [
+                            {
+                              "id": "home-spec-mains",
+                              "block_id": "ember-hearth/menu-spec-grid",
+                              "props": {
+                                "columns": "2",
+                                "items": [
+                                  { "label": "Hearth-Roasted Half Chicken", "dietary": "GF", "detail": "Lemongrass jus, charred baby carrots, crispy shallots", "price": "$26" },
+                                  { "label": "Wood-Fired Sea Bass", "dietary": "GF", "detail": "Fennel pollen, smoked tomato butter, grilled lime", "price": "$31" },
+                                  { "label": "Dry-Aged Ribeye (300g)", "dietary": "GF", "detail": "Black peppercorn emulsion, roasted bone marrow, watercress", "price": "$34" },
+                                  { "label": "Charred Maitake & Polenta", "dietary": "V · GF", "detail": "Heirloom corn grits, thyme oil, aged pecorino", "price": "$22" },
+                                  { "label": "Tamarind-Glazed Pork Chop", "dietary": "", "detail": "Smoked apple puree, pickled mustard seeds, sage", "price": "$28" },
+                                  { "label": "Ember-Baked Eggplant", "dietary": "V · GF", "detail": "Tahini miso, toasted sesame, pomegranate, fresh dill", "price": "$19" },
+                                  { "label": "Smoked Duck Breast", "dietary": "GF", "detail": "Star anise reduction, braised red cabbage, figs", "price": "$32" },
+                                  { "label": "Sourdough Flatbread & Burrata", "dietary": "V", "detail": "Blistered cherry tomatoes, basil oil, flaky sea salt", "price": "$18" }
+                                ]
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "home-tab-small",
+                          "block_id": "core/tab-panel",
+                          "props": { "title": "Small Plates" },
+                          "children": [
+                            {
+                              "id": "home-spec-small",
+                              "block_id": "ember-hearth/menu-spec-grid",
+                              "props": {
+                                "columns": "2",
+                                "items": [
+                                  { "label": "Country Sourdough & Cultured Butter", "dietary": "V", "detail": "48-hour fermented loaf, smoked sea salt", "price": "$14" },
+                                  { "label": "Charred Octopus Skewer", "dietary": "GF", "detail": "Green chili oil, fingerling potato, preserved lemon", "price": "$19" },
+                                  { "label": "Charred Leeks & Romesco", "dietary": "V · GF", "detail": "Ember-blistered baby leeks, roasted hazelnut romesco", "price": "$13" },
+                                  { "label": "Smoked Bone Marrow", "dietary": "", "detail": "Hearth-roasted canoe-cut marrow, parsley caper gremolata", "price": "$16" }
+                                ]
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "home-tab-roastery",
+                          "block_id": "core/tab-panel",
+                          "props": { "title": "Morning Roastery" },
+                          "children": [
+                            {
+                              "id": "home-spec-roastery",
+                              "block_id": "ember-hearth/menu-spec-grid",
+                              "props": {
+                                "columns": "2",
+                                "items": [
+                                  { "label": "Da Lat Highland Pour-Over", "dietary": "V · GF", "detail": "Washed Bourbon, notes of jasmine, bergamot, cane sugar", "price": "$7" },
+                                  { "label": "Cardamom Brown-Butter Cortado", "dietary": "V · GF", "detail": "Double espresso, steamed Jersey milk, toasted spice", "price": "$6" },
+                                  { "label": "Cold Brew Tonic", "dietary": "V · GF", "detail": "18-hour slow-steeped espresso blend, botanical quinine tonic", "price": "$7" },
+                                  { "label": "Matcha & Roasted Barley Latte", "dietary": "V", "detail": "Ceremonial Uji matcha, toasted mugicha barley infusion", "price": "$8" }
+                                ]
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "home-tab-wine",
+                          "block_id": "core/tab-panel",
+                          "props": { "title": "Natural Wine & Tea" },
+                          "children": [
+                            {
+                              "id": "home-spec-wine",
+                              "block_id": "ember-hearth/menu-spec-grid",
+                              "props": {
+                                "columns": "2",
+                                "items": [
+                                  { "label": "Loire Valley Skin-Contact Chenin", "dietary": "V · GF", "detail": "Unfiltered, dried apricot, chamomile, crisp mineral finish", "price": "$16" },
+                                  { "label": "Smoked Oolong & Ginger Infusion", "dietary": "V · GF", "detail": "High-mountain roasted leaves, wildflower honey", "price": "$8" },
+                                  { "label": "Skin-Contact Orange Wine", "dietary": "V · GF", "detail": "Unfiltered Pinot Grigio, dried apricot, gentle tannin", "price": "$14" },
+                                  { "label": "Wild Hibiscus & Ginger Shrub", "dietary": "V · GF", "detail": "House-fermented roselle vinegar, highland ginger", "price": "$9" }
+                                ]
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "home-sec-craft",
+          "block_id": "core/section",
+          "props": {
+            "tag": "section",
+            "content_width": "boxed",
+            "surface": "contrast",
+            "text_scheme": "light",
+            "spacing_y": "lg",
+            "padding": {
+              "desktop": { "top": 80, "right": 32, "bottom": 80, "left": 32 },
+              "mobile": { "top": 56, "right": 16, "bottom": 56, "left": 16 }
+            }
+          },
+          "meta": { "class_name": "eh-forest-band" },
+          "children": [
+            {
+              "id": "home-row-craft",
+              "block_id": "core/row",
+              "props": {
+                "layout_mode": "grid_12",
+                "gap": { "desktop": 48, "tablet": 32, "mobile": 24 },
+                "v_align": "center"
+              },
+              "children": [
+                {
+                  "id": "home-col-craft-copy",
+                  "block_id": "core/column",
+                  "props": { "span": { "desktop": 5, "tablet": 12, "mobile": 12 } },
+                  "children": [
+                    {
+                      "id": "home-craft-eyebrow",
+                      "block_id": "core/text",
+                      "props": {
+                        "content": "<p class=\"eh-forest-eyebrow\">CRAFT &amp; PROVENANCE</p>",
+                        "font_size": "sm"
+                      }
+                    },
+                    {
+                      "id": "home-craft-title",
+                      "block_id": "core/heading",
+                      "props": {
+                        "level": "h2",
+                        "text": "Small-batch highland roasts & morning market harvests.",
+                        "size": "3xl",
+                        "weight": "semibold",
+                        "line_height": "tight"
+                      }
+                    },
+                    {
+                      "id": "home-craft-copy",
+                      "block_id": "core/text",
+                      "props": {
+                        "content": "<p class=\"eh-forest-copy\">Every morning begins at our cast-iron drum roaster, coaxing sweet caramelization from single-origin Arabica grown at 1,500 meters. By noon, our kitchen turns to heirloom produce delivered directly from partner family farms.</p>",
+                        "font_size": "base"
+                      }
+                    },
+                    {
+                      "id": "home-craft-link",
+                      "block_id": "core/button",
+                      "props": {
+                        "link_source": "custom",
+                        "cta": { "url": "/story", "label": "Read Our Roastery Story", "new_tab": false, "nofollow": false },
+                        "variant": "outline",
+                        "align": "left",
+                        "size": "md",
+                        "radius": "lg"
+                      },
+                      "meta": { "class_name": "eh-forest-cta" }
+                    }
+                  ]
+                },
+                {
+                  "id": "home-col-craft-media",
+                  "block_id": "core/column",
+                  "props": { "span": { "desktop": 7, "tablet": 12, "mobile": 12 } },
+                  "children": [
+                    {
+                      "id": "home-row-craft-imgs",
+                      "block_id": "core/row",
+                      "props": {
+                        "layout_mode": "equal",
+                        "columns": { "desktop": 2, "tablet": 2, "mobile": 1 },
+                        "gap": { "desktop": 24, "tablet": 20, "mobile": 20 }
+                      },
+                      "children": [
+                        {
+                          "id": "home-craft-col-1",
+                          "block_id": "core/column",
+                          "props": { "span": 6 },
+                          "children": [
+                            {
+                              "id": "home-craft-img-1",
+                              "block_id": "core/image",
+                              "props": {
+                                "image": "$media:roastery_beans",
+                                "alt": "Freshly roasted single-origin Arabica beans cooling in a brass-rimmed roaster tray.",
+                                "aspect_ratio": "4_3",
+                                "object_fit": "cover",
+                                "radius": "lg"
+                              }
+                            },
+                            {
+                              "id": "home-craft-cap-1",
+                              "block_id": "core/heading",
+                              "props": { "level": "h3", "text": "In-House Highland Roastery", "size": "lg", "weight": "medium" }
+                            },
+                            {
+                              "id": "home-craft-sub-1",
+                              "block_id": "core/text",
+                              "props": { "content": "<p class=\"eh-forest-copy\">Roasted Tuesdays &amp; Fridays in 12kg batches.</p>", "font_size": "sm" }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "home-craft-col-2",
+                          "block_id": "core/column",
+                          "props": { "span": 6 },
+                          "children": [
+                            {
+                              "id": "home-craft-img-2",
+                              "block_id": "core/image",
+                              "props": {
+                                "image": "$media:market_harvest",
+                                "alt": "Seasonal heirloom tomatoes, wild mushrooms, and fresh culinary herbs.",
+                                "aspect_ratio": "4_3",
+                                "object_fit": "cover",
+                                "radius": "lg"
+                              }
+                            },
+                            {
+                              "id": "home-craft-cap-2",
+                              "block_id": "core/heading",
+                              "props": { "level": "h3", "text": "Daily Market Provenance", "size": "lg", "weight": "medium" }
+                            },
+                            {
+                              "id": "home-craft-sub-2",
+                              "block_id": "core/text",
+                              "props": { "content": "<p class=\"eh-forest-copy\">Harvested within 24 hours of service.</p>", "font_size": "sm" }
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "home-sec-rooms",
+          "block_id": "core/section",
+          "props": {
+            "tag": "section",
+            "content_width": "boxed",
+            "surface": "surface",
+            "spacing_y": "lg",
+            "padding": {
+              "desktop": { "top": 80, "right": 32, "bottom": 48, "left": 32 },
+              "mobile": { "top": 56, "right": 16, "bottom": 36, "left": 16 }
+            }
+          },
+          "children": [
+            {
+              "id": "home-row-rooms-head",
+              "block_id": "core/row",
+              "props": { "columns": 1, "gap": 12 },
+              "children": [
+                {
+                  "id": "home-col-rooms-head",
+                  "block_id": "core/column",
+                  "props": { "span": 12, "text_align": "center" },
+                  "children": [
+                    {
+                      "id": "home-rooms-eyebrow",
+                      "block_id": "core/text",
+                      "props": { "content": "<p class=\"eh-eyebrow\">NEIGHBORHOOD TABLES</p>", "align": "center", "font_size": "sm" }
+                    },
+                    {
+                      "id": "home-rooms-title",
+                      "block_id": "core/heading",
+                      "props": { "level": "h2", "text": "Dining Rooms & Hours", "size": "4xl", "weight": "semibold", "align": "center" }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "home-row-rooms",
+              "block_id": "core/row",
+              "props": {
+                "layout_mode": "equal",
+                "columns": { "desktop": 2, "tablet": 2, "mobile": 1 },
+                "gap": { "desktop": 32, "tablet": 24, "mobile": 20 }
+              },
+              "children": [
+                {
+                  "id": "home-col-room-1",
+                  "block_id": "core/column",
+                  "props": { "span": 6 },
+                  "children": [
+                    {
+                      "id": "home-card-room-1",
+                      "block_id": "core/card",
+                      "props": {
+                        "surface_style": "bordered",
+                        "tone": "muted",
+                        "media_position": "none",
+                        "icon": "map-pin",
+                        "icon_style": "badge",
+                        "radius": "lg"
+                      },
+                      "children": [
+                        {
+                          "id": "home-room-1-title",
+                          "block_id": "core/heading",
+                          "props": { "level": "h3", "text": "District 1 Courtyard", "size": "2xl", "weight": "semibold" }
+                        },
+                        {
+                          "id": "home-room-1-info",
+                          "block_id": "core/text",
+                          "props": {
+                            "content": "<p><strong>42 Ly Tu Trong, Ben Nghe Ward, District 1</strong><br>Daily: 07:30 – 22:30<br>Tel: +84 28 3822 4910</p><p>Intimate brick courtyard seating for 38 guests, with a private upstairs hearth room available for groups up to 14.</p>",
+                            "font_size": "sm",
+                            "tone": "muted"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "home-col-room-2",
+                  "block_id": "core/column",
+                  "props": { "span": 6 },
+                  "children": [
+                    {
+                      "id": "home-card-room-2",
+                      "block_id": "core/card",
+                      "props": {
+                        "surface_style": "bordered",
+                        "tone": "muted",
+                        "media_position": "none",
+                        "icon": "clock",
+                        "icon_style": "badge",
+                        "radius": "lg"
+                      },
+                      "children": [
+                        {
+                          "id": "home-room-2-title",
+                          "block_id": "core/heading",
+                          "props": { "level": "h3", "text": "Thao Dien Garden House", "size": "2xl", "weight": "semibold" }
+                        },
+                        {
+                          "id": "home-room-2-info",
+                          "block_id": "core/text",
+                          "props": {
+                            "content": "<p><strong>18 Xuan Thuy, Thao Dien, Thu Duc City</strong><br>Daily: 07:30 – 22:30<br>Tel: +84 28 3744 8205</p><p>Sunlit botanical conservatory and roastery bar. Private garden pavilion available for weekend brunch &amp; dinner buyouts.</p>",
+                            "font_size": "sm",
+                            "tone": "muted"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "home-sec-reserve",
+          "block_id": "core/section",
+          "props": {
+            "tag": "section",
+            "content_width": "narrow",
+            "surface": "surface",
+            "spacing_y": "lg",
+            "padding": {
+              "desktop": { "top": 32, "right": 24, "bottom": 88, "left": 24 },
+              "mobile": { "top": 24, "right": 16, "bottom": 64, "left": 16 }
+            }
+          },
+          "children": [
+            {
+              "id": "home-reserve-outer",
+              "block_id": "core/stack",
+              "props": { "direction": "column", "gap": 0, "surface": "subtle", "radius": "lg" },
+              "meta": { "class_name": "eh-reserve-outer" },
+              "children": [
+                {
+                  "id": "home-reserve-inner",
+                  "block_id": "core/stack",
+                  "props": { "direction": "column", "gap": 24, "surface": "flat", "radius": "lg" },
+                  "meta": { "class_name": "eh-reserve-inner" },
+                  "children": [
+                    {
+                      "id": "home-reserve-eyebrow",
+                      "block_id": "core/text",
+                      "props": { "content": "<p class=\"eh-eyebrow\">RESERVATIONS</p>", "align": "center", "font_size": "sm" }
+                    },
+                    {
+                      "id": "home-reserve-title",
+                      "block_id": "core/heading",
+                      "props": { "level": "h2", "text": "Request a Table", "size": "3xl", "weight": "semibold", "align": "center" }
+                    },
+                    {
+                      "id": "home-reserve-sub",
+                      "block_id": "core/text",
+                      "props": {
+                        "content": "<p>For parties of 8 or more, please note your preferred dining room below.</p>",
+                        "align": "center",
+                        "font_size": "sm",
+                        "tone": "muted"
+                      }
+                    },
+                    {
+                      "id": "home-reserve-form",
+                      "block_id": "core/contact-form",
+                      "props": {
+                        "form_id": "$form:table-reservation",
+                        "submit_label": "Request Table",
+                        "style": "default"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "content_type": "page",
+      "slug": "menu",
+      "title": "Seasonal Hearth Menu",
+      "status": "published",
+      "excerpt": "Daily wood-fired sourdough baking, slow-roasted highland produce, and single-origin coffees.",
+      "page_layout_key": "full_width",
+      "builder_blocks": [
+        {
+          "id": "menu-sec-dir",
+          "block_id": "core/section",
+          "props": {
+            "tag": "section",
+            "content_width": "full",
+            "surface": "surface",
+            "padding": { "top": 0, "right": 0, "bottom": 0, "left": 0 }
+          },
+          "children": [
+            {
+              "id": "menu-dir-block",
+              "block_id": "ember-hearth/hearth-menu-directory",
+              "props": {
+                "eyebrow": "AUTUMN / WINTER HARVEST",
+                "title": "Seasonal Hearth Menu",
+                "heading_tag": "h1",
+                "subtitle": "Daily wood-fired sourdough baking, slow-roasted highland produce, and single-origin coffees roasted in-house over seasoned oak and fruitwood.",
+                "show_legend": true,
+                "show_filter_tabs": true,
+                "all_label": "All Menus"
+              }
+            }
+          ]
+        },
+        {
+          "id": "menu-sec-note",
+          "block_id": "core/section",
+          "props": {
+            "tag": "section",
+            "content_width": "boxed",
+            "surface": "surface",
+            "padding": {
+              "desktop": { "top": 0, "right": 32, "bottom": 72, "left": 32 },
+              "mobile": { "top": 0, "right": 16, "bottom": 56, "left": 16 }
+            }
+          },
+          "children": [
+            {
+              "id": "menu-note-banner",
+              "block_id": "core/banner",
+              "props": {
+                "tone": "contrast",
+                "content_layout": "split",
+                "text_scheme": "light",
+                "radius": "lg",
+                "padding": {
+                  "desktop": { "top": 40, "right": 44, "bottom": 40, "left": 44 },
+                  "mobile": { "top": 28, "right": 24, "bottom": 28, "left": 24 }
+                }
+              },
+              "meta": { "class_name": "eh-forest-band" },
+              "children": [
+                {
+                  "id": "menu-note-eyebrow",
+                  "block_id": "core/text",
+                  "props": { "content": "<p class=\"eh-forest-eyebrow\">SEASONAL HEARTH NOTE</p>", "font_size": "sm" }
+                },
+                {
+                  "id": "menu-note-heading",
+                  "block_id": "core/heading",
+                  "props": { "level": "h2", "text": "Menus evolve daily with the morning market harvest.", "size": "2xl", "weight": "bold" }
+                },
+                {
+                  "id": "menu-note-copy",
+                  "block_id": "core/text",
+                  "props": {
+                    "content": "<p class=\"eh-forest-copy\">Our kitchen works directly with small-scale growers in Da Lat and coastal day-boat fishers. Please inform your server of any allergies or dietary preferences when seated.</p>",
+                    "font_size": "sm"
+                  }
+                },
+                {
+                  "id": "menu-note-cta",
+                  "block_id": "core/button",
+                  "props": {
+                    "link_source": "custom",
+                    "cta": { "url": "/reserve#reserve-form", "label": "Request a Table", "new_tab": false, "nofollow": false },
+                    "variant": "primary",
+                    "size": "md",
+                    "radius": "lg"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "content_type": "page",
+      "slug": "story",
+      "title": "Roastery & Our Story",
+      "status": "published",
+      "excerpt": "Where wood-fired craft meets highland coffee across Vietnam's central highlands.",
+      "page_layout_key": "landing",
+      "builder_blocks": [
+        {
+          "id": "story-sec-hero",
+          "block_id": "core/section",
+          "props": {
+            "tag": "section",
+            "content_width": "boxed",
+            "surface": "surface",
+            "spacing_y": "lg",
+            "padding": {
+              "desktop": { "top": 64, "right": 32, "bottom": 64, "left": 32 },
+              "mobile": { "top": 40, "right": 16, "bottom": 40, "left": 16 }
+            }
+          },
+          "children": [
+            {
+              "id": "story-row-hero",
+              "block_id": "core/row",
+              "props": {
+                "layout_mode": "grid_12",
+                "gap": { "desktop": 48, "tablet": 32, "mobile": 24 },
+                "v_align": "center"
+              },
+              "children": [
+                {
+                  "id": "story-col-hero-copy",
+                  "block_id": "core/column",
+                  "props": { "span": { "desktop": 6, "tablet": 12, "mobile": 12 } },
+                  "children": [
+                    {
+                      "id": "story-hero-eyebrow",
+                      "block_id": "core/text",
+                      "props": { "content": "<p class=\"eh-eyebrow\">ROASTERY &amp; PROVENANCE</p>", "font_size": "sm" }
+                    },
+                    {
+                      "id": "story-hero-h1",
+                      "block_id": "core/heading",
+                      "props": {
+                        "level": "h1",
+                        "text": "Where Wood-Fired Craft Meets Highland Coffee",
+                        "size": "5xl",
+                        "weight": "bold",
+                        "line_height": "tight"
+                      }
+                    },
+                    {
+                      "id": "story-hero-body",
+                      "block_id": "core/text",
+                      "props": {
+                        "content": "<p>Every morning at Ember &amp; Hearth begins long before the dining room opens. In the quiet hours before dawn, we stoke our hand-laid brick hearth with seasoned longan and oak, coaxing the coals to a steady, radiant glow.</p><p>Just steps away, our vintage cast-iron drum roaster turns small-lot Arabica beans harvested from family-owned farms across Vietnam’s central highlands. By roasting in modest batches and baking our sourdough over live embers, we honor the patience, terroir, and human hands behind every cup and loaf.</p>",
+                        "font_size": "base",
+                        "tone": "muted"
+                      }
+                    },
+                    {
+                      "id": "story-stats",
+                      "block_id": "core/stats",
+                      "props": {
+                        "columns": { "desktop": 3, "tablet": 3, "mobile": 1 },
+                        "variant": "divided",
+                        "align": "start",
+                        "items": [
+                          { "value": "1,550m+", "label": "Highland Elevation" },
+                          { "value": "Small-Batch", "label": "Cast-Iron Drum Roasted" },
+                          { "value": "100%", "label": "Traceable Single-Origin" }
+                        ]
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "story-col-hero-img",
+                  "block_id": "core/column",
+                  "props": { "span": { "desktop": 6, "tablet": 12, "mobile": 12 } },
+                  "children": [
+                    {
+                      "id": "story-hero-img",
+                      "block_id": "core/image",
+                      "props": {
+                        "image": "$media:story_hearth_roast",
+                        "alt": "Glowing wood embers beside a cast-iron cooling tray filled with freshly roasted Arabica beans.",
+                        "aspect_ratio": "4_3",
+                        "object_fit": "cover",
+                        "radius": "lg"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "story-sec-roasts",
+          "block_id": "core/section",
+          "props": {
+            "tag": "section",
+            "content_width": "boxed",
+            "surface": "surface",
+            "border": "top",
+            "spacing_y": "lg",
+            "padding": {
+              "desktop": { "top": 64, "right": 32, "bottom": 64, "left": 32 },
+              "mobile": { "top": 44, "right": 16, "bottom": 44, "left": 16 }
+            }
+          },
+          "children": [
+            {
+              "id": "story-roasts-head-row",
+              "block_id": "core/row",
+              "props": { "columns": 1, "gap": 12 },
+              "children": [
+                {
+                  "id": "story-roasts-head-col",
+                  "block_id": "core/column",
+                  "props": { "span": 12 },
+                  "children": [
+                    {
+                      "id": "story-roasts-eyebrow",
+                      "block_id": "core/text",
+                      "props": { "content": "<p class=\"eh-eyebrow\" id=\"roastery\">SMALL-BATCH ROASTERY</p>", "font_size": "sm" }
+                    },
+                    {
+                      "id": "story-roasts-title",
+                      "block_id": "core/heading",
+                      "props": { "level": "h2", "text": "Current Single-Origin Roasts", "size": "4xl", "weight": "bold" }
+                    },
+                    {
+                      "id": "story-roasts-sub",
+                      "block_id": "core/text",
+                      "props": {
+                        "content": "<p>Roasted weekly in our cast-iron drum roaster and served exclusively across our dining rooms and espresso bar.</p>",
+                        "font_size": "base",
+                        "tone": "muted"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "story-roasts-grid",
+              "block_id": "core/row",
+              "props": {
+                "layout_mode": "equal",
+                "columns": { "desktop": 3, "tablet": 2, "mobile": 1 },
+                "gap": { "desktop": 28, "tablet": 20, "mobile": 20 }
+              },
+              "children": [
+                {
+                  "id": "story-roast-col-1",
+                  "block_id": "core/column",
+                  "props": { "span": 4 },
+                  "children": [
+                    {
+                      "id": "story-roast-card-1",
+                      "block_id": "core/card",
+                      "props": { "surface_style": "bordered", "tone": "muted", "media_position": "none", "radius": "lg" },
+                      "children": [
+                        {
+                          "id": "story-roast-1-badge",
+                          "block_id": "core/badge",
+                          "props": { "text": "SINGLE ORIGIN", "variant": "eyebrow", "tone": "primary" }
+                        },
+                        {
+                          "id": "story-roast-1-title",
+                          "block_id": "core/heading",
+                          "props": { "level": "h3", "text": "Cau Dat Washed Arabica — Jasmine, Bergamot, Honey", "size": "xl", "weight": "bold" }
+                        },
+                        {
+                          "id": "story-roast-1-copy",
+                          "block_id": "core/text",
+                          "props": {
+                            "content": "<p>A delicate, floral highland lot with crisp citrus clarity and a lingering wildflower honey finish.</p><hr><p><strong>Altitude:</strong> 1,550m<br><strong>Roast Cadence:</strong> Tuesdays &amp; Fridays<br><strong>Brewing Notes:</strong> Pour-Over / V60</p>",
+                            "font_size": "sm",
+                            "tone": "muted"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "story-roast-col-2",
+                  "block_id": "core/column",
+                  "props": { "span": 4 },
+                  "children": [
+                    {
+                      "id": "story-roast-card-2",
+                      "block_id": "core/card",
+                      "props": { "surface_style": "bordered", "tone": "muted", "media_position": "none", "radius": "lg" },
+                      "children": [
+                        {
+                          "id": "story-roast-2-badge",
+                          "block_id": "core/badge",
+                          "props": { "text": "SINGLE ORIGIN", "variant": "eyebrow", "tone": "primary" }
+                        },
+                        {
+                          "id": "story-roast-2-title",
+                          "block_id": "core/heading",
+                          "props": { "level": "h3", "text": "Langbiang Natural — Wild Berry, Cacao Nib", "size": "xl", "weight": "bold" }
+                        },
+                        {
+                          "id": "story-roast-2-copy",
+                          "block_id": "core/text",
+                          "props": {
+                            "content": "<p>Sun-dried on raised bamboo beds for twenty-one days, yielding jammy forest fruit and velvety dark chocolate depth.</p><hr><p><strong>Altitude:</strong> 1,650m<br><strong>Roast Cadence:</strong> Mondays &amp; Thursdays<br><strong>Brewing Notes:</strong> Chemex / French Press</p>",
+                            "font_size": "sm",
+                            "tone": "muted"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "story-roast-col-3",
+                  "block_id": "core/column",
+                  "props": { "span": 4 },
+                  "children": [
+                    {
+                      "id": "story-roast-card-3",
+                      "block_id": "core/card",
+                      "props": { "surface_style": "bordered", "tone": "muted", "media_position": "none", "radius": "lg" },
+                      "children": [
+                        {
+                          "id": "story-roast-3-badge",
+                          "block_id": "core/badge",
+                          "props": { "text": "HOUSE BLEND", "variant": "eyebrow", "tone": "primary" }
+                        },
+                        {
+                          "id": "story-roast-3-title",
+                          "block_id": "core/heading",
+                          "props": { "level": "h3", "text": "Morning Hearth Espresso Blend — Toasted Hazelnut, Caramel", "size": "xl", "weight": "bold" }
+                        },
+                        {
+                          "id": "story-roast-3-copy",
+                          "block_id": "core/text",
+                          "props": {
+                            "content": "<p>Balanced and syrupy with warm roasted nuttiness and burnt-sugar sweetness crafted to pair with steamed milk or morning pastry.</p><hr><p><strong>Altitude:</strong> 1,450m<br><strong>Roast Cadence:</strong> Roasted Daily<br><strong>Brewing Notes:</strong> Espresso / Moka Pot</p>",
+                            "font_size": "sm",
+                            "tone": "muted"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "story-sec-producers",
+          "block_id": "core/section",
+          "props": {
+            "tag": "section",
+            "content_width": "boxed",
+            "surface": "contrast",
+            "text_scheme": "light",
+            "spacing_y": "lg",
+            "padding": {
+              "desktop": { "top": 88, "right": 32, "bottom": 88, "left": 32 },
+              "mobile": { "top": 56, "right": 16, "bottom": 56, "left": 16 }
+            }
+          },
+          "meta": { "class_name": "eh-forest-band" },
+          "children": [
+            {
+              "id": "story-row-producers",
+              "block_id": "core/row",
+              "props": {
+                "layout_mode": "grid_12",
+                "gap": { "desktop": 48, "tablet": 32, "mobile": 24 },
+                "v_align": "center"
+              },
+              "children": [
+                {
+                  "id": "story-col-producers-copy",
+                  "block_id": "core/column",
+                  "props": { "span": { "desktop": 6, "tablet": 12, "mobile": 12 } },
+                  "children": [
+                    {
+                      "id": "story-producers-eyebrow",
+                      "block_id": "core/text",
+                      "props": { "content": "<p class=\"eh-forest-eyebrow\">CRAFT &amp; PRODUCERS</p>", "font_size": "sm" }
+                    },
+                    {
+                      "id": "story-producers-h2",
+                      "block_id": "core/heading",
+                      "props": { "level": "h2", "text": "Kitchen Philosophy & Producers", "size": "4xl", "weight": "bold" }
+                    },
+                    {
+                      "id": "story-producers-copy",
+                      "block_id": "core/text",
+                      "props": {
+                        "content": "<p class=\"eh-forest-copy\">Our kitchen is anchored by direct relationships with Da Lat highland farms, where heirloom vegetables, wild herbs, and shade-grown coffee cherries are harvested at peak ripeness.</p><p class=\"eh-forest-copy\">Every loaf of our country sourdough undergoes a 36-hour wild-yeast fermentation before meeting the radiant heat of our brick hearth. From blistered hearth flatbreads to slow-roasted cuts kissed by oak smoke, we let honest ingredients and patient fire speak for themselves.</p>",
+                        "font_size": "base"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "story-col-producers-imgs",
+                  "block_id": "core/column",
+                  "props": { "span": { "desktop": 6, "tablet": 12, "mobile": 12 } },
+                  "children": [
+                    {
+                      "id": "story-row-portraits",
+                      "block_id": "core/row",
+                      "props": {
+                        "layout_mode": "equal",
+                        "columns": { "desktop": 2, "tablet": 2, "mobile": 1 },
+                        "gap": { "desktop": 24, "tablet": 20, "mobile": 20 }
+                      },
+                      "children": [
+                        {
+                          "id": "story-portrait-1-col",
+                          "block_id": "core/column",
+                          "props": { "span": 6 },
+                          "children": [
+                            {
+                              "id": "story-portrait-1-img",
+                              "block_id": "core/image",
+                              "props": {
+                                "image": "$media:baker_portrait",
+                                "alt": "Head Baker Minh Nguyen dusting flour over country sourdough beside the brick oven.",
+                                "aspect_ratio": "3_4",
+                                "object_fit": "cover",
+                                "radius": "lg"
+                              }
+                            },
+                            {
+                              "id": "story-portrait-1-name",
+                              "block_id": "core/heading",
+                              "props": { "level": "h3", "text": "Minh Nguyen", "size": "lg", "weight": "semibold" }
+                            },
+                            {
+                              "id": "story-portrait-1-role",
+                              "block_id": "core/text",
+                              "props": { "content": "<p class=\"eh-forest-copy\">Head Baker — Wild-Yeast &amp; Hearth</p>", "font_size": "sm" }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "story-portrait-2-col",
+                          "block_id": "core/column",
+                          "props": { "span": 6 },
+                          "children": [
+                            {
+                              "id": "story-portrait-2-img",
+                              "block_id": "core/image",
+                              "props": {
+                                "image": "$media:roaster_portrait",
+                                "alt": "Head Roaster Linh Tran inspecting freshly roasted Arabica beans on a brass tray.",
+                                "aspect_ratio": "3_4",
+                                "object_fit": "cover",
+                                "radius": "lg"
+                              }
+                            },
+                            {
+                              "id": "story-portrait-2-name",
+                              "block_id": "core/heading",
+                              "props": { "level": "h3", "text": "Linh Tran", "size": "lg", "weight": "semibold" }
+                            },
+                            {
+                              "id": "story-portrait-2-role",
+                              "block_id": "core/text",
+                              "props": { "content": "<p class=\"eh-forest-copy\">Head Roaster — Highland Sourcing</p>", "font_size": "sm" }
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "story-sec-cta",
+          "block_id": "core/section",
+          "props": {
+            "tag": "section",
+            "content_width": "narrow",
+            "surface": "surface",
+            "spacing_y": "lg",
+            "padding": {
+              "desktop": { "top": 64, "right": 24, "bottom": 88, "left": 24 },
+              "mobile": { "top": 44, "right": 16, "bottom": 64, "left": 16 }
+            }
+          },
+          "children": [
+            {
+              "id": "story-cta-box",
+              "block_id": "core/banner",
+              "props": {
+                "tone": "surface_alt",
+                "content_layout": "stacked",
+                "h_align": "center",
+                "radius": "lg",
+                "padding": {
+                  "desktop": { "top": 56, "right": 48, "bottom": 56, "left": 48 },
+                  "mobile": { "top": 36, "right": 20, "bottom": 36, "left": 20 }
+                }
+              },
+              "children": [
+                {
+                  "id": "story-cta-eyebrow",
+                  "block_id": "core/text",
+                  "props": { "content": "<p class=\"eh-eyebrow\">VISIT OUR DINING ROOMS</p>", "align": "center", "font_size": "sm" }
+                },
+                {
+                  "id": "story-cta-h2",
+                  "block_id": "core/heading",
+                  "props": { "level": "h2", "text": "Gather Around the Hearth", "size": "4xl", "weight": "bold", "align": "center" }
+                },
+                {
+                  "id": "story-cta-copy",
+                  "block_id": "core/text",
+                  "props": {
+                    "content": "<p>Experience our morning espresso bar, wood-fired lunches, and candlelit dinners at our <strong>District 1 Courtyard</strong> or <strong>Thao Dien Garden House</strong>.</p>",
+                    "align": "center",
+                    "font_size": "base",
+                    "tone": "muted"
+                  }
+                },
+                {
+                  "id": "story-cta-btn",
+                  "block_id": "core/button",
+                  "props": {
+                    "link_source": "custom",
+                    "cta": { "url": "/reserve#reserve-form", "label": "Reserve a Table", "new_tab": false, "nofollow": false },
+                    "variant": "primary",
+                    "size": "lg",
+                    "radius": "lg"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "content_type": "page",
+      "slug": "reserve",
+      "title": "Locations & Reservations",
+      "status": "published",
+      "excerpt": "Reserve a table at our District 1 Courtyard or Thao Dien Garden House dining rooms.",
+      "page_layout_key": "landing",
+      "builder_blocks": [
+        {
+          "id": "res-sec-intro",
+          "block_id": "core/section",
+          "props": {
+            "tag": "section",
+            "content_width": "boxed",
+            "surface": "surface",
+            "padding": {
+              "desktop": { "top": 56, "right": 32, "bottom": 32, "left": 32 },
+              "mobile": { "top": 36, "right": 16, "bottom": 24, "left": 16 }
+            }
+          },
+          "children": [
+            {
+              "id": "res-row-intro",
+              "block_id": "core/row",
+              "props": { "columns": 1, "gap": 16 },
+              "children": [
+                {
+                  "id": "res-col-intro",
+                  "block_id": "core/column",
+                  "props": { "span": 12, "text_align": "center" },
+                  "children": [
+                    {
+                      "id": "res-intro-eyebrow",
+                      "block_id": "core/text",
+                      "props": { "content": "<p class=\"eh-eyebrow\">SAIGON DINING ROOMS</p>", "align": "center", "font_size": "sm" }
+                    },
+                    {
+                      "id": "res-intro-h1",
+                      "block_id": "core/heading",
+                      "props": { "level": "h1", "text": "Locations & Reservations", "size": "5xl", "weight": "bold", "align": "center" }
+                    },
+                    {
+                      "id": "res-intro-copy",
+                      "block_id": "core/text",
+                      "props": {
+                        "content": "<p>Whether you are joining us for morning single-origin pour-overs or an evening around the wood-fired hearth, reserve your table at either of our Saigon neighborhood dining rooms.</p>",
+                        "align": "center",
+                        "font_size": "lg",
+                        "tone": "muted"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "res-sec-rooms",
+          "block_id": "core/section",
+          "props": {
+            "tag": "section",
+            "content_width": "boxed",
+            "surface": "surface",
+            "padding": {
+              "desktop": { "top": 16, "right": 32, "bottom": 56, "left": 32 },
+              "mobile": { "top": 12, "right": 16, "bottom": 40, "left": 16 }
+            }
+          },
+          "children": [
+            {
+              "id": "res-row-rooms",
+              "block_id": "core/row",
+              "props": {
+                "layout_mode": "equal",
+                "columns": { "desktop": 2, "tablet": 2, "mobile": 1 },
+                "gap": { "desktop": 32, "tablet": 24, "mobile": 20 }
+              },
+              "children": [
+                {
+                  "id": "res-col-d1",
+                  "block_id": "core/column",
+                  "props": { "span": 6 },
+                  "children": [
+                    {
+                      "id": "res-card-d1",
+                      "block_id": "ember-hearth/dining-room-card",
+                      "props": {
+                        "badge": "HERITAGE COURTYARD",
+                        "image": "$media:loc_d1_courtyard",
+                        "title": "District 1 Courtyard",
+                        "summary": "Tucked behind a quiet French-colonial alleyway, our original dining room centers around an open-air brick courtyard and our cast-iron roasting hearth.",
+                        "address": "42 Ly Tu Trong, Ben Nghe Ward, District 1",
+                        "city": "Ho Chi Minh City",
+                        "morning_hours": "07:30–14:30",
+                        "dinner_hours": "17:30–22:30",
+                        "phone": "+84 28 3822 4910",
+                        "parking_note": "Motorbike valet at the alley entrance. Car drop-off on Ly Tu Trong; underground parking available 150m away at Vincom Center.",
+                        "capacity": "48 Seats · Courtyard & Hearth Bar",
+                        "room_value": "District 1 Courtyard",
+                        "cta_label": "Request a Table"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "res-col-td",
+                  "block_id": "core/column",
+                  "props": { "span": 6 },
+                  "children": [
+                    {
+                      "id": "res-card-td",
+                      "block_id": "ember-hearth/dining-room-card",
+                      "props": {
+                        "badge": "GARDEN PAVILION",
+                        "image": "$media:loc_thao_dien",
+                        "title": "Thao Dien Garden House",
+                        "summary": "Set inside a restored 1970s villa surrounded by frangipani trees, offering breezy veranda seating, a dedicated pastry counter, and a private dining salon.",
+                        "address": "18 Xuan Thuy, Thao Dien, Thu Duc City",
+                        "city": "Ho Chi Minh City",
+                        "morning_hours": "07:30–14:30",
+                        "dinner_hours": "17:30–22:30",
+                        "phone": "+84 28 3744 8205",
+                        "parking_note": "Dedicated shaded courtyard parking for cars and motorbikes on-site. 4-minute walk from Thao Dien Metro Station.",
+                        "capacity": "64 Seats · Veranda & Garden Lawn",
+                        "room_value": "Thao Dien Garden House",
+                        "cta_label": "Request a Table"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "res-sec-form",
+          "block_id": "core/section",
+          "props": {
+            "tag": "section",
+            "content_width": "narrow",
+            "surface": "surface",
+            "padding": {
+              "desktop": { "top": 16, "right": 24, "bottom": 88, "left": 24 },
+              "mobile": { "top": 16, "right": 16, "bottom": 64, "left": 16 }
+            }
+          },
+          "children": [
+            {
+              "id": "reserve-form",
+              "block_id": "core/stack",
+              "props": { "direction": "column", "gap": 0, "surface": "subtle", "radius": "lg" },
+              "meta": { "class_name": "eh-reserve-outer", "html_id": "reserve-form" },
+              "children": [
+                {
+                  "id": "res-form-inner",
+                  "block_id": "core/stack",
+                  "props": { "direction": "column", "gap": 24, "surface": "flat", "radius": "lg" },
+                  "meta": { "class_name": "eh-reserve-inner" },
+                  "children": [
+                    {
+                      "id": "res-form-eyebrow",
+                      "block_id": "core/text",
+                      "props": { "content": "<p class=\"eh-eyebrow\" id=\"reserve-form\">TABLE INQUIRY</p>", "align": "center", "font_size": "sm" }
+                    },
+                    {
+                      "id": "res-form-h2",
+                      "block_id": "core/heading",
+                      "props": { "level": "h2", "text": "Request a Table", "size": "4xl", "weight": "bold", "align": "center" }
+                    },
+                    {
+                      "id": "res-form-sub",
+                      "block_id": "core/text",
+                      "props": {
+                        "content": "<p>Complete the details below to request your preferred seating. Our host team reviews all requests promptly.</p>",
+                        "align": "center",
+                        "font_size": "sm",
+                        "tone": "muted"
+                      }
+                    },
+                    {
+                      "id": "res-contact-form",
+                      "block_id": "core/contact-form",
+                      "props": {
+                        "form_id": "$form:table-reservation",
+                        "submit_label": "Submit Reservation Request",
+                        "style": "default"
+                      }
+                    },
+                    {
+                      "id": "res-form-reassure",
+                      "block_id": "core/text",
+                      "props": {
+                        "content": "<p>All table confirmations and seating details arrive via email within 2 hours.</p>",
+                        "align": "center",
+                        "font_size": "sm",
+                        "tone": "muted"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "res-sec-private",
+          "block_id": "core/section",
+          "props": {
+            "tag": "section",
+            "content_width": "boxed",
+            "surface": "contrast",
+            "text_scheme": "light",
+            "spacing_y": "lg",
+            "padding": {
+              "desktop": { "top": 80, "right": 32, "bottom": 80, "left": 32 },
+              "mobile": { "top": 56, "right": 16, "bottom": 56, "left": 16 }
+            }
+          },
+          "meta": { "class_name": "eh-forest-band" },
+          "children": [
+            {
+              "id": "res-row-private",
+              "block_id": "core/row",
+              "props": {
+                "layout_mode": "grid_12",
+                "gap": { "desktop": 40, "tablet": 28, "mobile": 24 },
+                "v_align": "center"
+              },
+              "children": [
+                {
+                  "id": "res-col-private-copy",
+                  "block_id": "core/column",
+                  "props": { "span": { "desktop": 7, "tablet": 12, "mobile": 12 } },
+                  "children": [
+                    {
+                      "id": "res-private-eyebrow",
+                      "block_id": "core/text",
+                      "props": { "content": "<p class=\"eh-forest-eyebrow\">PRIVATE DINING &amp; GROUP GATHERINGS</p>", "font_size": "sm" }
+                    },
+                    {
+                      "id": "res-private-h2",
+                      "block_id": "core/heading",
+                      "props": { "level": "h2", "text": "Intimate Courtyard Dinners for 12 to 28 Guests", "size": "4xl", "weight": "bold" }
+                    },
+                    {
+                      "id": "res-private-copy",
+                      "block_id": "core/text",
+                      "props": {
+                        "content": "<p class=\"eh-forest-copy\">Host milestone celebrations, team dinners, or wine-paired tasting evenings in our secluded District 1 Courtyard alcove or the Thao Dien Garden Salon.</p>",
+                        "font_size": "base"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "res-col-private-card",
+                  "block_id": "core/column",
+                  "props": { "span": { "desktop": 5, "tablet": 12, "mobile": 12 } },
+                  "children": [
+                    {
+                      "id": "res-private-card",
+                      "block_id": "core/card",
+                      "props": { "surface_style": "bordered", "tone": "contrast", "media_position": "none", "radius": "lg" },
+                      "meta": { "class_name": "eh-forest-card" },
+                      "children": [
+                        {
+                          "id": "res-private-card-h3",
+                          "block_id": "core/heading",
+                          "props": { "level": "h3", "text": "Set Hearth Menu Inquiries", "size": "lg", "weight": "semibold" }
+                        },
+                        {
+                          "id": "res-private-card-copy",
+                          "block_id": "core/text",
+                          "props": {
+                            "content": "<p class=\"eh-forest-copy\">For parties of 12–28 guests, we curate bespoke family-style wood-fired menus paired with single-origin coffee service or natural wines.</p>",
+                            "font_size": "sm"
+                          }
+                        },
+                        {
+                          "id": "res-private-card-cta",
+                          "block_id": "core/button",
+                          "props": {
+                            "link_source": "custom",
+                            "cta": {
+                              "url": "mailto:events@emberandhearth.vn?subject=Private%20Dining%20Inquiry",
+                              "label": "Inquire via events@emberandhearth.vn",
+                              "new_tab": false,
+                              "nofollow": false
+                            },
+                            "variant": "contrast",
+                            "size": "sm",
+                            "radius": "lg"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "menus": [
+    {
+      "key": "primary_nav",
+      "title": "Primary Navigation",
+      "slot": "primary",
+      "items": [
+        { "label": "Menu", "url": "/menu" },
+        { "label": "Roastery", "url": "/story#roastery" },
+        { "label": "Our Story", "url": "/story" },
+        { "label": "Reservations", "url": "/reserve" }
+      ]
+    }
+  ],
+  "reading": {
+    "home_page_slug": "home"
+  }
+}

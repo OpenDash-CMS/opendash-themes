@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "kuro-studio/footer-meta",
+  "title": "Kuro Footer Attribution",
+  "category": "template",
+  "render": "render.html",
+  "fields": [
+    {
+      "key": "note",
+      "type": "text",
+      "label": "Copyright Note"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="{{ locale | default('en') }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page_title | default(site.name | default('Kuro Studio')) }}</title>
+  {{ od_head() }}
+  {% include "partials/tailwind-theme.html" %}
+</head>
+<body class="bg-[#0B0C0E] text-[#F5F3EE] antialiased">
+  <a href="#main-content" class="kuro-skip">Skip to content</a>
+  {{ od_part("header") }}
+  <main id="main-content" class="bg-[#0B0C0E] text-[#F5F3EE]">
+    <!-- od:layout {"key":"main"} -->
+    <!-- od:kuro-studio/hero-editorial {"id":"home-hero-editorial"} /-->
+    <!-- od:kuro-studio/capabilities-strip {"id":"home-capabilities-strip"} /-->
+    <!-- od:kuro-studio/case-studies-grid {"id":"home-case-studies","props":{"limit":4}} /-->
+    <!-- od:kuro-studio/manifesto-band {"id":"home-manifesto-band"} /-->
+    <!-- od:kuro-studio/journal-notes {"id":"home-journal-notes","props":{"limit":3}} /-->
+    <!-- od:kuro-studio/project-cta-band {"id":"home-project-cta"} /-->
+    <!-- /od:layout -->
+  </main>
+  {{ od_part("footer") }}
+  {{ od_footer() }}
+</body>
+</html>

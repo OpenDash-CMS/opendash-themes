@@ -1,0 +1,28 @@
+{% set vname = options.venue_name if options is defined and options.venue_name is defined and options.venue_name else venue_title %}
+{% set vaddr = options.venue_address if options is defined and options.venue_address is defined and options.venue_address else address %}
+{% set vtransit = options.venue_transit if options is defined and options.venue_transit is defined and options.venue_transit else transit_detail %}
+<div class="space-y-5">
+  {% if eyebrow %}<span class="font-label text-xs text-[var(--od-token-color-primary)] tracking-widest uppercase block">{{ eyebrow }}</span>{% endif %}
+  <h2 class="font-headline font-black uppercase tracking-tight text-4xl text-[var(--od-token-color-text)] m-0">{{ vname }}</h2>
+  <div class="rounded-lg overflow-hidden border border-[var(--od-token-color-border)] bg-[var(--od-token-color-surface-alt)]">
+    {% if photo is defined and photo %}
+      <div class="h-64 w-full overflow-hidden border-b border-[var(--od-token-color-border)]">
+        {{ od_image(photo, "(min-width: 1024px) 520px, 100vw", "w-full h-full object-cover", vname, "eager") }}
+      </div>
+    {% endif %}
+    <div class="p-5">
+      <p class="font-label text-xs font-bold text-[var(--od-token-color-text)] mb-1 mt-0">{{ vname }}</p>
+      <p class="font-body text-sm text-[var(--od-token-color-muted)] m-0">{{ vaddr }}</p>
+    </div>
+  </div>
+  <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+    <div class="p-4 rounded-lg border border-[var(--od-token-color-border)] bg-[var(--od-token-color-surface-alt)]">
+      <span class="font-label text-xs text-[var(--od-token-color-primary)] block mb-1">{{ transit_title }}</span>
+      <p class="font-body text-xs text-[var(--od-token-color-muted)] m-0">{{ vtransit }}</p>
+    </div>
+    <div class="p-4 rounded-lg border border-[var(--od-token-color-border)] bg-[var(--od-token-color-surface-alt)]">
+      <span class="font-label text-xs text-[var(--od-token-color-primary)] block mb-1">{{ secondary_title }}</span>
+      <p class="font-body text-xs text-[var(--od-token-color-muted)] m-0">{{ secondary_detail }}</p>
+    </div>
+  </div>
+</div>

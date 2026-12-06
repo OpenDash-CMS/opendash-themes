@@ -1,0 +1,16 @@
+{% set _mark = options.brand_mark if (options.brand_mark is defined and options.brand_mark) else "KURO." %}
+{% set _tagline = tagline if (tagline is defined and tagline) else (options.studio_tagline if (options.studio_tagline is defined and options.studio_tagline) else "Architecture for digital products and cultural institutions.") %}
+{% set _email = options.studio_email if (options.studio_email is defined and options.studio_email) else "hello@kurostudio.example" %}
+{% set _locations = options.studio_locations if (options.studio_locations is defined and options.studio_locations) else "Tokyo • Zurich • New York" %}
+<div class="flex flex-col gap-5">
+  <a href="/" class="inline-flex items-center min-h-11 min-w-11 font-display text-4xl md:text-5xl font-extrabold tracking-tight text-[#F5F3EE] hover:text-[#FF4D1C] transition-colors no-underline w-fit">
+    <span>{{ _mark | replace(".", "") }}</span><span class="text-[#FF4D1C]">.</span>
+  </a>
+  {% if _tagline %}
+  <p class="text-sm leading-relaxed text-[#9A968E] max-w-xs">{{ _tagline }}</p>
+  {% endif %}
+  <div class="flex flex-col gap-1 pt-1">
+    <span class="font-mono text-xs uppercase tracking-[0.16em] text-[#9A968E]">{{ _locations }}</span>
+    <a href="mailto:{{ _email }}" class="kuro-footer-link font-mono text-xs text-[#F5F3EE] hover:text-[#FF4D1C] w-fit">{{ _email }}</a>
+  </div>
+</div>

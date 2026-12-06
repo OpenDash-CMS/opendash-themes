@@ -1,0 +1,1292 @@
+{
+  "blueprint_version": 1,
+  "site": {
+    "title": "Maison Living",
+    "tagline": "Architectural Homes & Curated Living",
+    "timezone": "Asia/Ho_Chi_Minh"
+  },
+  "theme": {
+    "activate": "folder:maison-living",
+    "options": {
+      "header_cta": {
+        "url": "/advisors#private-valuation",
+        "label": "Book a Private Viewing",
+        "new_tab": false,
+        "nofollow": false
+      },
+      "studio_address": "42 Xuan Thuy, Thao Dien, District 2, Ho Chi Minh City",
+      "studio_phone": "+84 (0) 28 3898 1234",
+      "footer_copyright": "© 2026 Maison Living. All rights reserved.",
+      "featured_residence_slug": "the-veranda-house",
+      "private_viewing_form_id": "1"
+    }
+  },
+  "media": [
+    { "key": "img-06", "file": "seed-media/img-06.webp", "title": "The Terracotta Atrium", "alt": "Contemporary courtyard home built around a sunlit terracotta brick void" },
+    { "key": "img-07", "file": "seed-media/img-07.webp", "title": "Rue Pasteur Residence", "alt": "Renovated colonial apartment interior featuring herringbone oak floors and steel casements" },
+    { "key": "img-09", "file": "seed-media/img-09.webp", "title": "Perforated Brick Sunlight Study", "alt": "Afternoon light filtering through terracotta breeze blocks onto timber cabinetry" },
+    { "key": "img-10", "file": "seed-media/img-10.webp", "title": "Curved Timber Staircase & Lime Hall", "alt": "Sculpted oak balustrade rising past arched glazing and mineral lime plaster walls" },
+    { "key": "img-13", "file": "seed-media/img-13.webp", "title": "Elena Pham Portrait", "alt": "Portrait of Elena Pham, Senior Design and Penthouse Advisor at Maison Living" },
+    { "key": "img-14", "file": "seed-media/img-14.webp", "title": "Saigon River Morning Light", "alt": "Sunlit modernist concrete terrace overlooking tropical foliage along the Saigon River" },
+    { "key": "img-15", "file": "seed-media/img-15.webp", "title": "Thao Dien Perforated Facade Terrace", "alt": "White architectural breeze-block screen framing a sunlit tropical garden terrace" },
+    { "key": "img-17", "file": "seed-media/img-17.webp", "title": "The Banyan Pavilion", "alt": "Low-slung tropical modernist villa beside manicured lawn and reflection pool" },
+    { "key": "img-18", "file": "seed-media/img-18.webp", "title": "The Veranda House Garden Wing", "alt": "Rear studio pavilion framed by stone paving and dense tropical canopy" },
+    { "key": "img-19", "file": "seed-media/img-19.webp", "title": "Shaded Indochine Veranda Living", "alt": "Cross-ventilated veranda salon with timber louvers opening onto tropical foliage" },
+    { "key": "img-21", "file": "seed-media/img-21.webp", "title": "Saigon Ceramicist Atelier", "alt": "Wheel-thrown stoneware vessels arranged on a timber workbench in a sunlit studio" },
+    { "key": "img-22", "file": "seed-media/img-22.webp", "title": "Thao Dien Riverfront Enclave", "alt": "Tropical modernist riverfront home overlooking lawn and swimming pool in Thao Dien" },
+    { "key": "img-23", "file": "seed-media/img-23.webp", "title": "Historic French Quarter District 1", "alt": "Restored Indochine heritage facade with green timber shutters in District 1" },
+    { "key": "img-25", "file": "seed-media/img-25.webp", "title": "Claire Nguyen Portrait", "alt": "Portrait of Claire Nguyen, Managing Partner and Heritage Specialist at Maison Living" },
+    { "key": "img-26", "file": "seed-media/img-26.webp", "title": "Marcus Tran Portrait", "alt": "Portrait of Marcus Tran, Director of Waterfront Estates at Maison Living" },
+    { "key": "img-28", "file": "seed-media/img-28.webp", "title": "Minh Tran Portrait", "alt": "Portrait of Minh Tran, Lead Architectural Advisor at Maison Living" },
+    { "key": "img-29", "file": "seed-media/img-29.webp", "title": "The Banyan Courtyard Residence", "alt": "Expansive multi-pavilion courtyard compound surrounded by mature tropical trees" },
+    { "key": "img-30", "file": "seed-media/img-30.webp", "title": "Skyline Atelier Living Salon", "alt": "Double-height architectural penthouse overlooking the Saigon River" },
+    { "key": "img-31", "file": "seed-media/img-31.webp", "title": "Maison Indochine 1938", "alt": "Restored heritage Indochine townhouse facade with timber shutters and arched portico" },
+    { "key": "img-32", "file": "seed-media/img-32.webp", "title": "Son Tra Cliffside Pavilion", "alt": "Architectural cliffside residence cantilevered toward the East Sea" },
+    { "key": "img-33", "file": "seed-media/img-33.webp", "title": "Planted Monsoon Lightwell", "alt": "Open-sky courtyard void with limestone terrace and frangipani tree" },
+    { "key": "img-35", "file": "seed-media/img-35.webp", "title": "West Lake Glasshouse", "alt": "Steel-and-glass lakeside residence reflecting twilight water in Hanoi" },
+    { "key": "img-36", "file": "seed-media/img-36.webp", "title": "Cliffside Horizon Villa", "alt": "Timber and concrete coastal pavilion tucked beneath coastal pines" },
+    { "key": "img-39", "file": "seed-media/img-39.webp", "title": "The Veranda House Living Pavilion", "alt": "Double-height living hall with travertine hearth and sliding cedar screens" },
+    { "key": "img-41", "file": "seed-media/img-41.webp", "title": "The Veranda House Upper Suite", "alt": "Primary bedroom terrace overlooking river canopy through adjustable timber screens" },
+    { "key": "img-45", "file": "seed-media/img-45.webp", "title": "The Veranda House Pool & Timber Veranda", "alt": "The Veranda House exterior showing board-formed concrete planes, teak louvers, and 16m reflecting pool" }
+  ],
+  "contact_forms": [
+    {
+      "slug": "private-viewing",
+      "title": "Request a Private Viewing",
+      "status": "active",
+      "schema": {
+        "version": 1,
+        "reply_to_field": "email",
+        "fields": [
+          {
+            "key": "full_name",
+            "label": "Full Name",
+            "kind": "text",
+            "required": true,
+            "placeholder": "Nguyen Hoang Anh",
+            "col_span": 12
+          },
+          {
+            "key": "email",
+            "label": "Email Address",
+            "kind": "email",
+            "required": true,
+            "placeholder": "name@example.com",
+            "col_span": 6
+          },
+          {
+            "key": "phone",
+            "label": "Phone Number",
+            "kind": "text",
+            "required": false,
+            "placeholder": "+84 90 000 0000",
+            "col_span": 6
+          },
+          {
+            "key": "preferred_window",
+            "label": "Preferred Viewing Window",
+            "kind": "select",
+            "required": false,
+            "options": [
+              "Weekday Morning (09:00-12:00)",
+              "Weekday Afternoon (14:00-17:30)",
+              "Saturday Private Appointment"
+            ],
+            "col_span": 12
+          },
+          {
+            "key": "notes",
+            "label": "Architectural Questions or Notes",
+            "kind": "textarea",
+            "required": false,
+            "placeholder": "Share preferred dates or documentation requests.",
+            "col_span": 12
+          }
+        ]
+      }
+    },
+    {
+      "slug": "private-valuation",
+      "title": "Request a Private Valuation",
+      "status": "active",
+      "schema": {
+        "version": 1,
+        "reply_to_field": "email",
+        "fields": [
+          {
+            "key": "full_name",
+            "label": "Owner or Representative Name",
+            "kind": "text",
+            "required": true,
+            "placeholder": "Full name",
+            "col_span": 6
+          },
+          {
+            "key": "email",
+            "label": "Email Address",
+            "kind": "email",
+            "required": true,
+            "placeholder": "owner@example.com",
+            "col_span": 6
+          },
+          {
+            "key": "district",
+            "label": "District or Neighborhood",
+            "kind": "text",
+            "required": true,
+            "placeholder": "Thao Dien, District 1, Tay Ho...",
+            "col_span": 6
+          },
+          {
+            "key": "site_area",
+            "label": "Approximate Land & Floor Area",
+            "kind": "text",
+            "required": false,
+            "placeholder": "e.g. 420 m² plot / 310 m² interior",
+            "col_span": 6
+          },
+          {
+            "key": "architectural_brief",
+            "label": "Architectural Overview & Timeline",
+            "kind": "textarea",
+            "required": true,
+            "placeholder": "Briefly describe the architect, year built or restored, and representation objectives.",
+            "col_span": 12
+          }
+        ]
+      }
+    }
+  ],
+  "terms": [
+    { "taxonomy": "district", "slug": "thao-dien", "name": "Thao Dien" },
+    { "taxonomy": "district", "slug": "district-1", "name": "District 1" },
+    { "taxonomy": "district", "slug": "son-tra-da-nang", "name": "Son Tra, Da Nang" },
+    { "taxonomy": "district", "slug": "tay-ho-hanoi", "name": "Tay Ho, Hanoi" },
+    { "taxonomy": "property_type", "slug": "modernist-villa", "name": "Modernist Villas" },
+    { "taxonomy": "property_type", "slug": "penthouse-atelier", "name": "Penthouse Ateliers" },
+    { "taxonomy": "property_type", "slug": "heritage-townhouse", "name": "Heritage Townhouses" },
+    { "taxonomy": "property_type", "slug": "coastal-pavilion", "name": "Coastal Pavilions" },
+    { "taxonomy": "category", "slug": "neighborhood-guide", "name": "Neighborhood Guide" },
+    { "taxonomy": "category", "slug": "material-craft", "name": "Material & Craft" }
+  ],
+  "entries": [
+    {
+      "content_type": "advisor",
+      "slug": "claire-nguyen",
+      "title": "Claire Nguyen",
+      "status": "published",
+      "excerpt": "Advises collectors on restored Indochine villas and architectural conservation dwellings across central Ho Chi Minh City.",
+      "fields": {
+        "featured_image": "$media:img-25",
+        "role_title": "Managing Partner · Heritage Estates",
+        "specialty": "District 1 & District 3 Heritage Townhouses",
+        "languages": "English, Vietnamese, French",
+        "phone": "+84 28 3898 1101",
+        "body": "<p>With fourteen years leading conservation-minded residential transactions across District 1 and District 3, Claire specializes in period townhouses and adaptive-reuse estates.</p>"
+      }
+    },
+    {
+      "content_type": "advisor",
+      "slug": "marcus-tran",
+      "title": "Marcus Tran",
+      "status": "published",
+      "excerpt": "Leads private mandates for riverfront land compounds and contemporary tropical modernist residences.",
+      "fields": {
+        "featured_image": "$media:img-26",
+        "role_title": "Director · Waterfront Residences",
+        "specialty": "Thao Dien & Coastal Pavilions",
+        "languages": "English, Vietnamese",
+        "phone": "+84 28 3898 1108",
+        "body": "<p>Trained as an architectural historian before entering private brokerage, Marcus pairs technical site assessment with discreet collector placement across Saigon's river peninsula and central coast.</p>"
+      }
+    },
+    {
+      "content_type": "advisor",
+      "slug": "elena-pham",
+      "title": "Elena Pham",
+      "status": "published",
+      "excerpt": "Curates lateral skyline ateliers, lakeside glasshouses, and bespoke designer residences in Ho Chi Minh City and Hanoi.",
+      "fields": {
+        "featured_image": "$media:img-13",
+        "role_title": "Senior Advisor · Design Ateliers",
+        "specialty": "Penthouses & Tay Ho Glasshouses",
+        "languages": "English, Vietnamese, Japanese",
+        "phone": "+84 28 3898 1122",
+        "body": "<p>Elena represents bespoke lateral residences and custom single-family houses designed by leading regional studios across Saigon and Hanoi's West Lake.</p>"
+      }
+    },
+    {
+      "content_type": "advisor",
+      "slug": "minh-tran",
+      "title": "Minh Tran",
+      "status": "published",
+      "excerpt": "Lead advisor for The Veranda House and private off-market tropical modernist compounds in Thao Dien.",
+      "fields": {
+        "featured_image": "$media:img-28",
+        "role_title": "Lead Architectural Advisor",
+        "specialty": "Thao Dien Modernist Compounds",
+        "languages": "English, Vietnamese",
+        "phone": "+84 28 3898 1234",
+        "body": "<p>Minh coordinates technical diligence, architectural archiving, and private walkthroughs for Maison Living's flagship residential dossiers in Thao Dien.</p>"
+      }
+    },
+    {
+      "content_type": "property",
+      "slug": "the-veranda-house",
+      "title": "The Veranda House",
+      "status": "published",
+      "excerpt": "A quiet sanctuary of teak louver screens, board-formed concrete, and shaded courtyard water gardens steps from the Saigon River.",
+      "terms": [
+        { "taxonomy": "district", "slug": "thao-dien" },
+        { "taxonomy": "property_type", "slug": "modernist-villa" }
+      ],
+      "fields": {
+        "featured_image": "$media:img-45",
+        "gallery": ["$media:img-39", "$media:img-18", "$media:img-41", "$media:img-33"],
+        "price": "$1,850,000",
+        "listing_status": "for_sale",
+        "reference_code": "ML-TD-042",
+        "location_label": "Thao Dien, District 2 · Ho Chi Minh City",
+        "bedrooms": "4 Bedrooms",
+        "bathrooms": "4 Bathrooms",
+        "area": "340 m² Interior",
+        "land_area": "520 m² Land Plot",
+        "tenure": "Freehold Title",
+        "year_built": "Completed 2024",
+        "assigned_advisor_slug": "minh-tran",
+        "features": "Deep cantilevered Burmese teak veranda shading southern glazing\n16-meter black basalt courtyard lap pool with rainwater cistern\nHand-troweled mineral lime plaster interiors with natural cross-ventilation\nDouble-height dining pavilion opening to a planted tropical lightwell\nPrivate roof garden terrace overlooking mature riverfront banyan canopy\nSeparate architectural studio wing suitable for library or guest suite",
+        "floorplan": "Ground Floor (190 m²): Porte-cochere, courtyard lap pool, double-height living hall, teak kitchen, and dining pavilion. Upper Level (150 m²): Primary river-view suite, three quiet bedrooms, study gallery, and shaded timber loggia."
+      },
+      "builder_blocks": [
+        {
+          "id": "vh-specs",
+          "block_id": "core/spec-list",
+          "props": {
+            "heading": "Architectural Specifications",
+            "variant": "specs",
+            "items": [
+              { "label": "Bedrooms", "value": "4 En-Suite Bedrooms", "highlight": true },
+              { "label": "Bathrooms", "value": "4 Full + 1 Powder", "highlight": false },
+              { "label": "Interior Area", "value": "340 m²", "highlight": true },
+              { "label": "Land Plot", "value": "520 m² Private Compound", "highlight": false },
+              { "label": "Title & Tenure", "value": "Freehold Pink Book", "highlight": false },
+              { "label": "Completion", "value": "Completed 2024", "highlight": false }
+            ]
+          }
+        },
+        {
+          "id": "vh-narrative",
+          "block_id": "core/text",
+          "props": {
+            "content": "<h2>Architectural Narrative</h2><p>Positioned along a quiet residential lane in Thao Dien, <strong>The Veranda House</strong> reinterprets Southern Vietnamese passive climate principles through restrained contemporary proportions. A continuous deep timber veranda filters morning glare across board-formed concrete soffits while guiding river breezes naturally through an internal reflecting courtyard.</p><p>Materially honest throughout, poured terrazzo slabs meet hand-troweled mineral lime walls and oil-rubbed Burmese teak joinery, creating tactile calm from the street entrance to the shaded upper suites.</p>"
+          }
+        },
+        {
+          "id": "vh-features",
+          "block_id": "core/feature-list",
+          "props": {
+            "columns": { "desktop": 2, "tablet": 2, "mobile": 1 },
+            "variant": "cards",
+            "items": [
+              { "icon": "sun", "title": "Passive Louver Shading", "description": "Adjustable Burmese teak screens cut afternoon heat load while preserving cross-breeze airflow." },
+              { "icon": "droplets", "title": "16m Basalt Courtyard Pool", "description": "Thermal-cooling lap pool framed by natural black basalt stone and mature frangipani plantings." },
+              { "icon": "layers", "title": "Mineral Lime & Terrazzo", "description": "Breathable lime plaster surfaces paired with custom white-aggregate poured terrazzo floors." },
+              { "icon": "book-open", "title": "Dedicated Library Pavilion", "description": "Quiet rear studio wing separated from the main living hall by a planted moss lightwell." }
+            ]
+          }
+        },
+        {
+          "id": "vh-floorplan-heading",
+          "block_id": "core/heading",
+          "props": {
+            "level": "h2",
+            "text": "Architectural Floor Plans",
+            "size": "2xl",
+            "font_family": "heading"
+          }
+        },
+        {
+          "id": "vh-floorplan-tabs",
+          "block_id": "core/tabs",
+          "props": {
+            "style": "boxed",
+            "default_tab": 1,
+            "aria_label": "Veranda House Floor Plans"
+          },
+          "children": [
+            {
+              "id": "vh-tab-ground",
+              "block_id": "core/tab-panel",
+              "props": { "title": "Ground Floor (190 m²)" },
+              "children": [
+                {
+                  "id": "vh-plan-ground-html",
+                  "block_id": "core/html",
+                  "props": {
+                    "html": "<div class=\"rounded-lg bg-[#F6F4EF] border border-[#C1C8C5]/70 p-6\"><svg viewBox=\"0 0 760 360\" class=\"w-full h-auto\" role=\"img\" aria-label=\"Ground floor architectural schematic of The Veranda House\"><rect x=\"20\" y=\"20\" width=\"720\" height=\"320\" fill=\"#FFFFFF\" stroke=\"#163A34\" stroke-width=\"2\"/><rect x=\"40\" y=\"40\" width=\"240\" height=\"160\" fill=\"#F6F4EF\" stroke=\"#4B5E59\" stroke-width=\"1.2\"/><text x=\"160\" y=\"120\" text-anchor=\"middle\" fill=\"#00241F\" font-size=\"14\" font-weight=\"600\">Living &amp; Hearth Hall</text><rect x=\"295\" y=\"40\" width=\"200\" height=\"120\" fill=\"#E6F0EC\" stroke=\"#163A34\" stroke-width=\"1.2\"/><text x=\"395\" y=\"104\" text-anchor=\"middle\" fill=\"#163A34\" font-size=\"13\" font-weight=\"600\">16m Courtyard Lap Pool</text><rect x=\"510\" y=\"40\" width=\"210\" height=\"160\" fill=\"#F6F4EF\" stroke=\"#4B5E59\" stroke-width=\"1.2\"/><text x=\"615\" y=\"120\" text-anchor=\"middle\" fill=\"#00241F\" font-size=\"14\" font-weight=\"600\">Dining &amp; Teak Kitchen</text><rect x=\"40\" y=\"215\" width=\"455\" height=\"105\" fill=\"#FFFFFF\" stroke=\"#C68B59\" stroke-width=\"1.4\" stroke-dasharray=\"5 3\"/><text x=\"268\" y=\"272\" text-anchor=\"middle\" fill=\"#845326\" font-size=\"13\" font-weight=\"600\">Shaded Louver Veranda &amp; Garden Entry</text><rect x=\"510\" y=\"215\" width=\"210\" height=\"105\" fill=\"#F6F4EF\" stroke=\"#4B5E59\" stroke-width=\"1.2\"/><text x=\"615\" y=\"272\" text-anchor=\"middle\" fill=\"#00241F\" font-size=\"13\" font-weight=\"600\">Library Studio Wing</text></svg><p class=\"text-xs text-[#414846] mt-3 mb-0\">Scale schematic · Ground Level 190 m² interior + 145 m² courtyard &amp; lap pool.</p></div>"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "vh-tab-upper",
+              "block_id": "core/tab-panel",
+              "props": { "title": "Upper Level (150 m²)" },
+              "children": [
+                {
+                  "id": "vh-plan-upper-html",
+                  "block_id": "core/html",
+                  "props": {
+                    "html": "<div class=\"rounded-lg bg-[#F6F4EF] border border-[#C1C8C5]/70 p-6\"><svg viewBox=\"0 0 760 360\" class=\"w-full h-auto\" role=\"img\" aria-label=\"Upper level architectural schematic of The Veranda House\"><rect x=\"20\" y=\"20\" width=\"720\" height=\"320\" fill=\"#FFFFFF\" stroke=\"#163A34\" stroke-width=\"2\"/><rect x=\"40\" y=\"40\" width=\"280\" height=\"180\" fill=\"#F6F4EF\" stroke=\"#163A34\" stroke-width=\"1.2\"/><text x=\"180\" y=\"132\" text-anchor=\"middle\" fill=\"#00241F\" font-size=\"14\" font-weight=\"600\">Primary River Suite &amp; Terrace</text><rect x=\"335\" y=\"40\" width=\"190\" height=\"135\" fill=\"#FFFFFF\" stroke=\"#4B5E59\" stroke-width=\"1.2\"/><text x=\"430\" y=\"112\" text-anchor=\"middle\" fill=\"#00241F\" font-size=\"13\" font-weight=\"600\">Double-Height Void</text><rect x=\"540\" y=\"40\" width=\"180\" height=\"135\" fill=\"#F6F4EF\" stroke=\"#4B5E59\" stroke-width=\"1.2\"/><text x=\"630\" y=\"112\" text-anchor=\"middle\" fill=\"#00241F\" font-size=\"13\" font-weight=\"600\">Suite II · Courtyard</text><rect x=\"40\" y=\"235\" width=\"330\" height=\"85\" fill=\"#F6F4EF\" stroke=\"#4B5E59\" stroke-width=\"1.2\"/><text x=\"205\" y=\"282\" text-anchor=\"middle\" fill=\"#00241F\" font-size=\"13\" font-weight=\"600\">Suite III &amp; Study Gallery</text><rect x=\"385\" y=\"190\" width=\"335\" height=\"130\" fill=\"#F6F4EF\" stroke=\"#C68B59\" stroke-width=\"1.2\"/><text x=\"552\" y=\"260\" text-anchor=\"middle\" fill=\"#845326\" font-size=\"13\" font-weight=\"600\">Suite IV &amp; Canopy Loggia</text></svg><p class=\"text-xs text-[#414846] mt-3 mb-0\">Scale schematic · Upper Level 150 m² private quarters with perimeter louvered loggia.</p></div>"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "vh-gallery-heading",
+          "block_id": "core/heading",
+          "props": {
+            "level": "h2",
+            "text": "Residence Photo Study",
+            "size": "2xl",
+            "font_family": "heading"
+          }
+        },
+        {
+          "id": "vh-gallery",
+          "block_id": "core/gallery",
+          "props": {
+            "images": ["$media:img-45", "$media:img-39", "$media:img-18", "$media:img-41", "$media:img-33"],
+            "captions": "16m Basalt Courtyard Pool & Teak Veranda\nDouble-Height Living Hall\nGarden Pavilion Wing\nPrimary Canopy Suite\nMonsoon Lightwell Court",
+            "layout": "grid",
+            "columns": "3",
+            "gap": "16",
+            "aspect_ratio": "4_3",
+            "radius": "md",
+            "lightbox": true,
+            "show_captions": true
+          }
+        }
+      ]
+    },
+    {
+      "content_type": "property",
+      "slug": "the-banyan-pavilion",
+      "title": "The Banyan Pavilion",
+      "status": "published",
+      "excerpt": "Low-slung modernist pavilion anchored by an ancient banyan tree, deep eaves, and natural cross-ventilation.",
+      "terms": [
+        { "taxonomy": "district", "slug": "thao-dien" },
+        { "taxonomy": "property_type", "slug": "modernist-villa" }
+      ],
+      "fields": {
+        "featured_image": "$media:img-17",
+        "price": "$920,000",
+        "listing_status": "new_listing",
+        "reference_code": "ML-TD-019",
+        "location_label": "Thao Dien, District 2",
+        "bedrooms": "3 Bedrooms",
+        "bathrooms": "3 Bathrooms",
+        "area": "265 m²",
+        "land_area": "380 m²",
+        "tenure": "Freehold Title",
+        "year_built": "2023",
+        "assigned_advisor_slug": "marcus-tran",
+        "features": "Single-level pavilion living centered around a mature banyan courtyard\nTerrazzo flooring with flush aluminum-clad sliding timber doors\nPrivate plunge pool and covered outdoor dining loggia",
+        "floorplan": "265 m² single-level courtyard pavilion with three en-suite bedrooms and detached garden studio.",
+        "body": "<p>Conceived as a single-level tropical pavilion, The Banyan Pavilion wraps gently around a preserved banyan canopy. Wide cantilevered overhangs protect limestone terraces from seasonal rain while allowing soft northern light across every living room.</p>"
+      }
+    },
+    {
+      "content_type": "property",
+      "slug": "skyline-atelier",
+      "title": "Skyline Atelier",
+      "status": "published",
+      "excerpt": "Duplex architectural penthouse with 5.4-meter gallery glazing framing unobstructed bends of the Saigon River.",
+      "terms": [
+        { "taxonomy": "district", "slug": "district-1" },
+        { "taxonomy": "property_type", "slug": "penthouse-atelier" }
+      ],
+      "fields": {
+        "featured_image": "$media:img-30",
+        "price": "$1,450,000",
+        "listing_status": "for_sale",
+        "reference_code": "ML-D1-088",
+        "location_label": "Ba Son Riverfront, District 1",
+        "bedrooms": "3 Bedrooms",
+        "bathrooms": "4 Bathrooms",
+        "area": "295 m²",
+        "land_area": "Sky Terrace",
+        "tenure": "Freehold Title",
+        "year_built": "2022",
+        "assigned_advisor_slug": "elena-pham",
+        "features": "Double-height 5.4m gallery wall overlooking Saigon River bend\nCustom smoked-oak millwork and honed pietra grey stone kitchen\nPrivate wrap-around planted loggia and direct lift lobby",
+        "floorplan": "Duplex layout: lower entertaining loft, dining salon, and kitchen; upper mezzanine library and three private bedroom suites.",
+        "body": "<p>Designed for an art collector above the historic Ba Son shipyard district, Skyline Atelier balances acoustic stillness with panoramic river sightlines through bronze-anodized acoustic glazing.</p>"
+      }
+    },
+    {
+      "content_type": "property",
+      "slug": "maison-indochine-1938",
+      "title": "Maison Indochine 1938",
+      "status": "published",
+      "excerpt": "Faithfully restored interwar Indochine residence preserving original encaustic cement tiles and wrought-iron balconies.",
+      "terms": [
+        { "taxonomy": "district", "slug": "district-1" },
+        { "taxonomy": "property_type", "slug": "heritage-townhouse" }
+      ],
+      "fields": {
+        "featured_image": "$media:img-31",
+        "price": "$1,680,000",
+        "listing_status": "for_sale",
+        "reference_code": "ML-D1-038",
+        "location_label": "Da Kao Conservation Quarter, District 1",
+        "bedrooms": "4 Bedrooms",
+        "bathrooms": "3 Bathrooms",
+        "area": "310 m²",
+        "land_area": "240 m²",
+        "tenure": "Freehold Title",
+        "year_built": "1938 / Restored 2023",
+        "assigned_advisor_slug": "claire-nguyen",
+        "features": "Original hand-pressed Binh Duong encaustic cement tiles\n4.2-meter ceilings with restored louvered shutters and transom fans\nWalled private rear garden courtyard with heritage masonry arch",
+        "floorplan": "Three-level heritage townhouse with street-facing reception, internal garden atrium, and upper family quarters.",
+        "body": "<p>Standing quietly on a leafy Da Kao street, Maison Indochine 1938 underwent a two-year architectural restoration guided by heritage conservation specialists, upgrading mechanical and acoustic comfort behind authentic limewashed walls.</p>"
+      }
+    },
+    {
+      "content_type": "property",
+      "slug": "cliffside-horizon-villa",
+      "title": "Cliffside Horizon Villa",
+      "status": "published",
+      "excerpt": "Minimalist concrete coastal estate perched above granite boulders with 180-degree views of the East Sea.",
+      "terms": [
+        { "taxonomy": "district", "slug": "son-tra-da-nang" },
+        { "taxonomy": "property_type", "slug": "coastal-pavilion" }
+      ],
+      "fields": {
+        "featured_image": "$media:img-36",
+        "price": "$2,350,000",
+        "listing_status": "new_listing",
+        "reference_code": "ML-ST-011",
+        "location_label": "Son Tra Peninsula, Da Nang",
+        "bedrooms": "5 Bedrooms",
+        "bathrooms": "5 Bathrooms",
+        "area": "480 m²",
+        "land_area": "960 m²",
+        "tenure": "Long-Term Leasehold / Freehold Eligible",
+        "year_built": "2024",
+        "assigned_advisor_slug": "marcus-tran",
+        "features": "Marine-grade architectural concrete cast on natural granite bluff\nZero-edge salt-mineral infinity pool aligned to sunrise horizon\nStorm-rated recessed bronze glazing and terraced coastal garden",
+        "floorplan": "Stepped hillside sections connecting an arrival courtyard to ocean-facing living, pool deck, and five cliffside bedrooms.",
+        "body": "<p>Anchored directly into coastal granite along the Son Tra ridge, Cliffside Horizon Villa frames open maritime light through restrained horizontal planes and cool travertine terraces.</p>"
+      }
+    },
+    {
+      "content_type": "property",
+      "slug": "the-terracotta-atrium",
+      "title": "The Terracotta Atrium",
+      "status": "published",
+      "excerpt": "Architectural townhouse organized around a three-story perforated brick lightwell and hanging fern garden.",
+      "terms": [
+        { "taxonomy": "district", "slug": "thao-dien" },
+        { "taxonomy": "property_type", "slug": "heritage-townhouse" }
+      ],
+      "fields": {
+        "featured_image": "$media:img-06",
+        "price": "$1,240,000",
+        "listing_status": "under_offer",
+        "reference_code": "ML-TD-064",
+        "location_label": "Thao Dien, District 2",
+        "bedrooms": "4 Bedrooms",
+        "bathrooms": "4 Bathrooms",
+        "area": "320 m²",
+        "land_area": "220 m²",
+        "tenure": "Freehold Title",
+        "year_built": "2023",
+        "assigned_advisor_slug": "minh-tran",
+        "features": "Handmade kiln-fired Dong Nai terracotta breeze blocks\nThree-story daylight atrium with suspended steel bridge walkway\nPassive thermal chimney cooling rising through skylight vents",
+        "floorplan": "Four interconnected half-levels spiraling around a central planted atrium.",
+        "body": "<p>Rather than building edge to edge, The Terracotta Atrium carves a vertical garden core right through the center of the plan, drawing warm air upward while keeping sleeping quarters shaded and serene.</p>"
+      }
+    },
+    {
+      "content_type": "property",
+      "slug": "rue-pasteur-residence",
+      "title": "Rue Pasteur Residence",
+      "status": "published",
+      "excerpt": "Full-floor lateral apartment inside a landmark modernist block steps from District 1 parks and museums.",
+      "terms": [
+        { "taxonomy": "district", "slug": "district-1" },
+        { "taxonomy": "property_type", "slug": "penthouse-atelier" }
+      ],
+      "fields": {
+        "featured_image": "$media:img-07",
+        "price": "$1,120,000",
+        "listing_status": "for_sale",
+        "reference_code": "ML-D1-052",
+        "location_label": "Pasteur Boulevard, District 1",
+        "bedrooms": "3 Bedrooms",
+        "bathrooms": "3 Bathrooms",
+        "area": "225 m²",
+        "land_area": "Full-Floor Lateral",
+        "tenure": "Freehold Title",
+        "year_built": "2021 Renovation",
+        "assigned_advisor_slug": "claire-nguyen",
+        "features": "Continuous wrap-around veranda overlooking tamarind boulevard\nHerringbone smoked oak floors and custom steel-framed study partition\nAcoustic triple glazing and concealed radiant climate control",
+        "floorplan": "225 m² lateral plate separating social salon, library, and three rear bedrooms.",
+        "body": "<p>Occupying an entire upper floor along historic Pasteur Boulevard, this lateral residence brings house-like proportions and abundant tree-canopy views to central District 1.</p>"
+      }
+    },
+    {
+      "content_type": "property",
+      "slug": "the-banyan-courtyard-residence",
+      "title": "The Banyan Courtyard Residence",
+      "status": "published",
+      "excerpt": "Multi-pavilion private compound spanning three landscaped garden courts along a quiet Thao Dien cul-de-sac.",
+      "terms": [
+        { "taxonomy": "district", "slug": "thao-dien" },
+        { "taxonomy": "property_type", "slug": "modernist-villa" }
+      ],
+      "fields": {
+        "featured_image": "$media:img-29",
+        "price": "$3,250,000",
+        "listing_status": "for_sale",
+        "reference_code": "ML-TD-104",
+        "location_label": "Xuan Thuy Cul-de-Sac, Thao Dien",
+        "bedrooms": "5 Bedrooms",
+        "bathrooms": "6 Bathrooms",
+        "area": "560 m²",
+        "land_area": "890 m²",
+        "tenure": "Freehold Title",
+        "year_built": "2024",
+        "assigned_advisor_slug": "minh-tran",
+        "features": "Three interconnected living pavilions across 890 m² land\n20-meter courtyard pool and timber tea house\nDedicated wine vault, gallery hall, and staff quarters",
+        "floorplan": "Compound layout with main entertaining pavilion, sleeping wing, and garden guest house.",
+        "body": "<p>Designed for multi-generational calm, three pitched-roof pavilions link via covered stone walkways around lush tropical plantings.</p>"
+      }
+    },
+    {
+      "content_type": "property",
+      "slug": "son-tra-cliffside-pavilion",
+      "title": "Son Tra Cliffside Pavilion",
+      "status": "published",
+      "excerpt": "Monumental coastal sanctuary combining cantilevered travertine decks with uninterrupted ocean vistas.",
+      "terms": [
+        { "taxonomy": "district", "slug": "son-tra-da-nang" },
+        { "taxonomy": "property_type", "slug": "coastal-pavilion" }
+      ],
+      "fields": {
+        "featured_image": "$media:img-32",
+        "price": "$4,600,000",
+        "listing_status": "for_sale",
+        "reference_code": "ML-ST-004",
+        "location_label": "Son Tra Ridge, Da Nang",
+        "bedrooms": "6 Bedrooms",
+        "bathrooms": "7 Bathrooms",
+        "area": "680 m²",
+        "land_area": "1,400 m²",
+        "tenure": "Freehold Eligible",
+        "year_built": "2024",
+        "assigned_advisor_slug": "marcus-tran",
+        "features": "Cantilevered oceanfront salon with pocket bronze glazing\nPrivate elevator shaft and wellness spa terrace\nProtected headland cove access below the garden terrace",
+        "floorplan": "Three tiered cliffside pavilions embracing a cantilevered horizon deck.",
+        "body": "<p>Positioned above clear East Sea currents on Son Tra's southern flank, this signature residence merges sculpted concrete shelter with panoramic horizon light.</p>"
+      }
+    },
+    {
+      "content_type": "property",
+      "slug": "west-lake-glasshouse",
+      "title": "West Lake Glasshouse",
+      "status": "published",
+      "excerpt": "Steel-and-timber lakeside sanctuary built behind walled gardens in Hanoi's tranquil Tay Ho peninsula.",
+      "terms": [
+        { "taxonomy": "district", "slug": "tay-ho-hanoi" },
+        { "taxonomy": "property_type", "slug": "modernist-villa" }
+      ],
+      "fields": {
+        "featured_image": "$media:img-35",
+        "price": "$3,100,000",
+        "listing_status": "new_listing",
+        "reference_code": "ML-TH-021",
+        "location_label": "Quang An Peninsula, Tay Ho, Hanoi",
+        "bedrooms": "4 Bedrooms",
+        "bathrooms": "5 Bathrooms",
+        "area": "410 m²",
+        "land_area": "490 m²",
+        "tenure": "Freehold Title",
+        "year_built": "2023",
+        "assigned_advisor_slug": "elena-pham",
+        "features": "Slender blackened-steel structural frame opening onto lotus gardens\nHydronic floor heating calibrated for northern winters\nRooftop pavilion overlooking West Lake twilight reflections",
+        "floorplan": "Two glass-walled living levels topped by a quiet timber tea study.",
+        "body": "<p>Crafted for all four Hanoi seasons, West Lake Glasshouse pairs radiant stone floors and deep walnut cabinetry with delicate steel framing that dissolves into lakeside greenery.</p>"
+      }
+    },
+    {
+      "content_type": "post",
+      "slug": "the-quiet-return-of-terrazzo-and-lime-plaster",
+      "title": "The Quiet Return of Terrazzo and Lime Plaster in Contemporary Villas",
+      "status": "published",
+      "excerpt": "Why local artisans and residential architects are reviving mineral lime finishes and poured stone aggregates over synthetic cladding.",
+      "terms": [
+        { "taxonomy": "category", "slug": "material-craft" }
+      ],
+      "fields": {
+        "featured_image": "$media:img-10",
+        "eyebrow": "MATERIAL CRAFT · INTERIORS",
+        "neighborhood_slug": "district-1",
+        "summary": "Why local artisans and residential architects are reviving mineral lime finishes and poured stone aggregates over synthetic cladding.",
+        "body": "<p>Across Southern Vietnam's newly completed courtyard residences, synthetic drywall and polished porcelain are giving way to breathable mineral lime plaster and bespoke terrazzo aggregates poured onsite.</p><p>Unlike sealed coatings, lime plaster subtly regulates indoor humidity while softening harsh equatorial daylight into warm, velvety gradations throughout the afternoon.</p>"
+      }
+    },
+    {
+      "content_type": "post",
+      "slug": "designing-for-monsoon-season",
+      "title": "Designing for Monsoon Season: Water, Stone, and Canopy",
+      "status": "published",
+      "excerpt": "How recessed stone courtyards, pitched eaves, and basalt spillways turn heavy tropical rainfall into kinetic architectural theater.",
+      "terms": [
+        { "taxonomy": "category", "slug": "material-craft" }
+      ],
+      "fields": {
+        "featured_image": "$media:img-33",
+        "eyebrow": "CLIMATE DESIGN · COURTYARDS",
+        "neighborhood_slug": "thao-dien",
+        "summary": "How recessed stone courtyards, pitched eaves, and basalt spillways turn heavy tropical rainfall into kinetic architectural theater.",
+        "body": "<p>Rather than sealing a house shut against monsoon downpours, tropical modernist architects invite rain into controlled garden thresholds. Deep cantilevered eaves frame sheets of falling water above porous basalt basins that replenish subterranean gardens.</p>"
+      }
+    },
+    {
+      "content_type": "post",
+      "slug": "inside-the-ceramicists-studios",
+      "title": "Inside the Ceramicists' Studios Shaping Saigon's Tactile Interiors",
+      "status": "published",
+      "excerpt": "A studio portrait of independent wheel-thrown stoneware makers crafting architectural vessels, basins, and lighting sconces for private homes.",
+      "terms": [
+        { "taxonomy": "category", "slug": "material-craft" }
+      ],
+      "fields": {
+        "featured_image": "$media:img-21",
+        "eyebrow": "ATELIER PORTRAITS · SAIGON",
+        "neighborhood_slug": "district-1",
+        "summary": "A studio portrait of independent wheel-thrown stoneware makers crafting architectural vessels, basins, and lighting sconces for private homes.",
+        "body": "<p>In quiet courtyard workshops between Thao Dien and Binh Duong, small-batch ceramicists fire unglazed stoneware sinks, ribbed wall sconces, and table vessels calibrated to raw teak and concrete residences.</p>"
+      }
+    },
+    {
+      "content_type": "post",
+      "slug": "morning-light-along-the-saigon-river",
+      "title": "Morning Light Along the Saigon River: Inside Thao Dien's Modernist Enclaves",
+      "status": "published",
+      "excerpt": "How contemporary residential architects in Thao Dien pair deep timber verandas, cross-ventilation, and river-edge plantings to shape calm domestic life.",
+      "terms": [
+        { "taxonomy": "category", "slug": "neighborhood-guide" }
+      ],
+      "fields": {
+        "featured_image": "$media:img-14",
+        "eyebrow": "NEIGHBORHOOD GUIDE · THAO DIEN",
+        "neighborhood_slug": "thao-dien",
+        "summary": "How contemporary residential architects in Thao Dien pair deep timber verandas, cross-ventilation, and river-edge plantings to shape calm domestic life.",
+        "diptych_left": "$media:img-15",
+        "diptych_right": "$media:img-09",
+        "body": "<p>Walk through Thao Dien shortly after six in the morning and the peninsula reveals its architectural rhythm before traffic arrives. Mist lifts off the river bend while slatted Burmese teak verandas cast crisp striped shadows across hand-troweled lime walls.</p><p>Unlike dense high-rise enclaves across the river, Thao Dien's finest contemporary homes share a deep respect for microclimate: generous roof overhangs, rain-capturing interior courts, and breathable materials that age gracefully in humidity.</p><blockquote><p>“Architecture in the tropics succeeds when air and shadow become your primary building materials—not mechanical cooling.”</p><cite>— Nguyen Minh Duc, Principal Architect at Studio An</cite></blockquote><h2>Neighborhood Highlights</h2><ul><li><strong>Architecture:</strong> Quiet cul-de-sacs preserving late-1960s tropical modernist villas alongside thoughtful contemporary infill.</li><li><strong>Cafés &amp; Galleries:</strong> Independent ceramic ateliers, architectural bookshops, and courtyard roasteries along Xuan Thuy and Thao Dien Street.</li><li><strong>River Walks:</strong> Shaded morning footpaths following the western embankment toward family parks and boat piers.</li></ul>"
+      }
+    },
+    {
+      "content_type": "page",
+      "slug": "home",
+      "title": "Maison Living — Architectural Homes & Curated Living",
+      "status": "published",
+      "page_layout_key": "landing",
+      "builder_blocks": [
+        {
+          "id": "home-sec-hero",
+          "block_id": "core/section",
+          "props": {
+            "tag": "section",
+            "content_width": "full",
+            "padding": { "top": 0, "right": 0, "bottom": 0, "left": 0 }
+          },
+          "children": [
+            {
+              "id": "home-row-hero",
+              "block_id": "core/row",
+              "props": { "columns": 1, "gap": 0 },
+              "children": [
+                {
+                  "id": "home-col-hero",
+                  "block_id": "core/column",
+                  "props": { "span": 12 },
+                  "children": [
+                    {
+                      "id": "home-part-hero",
+                      "block_id": "core/template-part",
+                      "props": { "part_key": "home-featured-residence" }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "home-sec-portfolio",
+          "block_id": "core/section",
+          "props": {
+            "tag": "section",
+            "content_width": "full",
+            "padding": { "top": 0, "right": 0, "bottom": 0, "left": 0 }
+          },
+          "children": [
+            {
+              "id": "home-row-portfolio",
+              "block_id": "core/row",
+              "props": { "columns": 1, "gap": 0 },
+              "children": [
+                {
+                  "id": "home-col-portfolio",
+                  "block_id": "core/column",
+                  "props": { "span": 12 },
+                  "children": [
+                    {
+                      "id": "home-part-portfolio",
+                      "block_id": "core/template-part",
+                      "props": { "part_key": "home-portfolio-grid" }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "home-sec-journal",
+          "block_id": "core/section",
+          "props": {
+            "tag": "section",
+            "content_width": "full",
+            "padding": { "top": 0, "right": 0, "bottom": 0, "left": 0 }
+          },
+          "children": [
+            {
+              "id": "home-row-journal",
+              "block_id": "core/row",
+              "props": { "columns": 1, "gap": 0 },
+              "children": [
+                {
+                  "id": "home-col-journal",
+                  "block_id": "core/column",
+                  "props": { "span": 12 },
+                  "children": [
+                    {
+                      "id": "home-part-journal",
+                      "block_id": "core/template-part",
+                      "props": { "part_key": "home-journal-band" }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "home-sec-advisors",
+          "block_id": "core/section",
+          "props": {
+            "tag": "section",
+            "content_width": "full",
+            "padding": { "top": 0, "right": 0, "bottom": 0, "left": 0 }
+          },
+          "children": [
+            {
+              "id": "home-row-advisors",
+              "block_id": "core/row",
+              "props": { "columns": 1, "gap": 0 },
+              "children": [
+                {
+                  "id": "home-col-advisors",
+                  "block_id": "core/column",
+                  "props": { "span": 12 },
+                  "children": [
+                    {
+                      "id": "home-part-advisors",
+                      "block_id": "core/template-part",
+                      "props": { "part_key": "home-advisors-band" }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "home-sec-cta",
+          "block_id": "core/section",
+          "props": {
+            "tag": "section",
+            "content_width": "wide",
+            "surface": "brand",
+            "spacing_y": "xl"
+          },
+          "children": [
+            {
+              "id": "home-row-cta",
+              "block_id": "core/row",
+              "props": {
+                "layout_mode": "grid_12",
+                "gap": { "desktop": 32, "tablet": 24, "mobile": 16 },
+                "v_align": "center"
+              },
+              "children": [
+                {
+                  "id": "home-col-cta-copy",
+                  "block_id": "core/column",
+                  "props": { "span": { "desktop": 8, "tablet": 7, "mobile": 12 } },
+                  "children": [
+                    {
+                      "id": "home-cta-title",
+                      "block_id": "core/heading",
+                      "props": {
+                        "level": "h2",
+                        "text": "Private Viewings & Architectural Valuation",
+                        "size": "3xl",
+                        "font_family": "heading"
+                      }
+                    },
+                    {
+                      "id": "home-cta-copy",
+                      "block_id": "core/text",
+                      "props": {
+                        "content": "Connect directly with Maison Living partners to schedule a discreet architectural walkthrough or commission a bespoke market valuation."
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "home-col-cta-btn",
+                  "block_id": "core/column",
+                  "props": { "span": { "desktop": 4, "tablet": 5, "mobile": 12 } },
+                  "children": [
+                    {
+                      "id": "home-cta-btn",
+                      "block_id": "core/button",
+                      "props": {
+                        "link_source": "custom",
+                        "cta": {
+                          "url": "/advisors#private-valuation",
+                          "label": "Schedule Private Viewing",
+                          "new_tab": false,
+                          "nofollow": false
+                        },
+                        "variant": "secondary",
+                        "size": "lg"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "content_type": "page",
+      "slug": "advisors",
+      "title": "Neighborhood Guides & Property Advisors",
+      "status": "published",
+      "page_layout_key": "full_width",
+      "builder_blocks": [
+        {
+          "id": "adv-sec-hero",
+          "block_id": "core/section",
+          "props": {
+            "tag": "section",
+            "content_width": "wide",
+            "surface": "alt",
+            "spacing_y": "lg"
+          },
+          "children": [
+            {
+              "id": "adv-row-hero",
+              "block_id": "core/row",
+              "props": { "columns": 1, "gap": 0 },
+              "children": [
+                {
+                  "id": "adv-col-hero",
+                  "block_id": "core/column",
+                  "props": { "span": 12 },
+                  "children": [
+                    {
+                      "id": "adv-eyebrow",
+                      "block_id": "core/badge",
+                      "props": {
+                        "text": "LOCAL EXPERTISE & PRIVATE REPRESENTATION",
+                        "variant": "eyebrow",
+                        "tone": "primary"
+                      }
+                    },
+                    {
+                      "id": "adv-title",
+                      "block_id": "core/heading",
+                      "props": {
+                        "level": "h1",
+                        "text": "Neighborhood Guides & Property Advisors",
+                        "size": "4xl",
+                        "font_family": "heading"
+                      }
+                    },
+                    {
+                      "id": "adv-intro",
+                      "block_id": "core/text",
+                      "props": {
+                        "content": "Explore Saigon and coastal architectural districts through our curated neighborhood dossiers, or partner directly with our senior advisors."
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "adv-sec-guides",
+          "block_id": "core/section",
+          "props": {
+            "tag": "section",
+            "content_width": "wide",
+            "spacing_y": "lg"
+          },
+          "children": [
+            {
+              "id": "adv-row-guides-hdr",
+              "block_id": "core/row",
+              "props": { "columns": 1, "gap": 0 },
+              "children": [
+                {
+                  "id": "adv-col-guides-hdr",
+                  "block_id": "core/column",
+                  "props": { "span": 12 },
+                  "children": [
+                    {
+                      "id": "adv-guides-heading",
+                      "block_id": "core/heading",
+                      "props": {
+                        "level": "h2",
+                        "text": "Featured Neighborhood Guides",
+                        "size": "3xl",
+                        "font_family": "heading"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "adv-row-guides-cards",
+              "block_id": "core/row",
+              "props": {
+                "columns": { "desktop": 3, "tablet": 2, "mobile": 1 },
+                "gap": { "desktop": 28, "tablet": 20, "mobile": 16 }
+              },
+              "children": [
+                {
+                  "id": "adv-guide-td",
+                  "block_id": "core/column",
+                  "props": { "span": 4 },
+                  "children": [
+                    {
+                      "id": "adv-guide-td-img",
+                      "block_id": "core/image",
+                      "props": {
+                        "image": "$media:img-22",
+                        "alt": "Thao Dien Riverfront leafy enclave",
+                        "aspect_ratio": "4_3",
+                        "object_fit": "cover",
+                        "radius": "md"
+                      }
+                    },
+                    {
+                      "id": "adv-guide-td-title",
+                      "block_id": "core/heading",
+                      "props": {
+                        "level": "h3",
+                        "text": "Thao Dien Riverfront",
+                        "size": "xl",
+                        "font_family": "heading"
+                      }
+                    },
+                    {
+                      "id": "adv-guide-td-copy",
+                      "block_id": "core/text",
+                      "props": {
+                        "content": "Quiet riverside compounds, mature banyan lanes, and tropical modernist architecture."
+                      }
+                    },
+                    {
+                      "id": "adv-guide-td-btn",
+                      "block_id": "core/button",
+                      "props": {
+                        "link_source": "custom",
+                        "cta": {
+                          "url": "/districts/thao-dien",
+                          "label": "View Thao Dien Listings",
+                          "new_tab": false,
+                          "nofollow": false
+                        },
+                        "variant": "outline",
+                        "size": "md"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "adv-guide-d1",
+                  "block_id": "core/column",
+                  "props": { "span": 4 },
+                  "children": [
+                    {
+                      "id": "adv-guide-d1-img",
+                      "block_id": "core/image",
+                      "props": {
+                        "image": "$media:img-23",
+                        "alt": "Historic French Quarter District 1 facade",
+                        "aspect_ratio": "4_3",
+                        "object_fit": "cover",
+                        "radius": "md"
+                      }
+                    },
+                    {
+                      "id": "adv-guide-d1-title",
+                      "block_id": "core/heading",
+                      "props": {
+                        "level": "h3",
+                        "text": "Historic French Quarter, District 1",
+                        "size": "xl",
+                        "font_family": "heading"
+                      }
+                    },
+                    {
+                      "id": "adv-guide-d1-copy",
+                      "block_id": "core/text",
+                      "props": {
+                        "content": "Restored Indochine townhouses, tamarind boulevards, and lateral skyline residences."
+                      }
+                    },
+                    {
+                      "id": "adv-guide-d1-btn",
+                      "block_id": "core/button",
+                      "props": {
+                        "link_source": "custom",
+                        "cta": {
+                          "url": "/districts/district-1",
+                          "label": "View District 1 Listings",
+                          "new_tab": false,
+                          "nofollow": false
+                        },
+                        "variant": "outline",
+                        "size": "md"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "adv-guide-st",
+                  "block_id": "core/column",
+                  "props": { "span": 4 },
+                  "children": [
+                    {
+                      "id": "adv-guide-st-img",
+                      "block_id": "core/image",
+                      "props": {
+                        "image": "$media:img-32",
+                        "alt": "Son Tra Coastal Ridge overlooking East Sea",
+                        "aspect_ratio": "4_3",
+                        "object_fit": "cover",
+                        "radius": "md"
+                      }
+                    },
+                    {
+                      "id": "adv-guide-st-title",
+                      "block_id": "core/heading",
+                      "props": {
+                        "level": "h3",
+                        "text": "Son Tra Coastal Ridge",
+                        "size": "xl",
+                        "font_family": "heading"
+                      }
+                    },
+                    {
+                      "id": "adv-guide-st-copy",
+                      "block_id": "core/text",
+                      "props": {
+                        "content": "Granite headland estates cantilevered toward clear horizons along Da Nang's coast."
+                      }
+                    },
+                    {
+                      "id": "adv-guide-st-btn",
+                      "block_id": "core/button",
+                      "props": {
+                        "link_source": "custom",
+                        "cta": {
+                          "url": "/districts/son-tra-da-nang",
+                          "label": "View Son Tra Listings",
+                          "new_tab": false,
+                          "nofollow": false
+                        },
+                        "variant": "outline",
+                        "size": "md"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "adv-sec-team",
+          "block_id": "core/section",
+          "props": {
+            "tag": "section",
+            "content_width": "full",
+            "padding": { "top": 0, "right": 0, "bottom": 0, "left": 0 }
+          },
+          "children": [
+            {
+              "id": "adv-row-team",
+              "block_id": "core/row",
+              "props": { "columns": 1, "gap": 0 },
+              "children": [
+                {
+                  "id": "adv-col-team",
+                  "block_id": "core/column",
+                  "props": { "span": 12 },
+                  "children": [
+                    {
+                      "id": "adv-part-team",
+                      "block_id": "core/template-part",
+                      "props": { "part_key": "home-advisors-band" }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "private-valuation",
+          "block_id": "core/section",
+          "props": {
+            "tag": "section",
+            "content_width": "wide",
+            "surface": "alt",
+            "spacing_y": "xl"
+          },
+          "children": [
+            {
+              "id": "adv-row-val",
+              "block_id": "core/row",
+              "props": {
+                "layout_mode": "grid_12",
+                "gap": { "desktop": 36, "tablet": 24, "mobile": 20 },
+                "v_align": "start"
+              },
+              "children": [
+                {
+                  "id": "adv-col-val-copy",
+                  "block_id": "core/column",
+                  "props": { "span": { "desktop": 5, "tablet": 5, "mobile": 12 } },
+                  "meta": { "class_name": "bg-[#163A34] text-[#C4EAE1] rounded-lg p-7 lg:p-9" },
+                  "children": [
+                    {
+                      "id": "adv-val-heading",
+                      "block_id": "core/heading",
+                      "props": {
+                        "level": "h2",
+                        "text": "Sell or List Your Architectural Home",
+                        "size": "3xl",
+                        "font_family": "heading",
+                        "color": "#FFFFFF"
+                      }
+                    },
+                    {
+                      "id": "adv-val-text",
+                      "block_id": "core/text",
+                      "props": {
+                        "content": "<p>Commission an architectural valuation, bespoke editorial photography, and discreet placement with qualified design-minded collectors.</p>"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "adv-col-val-form",
+                  "block_id": "core/column",
+                  "props": { "span": { "desktop": 7, "tablet": 7, "mobile": 12 } },
+                  "meta": { "class_name": "bg-white rounded-lg p-7 lg:p-9 border border-[#C1C8C5]/70" },
+                  "children": [
+                    {
+                      "id": "adv-val-form-heading",
+                      "block_id": "core/heading",
+                      "props": {
+                        "level": "h3",
+                        "text": "Request a Private Valuation",
+                        "size": "2xl",
+                        "font_family": "heading"
+                      }
+                    },
+                    {
+                      "id": "adv-val-form",
+                      "block_id": "core/contact-form",
+                      "props": {
+                        "form_id": "$form:private-valuation",
+                        "submit_label": "Request Private Valuation"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "content_type": "page",
+      "slug": "privacy-policy",
+      "title": "Privacy Policy",
+      "status": "published",
+      "page_layout_key": "default",
+      "fields": {
+        "body": "<p>Maison Living respects client confidentiality across all private viewing and property valuation inquiries. Contact details submitted through our forms are used exclusively by our senior advisory team to coordinate architectural tours, documentation delivery, and confidential property representation.</p><p>We never sell, rent, or distribute client correspondence to third parties.</p>"
+      }
+    },
+    {
+      "content_type": "page",
+      "slug": "terms-of-service",
+      "title": "Terms of Service",
+      "status": "published",
+      "page_layout_key": "default",
+      "fields": {
+        "body": "<p>Architectural floor areas, land dimensions, and restoration histories presented in Maison Living property dossiers are compiled from certified survey documentation and architectural archives. Independent technical and legal inspection is facilitated for every private acquisition.</p>"
+      }
+    }
+  ],
+  "menus": [
+    {
+      "key": "primary",
+      "title": "Primary Navigation",
+      "slot": "primary",
+      "items": [
+        { "label": "Properties", "url": "/properties" },
+        { "label": "Neighborhoods", "url": "/districts/thao-dien" },
+        { "label": "Living Journal", "url": "/posts" },
+        { "label": "Advisors", "url": "/advisors" }
+      ]
+    }
+  ],
+  "reading": {
+    "home_page_slug": "home"
+  }
+}

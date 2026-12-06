@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "the-meridian/header-brand",
+  "title": "Broadsheet Masthead Title",
+  "category": "template",
+  "icon": "type",
+  "render": "render.html",
+  "allowed_contexts": ["*"],
+  "fields": [
+    {
+      "type": "text",
+      "key": "custom_title",
+      "label": "Custom Masthead Title (optional)",
+      "default": "",
+      "max_chars": 80
+    }
+  ]
+}

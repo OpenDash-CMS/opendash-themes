@@ -1,0 +1,11 @@
+IBM Plex Sans
+License: SIL Open Font License, Version 1.1 (OFL-1.1)
+Self-hosted .woff2 subsets (latin, latin-ext, vietnamese) packaged locally.
+
+IBM Plex Serif
+License: SIL Open Font License, Version 1.1 (OFL-1.1)
+Self-hosted .woff2 subsets (latin, latin-ext, vietnamese) packaged locally.
+
+JetBrains Mono
+License: SIL Open Font License, Version 1.1 (OFL-1.1)
+Self-hosted .woff2 subsets (latin, latin-ext, vietnamese) packaged locally.

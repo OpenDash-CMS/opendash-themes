@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "title": "Warm Daylight Hero & Care Principles",
+  "category": "hero",
+  "description": "Calm pastel clinic hero with eyebrow badge, dual CTA buttons, and 4 care principle cards.",
+  "blocks": [
+    {
+      "id": "pat-hero-sec",
+      "block_id": "core/section",
+      "props": {
+        "tag": "section",
+        "content_width": "boxed",
+        "padding": { "desktop": { "top": 56, "right": 32, "bottom": 40, "left": 32 }, "mobile": { "top": 36, "right": 16, "bottom": 28, "left": 16 } }
+      },
+      "meta": { "class_name": "aura-hero-section max-w-7xl mx-auto" },
+      "children": [
+        {
+          "id": "pat-hero-row",
+          "block_id": "core/row",
+          "props": { "columns": 1, "gap": 24 },
+          "children": [
+            {
+              "id": "pat-hero-col",
+              "block_id": "core/column",
+              "props": { "span": 12 },
+              "children": [
+                {
+                  "id": "pat-hero-badge",
+                  "block_id": "core/badge",
+                  "props": { "text": "Preventive & Restorative Studio", "variant": "subtle", "tone": "warning", "size": "sm" },
+                  "meta": { "class_name": "aura-hero-badge" }
+                },
+                {
+                  "id": "pat-hero-title",
+                  "block_id": "core/heading",
+                  "props": { "level": "h1", "text": "Gentle, transparent dental care designed to feel calm.", "size": "4xl", "weight": "bold" },
+                  "meta": { "class_name": "aura-hero-heading mt-4 max-w-3xl" }
+                },
+                {
+                  "id": "pat-hero-lead",
+                  "block_id": "core/text",
+                  "props": { "content": "<p>Unhurried appointments, clear upfront pricing, and quiet sunlit treatment rooms. We focus on preventive wellness so every visit feels predictable and comfortable.</p>", "font_size": "lg", "tone": "muted" },
+                  "meta": { "class_name": "max-w-2xl mt-4" }
+                },
+                {
+                  "id": "pat-hero-ctas",
+                  "block_id": "core/stack",
+                  "props": { "direction": "row", "wrap": true, "gap": 12, "align": "center" },
+                  "meta": { "class_name": "pt-4" },
+                  "children": [
+                    {
+                      "id": "pat-hero-cta-1",
+                      "block_id": "core/button",
+                      "props": { "cta": { "url": "/locations#appointment-form", "label": "Request an Appointment", "new_tab": false, "nofollow": false }, "variant": "primary", "size": "lg", "radius": "lg" }
+                    },
+                    {
+                      "id": "pat-hero-cta-2",
+                      "block_id": "core/button",
+                      "props": { "cta": { "url": "/treatments", "label": "Explore Treatments", "new_tab": false, "nofollow": false }, "variant": "outline", "size": "lg", "radius": "lg" }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pat-principles-sec",
+      "block_id": "core/section",
+      "props": {
+        "tag": "section",
+        "content_width": "boxed",
+        "padding": { "desktop": { "top": 0, "right": 32, "bottom": 56, "left": 32 }, "mobile": { "top": 0, "right": 16, "bottom": 40, "left": 16 } }
+      },
+      "meta": { "class_name": "aura-principles max-w-7xl mx-auto" },
+      "children": [
+        {
+          "id": "pat-principles-row",
+          "block_id": "core/row",
+          "props": { "columns": 1, "gap": 16 },
+          "children": [
+            {
+              "id": "pat-principles-col",
+              "block_id": "core/column",
+              "props": { "span": 12 },
+              "children": [
+                {
+                  "id": "pat-principles-list",
+                  "block_id": "core/feature-list",
+                  "props": {
+                    "columns": { "desktop": 4, "tablet": 2, "mobile": 1 },
+                    "variant": "cards",
+                    "icon_default": "check-circle",
+                    "items": [
+                      { "icon": "file-text", "title": "Upfront Fee Estimates", "description": "" },
+                      { "icon": "shield", "title": "Digital Low-Dose Scans", "description": "" },
+                      { "icon": "clock", "title": "Unrushed 45-Min Visits", "description": "" },
+                      { "icon": "calendar", "title": "Evening & Weekend Hours", "description": "" }
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

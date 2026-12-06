@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "id": "maison-living/footer-brand",
+  "title": "Footer Brand & Studio",
+  "category": "layout",
+  "icon": "map-pin",
+  "render": "render.html",
+  "supports_children": false,
+  "allowed_contexts": ["*"],
+  "fields": []
+}

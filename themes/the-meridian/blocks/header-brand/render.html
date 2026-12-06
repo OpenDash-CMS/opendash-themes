@@ -1,0 +1,6 @@
+{% set brand_label = custom_title if custom_title else (options.brand_title | default("The Meridian", true) if (not site.title or site.title == "OpenDash") else site.title) %}
+<div class="tm-header-brand flex items-center justify-center">
+  <a href="{{ locale.home_url | default('/', true) }}" class="tm-brand-link no-underline">
+    <span class="tm-brand-title">{{ brand_label }}</span>
+  </a>
+</div>

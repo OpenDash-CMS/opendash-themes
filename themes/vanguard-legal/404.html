@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="{{ locale.language_tag }}" dir="{{ locale.direction }}" data-theme-locale="{{ locale.code }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+{{ od_head() }}
+</head>
+<body class="bg-[#F9F8F5] text-[#1A1C1A]">
+{{ od_part("header") }}
+<main id="main-content" class="min-h-[60vh] vl-container py-16 lg:py-24">
+<!-- od:layout {"key":"main"} -->
+<!-- od:core/section {"id":"sec-404","props":{"tag":"section","content_width":"full","padding":{"top":0,"right":0,"bottom":0,"left":0}}} -->
+<!-- od:core/row {"id":"row-404","props":{"columns":1,"gap":16}} -->
+<!-- od:core/column {"id":"col-404","props":{"span":12}} -->
+<!-- od:core/heading {"id":"hd-404","props":{"level":"h1","text":"404 — Document or Advisory Not Found","size":"4xl"}} /-->
+<!-- od:core/text {"id":"txt-404","props":{"content":"<p>The page, practice briefing, or advisory note requested could not be located or has not been published. Search our knowledge base or return to a primary directory.</p>","font_size":"lg"}} /-->
+<!-- od:core/search-form {"id":"search-404","props":{"submit_label":"Search","show_type_filter":true,"placeholder":"Search legal briefings or practice areas..."}} /-->
+<!-- od:core/stack {"id":"stack-404","props":{"direction":"row","gap":12,"align":"center","wrap":true}} -->
+<!-- od:core/button {"id":"btn-404-home","props":{"cta":{"url":"/","label":"Return Home","new_tab":false,"nofollow":false},"variant":"primary"}} /-->
+<!-- od:core/button {"id":"btn-404-practices","props":{"cta":{"url":"/practices","label":"Practice Areas","new_tab":false,"nofollow":false},"variant":"outline"}} /-->
+<!-- od:core/button {"id":"btn-404-insights","props":{"cta":{"url":"/insights","label":"Legal Insights","new_tab":false,"nofollow":false},"variant":"outline"}} /-->
+<!-- od:core/button {"id":"btn-404-contact","props":{"cta":{"url":"/contact","label":"Regional Offices","new_tab":false,"nofollow":false},"variant":"outline"}} /-->
+<!-- /od:core/stack -->
+<!-- /od:core/column -->
+<!-- /od:core/row -->
+<!-- /od:core/section -->
+<!-- /od:layout -->
+</main>
+{{ od_part("footer") }}
+{{ od_footer() }}
+</body>
+</html>

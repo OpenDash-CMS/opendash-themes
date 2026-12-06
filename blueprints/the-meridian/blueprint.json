@@ -1,0 +1,1028 @@
+{
+  "blueprint_version": 1,
+  "site": {
+    "title": "The Meridian",
+    "tagline": "Independent Print & Digital Broadsheet covering Design, Cities, Systems, and Culture.",
+    "timezone": "UTC"
+  },
+  "theme": {
+    "activate": "folder:the-meridian",
+    "options": {
+      "issue_dateline": "ISSUE 48 · WINTER 2026",
+      "edition_note": "PRINT BROADSHEET & DIGITAL EDITION",
+      "dossier_eyebrow": "SPECIAL EDITORIAL DOSSIER",
+      "dossier_heading": "The Architecture of Daily Work",
+      "dossier_intro": "Three dispatches examining physical studios, neighborhood bookshops, and quiet typographic craft in an era of relentless speed.",
+      "masthead_subline": "Independent Print & Digital Broadsheet · Design · Cities · Systems · Culture",
+      "pitch_contact_email": "desk@themeridian.press",
+      "enable_reading_progress": true
+    }
+  },
+  "media": [
+    {
+      "key": "hero-craft",
+      "file": "seed-media/img-01.webp",
+      "title": "Sunlit Editorial Craft Desk",
+      "alt": "Editorial photograph of a sunlit architect and writer's timber desk with reference monographs, drafting tools, and linen notebooks."
+    },
+    {
+      "key": "kyoto-bookshops",
+      "file": "seed-media/img-02.webp",
+      "title": "Kyoto Timber Bookshop Interior",
+      "alt": "Interior photograph of a serene cedar timber bookshop in Kyoto with art monographs and diffused daylight through shoji screens."
+    },
+    {
+      "key": "vietnamese-type",
+      "file": "seed-media/img-03.webp",
+      "title": "Vietnamese Movable Metal Type",
+      "alt": "Macro photograph of metal movable type and crisp off-white broadsheet proofs displaying Vietnamese diacritical marks."
+    },
+    {
+      "key": "swiss-posters",
+      "file": "seed-media/img-04.webp",
+      "title": "Swiss Modernist Grid Exhibition",
+      "alt": "Minimalist photograph of a Swiss modernist poster exhibition with geometric black grid typography on archival paper."
+    },
+    {
+      "key": "tokyo-listening",
+      "file": "seed-media/img-05.webp",
+      "title": "Tokyo Vinyl Listening Bar",
+      "alt": "Photograph of an independent vinyl listening room in Tokyo with warm walnut shelving and an analog tube amplifier."
+    },
+    {
+      "key": "water-telemetry",
+      "file": "seed-media/img-06.webp",
+      "title": "Municipal Water Telemetry Gauges",
+      "alt": "Architectural photograph of a municipal water filtration control room with analog pressure gauges and brushed steel piping."
+    },
+    {
+      "key": "european-plazas",
+      "file": "seed-media/img-07.webp",
+      "title": "Pedestrian Cobblestone Plaza",
+      "alt": "Photograph of a pedestrianized European cobblestone plaza shaded by mature plane trees with cyclists in calm morning light."
+    },
+    {
+      "key": "braun-clock",
+      "file": "seed-media/img-08.webp",
+      "title": "Classic Braun Desk Instruments",
+      "alt": "Close-up studio photograph of a minimalist Dieter Rams-era desk clock and matte aluminum calculator on a neutral grey surface."
+    },
+    {
+      "key": "vandercook-press",
+      "file": "seed-media/img-09.webp",
+      "title": "Vandercook Proof Press Studio",
+      "alt": "High-contrast black and white photograph of a small-press studio with a Vandercook cylinder press and hanging broadsheet proofs."
+    },
+    {
+      "key": "archival-reading",
+      "file": "seed-media/img-10.webp",
+      "title": "Archival Library Reading Room",
+      "alt": "Photograph of an archival library reading room furnished with oak tables, green banker lamps, and wooden card catalog drawers."
+    },
+    {
+      "key": "amsterdam-bridge",
+      "file": "seed-media/img-11.webp",
+      "title": "Amsterdam Timber Canal Bridge",
+      "alt": "Architectural photograph of a timber-framed pedestrian footbridge spanning an urban canal in Amsterdam under overcast sky."
+    },
+    {
+      "key": "nordic-library",
+      "file": "seed-media/img-16.webp",
+      "title": "Nordic Cross-Laminated Timber Library",
+      "alt": "Architectural photograph of a Nordic public library built with warm cross-laminated timber beams and tall winter daylight windows."
+    },
+    {
+      "key": "filtration-turbine",
+      "file": "seed-media/img-22.webp",
+      "title": "Brutalist Water Filtration Hall",
+      "alt": "Wide-angle architectural photograph of a concrete municipal water filtration turbine hall with steel catwalks and repeating pipes."
+    },
+    {
+      "key": "grid-control",
+      "file": "seed-media/img-23.webp",
+      "title": "Municipal Power Grid Control Desk",
+      "alt": "Documentary photograph of a municipal power dispatch room at dawn with curved telemetry banks, analog wall clocks, and an operator."
+    },
+    {
+      "key": "fiber-vault",
+      "file": "seed-media/img-24.webp",
+      "title": "Subterranean Fiber-Optic Vault",
+      "alt": "Close-up photograph of neatly bundled fiber-optic conduits and brass patch panels inside an underground municipal telecommunications vault."
+    },
+    {
+      "key": "timber-server",
+      "file": "seed-media/img-25.webp",
+      "title": "Passive-Cooled Timber Server Hall",
+      "alt": "Architectural photograph of a minimalist university timber-and-concrete server hall designed with natural ventilation chimneys."
+    },
+    {
+      "key": "rail-dispatch",
+      "file": "seed-media/img-26.webp",
+      "title": "European Rail Interlocking Desk",
+      "alt": "Documentary photograph of a European rail traffic control console with physical illuminated track diagrams and printed timetable binders."
+    },
+    {
+      "key": "tidal-sluice",
+      "file": "seed-media/img-27.webp",
+      "title": "Coastal Tidal Sluice Barrier",
+      "alt": "Editorial photograph of massive weathered concrete piers and steel hydraulic pistons inside a coastal tidal sluice gate at low tide."
+    },
+    {
+      "key": "hardware-bench",
+      "file": "seed-media/img-28.webp",
+      "title": "Open Hardware Drafting Bench",
+      "alt": "Overhead photograph of modular mechanical keyboards, exposed circuit boards, and brass drafting rules on an off-white archival mat."
+    },
+    {
+      "key": "alpine-telemetry",
+      "file": "seed-media/img-30.webp",
+      "title": "Alpine Solar Weather Mast",
+      "alt": "Architectural photograph of a solar-powered meteorological mast and radio telemetry station perched on a snowy alpine ridge."
+    }
+  ],
+  "contact_forms": [
+    {
+      "slug": "pitch-newsroom",
+      "title": "Pitch the Newsroom",
+      "status": "active",
+      "schema": {
+        "version": 1,
+        "reply_to_field": "email",
+        "fields": [
+          {
+            "key": "name",
+            "label": "Your Name",
+            "kind": "text",
+            "required": true,
+            "placeholder": "e.g. Elena Rostova"
+          },
+          {
+            "key": "email",
+            "label": "Email Address",
+            "kind": "email",
+            "required": true,
+            "placeholder": "you@studio.org"
+          },
+          {
+            "key": "desk",
+            "label": "Editorial Desk",
+            "kind": "select",
+            "required": true,
+            "options": [
+              "Design & Architecture",
+              "Cities & Transit",
+              "Systems & Infrastructure",
+              "Culture & Publishing",
+              "Long Reads & Investigations"
+            ]
+          },
+          {
+            "key": "headline",
+            "label": "Working Headline",
+            "kind": "text",
+            "required": true,
+            "placeholder": "Concise thesis in ten words or fewer"
+          },
+          {
+            "key": "summary",
+            "label": "Reporting Synopsis & Primary Sources",
+            "kind": "textarea",
+            "required": true,
+            "placeholder": "Describe the subject, reported angle, and why it belongs in print."
+          }
+        ]
+      }
+    }
+  ],
+  "terms": [
+    {
+      "taxonomy": "category",
+      "slug": "design",
+      "name": "Design"
+    },
+    {
+      "taxonomy": "category",
+      "slug": "cities",
+      "name": "Cities"
+    },
+    {
+      "taxonomy": "category",
+      "slug": "systems",
+      "name": "Systems"
+    },
+    {
+      "taxonomy": "category",
+      "slug": "culture",
+      "name": "Culture"
+    },
+    {
+      "taxonomy": "category",
+      "slug": "long-reads",
+      "name": "Long Reads"
+    },
+    {
+      "taxonomy": "tag",
+      "slug": "architecture-of-daily-work",
+      "name": "Architecture of Daily Work"
+    },
+    {
+      "taxonomy": "tag",
+      "slug": "typography",
+      "name": "Typography"
+    },
+    {
+      "taxonomy": "tag",
+      "slug": "urbanism",
+      "name": "Urbanism"
+    },
+    {
+      "taxonomy": "tag",
+      "slug": "open-source",
+      "name": "Open Source"
+    },
+    {
+      "taxonomy": "tag",
+      "slug": "industrial-design",
+      "name": "Industrial Design"
+    },
+    {
+      "taxonomy": "tag",
+      "slug": "book-arts",
+      "name": "Book Arts"
+    },
+    {
+      "taxonomy": "tag",
+      "slug": "public-transit",
+      "name": "Public Transit"
+    },
+    {
+      "taxonomy": "tag",
+      "slug": "archival-print",
+      "name": "Archival Print"
+    },
+    {
+      "taxonomy": "tag",
+      "slug": "civic-software",
+      "name": "Civic Software"
+    }
+  ],
+  "entries": [
+    {
+      "content_type": "post",
+      "slug": "local-first-craft-publishing",
+      "title": "Local-First Craft & Slow Publishing Architecture",
+      "status": "published",
+      "excerpt": "How small editorial studios are abandoning real-time feeds for self-hosted, single-binary publishing tools built to endure a decade without dependency rot.",
+      "terms": [
+        {
+          "taxonomy": "category",
+          "slug": "systems"
+        },
+        {
+          "taxonomy": "tag",
+          "slug": "architecture-of-daily-work"
+        },
+        {
+          "taxonomy": "tag",
+          "slug": "civic-software"
+        },
+        {
+          "taxonomy": "tag",
+          "slug": "typography"
+        }
+      ],
+      "fields": {
+        "featured_image": "$media:hero-craft",
+        "byline": "Clara Vance, Technology & Craft Desk",
+        "issue_badge": "Cover Essay · Issue 48",
+        "photo_credit": "The Meridian Editorial Studio — Winter Edition 2026",
+        "read_time_override": "8",
+        "body": "<p class=\"tm-drop-cap\">For nearly two decades, independent publications surrendered their archives to fragile chains of external stylesheets, remote asset buckets, and proprietary hosting tiers. Every minor platform migration broke citations; every silent deprecation eroded the typography editors had painstakingly tuned.</p><p>Across studios in Zurich, Kyoto, and Montreal, a quieter counter-movement has taken root. Instead of assembling pages from dozens of third-party scripts, small newsrooms are treating digital publishing like print production: self-contained, local-first, and inspectable down to the last font subset.</p><h2>Why Software Architecture Shapes Editorial Trust</h2><p>Reader confidence begins long before a headline lands in an inbox. It lives in predictable URLs, zero layout shift, and pages that open cleanly over low-bandwidth rail links without fetching forty analytics beacons.</p><blockquote>\"A broadsheet lasts on newsprint because every column width, ink weight, and rule is locked at press time. Self-hosted web editions deserve that exact structural permanence.\"</blockquote><h2>Single-Binary Craft &amp; Portable Archives</h2><p>Modern local-first publishing engines compile routing, search indexing, and SQLite snapshots into one portable binary. An entire issue directory—HTML templates, OFL WOFF2 fonts, and WebP plates—fits inside a single version-controlled archive.</p><pre><code>[Editorial Draft (Markdown / Block AST)]\n        |\n        v  static sanitization + token bridge\n[SQLite Content Store + Search Index]\n        |\n        v  zero-CDN asset bundle\n[Static Broadsheet Route + Print Archive]</code></pre><h2>Designing for Multi-Decade Legibility</h2><p>When a magazine owns its typography stack locally, Newsreader display serifs and Source Sans body copy remain crisp long after commercial font CDNs change pricing or Sunset URLs. Editors gain something even rarer: calm focus during production week.</p>"
+      }
+    },
+    {
+      "content_type": "post",
+      "slug": "kyoto-silent-bookshops",
+      "title": "Why the Best Design Architecture Lives in Kyoto's Silent Bookshops",
+      "status": "published",
+      "excerpt": "Cedar shelving, shoji light diffusers, and disciplined monograph curation reveal spatial lessons missing from most commercial retail interiors.",
+      "terms": [
+        {
+          "taxonomy": "category",
+          "slug": "cities"
+        },
+        {
+          "taxonomy": "tag",
+          "slug": "architecture-of-daily-work"
+        },
+        {
+          "taxonomy": "tag",
+          "slug": "book-arts"
+        }
+      ],
+      "fields": {
+        "featured_image": "$media:kyoto-bookshops",
+        "byline": "Kenji Takahashi, East Asia Correspondent",
+        "issue_badge": "Field Dispatch",
+        "photo_credit": "Nakagyo Ward, Kyoto — Archival Field Survey",
+        "read_time_override": "6",
+        "body": "<p class=\"tm-drop-cap\">Tucked two blocks north of Karasuma Oike, a twelve-seat timber bookshop announces itself only with an indigo noren curtain and six spine-out architectural monographs on a cedar ledge.</p><h2>Daylight Filtered Through Paper Screens</h2><p>Rather than overhead track spotlights, proprietors lean on north-facing shoji panels that eliminate glare on coated photography stock and allow unhurried inspection across overcast afternoons.</p><h2>Curation Without Algorithmic Urgency</h2><p>Every shelf carries at most forty titles sorted by material discipline rather than seasonal release date, demonstrating how spatial restraint amplifies attention.</p>"
+      }
+    },
+    {
+      "content_type": "post",
+      "slug": "vietnamese-typography-architecture",
+      "title": "Designing Type Systems for Vietnamese Diacritical Clarity",
+      "status": "published",
+      "excerpt": "Stacked tone marks push letterpress punches and digital serif metrics to their limits. Typographers in Saigon and Zurich compare solutions.",
+      "terms": [
+        {
+          "taxonomy": "category",
+          "slug": "design"
+        },
+        {
+          "taxonomy": "tag",
+          "slug": "typography"
+        },
+        {
+          "taxonomy": "tag",
+          "slug": "archival-print"
+        }
+      ],
+      "fields": {
+        "featured_image": "$media:vietnamese-type",
+        "byline": "Minh-Anh Le, Type & Craft Editor",
+        "issue_badge": "Craft Note",
+        "photo_credit": "Proof Bench, District 3 Studio",
+        "read_time_override": "7",
+        "body": "<p class=\"tm-drop-cap\">Setting Vietnamese editorial prose cleanly requires orchestrating both base vowel geometry and double-stacked tone diacritics without crowding adjacent ascenders. Poor optical compensation collapses paragraph rhythm.</p><h2>Vertical Breathing Room &amp; Optical Ink Traps</h2><p>Generous leading paired with tapered circumflex crowns preserves open counters even at ten-point print sizes and fourteen-pixel mobile viewports.</p><h2>Self-Hosted Subset Discipline</h2><p>Packaging dedicated Vietnamese, Latin-Extended, and Latin WOFF2 slices guarantees diacritics never fall back to mismatched system sans glyphs.</p>"
+      }
+    },
+    {
+      "content_type": "post",
+      "slug": "swiss-poster-grids",
+      "title": "Grid Geometry and Negative Space in Modernist Print Architecture",
+      "status": "published",
+      "excerpt": "Re-examining mid-century Zurich exhibition posters reveals that hairline structural divisions carry emotion just as forcefully as color.",
+      "terms": [
+        {
+          "taxonomy": "category",
+          "slug": "design"
+        },
+        {
+          "taxonomy": "tag",
+          "slug": "typography"
+        },
+        {
+          "taxonomy": "tag",
+          "slug": "archival-print"
+        }
+      ],
+      "fields": {
+        "featured_image": "$media:swiss-posters",
+        "byline": "Lukas Weber, Zurich Desk",
+        "issue_badge": "Exhibition Review",
+        "read_time_override": "5",
+        "body": "<p class=\"tm-drop-cap\">Walk past a wall of 1958 Tonhalle concert posters and the first sensation is silence: crisp black hairline divisions holding empty cream paper in taut equilibrium.</p><h2>Hierarchy Through Scale Ratios</h2><p>By restricting ink choices to charcoal and one deliberate accent, designers forced typographic proportion and gutter precision to supply every beat of tension.</p>"
+      }
+    },
+    {
+      "content_type": "post",
+      "slug": "tokyo-listening-bars",
+      "title": "Acoustic Architecture and Analog Warmth in Showa Listening Rooms",
+      "status": "published",
+      "excerpt": "Inside six-tatami jazz kissaten bars built around walnut horn loudspeakers, vacuum amplifiers, and unhurried conversation norms.",
+      "terms": [
+        {
+          "taxonomy": "category",
+          "slug": "culture"
+        },
+        {
+          "taxonomy": "tag",
+          "slug": "industrial-design"
+        }
+      ],
+      "fields": {
+        "featured_image": "$media:tokyo-listening",
+        "byline": "Haruka Sato, Cultural Essayist",
+        "issue_badge": "Culture Notebook",
+        "read_time_override": "6",
+        "body": "<p class=\"tm-drop-cap\">Long before smart playlists optimized background ambience, Tokyo's kissaten keepers engineered small timber rooms as precision listening instruments dedicated to full album sides.</p><h2>Walnut Baffles and Tactile Controls</h2><p>Weighted aluminum attenuators and hand-soldered tube stages resist planned obsolescence precisely because every component sits exposed for periodic calibration.</p>"
+      }
+    },
+    {
+      "content_type": "post",
+      "slug": "municipal-water-telemetry",
+      "title": "Analog Gauges and Resilient Control Systems Inside Alpine Water Works",
+      "status": "published",
+      "excerpt": "Why hydraulic engineers still pair digital telemetry buses with spring-loaded Bourdon pressure dials along mountain aqueducts.",
+      "terms": [
+        {
+          "taxonomy": "category",
+          "slug": "systems"
+        },
+        {
+          "taxonomy": "tag",
+          "slug": "civic-software"
+        }
+      ],
+      "fields": {
+        "featured_image": "$media:water-telemetry",
+        "byline": "Martin Lindholm, Infrastructure Desk",
+        "issue_badge": "Systems Dispatch",
+        "read_time_override": "7",
+        "body": "<p class=\"tm-drop-cap\">Forty meters inside a limestone ridge above Graubunden, brushed stainless headers channel glacial meltwater through three stages of gravity filtration without a single boost pump.</p><h2>Graceful Degradation Under Power Loss</h2><p>Mechanical brass gauges and gravity overflow weirs ensure operators can read reservoir head pressure and throttle sluices manually even during prolonged grid outages.</p>"
+      }
+    },
+    {
+      "content_type": "post",
+      "slug": "pedestrian-plaza-urbanism",
+      "title": "Car-Free Cobblestones and the Quiet Architecture of Public Plazas",
+      "status": "published",
+      "excerpt": "How removing four lanes of surface asphalt restored acoustic calm and neighborly commerce across mid-sized European civic squares.",
+      "terms": [
+        {
+          "taxonomy": "category",
+          "slug": "cities"
+        },
+        {
+          "taxonomy": "tag",
+          "slug": "urbanism"
+        },
+        {
+          "taxonomy": "tag",
+          "slug": "public-transit"
+        }
+      ],
+      "fields": {
+        "featured_image": "$media:european-plazas",
+        "byline": "Elena Vance, Urbanism Editor",
+        "issue_badge": "Cities Report",
+        "read_time_override": "5",
+        "body": "<p class=\"tm-drop-cap\">When municipal planners banned through-traffic along St. Jakob's Square five autumns ago, merchants braced for decline. Instead, shaded plane trees and wide granite aprons doubled linger times by spring.</p><h2>Microclimate &amp; Acoustic Relief</h2><p>Permeable cobblestone joints cool midday pavements while cutting peak ambient street noise by more than twelve decibels.</p>"
+      }
+    },
+    {
+      "content_type": "post",
+      "slug": "dieter-rams-clockwork",
+      "title": "What Braun Desk Clocks Still Teach Interface Architecture",
+      "status": "published",
+      "excerpt": "Uncluttered dials, matte polycarbonate housings, and legible yellow second hands offer an antidote to ornamental software chrome.",
+      "terms": [
+        {
+          "taxonomy": "category",
+          "slug": "design"
+        },
+        {
+          "taxonomy": "tag",
+          "slug": "industrial-design"
+        }
+      ],
+      "fields": {
+        "featured_image": "$media:braun-clock",
+        "byline": "Julian Mercer, Object Studies",
+        "issue_badge": "Archive Essay",
+        "read_time_override": "5",
+        "body": "<p class=\"tm-drop-cap\">Hold a 1971 travel alarm clock beside a modern mobile dashboard and the contrast is immediate: one communicates state at three meters in half a second, while the other hides urgency beneath glossy cards.</p><h2>Honest Materials, Clear Affordances</h2><p>High-contrast sans numerals on matte off-white faces need no glow effects to guide the eye reliably across decades.</p>"
+      }
+    },
+    {
+      "content_type": "post",
+      "slug": "vandercook-small-press",
+      "title": "Running an Offset & Vandercook Broadsheet Press in 2026",
+      "status": "published",
+      "excerpt": "Inside three cooperative print shops balancing archival letterpress runs with clean digital companion editions.",
+      "terms": [
+        {
+          "taxonomy": "category",
+          "slug": "long-reads"
+        },
+        {
+          "taxonomy": "tag",
+          "slug": "architecture-of-daily-work"
+        },
+        {
+          "taxonomy": "tag",
+          "slug": "book-arts"
+        },
+        {
+          "taxonomy": "tag",
+          "slug": "archival-print"
+        }
+      ],
+      "fields": {
+        "featured_image": "$media:vandercook-press",
+        "byline": "Nora Bellamy, Managing Editor",
+        "issue_badge": "Long Read",
+        "read_time_override": "9",
+        "body": "<p class=\"tm-drop-cap\">Every Tuesday evening at seven, rollers hum inside an unheated brick bay in Montreal as four editors lock magnesium plates onto a restored 1962 Vandercook SP-15 cylinder press.</p><h2>Tactile Feedback for Line Editing</h2><p>Pulling physical galley proofs forces a different scrutiny: padded phrasing sticks out immediately when ink meets seventy-pound cotton newsprint.</p>"
+      }
+    },
+    {
+      "content_type": "post",
+      "slug": "archival-reading-rooms",
+      "title": "Daylight, Oak Tables, and Civic Architecture in Public Libraries",
+      "status": "published",
+      "excerpt": "Why quiet civic interiors built from enduring timber and north light continue to draw writers away from home offices.",
+      "terms": [
+        {
+          "taxonomy": "category",
+          "slug": "culture"
+        },
+        {
+          "taxonomy": "tag",
+          "slug": "archival-print"
+        }
+      ],
+      "fields": {
+        "featured_image": "$media:archival-reading",
+        "byline": "Arthur Pendelton, Culture Desk",
+        "issue_badge": "Field Essay",
+        "read_time_override": "6",
+        "body": "<p class=\"tm-drop-cap\">No subscription coworking lounge has ever replicated the subtle social contract of a municipal reading room, where heavy oak tables and individual green-shaded task lamps anchor deep solitary concentration.</p><h2>Shared Quiet as Civic Infrastructure</h2><p>Maintaining unmonetized reading halls remains one of the highest-return cultural investments a city council can fund.</p>"
+      }
+    },
+    {
+      "content_type": "post",
+      "slug": "amsterdam-timber-bridges",
+      "title": "Structural Craft Along Amsterdam's Pedestrian Timber Canals",
+      "status": "published",
+      "excerpt": "Laminated European larch spans show how modular pedestrian engineering replaces heavy steel crossings without disrupting boat traffic.",
+      "terms": [
+        {
+          "taxonomy": "category",
+          "slug": "cities"
+        },
+        {
+          "taxonomy": "tag",
+          "slug": "urbanism"
+        },
+        {
+          "taxonomy": "tag",
+          "slug": "public-transit"
+        }
+      ],
+      "fields": {
+        "featured_image": "$media:amsterdam-bridge",
+        "byline": "Bram van der Berg, Northern Europe Desk",
+        "issue_badge": "Civic Design",
+        "read_time_override": "5",
+        "body": "<p class=\"tm-drop-cap\">Pre-fabricated in a shipyard workshop twenty kilometers north of the ring canal, the forty-meter larch footbridge floated into position before dawn and opened to cyclists by noon.</p><h2>Sacrificial Wearing Decks</h2><p>By sizing deck planks as easily unbolted sacrificial cassettes, bridge stewards can renew foot surfaces over a weekend without closing canal waterways.</p>"
+      }
+    },
+    {
+      "content_type": "post",
+      "slug": "brutalist-water-filtration",
+      "title": "Brutalist Concrete and Gravity-Fed Water Filtration Architecture",
+      "status": "published",
+      "excerpt": "Monumental post-war concrete turbine halls still purify millions of liters daily using passive hydraulic head and zero chemical pumps.",
+      "terms": [
+        {
+          "taxonomy": "category",
+          "slug": "systems"
+        },
+        {
+          "taxonomy": "tag",
+          "slug": "architecture-of-daily-work"
+        },
+        {
+          "taxonomy": "tag",
+          "slug": "civic-software"
+        }
+      ],
+      "fields": {
+        "featured_image": "$media:filtration-turbine",
+        "byline": "Martin Lindholm, Systems Editor",
+        "issue_badge": "Systems Lead · Issue 48",
+        "read_time_override": "8",
+        "body": "<p class=\"tm-drop-cap\">Built in 1967 with poured board-formed concrete walls eighty centimeters thick, the municipal filtration gallery stands like a subterranean cathedral of slow-sand basins and steel inspection catwalks.</p><h2>Civil Engineering Designed for Seventy-Year Spans</h2><p>Clear geometry between wet basins and dry inspection galleries lets a two-person night crew service every valve manifold without specialized cranes.</p>"
+      }
+    },
+    {
+      "content_type": "post",
+      "slug": "municipal-power-grid-telemetry",
+      "title": "Dawn Shifts Inside a Paper-and-Copper Power Dispatch Hall",
+      "status": "published",
+      "excerpt": "Behind curved walls of cobalt telemetry readouts, grid controllers still cross-check morning demand spikes against physical logbooks.",
+      "terms": [
+        {
+          "taxonomy": "category",
+          "slug": "systems"
+        },
+        {
+          "taxonomy": "tag",
+          "slug": "civic-software"
+        }
+      ],
+      "fields": {
+        "featured_image": "$media:grid-control",
+        "byline": "Soren Lindqvist, Infrastructure Desk",
+        "issue_badge": "Systems Report",
+        "read_time_override": "7",
+        "body": "<p class=\"tm-drop-cap\">At 05:30 in winter, rail traction substations awaken thirty minutes before residential espresso machines, drawing sharp geometric steps across the main dispatch mimic board.</p><h2>Dual Analog and Digital Verification</h2><p>Maintaining an independent copper relay readout beside automated SCADA software eliminates single-point visualization failures during winter storms.</p>"
+      }
+    },
+    {
+      "content_type": "post",
+      "slug": "underground-fiber-vaults",
+      "title": "Mapping Subterranean Fiber Conduits Beneath Historic Boulevards",
+      "status": "published",
+      "excerpt": "How municipal dark-fiber co-ops preserve shared conduit records on plain open schemas to avoid tearing up century-old stonework.",
+      "terms": [
+        {
+          "taxonomy": "category",
+          "slug": "systems"
+        },
+        {
+          "taxonomy": "tag",
+          "slug": "open-source"
+        }
+      ],
+      "fields": {
+        "featured_image": "$media:fiber-vault",
+        "byline": "Nadia Al-Mansoor, Networks Correspondent",
+        "issue_badge": "Systems Field Note",
+        "read_time_override": "6",
+        "body": "<p class=\"tm-drop-cap\">Beneath limestone utility lids, thousands of color-coded microducts thread cleanly through shared nineteenth-century masonry galleries built to outlast proprietary telecom monopolies.</p><h2>Open Neutral Carrier Architecture</h2><p>Standardized brass patch trays and public GIS schematics allow libraries, schools, and local clinics to lease fiber pairs transparently.</p>"
+      }
+    },
+    {
+      "content_type": "post",
+      "slug": "passive-timber-server-halls",
+      "title": "Designing Naturally Ventilated Timber Server Architecture",
+      "status": "published",
+      "excerpt": "Nordic research clusters cut mechanical cooling loads by eighty percent using tall convective chimneys and mass-timber thermal buffers.",
+      "terms": [
+        {
+          "taxonomy": "category",
+          "slug": "systems"
+        },
+        {
+          "taxonomy": "tag",
+          "slug": "open-source"
+        }
+      ],
+      "fields": {
+        "featured_image": "$media:timber-server",
+        "byline": "Soren Lindqvist, Systems Desk",
+        "issue_badge": "Architecture & Systems",
+        "read_time_override": "6",
+        "body": "<p class=\"tm-drop-cap\">Replacing windowless tilt-up concrete bunkers with steep cross-laminated timber halls lets waste heat vent naturally upward through acoustic louvers for nine months of the year.</p><h2>District Heat Recovery</h2><p>Winter exhaust warms adjacent university greenhouses and ceramic workshops across the campus courtyard.</p>"
+      }
+    },
+    {
+      "content_type": "post",
+      "slug": "european-rail-signal-desks",
+      "title": "Mechanical Interlocking and Illuminated Rail Track Diagrams",
+      "status": "published",
+      "excerpt": "Inspecting hybrid signal boxes where fail-safe electromagnetic relays prevent conflicting switch throws faster than visual guesswork.",
+      "terms": [
+        {
+          "taxonomy": "category",
+          "slug": "systems"
+        },
+        {
+          "taxonomy": "tag",
+          "slug": "public-transit"
+        }
+      ],
+      "fields": {
+        "featured_image": "$media:rail-dispatch",
+        "byline": "Martin Lindholm, Transit & Systems",
+        "issue_badge": "Systems Dispatch",
+        "read_time_override": "7",
+        "body": "<p class=\"tm-drop-cap\">Across central Europe, thousands of regional junctions still rely on Domino-panel interlocking consoles whose physical relay rooms make contradictory route commands mechanically impossible.</p><h2>Tactile Confirmation Under Fog</h2><p>Two-hand push-turn buttons enforce deliberate dispatcher intent when diverting overnight freight past commuter platforms.</p>"
+      }
+    },
+    {
+      "content_type": "post",
+      "slug": "coastal-tidal-sluice-gates",
+      "title": "Hydraulic Steel and Coastal Flood Defense Infrastructure",
+      "status": "published",
+      "excerpt": "Quarterly inspections inside North Sea surge barriers balance century-scale sea walls with fish migration passages.",
+      "terms": [
+        {
+          "taxonomy": "category",
+          "slug": "systems"
+        }
+      ],
+      "fields": {
+        "featured_image": "$media:tidal-sluice",
+        "byline": "Bram van der Berg, Coastal Engineering Desk",
+        "issue_badge": "Systems Survey",
+        "read_time_override": "6",
+        "body": "<p class=\"tm-drop-cap\">Twice every lunar cycle at dead low tide, maintenance crews descend forty steps along salt-crusted concrete piers to inspect brass bronze bearings holding forty-ton sluice leaves.</p><h2>Simplicity Under Saltwater Corrosion</h2><p>Open-deck counterweight mechanisms outlast submerged electronics whenever winter gales lash coastal dikes.</p>"
+      }
+    },
+    {
+      "content_type": "post",
+      "slug": "mechanical-keyboard-schematics",
+      "title": "Repairable Firmware and Open Hardware Drafting Benches",
+      "status": "published",
+      "excerpt": "How socketed microcontrollers, published Gerber blueprints, and matte keycaps turn input tools into thirty-year instruments.",
+      "terms": [
+        {
+          "taxonomy": "category",
+          "slug": "systems"
+        },
+        {
+          "taxonomy": "tag",
+          "slug": "open-source"
+        },
+        {
+          "taxonomy": "tag",
+          "slug": "industrial-design"
+        }
+      ],
+      "fields": {
+        "featured_image": "$media:hardware-bench",
+        "byline": "Clara Vance, Hardware & Systems",
+        "issue_badge": "Craft & Systems",
+        "read_time_override": "5",
+        "body": "<p class=\"tm-drop-cap\">Glued battery slabs turn routine switch wear into e-waste; open-schematic aluminum frames let any technician swap a controller daughterboard in five minutes with a hex driver.</p><h2>Documentation as Durability</h2><p>When a tool ships with clean QMK source files and silkscreened pin labels, longevity stops depending on manufacturer survival.</p>"
+      }
+    },
+    {
+      "content_type": "post",
+      "slug": "alpine-solar-telemetry-masts",
+      "title": "Low-Power Weather Telemetry Above the Timberline",
+      "status": "published",
+      "excerpt": "Sub-watt LoRaWAN relay masts mounted on granite ridges monitor avalanche shear layers through ninety-day midwinter storms.",
+      "terms": [
+        {
+          "taxonomy": "category",
+          "slug": "systems"
+        }
+      ],
+      "fields": {
+        "featured_image": "$media:alpine-telemetry",
+        "byline": "Lukas Weber, Mountain Telemetry Desk",
+        "issue_badge": "Field Engineering",
+        "read_time_override": "5",
+        "body": "<p class=\"tm-drop-cap\">Anchored three thousand meters above valley transit corridors, bare anodized aluminum tripods survive sixty-knot spindrift gales without external power lines.</p><h2>Event-Driven Packet Transmission</h2><p>By sleeping radio transceivers between barometric threshold interrupts, a single lithium iron phosphate cell spans five winters.</p>"
+      }
+    },
+    {
+      "content_type": "post",
+      "slug": "nordic-clt-library-atrium",
+      "title": "Cross-Laminated Timber Architecture in Nordic Civic Spaces",
+      "status": "published",
+      "excerpt": "Public halls engineered from acoustic spruce beams cut embodied construction carbon while grounding winter civic life in warm daylight.",
+      "terms": [
+        {
+          "taxonomy": "category",
+          "slug": "long-reads"
+        },
+        {
+          "taxonomy": "tag",
+          "slug": "urbanism"
+        },
+        {
+          "taxonomy": "tag",
+          "slug": "archival-print"
+        }
+      ],
+      "fields": {
+        "featured_image": "$media:nordic-library",
+        "byline": "Astrid Holm, Architecture Critic",
+        "issue_badge": "Long Read",
+        "read_time_override": "8",
+        "body": "<p class=\"tm-drop-cap\">Inside the central timber atrium at dusk, spruce trusses span twenty-four clear meters without suspended gypsum ceilings, revealing every steel knife plate as honest structure.</p><h2>Generational Craftsmanship</h2><p>Dry-bolted timber joints permit disassembly and adaptive reuse a century after opening day.</p>"
+      }
+    },
+    {
+      "content_type": "page",
+      "slug": "home",
+      "title": "The Meridian — Front Page",
+      "status": "published",
+      "excerpt": "Independent Print & Digital Broadsheet covering Design, Cities, Systems, and Culture.",
+      "page_layout_key": "landing",
+      "builder_blocks": [
+        {
+          "id": "sec-home-frontpage",
+          "block_id": "core/section",
+          "props": {
+            "tag": "section",
+            "content_width": "full",
+            "padding": {
+              "top": 0,
+              "right": 0,
+              "bottom": 0,
+              "left": 0
+            }
+          },
+          "children": [
+            {
+              "id": "row-home-frontpage",
+              "block_id": "core/row",
+              "props": {
+                "columns": 1,
+                "gap": 0
+              },
+              "children": [
+                {
+                  "id": "col-home-frontpage",
+                  "block_id": "core/column",
+                  "props": {
+                    "span": 12
+                  },
+                  "children": [
+                    {
+                      "id": "blk-home-frontpage",
+                      "block_id": "the-meridian/broadsheet-frontpage",
+                      "props": {
+                        "lead_slug": "local-first-craft-publishing",
+                        "dossier_tag": "architecture-of-daily-work",
+                        "show_pitch_card": true
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "content_type": "page",
+      "slug": "about",
+      "title": "About & Editorial Masthead",
+      "status": "published",
+      "excerpt": "Editorial charter, global correspondents, and newsroom story pitch desk for The Meridian.",
+      "page_layout_key": "landing",
+      "builder_blocks": [
+        {
+          "id": "sec-about-masthead",
+          "block_id": "core/section",
+          "meta": {
+            "class_name": "tm-container tm-about-masthead-sec",
+            "name": "Editorial Masthead"
+          },
+          "props": {
+            "tag": "section",
+            "content_width": "full",
+            "padding": {
+              "top": 40,
+              "right": 0,
+              "bottom": 48,
+              "left": 0
+            }
+          },
+          "children": [
+            {
+              "id": "row-about-masthead",
+              "block_id": "core/row",
+              "props": {
+                "columns": 1,
+                "gap": 0
+              },
+              "children": [
+                {
+                  "id": "col-about-masthead",
+                  "block_id": "core/column",
+                  "props": {
+                    "span": 12
+                  },
+                  "children": [
+                    {
+                      "id": "blk-about-masthead",
+                      "block_id": "the-meridian/editorial-masthead",
+                      "props": {
+                        "show_mission": true,
+                        "mission_heading": "Independent reporting on design, systems, and the built world.",
+                        "bureaus": "NEW YORK · ZURICH · MONTREAL · LONDON"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-about-pitch",
+          "block_id": "core/section",
+          "meta": {
+            "class_name": "tm-container tm-about-pitch-sec",
+            "name": "Pitch the Newsroom"
+          },
+          "props": {
+            "tag": "section",
+            "content_width": "full",
+            "padding": {
+              "top": 20,
+              "right": 0,
+              "bottom": 64,
+              "left": 0
+            }
+          },
+          "children": [
+            {
+              "id": "row-about-pitch",
+              "block_id": "core/row",
+              "props": {
+                "layout_mode": "grid_12",
+                "gap": {
+                  "desktop": 40,
+                  "tablet": 28,
+                  "mobile": 24
+                },
+                "v_align": "start"
+              },
+              "children": [
+                {
+                  "id": "col-pitch-info",
+                  "block_id": "core/column",
+                  "props": {
+                    "span": {
+                      "desktop": 6,
+                      "tablet": 12,
+                      "mobile": 12
+                    }
+                  },
+                  "children": [
+                    {
+                      "id": "blk-pitch-info",
+                      "block_id": "the-meridian/pitch-desk-info",
+                      "props": {
+                        "eyebrow": "PITCH THE NEWSROOM",
+                        "heading": "Send a Story Proposal",
+                        "intro": "The Meridian commissions long-form reporting, design criticism, and field dispatches year-round. Send a concise working thesis and primary sources directly to our editors."
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "col-pitch-form",
+                  "block_id": "core/column",
+                  "meta": {
+                    "class_name": "tm-pitch-form-wrap"
+                  },
+                  "props": {
+                    "span": {
+                      "desktop": 6,
+                      "tablet": 12,
+                      "mobile": 12
+                    }
+                  },
+                  "children": [
+                    {
+                      "id": "blk-pitch-form",
+                      "block_id": "core/contact-form",
+                      "props": {
+                        "form_id": "$form:pitch-newsroom",
+                        "submit_label": "Submit Pitch",
+                        "style": "default"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "menus": [
+    {
+      "key": "primary",
+      "title": "Primary Masthead Navigation",
+      "slot": "primary",
+      "items": [
+        {
+          "label": "All Stories",
+          "url": "/posts"
+        },
+        {
+          "label": "Design",
+          "url": "/category/design"
+        },
+        {
+          "label": "Cities",
+          "url": "/category/cities"
+        },
+        {
+          "label": "Systems",
+          "url": "/category/systems"
+        },
+        {
+          "label": "Culture",
+          "url": "/category/culture"
+        },
+        {
+          "label": "Long Reads",
+          "url": "/category/long-reads"
+        },
+        {
+          "label": "About",
+          "url": "/about"
+        }
+      ]
+    }
+  ],
+  "reading": {
+    "home_page_slug": "home"
+  }
+}

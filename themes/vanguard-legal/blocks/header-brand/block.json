@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "id": "vanguard-legal/header-brand",
+  "title": "Header Brand Lockup",
+  "category": "template",
+  "icon": "landmark",
+  "render": "render.html",
+  "allowed_contexts": ["part:header", "part", "template"],
+  "allowed_parents": ["core/column"],
+  "fields": [
+    {
+      "type": "text",
+      "key": "custom_title",
+      "label": "Firm Name Override",
+      "max_chars": 80,
+      "default": "Vanguard Legal"
+    },
+    {
+      "type": "boolean",
+      "key": "show_descriptor",
+      "label": "Show Advisory Descriptor",
+      "default": true
+    }
+  ]
+}

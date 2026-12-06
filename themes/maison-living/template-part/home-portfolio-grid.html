@@ -1,0 +1,70 @@
+{% set feat_slug = options.featured_residence_slug if options is defined and options.featured_residence_slug else "the-veranda-house" %}
+{% set raw_props = od_query(type="property", limit=8, sort="menu_order_asc") %}
+{% set cards = [] %}
+{% if raw_props and raw_props | length > 0 %}
+  {% set ns = namespace(items=[]) %}
+  {% for item in raw_props %}
+    {% if item.slug != feat_slug and (ns.items | length) < 6 %}
+      {% set ns.items = ns.items + [item] %}
+    {% endif %}
+  {% endfor %}
+  {% set cards = ns.items %}
+{% endif %}
+
+<section class="ml-band bg-white border-t border-[#E2E2E2]/70">
+  <div class="ml-container">
+    <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+      <div>
+        <span class="ml-eyebrow mb-2">{{ __("PORTFOLIO", "maison-living") }}</span>
+        <h2 class="font-od-heading text-3xl lg:text-4xl font-semibold text-[#00241F] m-0">{{ __("Curated Architectural Residences", "maison-living") }}</h2>
+      </div>
+      <a class="inline-flex items-center min-h-[44px] text-sm font-semibold text-[#163A34] hover:text-[#845326] transition-colors no-underline" href="/properties">{{ __("View All Properties →", "maison-living") }}</a>
+    </div>
+
+    {% if cards and cards | length > 0 %}
+    <div class="ml-grid-3">
+      {% for item in cards %}
+      {% set status_raw = item.fields.listing_status if item.fields and item.fields.listing_status else "for_sale" %}
+      {% set status_label = __("For Sale", "maison-living") %}
+      {% set status_cls = "ml-status-for-sale" %}
+      {% if status_raw == "new_listing" %}
+        {% set status_label = __("New Listing", "maison-living") %}
+        {% set status_cls = "ml-status-new-listing" %}
+      {% elif status_raw == "under_offer" %}
+        {% set status_label = __("Under Offer", "maison-living") %}
+        {% set status_cls = "ml-status-under-offer" %}
+      {% endif %}
+      <article class="ml-card flex flex-col">
+        <a href="{{ item.url }}" class="ml-card-media block">
+          {% if item.cover_media %}
+            {{ od_image(item.cover_media, alt=item.title, class="w-full h-full object-cover", loading="eager") }}
+          {% endif %}
+          <span class="absolute top-3 left-3 ml-status-badge {{ status_cls }}">{{ status_label }}</span>
+        </a>
+        <div class="p-6 flex flex-col flex-1">
+          {% if item.fields and item.fields.location_label %}
+          <span class="block text-xs font-semibold uppercase tracking-[0.1em] text-[#845326] mb-1.5">{{ item.fields.location_label }}</span>
+          {% endif %}
+          <h3 class="font-od-heading text-xl font-semibold text-[#00241F] m-0 mb-2">
+            <a href="{{ item.url }}" class="no-underline hover:text-[#163A34]">{{ item.title }}</a>
+          </h3>
+          {% if item.fields and item.fields.price %}
+          <p class="font-od-heading text-lg font-semibold text-[#163A34] m-0 mb-4">{{ item.fields.price }}</p>
+          {% endif %}
+          <div class="mt-auto pt-3 border-t border-[#E2E2E2] flex flex-wrap items-center gap-x-4 gap-y-1 text-xs font-medium text-[#414846]">
+            {% if item.fields and item.fields.bedrooms %}<span>{{ item.fields.bedrooms }}</span>{% endif %}
+            {% if item.fields and item.fields.bathrooms %}<span>{{ item.fields.bathrooms }}</span>{% endif %}
+            {% if item.fields and item.fields.area %}<span>{{ item.fields.area }}</span>{% endif %}
+          </div>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+    {% else %}
+    <div class="rounded-lg bg-[#F6F4EF] border border-[#C1C8C5]/70 p-8 text-center">
+      <p class="text-base text-[#414846] m-0 mb-4">{{ __("No architectural residences have been published yet.", "maison-living") }}</p>
+      <a class="ml-btn ml-btn-outline" href="/properties">{{ __("Open Properties Directory", "maison-living") }}</a>
+    </div>
+    {% endif %}
+  </div>
+</section>

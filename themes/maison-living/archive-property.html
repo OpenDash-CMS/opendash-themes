@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="{{ locale.language_tag }}" dir="{{ locale.direction }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {{ od_head() }}
+</head>
+<body>
+  <a class="ml-skip" href="#main-content">{{ __("Skip to content", "maison-living") }}</a>
+  {{ od_part("header") }}
+  <main id="main-content" class="ml-main">
+    <!-- od:layout {"key":"main"} -->
+    <!-- od:core/section {"id":"prop-arch-sec-filters","props":{"tag":"section","content_width":"full","padding":{"top":0,"right":0,"bottom":0,"left":0}}} -->
+    <!-- od:core/row {"id":"prop-arch-row-filters","props":{"columns":1,"gap":0}} -->
+    <!-- od:core/column {"id":"prop-arch-col-filters","props":{"span":12}} -->
+    <!-- od:core/template-part {"id":"prop-arch-part-filters","props":{"part_key":"property-filters"}} /-->
+    <!-- /od:core/column -->
+    <!-- /od:core/row -->
+    <!-- /od:core/section -->
+
+    <!-- od:core/section {"id":"prop-arch-sec-grid","props":{"tag":"section","content_width":"wide","spacing_y":"lg"}} -->
+    <!-- od:core/row {"id":"prop-arch-row-grid","props":{"columns":1,"gap":0}} -->
+    <!-- od:core/column {"id":"prop-arch-col-grid","props":{"span":12}} -->
+    <!-- od:core/archive-loop {"id":"prop-archive-loop","props":{"columns":{"desktop":3,"tablet":2,"mobile":1},"gap":28,"empty_message":"No architectural residences match this selection."}} -->
+    <!-- od:core/loop-item {"id":"prop-archive-item","props":{"layout":"vertical","surface_style":"bordered","card_link_to_entry":true}} -->
+    <!-- od:core/entry-featured-image {"id":"prop-arch-img","props":{"aspect_ratio":"4_3","radius":"md","link_to_entry":true,"hide_if_empty":false}} /-->
+    <!-- od:core/entry-terms {"id":"prop-arch-district","props":{"taxonomy_key":"district","style":"text"}} /-->
+    <!-- od:core/entry-title {"id":"prop-arch-title","props":{"tag":"h2","size":"xl","link_to_entry":true}} /-->
+    <!-- od:core/entry-field {"id":"prop-arch-price","props":{"field_key":"price","label_mode":"hide","hide_if_empty":true}} /-->
+    <!-- od:core/entry-field {"id":"prop-arch-beds","props":{"field_key":"bedrooms","label_mode":"hide","hide_if_empty":true}} /-->
+    <!-- od:core/entry-field {"id":"prop-arch-area","props":{"field_key":"area","label_mode":"hide","hide_if_empty":true}} /-->
+    <!-- /od:core/loop-item -->
+    <!-- /od:core/archive-loop -->
+    <!-- od:core/archive-pagination {"id":"prop-archive-pagination","props":{"style":"numbers","appearance":"outlined","prev_label":"Previous","next_label":"Next"}} /-->
+    <!-- /od:core/column -->
+    <!-- /od:core/row -->
+    <!-- /od:core/section -->
+
+    <!-- od:core/section {"id":"prop-arch-sec-cta","props":{"tag":"section","content_width":"wide","surface":"brand","spacing_y":"xl"}} -->
+    <!-- od:core/row {"id":"prop-arch-row-cta","props":{"layout_mode":"grid_12","gap":{"desktop":32,"tablet":24,"mobile":16},"v_align":"center"}} -->
+    <!-- od:core/column {"id":"prop-arch-col-cta-copy","props":{"span":{"desktop":8,"tablet":7,"mobile":12}}} -->
+    <!-- od:core/heading {"id":"prop-arch-cta-title","props":{"level":"h2","text":"Bespoke Property Sourcing & Private Representation","size":"3xl","font_family":"heading"}} /-->
+    <!-- od:core/text {"id":"prop-arch-cta-text","props":{"content":"Work directly with our architectural advisors to arrange private viewings or request an independent valuation."}} /-->
+    <!-- /od:core/column -->
+    <!-- od:core/column {"id":"prop-arch-col-cta-btn","props":{"span":{"desktop":4,"tablet":5,"mobile":12}}} -->
+    <!-- od:core/button {"id":"prop-arch-cta-btn","props":{"link_source":"custom","cta":{"url":"/advisors#private-valuation","label":"Speak With an Advisor","new_tab":false,"nofollow":false},"variant":"secondary","size":"lg"}} /-->
+    <!-- /od:core/column -->
+    <!-- /od:core/row -->
+    <!-- /od:core/section -->
+    <!-- /od:layout -->
+  </main>
+  {{ od_part("footer") }}
+  {{ od_footer() }}
+</body>
+</html>

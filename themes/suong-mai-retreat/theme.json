@@ -1,0 +1,368 @@
+{
+  "manifest_version": 1,
+  "theme_id": "suong-mai-retreat",
+  "name": "Suong Mai Retreat",
+  "version": "1.0.0",
+  "default_locale": "en",
+  "text_domain": "suong-mai-retreat",
+  "description": "Quiet luxury cinematic hospitality theme for Suong Mai Retreat with private residences, curated sanctuary rituals, seasonal journal dispatches, and stay inquiries.",
+  "author": {
+    "name": "OpenDash Themes"
+  },
+  "license": "Open Source",
+  "tags": [
+    "hospitality",
+    "resort",
+    "quiet-luxury",
+    "editorial",
+    "tailwind"
+  ],
+  "screenshot": "assets/screenshot.webp",
+  "assets": [
+    "assets/screenshot.webp",
+    "assets/style.css",
+    "assets/site.mjs"
+  ],
+  "core_tailwind": false,
+  "tailwind": "runtime",
+  "recent_posts_limit": 6,
+  "templates": [
+    { "kind": "index", "file": "index.html" },
+    { "kind": "page", "file": "page.html" },
+    { "kind": "single", "file": "single.html" },
+    { "kind": "single", "content_type": "villa", "file": "single-villa.html" },
+    { "kind": "archive", "file": "archive.html" },
+    { "kind": "archive", "content_type": "villa", "file": "archive-villa.html" },
+    { "kind": "taxonomy", "file": "taxonomy.html" },
+    { "kind": "taxonomy", "taxonomy": "villa_tier", "file": "taxonomy-villa_tier.html" },
+    { "kind": "search", "file": "search.html" },
+    { "kind": "not_found", "file": "404.html" }
+  ],
+  "parts": {
+    "header": "template-part/header.html",
+    "footer": "template-part/footer.html",
+    "villa-inquiry": "template-part/villa-inquiry.html",
+    "stay-inclusions": "template-part/stay-inclusions.html"
+  },
+  "part_formats": {
+    "header": "blocks",
+    "footer": "blocks",
+    "villa-inquiry": "blocks",
+    "stay-inclusions": "html"
+  },
+  "part_editor": {
+    "header": {
+      "label": "Header",
+      "group": "primary",
+      "data_context": "site",
+      "preview_target": "index"
+    },
+    "footer": {
+      "label": "Footer",
+      "group": "primary",
+      "data_context": "site",
+      "preview_target": "index"
+    },
+    "villa-inquiry": {
+      "label": "Villa Stay Inquiry Card",
+      "group": "advanced",
+      "data_context": "site",
+      "preview_target": "single:type:villa"
+    },
+    "stay-inclusions": {
+      "label": "Included With Every Stay",
+      "group": "advanced",
+      "data_context": "site",
+      "preview_target": "archive:type:villa"
+    }
+  },
+  "page_layouts": [
+    { "key": "default", "label": "Default", "file": "page-layouts/default.html" },
+    { "key": "full_width", "label": "Full Width", "file": "page-layouts/full-width.html" },
+    { "key": "landing", "label": "Landing Full-Bleed", "file": "page-layouts/landing.html" }
+  ],
+  "patterns": [
+    {
+      "key": "sanctuary_intro",
+      "title": "Sanctuary Editorial Introduction",
+      "category": "editorial",
+      "description": "Centered Playfair Display architectural statement and warm sand sanctuary overview.",
+      "file": "patterns/sanctuary-intro.json"
+    },
+    {
+      "key": "included_rituals",
+      "title": "Included With Every Stay",
+      "category": "hospitality",
+      "description": "Three-column numbered sanctuary rituals strip on warm sand.",
+      "file": "patterns/included-rituals.json"
+    },
+    {
+      "key": "sanctuary_notes_slider",
+      "title": "Sanctuary Field Notes Carousel",
+      "category": "editorial",
+      "description": "Single-slide architectural and seasonal notes carousel with prev/next controls.",
+      "file": "patterns/sanctuary-notes-slider.json"
+    }
+  ],
+  "menus": {
+    "primary": "Primary Navigation",
+    "footer_sanctuary": "Footer Sanctuary",
+    "footer_arrival": "Footer Arrival"
+  },
+  "design_tokens": {
+    "colors": {
+      "primary": "#1D312C",
+      "primary_text": "#FFFFFF",
+      "secondary": "#755A2C",
+      "tertiary": "#5D7066",
+      "gold": "#B59461",
+      "gold_soft": "#E5C18A",
+      "surface": "#F7F5F0",
+      "surface_alt": "#F0EEE9",
+      "surface_card": "#FFFFFF",
+      "border": "#C2C8C5",
+      "border_soft": "#E4E2DD",
+      "text": "#1E2422",
+      "muted": "#424846",
+      "contrast": "#1D312C",
+      "contrast_text": "#F7F5F0",
+      "contrast_muted": "#B5CBC4",
+      "accent": "#B59461"
+    },
+    "fonts": {
+      "heading": "Playfair Display, Georgia, serif",
+      "body": "Manrope, system-ui, sans-serif",
+      "mono": "ui-monospace, SFMono-Regular, Menlo, monospace"
+    },
+    "radii": {
+      "card": "4px",
+      "button": "4px",
+      "pill": "4px"
+    },
+    "spacing": {
+      "container": "1280px",
+      "section_y": "96px"
+    },
+    "shadows": {
+      "card": "0 1px 3px rgba(29, 49, 44, 0.06)",
+      "elevated": "0 16px 40px rgba(29, 49, 44, 0.08)"
+    }
+  },
+  "declarations": {
+    "taxonomy_definitions": [
+      {
+        "key": "villa_tier",
+        "label": "Villa Tiers",
+        "hierarchical": false,
+        "public": true,
+        "rewrite_base": "villa-tier",
+        "settings": {
+          "singular_label": "Villa Tier",
+          "selection_mode": "single",
+          "picker_style": "select",
+          "show_in_menu": true,
+          "show_admin_column": true
+        }
+      }
+    ],
+    "content_types": [
+      {
+        "key": "villa",
+        "label": "Villas & Suites",
+        "singular_label": "Villa",
+        "taxonomies": ["villa_tier"],
+        "rewrite_base": "villas",
+        "settings": {
+          "public": true,
+          "has_archive": true,
+          "publication": "draft_publish",
+          "hierarchical": false,
+          "archive_per_page": 12,
+          "default_sort": "menu_order_asc",
+          "exclude_from_sitemap": false,
+          "menu_icon": "home",
+          "menu_position": 22,
+          "show_in_menu": true,
+          "supports": ["editor", "featured_image", "builder", "excerpt", "menu_order"],
+          "list_columns": [
+            { "kind": "taxonomy", "key": "villa_tier", "label": "Tier" },
+            { "kind": "menu_order", "label": "Order" }
+          ]
+        }
+      }
+    ],
+    "field_groups": [
+      {
+        "local_key": "villa_details",
+        "title": "Villa Architectural Specifications",
+        "default_region": "main_bottom",
+        "location": [
+          [{ "param": "content_type", "op": "eq", "value": "villa" }]
+        ],
+        "fields": [
+          {
+            "key": "tagline_label",
+            "label": "Sanctuary Eyebrow",
+            "type": "text",
+            "max_chars": 80,
+            "acl": { "min_view_role": "editor", "min_edit_role": "editor", "public_exposure": "public" }
+          },
+          {
+            "key": "area",
+            "label": "Dimensions & Area",
+            "type": "text",
+            "max_chars": 64,
+            "acl": { "min_view_role": "editor", "min_edit_role": "editor", "public_exposure": "public" }
+          },
+          {
+            "key": "occupancy",
+            "label": "Occupancy",
+            "type": "text",
+            "max_chars": 64,
+            "acl": { "min_view_role": "editor", "min_edit_role": "editor", "public_exposure": "public" }
+          },
+          {
+            "key": "water_feature",
+            "label": "Water Feature",
+            "type": "text",
+            "max_chars": 80,
+            "acl": { "min_view_role": "editor", "min_edit_role": "editor", "public_exposure": "public" }
+          },
+          {
+            "key": "nightly_tariff",
+            "label": "Nightly Tariff",
+            "type": "text",
+            "max_chars": 64,
+            "acl": { "min_view_role": "editor", "min_edit_role": "editor", "public_exposure": "public" }
+          },
+          {
+            "key": "highlights",
+            "label": "Villa Highlights (Comma-Separated)",
+            "type": "text",
+            "max_chars": 240,
+            "acl": { "min_view_role": "editor", "min_edit_role": "editor", "public_exposure": "public" }
+          },
+          {
+            "key": "amenities",
+            "label": "In-Villa Amenities & Materials",
+            "type": "repeater",
+            "max_items": 12,
+            "acl": { "min_view_role": "editor", "min_edit_role": "editor", "public_exposure": "public" },
+            "fields": [
+              {
+                "key": "icon",
+                "label": "Icon Key",
+                "type": "text",
+                "max_chars": 32,
+                "default": "sparkles"
+              },
+              {
+                "key": "title",
+                "label": "Amenity Title",
+                "type": "text",
+                "max_chars": 80
+              },
+              {
+                "key": "description",
+                "label": "Amenity Detail",
+                "type": "textarea",
+                "max_chars": 240
+              }
+            ]
+          },
+          {
+            "key": "gallery",
+            "label": "Villa Gallery",
+            "type": "gallery",
+            "media_kind": "image",
+            "max_items": 12,
+            "acl": { "min_view_role": "editor", "min_edit_role": "editor", "public_exposure": "public" }
+          }
+        ]
+      }
+    ]
+  },
+  "options": [
+    {
+      "key": "inquiry_cta",
+      "label": "Header Inquiry CTA",
+      "type": "link",
+      "public": true,
+      "default": {
+        "url": "/experiences#stay-inquiry",
+        "label": "Inquire",
+        "new_tab": false,
+        "nofollow": false
+      }
+    },
+    {
+      "key": "hero_eyebrow",
+      "label": "Sanctuary Location Eyebrow",
+      "type": "text",
+      "public": true,
+      "translatable": true,
+      "max_chars": 96,
+      "default": "CENTRAL HIGHLANDS & BAY SANCTUARY"
+    },
+    {
+      "key": "coordinates_label",
+      "label": "Sanctuary Coordinates",
+      "type": "text",
+      "public": true,
+      "translatable": true,
+      "max_chars": 160,
+      "default": "11°56'25\"N 108°26'19\"E · Central Highlands & Coastal Bay, Vietnam"
+    },
+    {
+      "key": "reservation_email",
+      "label": "Reservations Concierge Email",
+      "type": "text",
+      "public": true,
+      "max_chars": 120,
+      "default": "stay@suongmairetreat.vn"
+    },
+    {
+      "key": "footer_summary",
+      "label": "Footer Sanctuary Summary",
+      "type": "textarea",
+      "public": true,
+      "translatable": true,
+      "max_chars": 280,
+      "default": "Eighteen private residences where reclaimed cedar, hand-dressed granite, and highland mist converge in quiet luxury."
+    },
+    {
+      "key": "footer_attribution",
+      "label": "Footer Attribution",
+      "type": "text",
+      "public": true,
+      "translatable": true,
+      "max_chars": 140,
+      "default": "© 2026 Suong Mai Retreat. Powered by OpenDash CMS."
+    },
+    {
+      "key": "stay_inquiry_form_id",
+      "label": "Stay Inquiry Contact Form ID",
+      "type": "text",
+      "public": true,
+      "max_chars": 32,
+      "default": "1"
+    }
+  ],
+  "styles": [
+    {
+      "handle": "suong-mai-style",
+      "src": "assets/style.css",
+      "conditions": ["all"]
+    }
+  ],
+  "scripts": [
+    {
+      "handle": "suong-mai-site",
+      "src": "assets/site.mjs",
+      "location": "footer",
+      "strategy": "defer",
+      "module": true,
+      "conditions": ["all"]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{% set show_all = entry is defined and entry and entry.slug == "advisors" %}
+{% set limit_count = 4 if show_all else 3 %}
+{% set advisors = od_query(type="advisor", limit=limit_count, sort="menu_order_asc") %}
+{% set grid_cls = "ml-grid-4" if show_all else "ml-grid-3" %}
+
+<section class="ml-band bg-white">
+  <div class="ml-container">
+    <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+      <div>
+        <span class="ml-eyebrow mb-2">{{ __("SENIOR ADVISORY TEAM", "maison-living") }}</span>
+        <h2 class="font-od-heading text-3xl lg:text-4xl font-semibold text-[#00241F] m-0">{{ __("Architectural Property Advisors", "maison-living") }}</h2>
+      </div>
+      {% if not show_all %}
+      <a class="inline-flex items-center min-h-[44px] text-sm font-semibold text-[#163A34] hover:text-[#845326] transition-colors no-underline" href="/advisors">{{ __("Meet Full Advisory Team →", "maison-living") }}</a>
+      {% endif %}
+    </div>
+
+    {% if advisors and advisors | length > 0 %}
+    <div class="{{ grid_cls }}">
+      {% for adv in advisors %}
+      <article class="ml-card flex flex-col">
+        <div class="aspect-[4/5] overflow-hidden bg-[#F3F3F4]">
+          {% if adv.cover_media %}
+            {{ od_image(adv.cover_media, alt=adv.title, class="w-full h-full object-cover", loading="eager") }}
+          {% endif %}
+        </div>
+        <div class="p-6 flex flex-col flex-1">
+          <h3 class="font-od-heading text-xl font-semibold text-[#00241F] m-0 mb-1">{{ adv.title }}</h3>
+          {% if adv.fields and adv.fields.role_title %}
+          <p class="text-sm font-medium text-[#845326] m-0 mb-3">{{ adv.fields.role_title }}</p>
+          {% endif %}
+          {% if adv.fields and adv.fields.specialty %}
+          <p class="text-sm text-[#414846] m-0 mb-3">{{ adv.fields.specialty }}</p>
+          {% endif %}
+          {% if adv.fields and adv.fields.languages %}
+          <p class="text-xs font-medium text-[#414846] m-0 mb-4">{{ __("Languages:", "maison-living") }} {{ adv.fields.languages }}</p>
+          {% endif %}
+          {% if adv.fields and adv.fields.phone %}
+          <div class="mt-auto pt-3 border-t border-[#E2E2E2]">
+            <a href="/advisors#private-valuation" class="inline-flex items-center min-h-[44px] text-xs font-semibold text-[#163A34] hover:text-[#845326] no-underline">{{ __("Consult via", "maison-living") }} {{ adv.fields.phone }}</a>
+          </div>
+          {% endif %}
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+    {% else %}
+    <div class="rounded-lg bg-[#F6F4EF] border border-[#C1C8C5]/70 p-8 text-center">
+      <p class="text-base text-[#414846] m-0">{{ __("Dedicated architectural property advisors are available for private consultation.", "maison-living") }}</p>
+    </div>
+    {% endif %}
+  </div>
+</section>

@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="{{ locale.language_tag }}" dir="{{ locale.direction }}" data-aura-locale="{{ locale.code }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+{% include "partials/tailwind-theme.html" %}
+{{ od_head() }}
+</head>
+<body>
+{{ od_part("header") }}
+<main id="main-content" class="aura-main max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 lg:py-14 space-y-16">
+<!-- od:layout {"key":"main"} -->
+<!-- od:core/section {"id":"sec-treat-hero","props":{"tag":"section","content_width":"full","padding":{"desktop":{"top":0,"right":0,"bottom":40,"left":0},"mobile":{"top":0,"right":0,"bottom":28,"left":0}}}} -->
+<!-- od:core/row {"id":"row-treat-hero","props":{"columns":1,"gap":0}} -->
+<!-- od:core/column {"id":"col-treat-hero","props":{"span":12}} -->
+<!-- od:aura-dental/treatment-hero {"id":"el-treat-hero"} /-->
+<!-- /od:core/column -->
+<!-- /od:core/row -->
+<!-- /od:core/section -->
+
+<!-- od:core/section {"id":"sec-treat-steps","props":{"tag":"section","content_width":"full","padding":{"desktop":{"top":0,"right":0,"bottom":40,"left":0},"mobile":{"top":0,"right":0,"bottom":28,"left":0}}}} -->
+<!-- od:core/row {"id":"row-treat-steps","props":{"columns":1,"gap":0}} -->
+<!-- od:core/column {"id":"col-treat-steps","props":{"span":12}} -->
+<!-- od:aura-dental/treatment-steps {"id":"el-treat-steps"} /-->
+<!-- /od:core/column -->
+<!-- /od:core/row -->
+<!-- /od:core/section -->
+
+<!-- od:core/section {"id":"sec-treat-body","props":{"tag":"section","content_width":"full","padding":{"desktop":{"top":0,"right":0,"bottom":40,"left":0},"mobile":{"top":0,"right":0,"bottom":28,"left":0}}}} -->
+<!-- od:core/row {"id":"row-treat-body","props":{"columns":1,"gap":0},"meta":{"class_name":"aura-card p-6 sm:p-8"}} -->
+<!-- od:core/column {"id":"col-treat-body","props":{"span":12}} -->
+<!-- od:core/entry-content {"id":"el-treat-content","props":{"prose_style":"none"},"meta":{"class_name":"od-prose max-w-4xl"}} /-->
+<!-- /od:core/column -->
+<!-- /od:core/row -->
+<!-- /od:core/section -->
+
+<!-- od:core/section {"id":"sec-treat-specialists","props":{"tag":"section","content_width":"full","padding":{"desktop":{"top":0,"right":0,"bottom":40,"left":0},"mobile":{"top":0,"right":0,"bottom":28,"left":0}}}} -->
+<!-- od:core/row {"id":"row-treat-specialists","props":{"columns":1,"gap":0}} -->
+<!-- od:core/column {"id":"col-treat-specialists","props":{"span":12}} -->
+<!-- od:aura-dental/treatment-specialists {"id":"el-treat-specialists"} /-->
+<!-- /od:core/column -->
+<!-- /od:core/row -->
+<!-- /od:core/section -->
+
+<!-- od:core/section {"id":"sec-treat-faq-cta","props":{"tag":"section","content_width":"full","padding":{"top":0,"right":0,"bottom":24,"left":0}}} -->
+<!-- od:core/row {"id":"row-treat-faq-cta","props":{"layout_mode":"grid_12","columns":2,"gap":{"desktop":32,"tablet":24,"mobile":24},"v_align":"start","stack_below":"lg"}} -->
+<!-- od:core/column {"id":"col-treat-faq","props":{"span":{"desktop":7,"tablet":12,"mobile":12}}} -->
+<!-- od:core/heading {"id":"el-treat-faq-h2","props":{"level":"h2","text":"Common Questions","size":"2xl","weight":"bold"}} /-->
+<!-- od:core/text {"id":"el-treat-faq-sub","props":{"content":"<p>Everything you need to know before your visit.</p>","font_size":"base","tone":"muted"}} /-->
+<!-- od:core/accordion {"id":"acc-treat-faq","props":{"style":"separated","allow_multiple":false,"open_first":true}} -->
+<!-- od:core/accordion-item {"id":"acc-treat-q1","props":{"title":"Will the procedure hurt if I have sensitive teeth or gums?","open_by_default":true}} -->
+<!-- od:core/text {"id":"acc-treat-a1","props":{"content":"<p>Not at all. We use warm-water ultrasonic techniques and gentle pacing, and we can apply soothing topical numbing gel before we begin.</p>","font_size":"sm"}} /-->
+<!-- /od:core/accordion-item -->
+<!-- od:core/accordion-item {"id":"acc-treat-q2","props":{"title":"Are digital scans and itemized estimates included?","open_by_default":false}} -->
+<!-- od:core/text {"id":"acc-treat-a2","props":{"content":"<p>Yes. Every visit includes an upfront written fee estimate and radiation-free wellness screening before any follow-up care is scheduled.</p>","font_size":"sm"}} /-->
+<!-- /od:core/accordion-item -->
+<!-- od:core/accordion-item {"id":"acc-treat-q3","props":{"title":"How do I schedule at District 1 or Thao Dien Studio?","open_by_default":false}} -->
+<!-- od:core/text {"id":"acc-treat-a3","props":{"content":"<p>Use our online appointment request form to select your preferred studio and time window—we confirm within 2 business hours.</p>","font_size":"sm"}} /-->
+<!-- /od:core/accordion-item -->
+<!-- /od:core/accordion -->
+<!-- /od:core/column -->
+
+<!-- od:core/column {"id":"col-treat-cta","props":{"span":{"desktop":5,"tablet":12,"mobile":12}}} -->
+<!-- od:core/banner {"id":"banner-treat-cta","props":{"tone":"brand","content_layout":"stacked","radius":"xl","padding":{"desktop":{"top":36,"right":36,"bottom":36,"left":36},"mobile":{"top":28,"right":24,"bottom":28,"left":24}}}} -->
+<!-- od:core/heading {"id":"el-treat-cta-h2","props":{"level":"h2","text":"Ready for a calmer dental visit?","size":"2xl","weight":"bold"}} /-->
+<!-- od:core/text {"id":"el-treat-cta-p","props":{"content":"<p>Pick a time that works for you online in under two minutes. Evening and weekend appointments available.</p>","font_size":"base"}} /-->
+<!-- od:core/button {"id":"btn-treat-cta","props":{"cta":{"url":"/locations#appointment-form","label":"Book This Visit","new_tab":false,"nofollow":false},"variant":"contrast","size":"lg","radius":"lg"}} /-->
+<!-- /od:core/banner -->
+<!-- /od:core/column -->
+<!-- /od:core/row -->
+<!-- /od:core/section -->
+<!-- /od:layout -->
+</main>
+{{ od_part("footer") }}
+{{ od_footer() }}
+</body>
+</html>

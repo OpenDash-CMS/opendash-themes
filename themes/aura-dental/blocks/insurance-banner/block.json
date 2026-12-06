@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "id": "aura-dental/insurance-banner",
+  "title": "Insurance Clarity Banner",
+  "category": "marketing",
+  "icon": "file-text",
+  "render": "render.html",
+  "allowed_contexts": ["*", "archive", "taxonomy", "page", "template", "theme_pattern"],
+  "fields": [
+    {
+      "type": "text",
+      "key": "title",
+      "label": "Heading",
+      "max_chars": 80,
+      "default": "Insurance Receipts & Payment Clarity"
+    },
+    {
+      "type": "textarea",
+      "key": "description",
+      "label": "Description",
+      "max_chars": 280,
+      "default": "We provide detailed, itemized insurance receipts with standard CDT procedure codes after every visit for effortless reimbursement. Before any treatment begins, you receive an upfront written plan with zero surprise fees."
+    }
+  ]
+}

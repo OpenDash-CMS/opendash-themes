@@ -1,0 +1,1386 @@
+{
+  "blueprint_version": 1,
+  "site": {
+    "title": "MOC & DA",
+    "tagline": "Artisanal Solid Wood & Carved Stone Furniture",
+    "timezone": "Asia/Ho_Chi_Minh"
+  },
+  "theme": {
+    "activate": "folder:moc-da-objects",
+    "options": {
+      "header_cta": {
+        "url": "/showroom#appointment-form",
+        "label": "Request Quote",
+        "new_tab": false,
+        "nofollow": false
+      },
+      "footer_summary": "Artisanal solid wood and carved stone furniture workshop. Crafted to order in Ho Chi Minh City.",
+      "showroom_hours": "TUE – SAT: 10:00 – 18:00 · SUN – MON: BY APPOINTMENT · 42 THAO DIEN, THU DUC",
+      "studio_email": "studio@mocdaobjects.com",
+      "catalogue_subtitle": "Architectural furniture and sculptural vessels crafted in solid ash, smoked oak, honed basalt, and raw stoneware. All dimensions are specified in millimeters."
+    }
+  },
+  "media": [
+    {
+      "key": "hero_lookbook",
+      "file": "seed-media/img-01.webp",
+      "title": "Ash Dining Table & Basalt Bench",
+      "alt": "Minimalist solid ash dining table paired with a carved dark volcanic basalt stone bench in a quiet Japandi gallery space."
+    },
+    {
+      "key": "home_showroom",
+      "file": "seed-media/img-13.webp",
+      "title": "Moc & Da Private Showroom",
+      "alt": "Private furniture showroom interior featuring limewash walls, solid wood seating, basalt plinths, and a timber material sample library."
+    },
+    {
+      "key": "mat_ash",
+      "file": "seed-media/img-14.webp",
+      "title": "Kiln-Dried Ash Timber Grain",
+      "alt": "Macro photograph of kiln-dried pale ash timber showing tight cathedral grain and hand-planed satin finish."
+    },
+    {
+      "key": "mat_basalt",
+      "file": "seed-media/img-15.webp",
+      "title": "Honed Quang Ngai Basalt",
+      "alt": "Macro photograph of honed Quang Ngai volcanic basalt stone slab displaying fine mineral pores and matte charcoal surface."
+    },
+    {
+      "key": "mat_linseed",
+      "file": "seed-media/img-16.webp",
+      "title": "Linseed Oil & Beeswax Finish",
+      "alt": "Raw golden beeswax blocks, cold-pressed linseed oil, and linen cloth resting on dark walnut timber."
+    },
+    {
+      "key": "workshop_bench",
+      "file": "seed-media/img-17.webp",
+      "title": "Mortise & Tenon Joinery Bench",
+      "alt": "Woodworking kanna plane, brass calipers, and chisels arranged on a solid ash workshop bench."
+    },
+    {
+      "key": "workshop_basalt",
+      "file": "seed-media/img-18.webp",
+      "title": "Basalt Hand-Honing",
+      "alt": "Artisan hands carving and honing a block of dark Quang Ngai basalt stone with steel chisel and mallet."
+    },
+    {
+      "key": "showroom_viewing",
+      "file": "seed-media/img-19.webp",
+      "title": "Thao Dien Viewing Room",
+      "alt": "Minimalist showroom interior in Ho Chi Minh City with dark walnut dining table, basalt plinths, and sheer linen curtains."
+    },
+    {
+      "key": "md01_hero",
+      "file": "seed-media/img-20.webp",
+      "title": "MD-01 Natural Ash Edition",
+      "alt": "Sunlit studio photograph of the MD-01 Low Ash Lounge Chair with low-slung ergonomic pitch and exposed mortise-and-tenon joinery."
+    },
+    {
+      "key": "md01_joinery",
+      "file": "seed-media/img-21.webp",
+      "title": "Joinery",
+      "alt": "Macro architectural close-up of mortise-and-tenon wood joinery with 1mm chamfered edges on solid ash."
+    },
+    {
+      "key": "md01_grain",
+      "file": "seed-media/img-22.webp",
+      "title": "Grain",
+      "alt": "Detailed studio photograph of solid ash wood grain profile and sculpted armrest in matte natural oil."
+    },
+    {
+      "key": "md01_profile",
+      "file": "seed-media/img-23.webp",
+      "title": "Profile",
+      "alt": "Clean side elevation silhouette of MD-01 Low Ash Lounge Chair showing 385mm seat pitch."
+    },
+    {
+      "key": "md02_alt",
+      "file": "seed-media/img-24.webp",
+      "title": "MD-02 Gallery View",
+      "alt": "MD-02 Basalt Plinth Table positioned in a sunlit gallery interior with soft architectural shadows."
+    },
+    {
+      "key": "md03_alt",
+      "file": "seed-media/img-25.webp",
+      "title": "MD-03 Gallery View",
+      "alt": "MD-03 Slatted Timber Bench in solid smoked oak against a warm off-white plaster gallery wall."
+    },
+    {
+      "key": "md04_alt",
+      "file": "seed-media/img-26.webp",
+      "title": "MD-04 Gallery View",
+      "alt": "MD-04 Ceramic Pendant Lamp with wheel-thrown raw terracotta and stoneware shade suspended in daylight."
+    },
+    {
+      "key": "md07_alt",
+      "file": "seed-media/img-27.webp",
+      "title": "MD-07 Gallery View",
+      "alt": "MD-07 Monolith Side Stool turned from charred walnut with horizontal fluting on pale gallery floor."
+    },
+    {
+      "key": "md01_card",
+      "file": "seed-media/img-28.webp",
+      "title": "MD-01 Studio Cutout",
+      "alt": "Studio photograph of MD-01 Low Ash Lounge Chair with natural woven linen cushions."
+    },
+    {
+      "key": "md02_card",
+      "file": "seed-media/img-29.webp",
+      "title": "MD-02 Basalt Plinth Table",
+      "alt": "Monolithic low coffee table carved from honed dark grey volcanic basalt stone with chamfered edges."
+    },
+    {
+      "key": "md03_card",
+      "file": "seed-media/img-30.webp",
+      "title": "MD-03 Slatted Timber Bench",
+      "alt": "Linear slatted timber bench crafted from solid smoked oak with precision-spaced horizontal slats."
+    },
+    {
+      "key": "md04_card",
+      "file": "seed-media/img-31.webp",
+      "title": "MD-04 Ceramic Pendant Lamp",
+      "alt": "Wheel-thrown matte stoneware ceramic pendant lamp in warm raw terracotta clay on braided cord."
+    },
+    {
+      "key": "md05_card",
+      "file": "seed-media/img-32.webp",
+      "title": "MD-05 Cantilever Desk",
+      "alt": "Architectural cantilever writing desk in dark smoked oak with floating tabletop and asymmetrical leg."
+    },
+    {
+      "key": "md06_card",
+      "file": "seed-media/img-33.webp",
+      "title": "MD-06 Woven Rattan Screen",
+      "alt": "Three-panel folding room divider screen with solid ash wood frame and woven natural rattan cane panels."
+    },
+    {
+      "key": "md07_card",
+      "file": "seed-media/img-34.webp",
+      "title": "MD-07 Monolith Side Stool",
+      "alt": "Sculptural cylindrical side stool carved from solid honed dark basalt stone with recessed seat dish."
+    },
+    {
+      "key": "md08_card",
+      "file": "seed-media/img-35.webp",
+      "title": "MD-08 Modular Wall Shelving",
+      "alt": "Modular wall-mounted shelving system in pale solid ash wood with upright posts and adjustable shelves."
+    },
+    {
+      "key": "md09_card",
+      "file": "seed-media/img-36.webp",
+      "title": "MD-09 Smoked Oak Dining Table",
+      "alt": "Large architectural dining table crafted from dark smoked oak with planked top and recessed trestle legs."
+    },
+    {
+      "key": "md10_card",
+      "file": "seed-media/img-37.webp",
+      "title": "MD-10 Honed Basalt Console",
+      "alt": "Narrow architectural console table with honed dark basalt stone top resting on timber-and-stone plinths."
+    },
+    {
+      "key": "md11_card",
+      "file": "seed-media/img-38.webp",
+      "title": "MD-11 Ash & Linen Armchair",
+      "alt": "Tailored dining armchair with sculpted solid ash wood frame and undyed Belgian linen upholstery."
+    },
+    {
+      "key": "md12_card",
+      "file": "seed-media/img-39.webp",
+      "title": "MD-12 Ceramic Table Vessel",
+      "alt": "Architectural ceramic table vessel crafted from unglazed stoneware clay with textured ribbed exterior."
+    }
+  ],
+  "contact_forms": [
+    {
+      "slug": "trade-quote",
+      "title": "Request Quote / Trade Inquiry",
+      "status": "active",
+      "schema": {
+        "version": 1,
+        "reply_to_field": "email",
+        "fields": [
+          { "key": "name", "label": "Name", "kind": "text", "required": true, "placeholder": "Kengo Sato", "col_span": 6 },
+          { "key": "email", "label": "Email", "kind": "email", "required": true, "placeholder": "studio@example.com", "col_span": 6 },
+          { "key": "finish", "label": "Finish", "kind": "select", "required": true, "options": ["Natural Ash", "Smoked Oak", "Charred Walnut", "Honed Basalt", "Raw Terracotta"], "default_value": "Natural Ash", "col_span": 6 },
+          { "key": "quantity", "label": "Quantity", "kind": "text", "required": true, "default_value": "2", "placeholder": "2", "col_span": 6 },
+          { "key": "object_ref", "label": "Object Reference / Notes", "kind": "text", "required": false, "placeholder": "MD-01 · Residential or hospitality brief", "col_span": 12 }
+        ]
+      }
+    },
+    {
+      "slug": "showroom-appointment",
+      "title": "Schedule Showroom Visit",
+      "status": "active",
+      "schema": {
+        "version": 1,
+        "reply_to_field": "email",
+        "fields": [
+          { "key": "name", "label": "Name", "kind": "text", "required": true, "placeholder": "Nguyen Van A", "col_span": 6 },
+          { "key": "email", "label": "Email", "kind": "email", "required": true, "placeholder": "studio@domain.com", "col_span": 6 },
+          { "key": "client_type", "label": "Studio / Private Client", "kind": "select", "required": true, "options": ["Architecture / Interior Studio", "Private Client", "Hospitality / Trade"], "default_value": "Architecture / Interior Studio", "col_span": 6 },
+          { "key": "preferred_date", "label": "Preferred Date", "kind": "text", "required": true, "placeholder": "YYYY-MM-DD (Tue–Sun)", "col_span": 6 },
+          { "key": "objects_of_interest", "label": "Objects of Interest", "kind": "textarea", "required": false, "placeholder": "e.g., MD-01 Low Ash Lounge Chair, Basalt Plinth Table, Trade Sample Box...", "col_span": 12 }
+        ]
+      }
+    }
+  ],
+  "terms": [
+    { "taxonomy": "object_category", "slug": "seating", "name": "Seating", "description": "Low-slung chairs, armchairs, benches, and monolithic stools built with wedged mortise-and-tenon joinery." },
+    { "taxonomy": "object_category", "slug": "tables", "name": "Tables", "description": "Plinth coffee tables, cantilever desks, consoles, and planked dining tables in timber and stone." },
+    { "taxonomy": "object_category", "slug": "lighting", "name": "Lighting", "description": "Wheel-thrown stoneware pendant lamps and tactile ceramic vessels for ambient architectural lighting." },
+    { "taxonomy": "object_category", "slug": "storage", "name": "Storage", "description": "Pegged modular wall shelving systems and woven natural rattan architectural room dividers." },
+    { "taxonomy": "material", "slug": "solid-ash", "name": "Solid Ash", "description": "Quarter-sawn kiln-dried European and northern ash at 8–10% moisture content." },
+    { "taxonomy": "material", "slug": "smoked-oak", "name": "Smoked Oak", "description": "Ammonia-fumed solid oak with deep espresso grain and hand-rubbed linseed protection." },
+    { "taxonomy": "material", "slug": "honed-basalt", "name": "Honed Basalt", "description": "Quang Ngai volcanic stone diamond-honed to a matte non-reflective architectural surface." },
+    { "taxonomy": "material", "slug": "ceramic", "name": "Ceramic", "description": "High-fired raw stoneware and unglazed terracotta clay thrown in small studio batches." }
+  ],
+  "entries": [
+    {
+      "content_type": "furniture_object",
+      "slug": "md-01-low-ash-lounge-chair",
+      "title": "Low Ash Lounge Chair",
+      "status": "published",
+      "menu_order": 1,
+      "excerpt": "Hand-shaped from kiln-dried solid ash, the MD-01 pairs rationalist Swiss proportions with traditional mortise-and-tenon joinery. Its low-slung ergonomic pitch and gently contoured backrest invite unhurried repose in residential and architectural spaces.",
+      "terms": [
+        { "taxonomy": "object_category", "slug": "seating" },
+        { "taxonomy": "material", "slug": "solid-ash" },
+        { "taxonomy": "material", "slug": "smoked-oak" }
+      ],
+      "fields": {
+        "featured_image": "$media:md01_hero",
+        "sku": "MD-01",
+        "dimensions": "720 × 680 × 740 mm",
+        "finish": "Natural Ash, Smoked Oak, Charred Walnut",
+        "lead_time": "4–6 Weeks",
+        "seat_height": "385 mm",
+        "weight": "11.4 kg",
+        "origin": "Made to Order, Ho Chi Minh City",
+        "edition_status": "MADE TO ORDER",
+        "gallery": ["$media:md01_joinery", "$media:md01_grain", "$media:md01_profile"]
+      }
+    },
+    {
+      "content_type": "furniture_object",
+      "slug": "md-02-basalt-plinth-table",
+      "title": "Basalt Plinth Table",
+      "status": "published",
+      "menu_order": 2,
+      "excerpt": "Carved from a single block of Quang Ngai volcanic basalt with crisp 2mm chamfered edges and a matte diamond-honed surface that anchors living spaces with quiet mass.",
+      "terms": [
+        { "taxonomy": "object_category", "slug": "tables" },
+        { "taxonomy": "material", "slug": "honed-basalt" }
+      ],
+      "fields": {
+        "featured_image": "$media:md02_card",
+        "sku": "MD-02",
+        "dimensions": "1200 × 800 × 320 mm",
+        "finish": "Honed Basalt, Brushed Slate, Charred Oak",
+        "lead_time": "6–8 Weeks",
+        "seat_height": "320 mm top",
+        "weight": "118.0 kg",
+        "origin": "Quang Ngai & Ho Chi Minh City",
+        "edition_status": "MADE TO ORDER",
+        "gallery": ["$media:md02_alt", "$media:mat_basalt", "$media:workshop_basalt"]
+      }
+    },
+    {
+      "content_type": "furniture_object",
+      "slug": "md-03-slatted-timber-bench",
+      "title": "Slatted Timber Bench",
+      "status": "published",
+      "menu_order": 3,
+      "excerpt": "Linear gallery bench in solid smoked oak featuring precision-spaced horizontal slats and exposed wedged tenons at every corner joint.",
+      "terms": [
+        { "taxonomy": "object_category", "slug": "seating" },
+        { "taxonomy": "material", "slug": "smoked-oak" },
+        { "taxonomy": "material", "slug": "solid-ash" }
+      ],
+      "fields": {
+        "featured_image": "$media:md03_card",
+        "sku": "MD-03",
+        "dimensions": "1800 × 420 × 450 mm",
+        "finish": "Smoked Oak, Natural Ash, Charred Walnut",
+        "lead_time": "5–6 Weeks",
+        "seat_height": "450 mm",
+        "weight": "18.5 kg",
+        "origin": "Made to Order, Ho Chi Minh City",
+        "edition_status": "MADE TO ORDER",
+        "gallery": ["$media:md03_alt", "$media:workshop_bench", "$media:mat_linseed"]
+      }
+    },
+    {
+      "content_type": "furniture_object",
+      "slug": "md-04-ceramic-pendant-lamp",
+      "title": "Ceramic Pendant Lamp",
+      "status": "published",
+      "menu_order": 4,
+      "excerpt": "Wheel-thrown raw terracotta and stoneware conical shade fired at high temperature, suspended from a natural braided linen cord for warm downward task illumination.",
+      "terms": [
+        { "taxonomy": "object_category", "slug": "lighting" },
+        { "taxonomy": "material", "slug": "ceramic" }
+      ],
+      "fields": {
+        "featured_image": "$media:md04_card",
+        "sku": "MD-04",
+        "dimensions": "Ø 380 × 290 mm",
+        "finish": "Raw Terracotta, Chalk Glaze, Iron Oxide",
+        "lead_time": "3–4 Weeks",
+        "seat_height": "1500 mm cord drop",
+        "weight": "3.2 kg",
+        "origin": "Bien Hoa Kiln & Saigon Studio",
+        "edition_status": "SMALL BATCH",
+        "gallery": ["$media:md04_alt", "$media:md12_card", "$media:mat_linseed"]
+      }
+    },
+    {
+      "content_type": "furniture_object",
+      "slug": "md-05-cantilever-desk",
+      "title": "Cantilever Desk",
+      "status": "published",
+      "menu_order": 5,
+      "excerpt": "Asymmetric studio desk in dark smoked oak pairing a slender floating tabletop with an interlocking architectural slab pedestal and concealed basalt ballast.",
+      "terms": [
+        { "taxonomy": "object_category", "slug": "tables" },
+        { "taxonomy": "material", "slug": "smoked-oak" },
+        { "taxonomy": "material", "slug": "honed-basalt" }
+      ],
+      "fields": {
+        "featured_image": "$media:md05_card",
+        "sku": "MD-05",
+        "dimensions": "1600 × 750 × 740 mm",
+        "finish": "Smoked Oak, Solid Ash, Honed Basalt",
+        "lead_time": "6–8 Weeks",
+        "seat_height": "712 mm knee clearance",
+        "weight": "44.0 kg",
+        "origin": "Made to Order, Ho Chi Minh City",
+        "edition_status": "MADE TO ORDER"
+      }
+    },
+    {
+      "content_type": "furniture_object",
+      "slug": "md-06-woven-rattan-screen",
+      "title": "Woven Rattan Screen",
+      "status": "published",
+      "menu_order": 6,
+      "excerpt": "Three-panel architectural room divider framed in kiln-dried ash with double-faced hand-woven natural cane screens and solid brass pivot pins.",
+      "terms": [
+        { "taxonomy": "object_category", "slug": "storage" },
+        { "taxonomy": "material", "slug": "solid-ash" }
+      ],
+      "fields": {
+        "featured_image": "$media:md06_card",
+        "sku": "MD-06",
+        "dimensions": "1400 × 40 × 1750 mm",
+        "finish": "Natural Ash, Smoked Oak",
+        "lead_time": "5–7 Weeks",
+        "seat_height": "1750 mm height",
+        "weight": "16.0 kg",
+        "origin": "Made to Order, Ho Chi Minh City",
+        "edition_status": "MADE TO ORDER"
+      }
+    },
+    {
+      "content_type": "furniture_object",
+      "slug": "md-07-monolith-side-stool",
+      "title": "Monolith Side Stool",
+      "status": "published",
+      "menu_order": 7,
+      "excerpt": "Cylindrical side stool turned from solid honed basalt and charred timber with fine horizontal fluting and a subtly dished top surface.",
+      "terms": [
+        { "taxonomy": "object_category", "slug": "seating" },
+        { "taxonomy": "material", "slug": "honed-basalt" }
+      ],
+      "fields": {
+        "featured_image": "$media:md07_card",
+        "sku": "MD-07",
+        "dimensions": "360 × 360 × 440 mm",
+        "finish": "Honed Basalt, Charred Walnut, Natural Ash",
+        "lead_time": "4–5 Weeks",
+        "seat_height": "440 mm",
+        "weight": "29.0 kg",
+        "origin": "Made to Order, Ho Chi Minh City",
+        "edition_status": "MADE TO ORDER",
+        "gallery": ["$media:md07_alt", "$media:mat_basalt", "$media:workshop_basalt"]
+      }
+    },
+    {
+      "content_type": "furniture_object",
+      "slug": "md-08-modular-wall-shelving",
+      "title": "Modular Wall Shelving",
+      "status": "published",
+      "menu_order": 8,
+      "excerpt": "Rationalist Swiss-grid shelving system milled in solid ash with pegged upright standards and adjustable shelves engineered without metal brackets.",
+      "terms": [
+        { "taxonomy": "object_category", "slug": "storage" },
+        { "taxonomy": "material", "slug": "solid-ash" }
+      ],
+      "fields": {
+        "featured_image": "$media:md08_card",
+        "sku": "MD-08",
+        "dimensions": "2100 × 320 × 1950 mm",
+        "finish": "Natural Ash, Smoked Oak",
+        "lead_time": "6–8 Weeks",
+        "seat_height": "320 mm bay depth",
+        "weight": "52.0 kg",
+        "origin": "Made to Order, Ho Chi Minh City",
+        "edition_status": "BESPOKE BAY SIZING"
+      }
+    },
+    {
+      "content_type": "furniture_object",
+      "slug": "md-09-smoked-oak-dining-table",
+      "title": "Smoked Oak Dining Table",
+      "status": "published",
+      "menu_order": 9,
+      "excerpt": "Architectural planked dining table crafted from wide-board smoked oak over recessed trestle legs secured by wedged through-tenons.",
+      "terms": [
+        { "taxonomy": "object_category", "slug": "tables" },
+        { "taxonomy": "material", "slug": "smoked-oak" }
+      ],
+      "fields": {
+        "featured_image": "$media:md09_card",
+        "sku": "MD-09",
+        "dimensions": "2400 × 950 × 750 mm",
+        "finish": "Smoked Oak, Natural Ash, Charred Walnut",
+        "lead_time": "8–10 Weeks",
+        "seat_height": "750 mm height",
+        "weight": "86.0 kg",
+        "origin": "Made to Order, Ho Chi Minh City",
+        "edition_status": "MADE TO ORDER"
+      }
+    },
+    {
+      "content_type": "furniture_object",
+      "slug": "md-10-honed-basalt-console",
+      "title": "Honed Basalt Console",
+      "status": "published",
+      "menu_order": 10,
+      "excerpt": "Narrow hallway and gallery console pairing a honed Quang Ngai basalt slab with two geometric walnut and stone plinth supports.",
+      "terms": [
+        { "taxonomy": "object_category", "slug": "tables" },
+        { "taxonomy": "material", "slug": "honed-basalt" }
+      ],
+      "fields": {
+        "featured_image": "$media:md10_card",
+        "sku": "MD-10",
+        "dimensions": "1500 × 380 × 780 mm",
+        "finish": "Honed Basalt, Dark Walnut",
+        "lead_time": "6–8 Weeks",
+        "seat_height": "780 mm height",
+        "weight": "94.0 kg",
+        "origin": "Quang Ngai & Ho Chi Minh City",
+        "edition_status": "MADE TO ORDER"
+      }
+    },
+    {
+      "content_type": "furniture_object",
+      "slug": "md-11-ash-and-linen-armchair",
+      "title": "Ash & Linen Armchair",
+      "status": "published",
+      "menu_order": 11,
+      "excerpt": "Tailored dining armchair featuring a sculpted solid ash frame and undyed heavy-weight Belgian linen seat and backrest cushions.",
+      "terms": [
+        { "taxonomy": "object_category", "slug": "seating" },
+        { "taxonomy": "material", "slug": "solid-ash" }
+      ],
+      "fields": {
+        "featured_image": "$media:md11_card",
+        "sku": "MD-11",
+        "dimensions": "580 × 540 × 780 mm",
+        "finish": "Natural Ash, Smoked Oak",
+        "lead_time": "4–6 Weeks",
+        "seat_height": "460 mm",
+        "weight": "7.8 kg",
+        "origin": "Made to Order, Ho Chi Minh City",
+        "edition_status": "MADE TO ORDER"
+      }
+    },
+    {
+      "content_type": "furniture_object",
+      "slug": "md-12-ceramic-table-vessel",
+      "title": "Ceramic Table Vessel",
+      "status": "published",
+      "menu_order": 12,
+      "excerpt": "Architectural ceramic table vessel and low-glare ambient diffuser thrown from unglazed dark stoneware clay with a finely ribbed exterior.",
+      "terms": [
+        { "taxonomy": "object_category", "slug": "lighting" },
+        { "taxonomy": "material", "slug": "ceramic" }
+      ],
+      "fields": {
+        "featured_image": "$media:md12_card",
+        "sku": "MD-12",
+        "dimensions": "240 × 240 × 310 mm",
+        "finish": "Raw Terracotta, Iron Oxide, Chalk Glaze",
+        "lead_time": "2–3 Weeks",
+        "seat_height": "310 mm height",
+        "weight": "2.4 kg",
+        "origin": "Bien Hoa Kiln & Saigon Studio",
+        "edition_status": "SMALL BATCH"
+      }
+    },
+    {
+      "content_type": "page",
+      "slug": "home",
+      "title": "MOC & DA — Artisanal Solid Wood & Carved Stone Furniture",
+      "status": "published",
+      "page_layout_key": "landing",
+      "excerpt": "Rationalist Swiss grid meets Japandi artisanal craft showroom in Ho Chi Minh City.",
+      "builder_blocks": [
+        {
+          "id": "home-hero-sec",
+          "block_id": "core/section",
+          "props": {
+            "tag": "section",
+            "content_width": "full",
+            "padding": { "top": 0, "right": 0, "bottom": 0, "left": 0 }
+          },
+          "meta": { "class_name": "border-b border-[#DCD8CF]" },
+          "children": [
+            {
+              "id": "home-hero-row",
+              "block_id": "core/row",
+              "props": { "layout_mode": "grid_12", "gap": 0, "stack_below": "lg", "v_align": "stretch" },
+              "children": [
+                {
+                  "id": "home-hero-media-col",
+                  "block_id": "core/column",
+                  "props": { "span": 8, "padding": { "top": 0, "right": 0, "bottom": 0, "left": 0 } },
+                  "meta": { "class_name": "moc-hero-figure bg-[#F4F3F0] border-b lg:border-b-0 lg:border-r border-[#DCD8CF]" },
+                  "children": [
+                    {
+                      "id": "home-hero-img",
+                      "block_id": "core/image",
+                      "props": {
+                        "image": "$media:hero_lookbook",
+                        "alt": "Minimalist solid ash dining table paired with a carved dark volcanic basalt bench in morning gallery light",
+                        "caption": "FIG. 01 — ASH DINING TABLE & BASALT BENCH",
+                        "aspect_ratio": "16_9",
+                        "object_fit": "cover",
+                        "radius": "none"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "home-hero-panel-col",
+                  "block_id": "core/column",
+                  "props": {
+                    "span": 4,
+                    "padding": { "top": 36, "right": 32, "bottom": 36, "left": 32 }
+                  },
+                  "meta": { "class_name": "bg-white justify-between gap-6" },
+                  "children": [
+                    {
+                      "id": "home-hero-top",
+                      "block_id": "core/stack",
+                      "props": { "direction": "column", "gap": 20, "align": "start" },
+                      "children": [
+                        {
+                          "id": "home-hero-badge",
+                          "block_id": "core/badge",
+                          "props": {
+                            "text": "COLLECTION 04 · 2026",
+                            "variant": "outline",
+                            "tone": "primary",
+                            "size": "sm"
+                          }
+                        },
+                        {
+                          "id": "home-hero-h1",
+                          "block_id": "core/heading",
+                          "props": {
+                            "level": "h1",
+                            "text": "Honest joinery in solid ash, smoked oak, and volcanic basalt.",
+                            "size": "3xl",
+                            "weight": "semibold"
+                          }
+                        },
+                        {
+                          "id": "home-hero-lead",
+                          "block_id": "core/text",
+                          "props": {
+                            "content": "<p class=\"font-body text-base leading-relaxed text-[#4E4444]\">Each object in Collection 04 is milled from sustainably felled timber and quarried stone, celebrating mortise-and-tenon permanence without concealed hardware or synthetic lacquer.</p>",
+                            "font_size": "base"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "home-hero-bottom",
+                      "block_id": "core/stack",
+                      "props": { "direction": "column", "gap": 20, "align": "stretch" },
+                      "meta": { "class_name": "pt-6 border-t border-[#DCD8CF]" },
+                      "children": [
+                        {
+                          "id": "home-hero-meta",
+                          "block_id": "core/text",
+                          "props": {
+                            "content": "<div class=\"grid grid-cols-2 gap-4 font-label text-xs text-[#4E4444]\"><div><span class=\"block text-[10px] text-[#7A7267] mb-1\">EDITION</span><span>12 OBJECTS</span></div><div><span class=\"block text-[10px] text-[#7A7267] mb-1\">LEAD TIME</span><span>4–8 WEEKS</span></div></div>",
+                            "font_size": "sm"
+                          }
+                        },
+                        {
+                          "id": "home-hero-cta",
+                          "block_id": "core/button",
+                          "props": {
+                            "link_source": "custom",
+                            "cta": { "url": "/catalogue", "label": "Browse Full Catalogue ->", "new_tab": false, "nofollow": false },
+                            "variant": "primary",
+                            "size": "md",
+                            "radius": "md",
+                            "full_width": true
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "home-cat-sec",
+          "block_id": "core/section",
+          "props": {
+            "tag": "section",
+            "content_width": "full",
+            "padding": { "top": 0, "right": 0, "bottom": 0, "left": 0 }
+          },
+          "meta": { "class_name": "border-b border-[#DCD8CF]" },
+          "children": [
+            {
+              "id": "home-cat-head-row",
+              "block_id": "core/row",
+              "props": { "columns": 1, "gap": 0 },
+              "children": [
+                {
+                  "id": "home-cat-head-col",
+                  "block_id": "core/column",
+                  "props": { "span": 12 },
+                  "children": [
+                    {
+                      "id": "home-cat-bar",
+                      "block_id": "core/text",
+                      "props": {
+                        "content": "<div class=\"moc-section-bar\"><div class=\"flex items-center gap-3\"><span class=\"font-label text-xs text-[#B4532A] font-medium\">01 /</span><h2 class=\"font-headline text-lg font-semibold tracking-tight text-[#3B2F2F]\">Collection Index</h2></div><span class=\"font-label text-xs text-[#4E4444]\">8 FEATURED OBJECTS · MILLIMETER SPECIFICATIONS</span></div>",
+                        "font_size": "sm"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "home-cat-grid-row",
+              "block_id": "core/row",
+              "props": { "columns": 1, "gap": 0 },
+              "meta": { "class_name": "moc-catalogue-grid" },
+              "children": [
+                {
+                  "id": "home-cat-grid-col",
+                  "block_id": "core/column",
+                  "props": { "span": 12 },
+                  "children": [
+                    {
+                      "id": "home-cat-list",
+                      "block_id": "core/list",
+                      "props": {
+                        "query_mode": "dynamic",
+                        "type_key": "furniture_object",
+                        "sort": "menu_order_asc",
+                        "page_size": 8,
+                        "layout": "grid",
+                        "columns": { "desktop": 4, "tablet": 2, "mobile": 1 },
+                        "gap": 0,
+                        "show_pagination": false
+                      },
+                      "children": [
+                        {
+                          "id": "home-cat-loop-item",
+                          "block_id": "core/loop-item",
+                          "props": {
+                            "surface_style": "unstyled",
+                            "padding": { "top": 0, "right": 0, "bottom": 0, "left": 0 }
+                          },
+                          "children": [
+                            {
+                              "id": "home-cat-card",
+                              "block_id": "moc-da-objects/object-card",
+                              "props": {
+                                "heading_tag": "h3",
+                                "cta_label": "View Spec & Inquire ->",
+                                "show_swatches": true
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "home-mat-sec",
+          "block_id": "core/section",
+          "props": {
+            "tag": "section",
+            "content_width": "full",
+            "padding": { "top": 0, "right": 0, "bottom": 0, "left": 0 }
+          },
+          "meta": { "class_name": "border-b border-[#DCD8CF]" },
+          "children": [
+            {
+              "id": "home-mat-head-row",
+              "block_id": "core/row",
+              "props": { "columns": 1, "gap": 0 },
+              "children": [
+                {
+                  "id": "home-mat-head-col",
+                  "block_id": "core/column",
+                  "props": { "span": 12 },
+                  "children": [
+                    {
+                      "id": "home-mat-bar",
+                      "block_id": "core/text",
+                      "props": {
+                        "content": "<div class=\"moc-section-bar\"><div class=\"flex items-center gap-3\"><span class=\"font-label text-xs text-[#B4532A] font-medium\">02 /</span><h2 class=\"font-headline text-lg font-semibold tracking-tight text-[#3B2F2F]\">Material Anatomy</h2></div><span class=\"font-label text-xs text-[#4E4444]\">PROVENANCE &amp; SURFACE TREATMENT</span></div>",
+                        "font_size": "sm"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "home-mat-row",
+              "block_id": "core/row",
+              "props": { "columns": { "desktop": 3, "tablet": 2, "mobile": 1 }, "gap": 0, "stack_below": "md", "v_align": "stretch" },
+              "children": [
+                {
+                  "id": "home-mat-c1",
+                  "block_id": "core/column",
+                  "props": { "span": 4, "padding": { "top": 32, "right": 32, "bottom": 32, "left": 32 } },
+                  "meta": { "class_name": "bg-white border-b md:border-b-0 md:border-r border-[#DCD8CF] gap-4" },
+                  "children": [
+                    {
+                      "id": "home-mat-img1",
+                      "block_id": "core/image",
+                      "props": {
+                        "image": "$media:mat_ash",
+                        "alt": "Kiln-dried pale ash timber grain macro texture",
+                        "aspect_ratio": "16_9",
+                        "object_fit": "cover",
+                        "radius": "none"
+                      }
+                    },
+                    {
+                      "id": "home-mat-txt1",
+                      "block_id": "core/text",
+                      "props": {
+                        "content": "<span class=\"font-label text-[11px] text-[#B4532A] tracking-wider block mb-2\">TIMBER · 01</span><h3 class=\"font-headline text-lg font-semibold text-[#3B2F2F] mb-3\">Kiln-Dried Ash Timber</h3><p class=\"font-body text-sm leading-relaxed text-[#4E4444] mb-4\">Quarter-sawn European and northern ash dried to 8% moisture content for structural stability across seasonal humidity shifts.</p><span class=\"font-label text-[11px] text-[#7A7267]\">DENSITY: 690 KG/M³ · FSC CERTIFIED</span>",
+                        "font_size": "sm"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "home-mat-c2",
+                  "block_id": "core/column",
+                  "props": { "span": 4, "padding": { "top": 32, "right": 32, "bottom": 32, "left": 32 } },
+                  "meta": { "class_name": "bg-white border-b md:border-b-0 md:border-r border-[#DCD8CF] gap-4" },
+                  "children": [
+                    {
+                      "id": "home-mat-img2",
+                      "block_id": "core/image",
+                      "props": {
+                        "image": "$media:mat_basalt",
+                        "alt": "Honed Quang Ngai volcanic basalt stone texture",
+                        "aspect_ratio": "16_9",
+                        "object_fit": "cover",
+                        "radius": "none"
+                      }
+                    },
+                    {
+                      "id": "home-mat-txt2",
+                      "block_id": "core/text",
+                      "props": {
+                        "content": "<span class=\"font-label text-[11px] text-[#B4532A] tracking-wider block mb-2\">STONE · 02</span><h3 class=\"font-headline text-lg font-semibold text-[#3B2F2F] mb-3\">Honed Quang Ngai Basalt</h3><p class=\"font-body text-sm leading-relaxed text-[#4E4444] mb-4\">Dense volcanic stone quarried in central Vietnam, diamond-honed to a velvety matte finish that resists staining without glossy sealers.</p><span class=\"font-label text-[11px] text-[#7A7267]\">DENSITY: 2,850 KG/M³ · HAND-HONED</span>",
+                        "font_size": "sm"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "home-mat-c3",
+                  "block_id": "core/column",
+                  "props": { "span": 4, "padding": { "top": 32, "right": 32, "bottom": 32, "left": 32 } },
+                  "meta": { "class_name": "bg-white gap-4" },
+                  "children": [
+                    {
+                      "id": "home-mat-img3",
+                      "block_id": "core/image",
+                      "props": {
+                        "image": "$media:mat_linseed",
+                        "alt": "Hand-rubbed linseed oil and beeswax finish on dark walnut",
+                        "aspect_ratio": "16_9",
+                        "object_fit": "cover",
+                        "radius": "none"
+                      }
+                    },
+                    {
+                      "id": "home-mat-txt3",
+                      "block_id": "core/text",
+                      "props": {
+                        "content": "<span class=\"font-label text-[11px] text-[#B4532A] tracking-wider block mb-2\">FINISH · 03</span><h3 class=\"font-headline text-lg font-semibold text-[#3B2F2F] mb-3\">Hand-Rubbed Linseed Finish</h3><p class=\"font-body text-sm leading-relaxed text-[#4E4444] mb-4\">Cold-pressed flaxseed oil and beeswax applied in three hand-rubbed coats, allowing the timber to breathe and develop a rich patina.</p><span class=\"font-label text-[11px] text-[#7A7267]\">VOC: 0.0 G/L · PLANT-BASED</span>",
+                        "font_size": "sm"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "home-showroom-sec",
+          "block_id": "core/section",
+          "props": {
+            "tag": "section",
+            "content_width": "full",
+            "padding": { "top": 0, "right": 0, "bottom": 0, "left": 0 }
+          },
+          "children": [
+            {
+              "id": "home-showroom-row",
+              "block_id": "core/row",
+              "props": { "layout_mode": "grid_12", "gap": 0, "stack_below": "lg", "v_align": "stretch" },
+              "children": [
+                {
+                  "id": "home-showroom-img-col",
+                  "block_id": "core/column",
+                  "props": { "span": 7, "padding": { "top": 0, "right": 0, "bottom": 0, "left": 0 } },
+                  "meta": { "class_name": "moc-hero-figure bg-[#F4F3F0] border-b lg:border-b-0 lg:border-r border-[#DCD8CF]" },
+                  "children": [
+                    {
+                      "id": "home-showroom-img",
+                      "block_id": "core/image",
+                      "props": {
+                        "image": "$media:home_showroom",
+                        "alt": "Moc & Da private showroom featuring solid wood seating, basalt tables, and a wall of material samples",
+                        "aspect_ratio": "16_9",
+                        "object_fit": "cover",
+                        "radius": "none"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "home-showroom-copy-col",
+                  "block_id": "core/column",
+                  "props": {
+                    "span": 5,
+                    "padding": { "top": 36, "right": 32, "bottom": 36, "left": 32 }
+                  },
+                  "meta": { "class_name": "bg-white justify-between gap-6" },
+                  "children": [
+                    {
+                      "id": "home-showroom-copy",
+                      "block_id": "core/text",
+                      "props": {
+                        "content": "<span class=\"font-label text-xs text-[#B4532A] font-medium tracking-wider block mb-3\">03 / TRADE &amp; PRIVATE VIEWINGS</span><h2 class=\"font-headline text-2xl lg:text-3xl font-semibold tracking-tight text-[#3B2F2F] mb-4\">Specify for residential &amp; hospitality projects.</h2><p class=\"font-body text-sm leading-relaxed text-[#4E4444] mb-6\">We partner with architects, interior studios, and private collectors. Request specification packets, physical material sample boxes, or bespoke millimeter adjustments.</p><div class=\"border-t border-[#DCD8CF] divide-y divide-[#DCD8CF]\"><a class=\"moc-tap-target py-3.5 flex items-center justify-between font-headline text-sm font-medium text-[#3B2F2F] hover:text-[#B4532A] no-underline\" href=\"/showroom#materials\"><span>Review Material Library</span><span class=\"font-label text-xs\">-></span></a><a class=\"moc-tap-target py-3.5 flex items-center justify-between font-headline text-sm font-medium text-[#3B2F2F] hover:text-[#B4532A] no-underline\" href=\"/showroom#appointment-form\"><span>Book a Private Showroom Visit</span><span class=\"font-label text-xs\">-></span></a><a class=\"moc-tap-target py-3.5 flex items-center justify-between font-headline text-sm font-medium text-[#3B2F2F] hover:text-[#B4532A] no-underline\" href=\"/catalogue#trade-inquiry\"><span>Request Bespoke Dimensions</span><span class=\"font-label text-xs\">-></span></a></div>",
+                        "font_size": "sm"
+                      }
+                    },
+                    {
+                      "id": "home-showroom-cta",
+                      "block_id": "core/button",
+                      "props": {
+                        "link_source": "custom",
+                        "cta": { "url": "/showroom#appointment-form", "label": "Schedule Showroom Visit", "new_tab": false, "nofollow": false },
+                        "variant": "secondary",
+                        "size": "md",
+                        "radius": "md",
+                        "full_width": true
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "content_type": "page",
+      "slug": "showroom",
+      "title": "Materials & Private Showroom",
+      "status": "published",
+      "page_layout_key": "full_width",
+      "excerpt": "Every object begins with raw matter — seasoned timber, volcanic stone, and natural botanical oils — selected for structural permanence and quiet tactile presence.",
+      "builder_blocks": [
+        {
+          "id": "sr-head-sec",
+          "block_id": "core/section",
+          "props": {
+            "tag": "section",
+            "content_width": "full",
+            "padding": { "top": 48, "right": 32, "bottom": 36, "left": 32 }
+          },
+          "meta": { "class_name": "border-b border-[#DCD8CF] bg-[#F8F7F4]" },
+          "children": [
+            {
+              "id": "sr-head-row",
+              "block_id": "core/row",
+              "props": { "layout_mode": "grid_12", "gap": 24, "stack_below": "lg", "v_align": "end" },
+              "children": [
+                {
+                  "id": "sr-head-left",
+                  "block_id": "core/column",
+                  "props": { "span": 8 },
+                  "children": [
+                    {
+                      "id": "sr-eyebrow",
+                      "block_id": "core/text",
+                      "props": {
+                        "content": "<p class=\"font-label text-xs text-[#B4532A] tracking-wider mb-3\">SPECIFICATION ARCHIVE &amp; STUDIO VISIT</p>",
+                        "font_size": "sm"
+                      }
+                    },
+                    {
+                      "id": "sr-h1",
+                      "block_id": "core/heading",
+                      "props": {
+                        "level": "h1",
+                        "text": "Materials & Private Showroom",
+                        "size": "4xl",
+                        "weight": "semibold"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "sr-head-right",
+                  "block_id": "core/column",
+                  "props": { "span": 4 },
+                  "children": [
+                    {
+                      "id": "sr-intro",
+                      "block_id": "core/text",
+                      "props": {
+                        "content": "<p class=\"font-body text-sm text-[#4E4444] leading-relaxed\">Every object begins with raw matter—seasoned timber, volcanic stone, and natural botanical oils—selected for structural permanence and quiet tactile presence.</p>",
+                        "font_size": "sm"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sr-materials-sec",
+          "block_id": "core/section",
+          "props": {
+            "tag": "section",
+            "content_width": "full",
+            "padding": { "top": 48, "right": 32, "bottom": 48, "left": 32 }
+          },
+          "meta": { "html_id": "materials", "class_name": "border-b border-[#DCD8CF]" },
+          "children": [
+            {
+              "id": "sr-mat-head-row",
+              "block_id": "core/row",
+              "props": { "columns": 1, "gap": 0 },
+              "children": [
+                {
+                  "id": "sr-mat-head-col",
+                  "block_id": "core/column",
+                  "props": { "span": 12 },
+                  "children": [
+                    {
+                      "id": "sr-mat-bar",
+                      "block_id": "core/text",
+                      "props": {
+                        "content": "<div class=\"flex flex-wrap justify-between items-baseline gap-2 mb-6\"><h2 class=\"font-headline text-xl font-semibold tracking-tight text-[#3B2F2F]\">Material Library</h2><span class=\"font-label text-xs text-[#4E4444]\">03 PRIMARY SUBSTRATES</span></div>",
+                        "font_size": "sm"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "sr-mat-row",
+              "block_id": "core/row",
+              "props": { "columns": { "desktop": 3, "tablet": 2, "mobile": 1 }, "gap": 0, "stack_below": "md", "v_align": "stretch" },
+              "meta": { "class_name": "border-t border-l border-[#DCD8CF] bg-white" },
+              "children": [
+                {
+                  "id": "sr-mat-c1",
+                  "block_id": "core/column",
+                  "props": { "span": 4, "padding": { "top": 24, "right": 24, "bottom": 24, "left": 24 } },
+                  "meta": { "class_name": "border-r border-b border-[#DCD8CF] gap-5" },
+                  "children": [
+                    {
+                      "id": "sr-mat-img1",
+                      "block_id": "core/image",
+                      "props": {
+                        "image": "$media:mat_ash",
+                        "alt": "Kiln-dried ash timber grain macro study",
+                        "aspect_ratio": "4_3",
+                        "object_fit": "cover",
+                        "radius": "none"
+                      }
+                    },
+                    {
+                      "id": "sr-mat-desc1",
+                      "block_id": "core/text",
+                      "props": {
+                        "content": "<div class=\"flex justify-between items-start mb-2 font-label text-xs\"><span class=\"text-[#B4532A]\">MAT-01</span><span class=\"text-[#4E4444]\">FRAXINUS</span></div><h3 class=\"font-headline text-lg font-semibold text-[#3B2F2F] mb-2\">Kiln-Dried Ash Timber</h3><p class=\"font-body text-sm text-[#4E4444] leading-relaxed\">Quarter-sawn European ash selected for straight grain, high shock resistance, and minimal seasonal movement in humid climates.</p>",
+                        "font_size": "sm"
+                      }
+                    },
+                    {
+                      "id": "sr-mat-spec1",
+                      "block_id": "core/spec-list",
+                      "props": {
+                        "variant": "specs",
+                        "columns": 1,
+                        "items": [
+                          { "label": "Moisture Content", "value": "8.0% – 10.0%", "highlight": false },
+                          { "label": "Density", "value": "680 kg/m³", "highlight": false },
+                          { "label": "Care Protocol", "value": "Dry cloth; annual oil", "highlight": false }
+                        ]
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "sr-mat-c2",
+                  "block_id": "core/column",
+                  "props": { "span": 4, "padding": { "top": 24, "right": 24, "bottom": 24, "left": 24 } },
+                  "meta": { "class_name": "border-r border-b border-[#DCD8CF] gap-5" },
+                  "children": [
+                    {
+                      "id": "sr-mat-img2",
+                      "block_id": "core/image",
+                      "props": {
+                        "image": "$media:mat_basalt",
+                        "alt": "Honed Quang Ngai basalt stone slab macro study",
+                        "aspect_ratio": "4_3",
+                        "object_fit": "cover",
+                        "radius": "none"
+                      }
+                    },
+                    {
+                      "id": "sr-mat-desc2",
+                      "block_id": "core/text",
+                      "props": {
+                        "content": "<div class=\"flex justify-between items-start mb-2 font-label text-xs\"><span class=\"text-[#B4532A]\">MAT-02</span><span class=\"text-[#4E4444]\">VOLCANIC</span></div><h3 class=\"font-headline text-lg font-semibold text-[#3B2F2F] mb-2\">Honed Quang Ngai Basalt</h3><p class=\"font-body text-sm text-[#4E4444] leading-relaxed\">Dense volcanic stone quarried in central Vietnam, diamond-honed to a low-sheen matte surface that absorbs ambient glare.</p>",
+                        "font_size": "sm"
+                      }
+                    },
+                    {
+                      "id": "sr-mat-spec2",
+                      "block_id": "core/spec-list",
+                      "props": {
+                        "variant": "specs",
+                        "columns": 1,
+                        "items": [
+                          { "label": "Absorption", "value": "< 0.4%", "highlight": false },
+                          { "label": "Density", "value": "2,850 kg/m³", "highlight": false },
+                          { "label": "Care Protocol", "value": "pH-neutral stone soap", "highlight": false }
+                        ]
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "sr-mat-c3",
+                  "block_id": "core/column",
+                  "props": { "span": 4, "padding": { "top": 24, "right": 24, "bottom": 24, "left": 24 } },
+                  "meta": { "class_name": "border-r border-b border-[#DCD8CF] gap-5" },
+                  "children": [
+                    {
+                      "id": "sr-mat-img3",
+                      "block_id": "core/image",
+                      "props": {
+                        "image": "$media:mat_linseed",
+                        "alt": "Raw golden beeswax and cold-pressed linseed oil on walnut",
+                        "aspect_ratio": "4_3",
+                        "object_fit": "cover",
+                        "radius": "none"
+                      }
+                    },
+                    {
+                      "id": "sr-mat-desc3",
+                      "block_id": "core/text",
+                      "props": {
+                        "content": "<div class=\"flex justify-between items-start mb-2 font-label text-xs\"><span class=\"text-[#B4532A]\">MAT-03</span><span class=\"text-[#4E4444]\">FINISH</span></div><h3 class=\"font-headline text-lg font-semibold text-[#3B2F2F] mb-2\">Hand-Rubbed Linseed &amp; Beeswax</h3><p class=\"font-body text-sm text-[#4E4444] leading-relaxed\">Zero-VOC botanical finish applied in three hand-rubbed coats, nourishing timber fibers while preserving natural surface breathability.</p>",
+                        "font_size": "sm"
+                      }
+                    },
+                    {
+                      "id": "sr-mat-spec3",
+                      "block_id": "core/spec-list",
+                      "props": {
+                        "variant": "specs",
+                        "columns": 1,
+                        "items": [
+                          { "label": "Moisture Content", "value": "0% (Anhydrous)", "highlight": false },
+                          { "label": "Density", "value": "930 kg/m³", "highlight": false },
+                          { "label": "Care Protocol", "value": "Re-buff every 12 mo", "highlight": false }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sr-tabs-sec",
+          "block_id": "core/section",
+          "props": {
+            "tag": "section",
+            "content_width": "full",
+            "padding": { "top": 40, "right": 32, "bottom": 40, "left": 32 }
+          },
+          "meta": { "class_name": "border-b border-[#DCD8CF]" },
+          "children": [
+            {
+              "id": "sr-tabs-row",
+              "block_id": "core/row",
+              "props": { "columns": 1, "gap": 16 },
+              "children": [
+                {
+                  "id": "sr-tabs-col",
+                  "block_id": "core/column",
+                  "props": { "span": 12 },
+                  "children": [
+                    {
+                      "id": "sr-tabs-heading",
+                      "block_id": "core/heading",
+                      "props": {
+                        "level": "h2",
+                        "text": "Substrate Provenance & Care Dossier",
+                        "size": "xl",
+                        "weight": "semibold"
+                      }
+                    },
+                    {
+                      "id": "sr-tabs-block",
+                      "block_id": "core/tabs",
+                      "props": { "style": "underline", "default_tab": 1, "aria_label": "Material specification tabs" },
+                      "children": [
+                        {
+                          "id": "sr-tab-ash",
+                          "block_id": "core/tab-panel",
+                          "props": { "title": "Kiln-Dried Ash & Smoked Oak" },
+                          "children": [
+                            {
+                              "id": "sr-tab-ash-txt",
+                              "block_id": "core/text",
+                              "props": {
+                                "content": "<p class=\"font-body text-sm text-[#4E4444] leading-relaxed\">All solid timber billets are acclimatized in Ho Chi Minh City ambient humidity chambers prior to final joinery milling (± 0.25 mm tolerance). Avoid direct placement adjacent to HVAC vents or unshaded western glass.</p>",
+                                "font_size": "sm"
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "sr-tab-basalt",
+                          "block_id": "core/tab-panel",
+                          "props": { "title": "Quang Ngai Volcanic Basalt" },
+                          "children": [
+                            {
+                              "id": "sr-tab-basalt-txt",
+                              "block_id": "core/text",
+                              "props": {
+                                "content": "<p class=\"font-body text-sm text-[#4E4444] leading-relaxed\">Quarried from dense central Vietnamese basalt beds and wet-honed through 400-grit diamond pads. Clean exclusively with warm water and pH-neutral stone soap; never apply acidic or silicone polishes.</p>",
+                                "font_size": "sm"
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "sr-tab-trade",
+                          "block_id": "core/tab-panel",
+                          "props": { "title": "Trade Sample Box Dispatch" },
+                          "children": [
+                            {
+                              "id": "sr-tab-trade-txt",
+                              "block_id": "core/text",
+                              "props": {
+                                "content": "<p class=\"font-body text-sm text-[#4E4444] leading-relaxed\">Registered architecture and interior practices may request our calibrated walnut box containing ash, smoked oak, honed basalt, and unglazed stoneware swatches via the appointment form below.</p>",
+                                "font_size": "sm"
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sr-workshop-sec",
+          "block_id": "core/section",
+          "props": {
+            "tag": "section",
+            "content_width": "full",
+            "padding": { "top": 48, "right": 32, "bottom": 48, "left": 32 }
+          },
+          "meta": { "class_name": "border-b border-[#DCD8CF]" },
+          "children": [
+            {
+              "id": "sr-workshop-row",
+              "block_id": "core/row",
+              "props": { "layout_mode": "grid_12", "gap": 0, "stack_below": "lg", "v_align": "stretch" },
+              "meta": { "class_name": "border border-[#DCD8CF] bg-white" },
+              "children": [
+                {
+                  "id": "sr-workshop-gallery-col",
+                  "block_id": "core/column",
+                  "props": { "span": 7, "padding": { "top": 24, "right": 24, "bottom": 24, "left": 24 } },
+                  "meta": { "class_name": "bg-[#F4F3F0] border-b lg:border-b-0 lg:border-r border-[#DCD8CF]" },
+                  "children": [
+                    {
+                      "id": "sr-workshop-gallery",
+                      "block_id": "core/gallery",
+                      "props": {
+                        "images": ["$media:workshop_bench", "$media:workshop_basalt"],
+                        "captions": "FIG. 01 — MORTISE & TENON BENCH\nFIG. 02 — BASALT HAND-HONING",
+                        "layout": "grid",
+                        "columns": { "desktop": "2", "tablet": "2", "mobile": "1" },
+                        "gap": "16",
+                        "aspect_ratio": "3_4",
+                        "radius": "none",
+                        "lightbox": true,
+                        "show_captions": true
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "sr-workshop-copy-col",
+                  "block_id": "core/column",
+                  "props": { "span": 5, "padding": { "top": 32, "right": 32, "bottom": 32, "left": 32 } },
+                  "meta": { "class_name": "justify-center bg-white" },
+                  "children": [
+                    {
+                      "id": "sr-workshop-copy",
+                      "block_id": "core/text",
+                      "props": {
+                        "content": "<span class=\"font-label text-xs text-[#B4532A] tracking-wider block mb-3\">WORKSHOP PHILOSOPHY</span><h2 class=\"font-headline text-2xl font-semibold tracking-tight text-[#3B2F2F] mb-5\">Precision Joinery, Unhurried Form</h2><p class=\"font-body text-base text-[#4E4444] leading-relaxed mb-6\">In our Saigon workshop, every joint is cut to dry-fit tolerances before a single drop of adhesive is introduced. We pair traditional wedged mortise-and-tenon joinery with hand-carved basalt counterweights, allowing timber and stone to expand, settle, and age gracefully over decades of daily use.</p><div class=\"border-t border-[#DCD8CF] pt-5 grid grid-cols-2 gap-4 font-label text-xs\"><div><span class=\"block text-[#4E4444] mb-1\">TOLERANCE</span><span class=\"text-[#3B2F2F] font-medium\">± 0.25 mm</span></div><div><span class=\"block text-[#4E4444] mb-1\">LEAD TIME</span><span class=\"text-[#3B2F2F] font-medium\">6 – 8 Weeks</span></div></div>",
+                        "font_size": "base"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sr-appointment-sec",
+          "block_id": "core/section",
+          "props": {
+            "tag": "section",
+            "content_width": "full",
+            "padding": { "top": 48, "right": 32, "bottom": 48, "left": 32 }
+          },
+          "meta": { "html_id": "appointment-form" },
+          "children": [
+            {
+              "id": "sr-appointment-row",
+              "block_id": "core/row",
+              "props": { "layout_mode": "grid_12", "gap": 0, "stack_below": "lg", "v_align": "stretch" },
+              "meta": { "class_name": "border border-[#DCD8CF] bg-white" },
+              "children": [
+                {
+                  "id": "sr-app-left",
+                  "block_id": "core/column",
+                  "props": { "span": 6, "padding": { "top": 0, "right": 0, "bottom": 0, "left": 0 } },
+                  "meta": { "class_name": "border-b lg:border-b-0 lg:border-r border-[#DCD8CF]" },
+                  "children": [
+                    {
+                      "id": "sr-app-img",
+                      "block_id": "core/image",
+                      "props": {
+                        "image": "$media:showroom_viewing",
+                        "alt": "Thao Dien viewing room with solid wood dining table and basalt plinths",
+                        "aspect_ratio": "16_9",
+                        "object_fit": "cover",
+                        "radius": "none"
+                      }
+                    },
+                    {
+                      "id": "sr-app-details",
+                      "block_id": "core/text",
+                      "props": {
+                        "content": "<div class=\"p-6 md:p-8 space-y-6\"><div id=\"trade-tearsheets\"><span class=\"font-label text-xs text-[#B4532A] tracking-wider block mb-2\">PRIVATE SHOWROOM</span><h2 class=\"font-headline text-2xl font-semibold text-[#3B2F2F] mb-4\">Thao Dien Viewing Room</h2><div class=\"grid grid-cols-1 sm:grid-cols-2 gap-6 font-label text-xs border-t border-[#DCD8CF] pt-5\"><div><span class=\"block text-[#4E4444] mb-1\">LOCATION</span><span class=\"text-[#3B2F2F] font-medium leading-relaxed\">42 Xuan Thuy, Thao Dien<br>Thu Duc City, Ho Chi Minh City</span></div><div><span class=\"block text-[#4E4444] mb-1\">HOURS</span><span class=\"text-[#3B2F2F] font-medium leading-relaxed\">Tue–Sat 10:00–18:00<br>Sun–Mon By Appointment</span></div></div></div><div class=\"bg-[#F4F3F0] border border-[#DCD8CF] p-5 rounded-[4px]\"><h3 class=\"font-headline text-sm font-semibold text-[#3B2F2F] mb-1\">Trade Sample Box</h3><p class=\"font-body text-xs text-[#4E4444] leading-relaxed\">Architects and interior studios may request our curated timber, basalt, and brass finish box for client presentations. Dispatched within 48 hours.</p></div></div>",
+                        "font_size": "sm"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "sr-app-right",
+                  "block_id": "core/column",
+                  "props": { "span": 6, "padding": { "top": 32, "right": 32, "bottom": 32, "left": 32 } },
+                  "meta": { "class_name": "justify-center gap-4" },
+                  "children": [
+                    {
+                      "id": "sr-app-form-head",
+                      "block_id": "core/text",
+                      "props": {
+                        "content": "<span class=\"font-label text-xs text-[#B4532A] tracking-wider block mb-2\">APPOINTMENT</span><h2 class=\"font-headline text-2xl font-semibold text-[#3B2F2F] mb-2\">Schedule Showroom Visit</h2><p class=\"font-body text-sm text-[#4E4444] mb-4\">Reserve a private consultation with our studio director to review full-scale pieces and custom material specifications.</p>",
+                        "font_size": "sm"
+                      }
+                    },
+                    {
+                      "id": "sr-app-form",
+                      "block_id": "core/contact-form",
+                      "props": {
+                        "form_id": "$form:showroom-appointment",
+                        "submit_label": "Request Appointment",
+                        "style": "default"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "menus": [
+    {
+      "key": "primary",
+      "title": "Primary Navigation",
+      "slot": "primary",
+      "items": [
+        { "label": "Collections", "url": "/" },
+        { "label": "Catalogue", "url": "/catalogue" },
+        { "label": "Materials", "url": "/showroom#materials" },
+        { "label": "Showroom", "url": "/showroom" }
+      ]
+    }
+  ],
+  "reading": {
+    "home_page_slug": "home"
+  }
+}

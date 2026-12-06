@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "kuro-studio/header-brand",
+  "title": "Kuro Header Brand",
+  "category": "template",
+  "render": "render.html",
+  "fields": [
+    {
+      "key": "mark",
+      "type": "text",
+      "label": "Brand Mark Override"
+    }
+  ]
+}

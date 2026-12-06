@@ -1,0 +1,44 @@
+{% set _eyebrow = eyebrow if (eyebrow is defined and eyebrow) else "Practice Leadership" %}
+{% set _heading = heading if (heading is defined and heading) else "Partners & Directors" %}
+{% set _default_members = [
+  {"name": "Kenji Takahashi", "role": "Founding Partner & Design Director", "location": "Tokyo"},
+  {"name": "Elena Vance", "role": "Partner, Brand Strategy", "location": "New York"},
+  {"name": "Marcus Richter", "role": "Principal Systems Architect", "location": "Zurich"},
+  {"name": "Aoi Nakamura", "role": "Design Systems Lead", "location": "Tokyo"}
+] %}
+{% set _people = members if (members is defined and members and (members | length > 0)) else _default_members %}
+
+<section class="py-20 md:py-28 border-b border-[#26292E] bg-[#0B0C0E]">
+  <div class="kuro-container">
+    <div class="mb-12">
+      <p class="kuro-eyebrow mb-3">{{ _eyebrow }}</p>
+      <h2 class="kuro-display text-3xl sm:text-5xl text-[#F5F3EE] m-0">{{ _heading }}</h2>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
+      {% for person in _people %}
+      <article class="rounded border border-[#26292E] bg-[#141619] p-5 flex flex-col gap-4">
+        <div class="kuro-card-media aspect-[4/5] w-full bg-[#0B0C0E]">
+          {% if person.image %}
+            {{ od_image(person.image, class="w-full h-full object-cover kuro-img-editorial", loading="eager", sizes="(min-width: 1024px) 22vw, 50vw") }}
+          {% else %}
+            <div class="w-full h-full flex flex-col justify-between p-5 bg-gradient-to-b from-[#1B1E23] to-[#0B0C0E]">
+              <span class="font-mono text-xs uppercase tracking-[0.16em] text-[#FF4D1C]">{{ person.location if (person.location is defined and person.location) else "Studio" }}</span>
+              <span class="kuro-display text-3xl text-[#F5F3EE]">0{{ loop.index }}</span>
+            </div>
+          {% endif %}
+        </div>
+        <div>
+          <div class="flex items-center justify-between gap-2 mb-1">
+            <h3 class="kuro-display text-xl text-[#F5F3EE] m-0">{{ person.name }}</h3>
+            {% if person.location %}
+            <span class="font-mono text-[11px] uppercase tracking-[0.14em] text-[#9A968E]">{{ person.location }}</span>
+            {% endif %}
+          </div>
+          <p class="text-sm text-[#9A968E] m-0">{{ person.role }}</p>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>

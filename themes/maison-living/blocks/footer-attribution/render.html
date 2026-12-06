@@ -1,0 +1,9 @@
+{% set copyright = options.footer_copyright if options is defined and options.footer_copyright else "© 2026 Maison Living. All rights reserved." %}
+<div class="flex flex-col sm:flex-row flex-wrap items-center justify-center sm:justify-end gap-2 sm:gap-4 text-xs text-[#414846]">
+  <span>{{ copyright }}</span>
+  <span aria-hidden="true" class="hidden sm:inline text-[#C1C8C5]">·</span>
+  <a href="/privacy-policy" class="no-underline hover:text-[#163A34]">Privacy</a>
+  <a href="/terms-of-service" class="no-underline hover:text-[#163A34]">Terms</a>
+  <span aria-hidden="true" class="hidden sm:inline text-[#C1C8C5]">·</span>
+  <span class="font-medium text-[#163A34]">Powered by OpenDash CMS</span>
+</div>

@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "title": "First-Visit 3-Step Checklist",
+  "category": "content",
+  "description": "3-step first-visit checklist card strip.",
+  "blocks": [
+    {
+      "id": "pat-check-sec",
+      "block_id": "core/section",
+      "props": {
+        "tag": "section",
+        "content_width": "boxed",
+        "padding": { "desktop": { "top": 40, "right": 32, "bottom": 48, "left": 32 }, "mobile": { "top": 28, "right": 16, "bottom": 36, "left": 16 } }
+      },
+      "meta": { "class_name": "max-w-7xl mx-auto" },
+      "children": [
+        {
+          "id": "pat-check-row",
+          "block_id": "core/row",
+          "props": { "columns": 1, "gap": 20 },
+          "children": [
+            {
+              "id": "pat-check-col",
+              "block_id": "core/column",
+              "props": { "span": 12 },
+              "children": [
+                {
+                  "id": "pat-check-eyebrow",
+                  "block_id": "core/badge",
+                  "props": { "text": "Before You Arrive", "variant": "eyebrow", "tone": "primary", "size": "sm" }
+                },
+                {
+                  "id": "pat-check-heading",
+                  "block_id": "core/heading",
+                  "props": { "level": "h2", "text": "Your 3-Step First-Visit Checklist", "size": "2xl", "weight": "bold" }
+                },
+                {
+                  "id": "pat-check-items",
+                  "block_id": "core/feature-list",
+                  "props": {
+                    "columns": { "desktop": 3, "tablet": 3, "mobile": 1 },
+                    "variant": "cards",
+                    "icon_default": "check-circle",
+                    "items": [
+                      { "icon": "file-text", "title": "1. Bring prior X-rays if available", "description": "Recent images from the last 12 months help save time and avoid repeat scans." },
+                      { "icon": "clock", "title": "2. Arrive 10 minutes early for tea", "description": "Settle into our sunlit lounge while we confirm your comfort preferences." },
+                      { "icon": "check-circle", "title": "3. Receive a written fee plan first", "description": "Review your personalized care options and exact costs before any care begins." }
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

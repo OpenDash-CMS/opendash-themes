@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="{{ locale.language_tag }}" dir="{{ locale.direction }}" data-theme-locale="{{ locale.code }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  {{ od_head() }}
+</head>
+<body class="bg-[#FBFBF9] text-[#111111] antialiased">
+  {{ od_part("header") }}
+  <main id="main-content" class="tm-container py-10">
+    <!-- od:layout {"key":"main"} -->
+    <!-- od:core/section {"id":"sec-cat-head","props":{"tag":"section","content_width":"full","padding":{"top":0,"right":0,"bottom":28,"left":0}},"meta":{"class_name":"tm-archive-head-sec","name":"Section Masthead"}} -->
+    <!-- od:core/row {"id":"row-cat-head","props":{"columns":1,"gap":12}} -->
+    <!-- od:core/column {"id":"col-cat-head","props":{"span":12}} -->
+    <!-- od:core/breadcrumbs {"id":"blk-cat-breadcrumbs","props":{"separator":"slash","hide_on_home":false}} /-->
+    <!-- od:core/archive-title {"id":"blk-cat-title","props":{"tag":"h1","show_prefix":false,"show_total_count":true,"size":"4xl"}} /-->
+    <!-- od:core/archive-description {"id":"blk-cat-desc","props":{"font_size":"lg"}} /-->
+    <!-- /od:core/column -->
+    <!-- /od:core/row -->
+    <!-- /od:core/section -->
+    <!-- od:core/section {"id":"sec-cat-split","props":{"tag":"section","content_width":"full","padding":{"top":28,"right":0,"bottom":32,"left":0}},"meta":{"class_name":"tm-archive-split-sec","name":"Section Broadsheet Grid"}} -->
+    <!-- od:core/row {"id":"row-cat-split","props":{"layout_mode":"grid_12","gap":{"desktop":32,"tablet":24,"mobile":24},"v_align":"start"}} -->
+    <!-- od:core/column {"id":"col-cat-main","props":{"span":{"desktop":8,"tablet":12,"mobile":12}},"meta":{"class_name":"tm-archive-lead-grid"}} -->
+    <!-- od:core/archive-loop {"id":"blk-cat-loop","props":{"columns":{"desktop":2,"tablet":2,"mobile":1},"gap":{"desktop":0,"tablet":0,"mobile":0},"empty_message":"No essays have been filed under this section yet."}} -->
+    <!-- od:core/loop-item {"id":"blk-cat-item","props":{"surface_style":"bordered","radius":"none","padding":{"top":24,"right":24,"bottom":24,"left":24},"card_link_to_entry":false}} -->
+    <!-- od:core/entry-featured-image {"id":"blk-cat-img","props":{"aspect_ratio":"16_9","radius":"none","link_to_entry":true,"hide_if_empty":true}} /-->
+    <!-- od:core/entry-terms {"id":"blk-cat-terms","props":{"taxonomy_key":"category","primary_only":true,"style":"text","max_items":1}} /-->
+    <!-- od:core/entry-title {"id":"blk-cat-entry-title","props":{"tag":"h2","size":"2xl","link_to_entry":true}} /-->
+    <!-- od:core/entry-excerpt {"id":"blk-cat-entry-excerpt","props":{"max_chars":200,"font_size":"base"}} /-->
+    <!-- od:core/entry-meta {"id":"blk-cat-entry-meta","props":{"items":["author","published_date","reading_time"],"date_format":"short_month","separator":"dot","show_icons":false}} /-->
+    <!-- /od:core/loop-item -->
+    <!-- /od:core/archive-loop -->
+    <!-- od:core/archive-pagination {"id":"blk-cat-pagination","props":{"style":"numbers","appearance":"outlined","align":"center"}} /-->
+    <!-- /od:core/column -->
+    <!-- od:core/column {"id":"col-cat-rail","props":{"span":{"desktop":4,"tablet":12,"mobile":12}}} -->
+    <!-- od:the-meridian/archive-rail {"id":"blk-cat-rail","props":{"heading":"From Other Sections","show_pitch_box":true}} /-->
+    <!-- /od:core/column -->
+    <!-- /od:core/row -->
+    <!-- /od:core/section -->
+    <!-- /od:layout -->
+  </main>
+  {{ od_part("footer") }}
+  {{ od_footer() }}
+</body>
+</html>

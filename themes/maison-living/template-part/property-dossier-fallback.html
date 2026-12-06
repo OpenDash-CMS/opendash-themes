@@ -1,0 +1,40 @@
+{% set has_builder_specs = entry is defined and entry and (entry.slug == "the-veranda-house" or (entry.fields is defined and entry.fields and entry.fields.body and "core/spec-list" in entry.fields.body)) %}
+{% if entry is defined and entry and entry.fields is defined and not has_builder_specs %}
+  {% if entry.fields.bedrooms or entry.fields.bathrooms or entry.fields.area or entry.fields.land_area or entry.fields.tenure or entry.fields.year_built %}
+  <section class="mt-8 bg-[#F6F4EF] rounded-lg p-6 lg:p-8 border border-[#C1C8C5]/70">
+    <span class="ml-eyebrow mb-1">{{ __("SPECIFICATIONS", "maison-living") }}</span>
+    <h2 class="font-od-heading text-2xl font-semibold text-[#00241F] m-0 mb-6">{{ __("Architectural Brief", "maison-living") }}</h2>
+    <dl class="grid grid-cols-2 sm:grid-cols-3 gap-6 m-0">
+      {% if entry.fields.bedrooms %}<div><dt class="text-xs font-semibold uppercase tracking-[0.08em] text-[#414846]">{{ __("Bedrooms", "maison-living") }}</dt><dd class="m-0 mt-1 text-base font-semibold text-[#00241F]">{{ entry.fields.bedrooms }}</dd></div>{% endif %}
+      {% if entry.fields.bathrooms %}<div><dt class="text-xs font-semibold uppercase tracking-[0.08em] text-[#414846]">{{ __("Bathrooms", "maison-living") }}</dt><dd class="m-0 mt-1 text-base font-semibold text-[#00241F]">{{ entry.fields.bathrooms }}</dd></div>{% endif %}
+      {% if entry.fields.area %}<div><dt class="text-xs font-semibold uppercase tracking-[0.08em] text-[#414846]">{{ __("Interior Area", "maison-living") }}</dt><dd class="m-0 mt-1 text-base font-semibold text-[#00241F]">{{ entry.fields.area }}</dd></div>{% endif %}
+      {% if entry.fields.land_area %}<div><dt class="text-xs font-semibold uppercase tracking-[0.08em] text-[#414846]">{{ __("Land Plot", "maison-living") }}</dt><dd class="m-0 mt-1 text-base font-semibold text-[#00241F]">{{ entry.fields.land_area }}</dd></div>{% endif %}
+      {% if entry.fields.tenure %}<div><dt class="text-xs font-semibold uppercase tracking-[0.08em] text-[#414846]">{{ __("Title & Tenure", "maison-living") }}</dt><dd class="m-0 mt-1 text-base font-semibold text-[#00241F]">{{ entry.fields.tenure }}</dd></div>{% endif %}
+      {% if entry.fields.year_built %}<div><dt class="text-xs font-semibold uppercase tracking-[0.08em] text-[#414846]">{{ __("Completed", "maison-living") }}</dt><dd class="m-0 mt-1 text-base font-semibold text-[#00241F]">{{ entry.fields.year_built }}</dd></div>{% endif %}
+    </dl>
+  </section>
+  {% endif %}
+
+  {% if entry.fields.features %}
+  <section class="mt-8">
+    <h2 class="font-od-heading text-2xl font-semibold text-[#00241F] m-0 mb-4">{{ __("Key Architectural Features", "maison-living") }}</h2>
+    <ul class="grid grid-cols-1 sm:grid-cols-2 gap-3 list-none p-0 m-0">
+      {% for feat_line in entry.fields.features | split('\n') %}
+      {% if feat_line | trim %}
+      <li class="flex items-start gap-2.5 text-sm text-[#1F2927] bg-white border border-[#E2E2E2] rounded-lg p-3.5">
+        <span class="text-[#163A34] font-bold" aria-hidden="true">✓</span>
+        <span>{{ feat_line }}</span>
+      </li>
+      {% endif %}
+      {% endfor %}
+    </ul>
+  </section>
+  {% endif %}
+
+  {% if entry.fields.floorplan %}
+  <section class="mt-8 bg-[#F6F4EF] rounded-lg p-6 border border-[#C1C8C5]/70">
+    <h2 class="font-od-heading text-xl font-semibold text-[#00241F] m-0 mb-3">{{ __("Spatial Plan Summary", "maison-living") }}</h2>
+    <p class="text-sm leading-relaxed text-[#414846] m-0">{{ entry.fields.floorplan }}</p>
+  </section>
+  {% endif %}
+{% endif %}

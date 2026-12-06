@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="{{ locale.language_tag }}" dir="{{ locale.direction }}" data-theme-locale="{{ locale.code }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  {{ od_head() }}
+  <style type="text/tailwindcss">
+    @theme {
+      --color-surface: var(--od-color-surface, #FAF8F4);
+      --color-surface-alt: var(--od-color-surface-alt, var(--od-color-surface_alt, #F5F2EC));
+      --color-surface-card: var(--od-color-surface-card, var(--od-color-surface_card, #FFFFFF));
+      --color-ink: var(--od-color-text, #2A2825);
+      --color-muted: var(--od-color-muted, #5C5750);
+      --color-primary: var(--od-color-primary, #2A2825);
+      --color-primary-text: var(--od-color-primary-text, var(--od-color-primary_text, #FAF8F4));
+      --color-secondary: var(--od-color-secondary, #8C7A6B);
+      --color-tertiary: var(--od-color-tertiary, #5E6459);
+      --color-accent: var(--od-color-accent, #6C5B4D);
+      --color-border: var(--od-color-border, #DFD9CE);
+      --font-heading: var(--od-font-heading, 'EB Garamond', Georgia, serif);
+      --font-body: var(--od-font-body, 'Work Sans', system-ui, sans-serif);
+    }
+  </style>
+</head>
+<body class="bg-surface text-ink font-body antialiased selection:bg-primary selection:text-primary-text">
+  <a href="#main-content" class="kien-skip-link">Skip to content</a>
+  {{ od_part("header") }}
+  <main id="main-content">
+    <!-- od:layout {"key":"main"} -->
+    <!-- od:kien-architects/hero-project {"id":"idx-hero","props":{"eyebrow":"Residential Architecture · Hanoi, 2024","heading":"Courtyard House IV","caption":"Timber and basalt residence organized around an open rain court and filtered tropical daylight.","cta_label":"View Project Monograph","cta_url":"/projects/courtyard-house-iv"}} /-->
+    <!-- od:core/section {"id":"idx-philosophy-sec","props":{"tag":"section","content_width":"narrow","surface":"surface","padding":{"top":72,"right":24,"bottom":72,"left":24}}} -->
+    <!-- od:core/heading {"id":"idx-philosophy-h","props":{"level":"h2","text":"Architecture shaped by daylight, local stone, and quiet proportion.","align":"center"}} /-->
+    <!-- od:core/text {"id":"idx-philosophy-p","props":{"content":"<p class=\"text-center text-muted max-w-2xl mx-auto mt-5 mb-8 leading-relaxed\">Practicing across Hanoi and Ho Chi Minh City, Kien Architects crafts calm spatial sequences from local quarry stone, hand-troweled lime plaster, and reclaimed timber.</p>"}} /-->
+    <!-- od:core/button {"id":"idx-philosophy-btn","props":{"link_source":"custom","cta":{"label":"Our Practice & Ethos","url":"/practice"},"variant":"outline","align":"center"}} /-->
+    <!-- /od:core/section -->
+    <!-- od:kien-architects/selected-works-grid {"id":"idx-works","props":{"eyebrow":"Selected Works","heading":"Architectural Monographs","view_all_label":"View All Projects","view_all_url":"/projects","skip_first":true}} /-->
+    <!-- od:kien-architects/materials-diptych {"id":"idx-materials","props":{"eyebrow":"Materiality & Tactility","heading":"Crafted to weather with grace.","cta_label":"Explore Material Archive","cta_url":"/practice#materials"}} /-->
+    <!-- od:core/section {"id":"idx-journal-sec","props":{"tag":"section","content_width":"narrow","surface":"surface","padding":{"top":72,"right":24,"bottom":80,"left":24}}} -->
+    <!-- od:core/heading {"id":"idx-journal-h","props":{"level":"h2","text":"Practice Journal & Field Notes","align":"center"}} /-->
+    <!-- od:core/text {"id":"idx-journal-p","props":{"content":"<p class=\"text-center text-muted max-w-xl mx-auto mt-4 mb-8 leading-relaxed\">Reflections on tropical daylighting, passive thermal mass, and architectural material research.</p>"}} /-->
+    <!-- od:core/button {"id":"idx-journal-btn","props":{"link_source":"custom","cta":{"label":"Read the Practice Journal","url":"/journal"},"variant":"outline","align":"center"}} /-->
+    <!-- /od:core/section -->
+    <!-- /od:layout -->
+  </main>
+  {{ od_part("footer") }}
+  {{ od_footer() }}
+</body>
+</html>

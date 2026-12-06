@@ -1,0 +1,40 @@
+<!doctype html>
+<html class="dark" lang="{{ locale.language_tag }}" dir="{{ locale.direction }}" data-theme-locale="{{ locale.code }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  {{ od_head() }}
+  {{ od_part("head-theme") }}
+</head>
+<body class="bg-[var(--od-token-color-surface)] text-[var(--od-token-color-text)] font-body antialiased">
+  <a class="shift-skip-link" href="#main-content">{{ __("Skip to main content", "shift-summit") }}</a>
+  {{ od_part("header") }}
+  <main id="main-content" class="shift-swiss-grid py-16 md:py-24">
+    <div class="shift-container">
+      <div class="max-w-3xl bg-[var(--od-token-color-surface-alt)] border border-[var(--od-token-color-border)] border-t-4 border-t-[var(--od-token-color-secondary)] rounded-xl p-8 md:p-12 space-y-6">
+        <span class="font-label text-xs font-bold tracking-widest text-[var(--od-token-color-secondary)] uppercase">{{ __("ERROR 404 · PAGE NOT FOUND", "shift-summit") }}</span>
+        <h1 class="font-headline font-black uppercase tracking-tight text-6xl md:text-8xl text-[var(--od-token-color-text)] leading-[0.88] m-0">{{ __("SIGNAL NOT FOUND", "shift-summit") }}</h1>
+        <p class="font-body text-base md:text-lg text-[var(--od-token-color-muted)] leading-relaxed m-0">{{ __("The session, speaker profile, or route you requested could not be located. Search the SHIFT Summit archive or return to the main program.", "shift-summit") }}</p>
+
+        <!-- od:layout {"key":"main"} -->
+        <!-- od:core/section {"id":"section-404-search","props":{"tag":"section","content_width":"full","padding":{"top":8,"right":0,"bottom":8,"left":0}}} -->
+        <!-- od:core/row {"id":"row-404-search","props":{"columns":1,"gap":16}} -->
+        <!-- od:core/column {"id":"column-404-search","props":{"span":12}} -->
+        <!-- od:core/search-form {"id":"element-404-search","props":{"placeholder":"Search SHIFT Summit 2026...","submit_label":"Search","show_type_filter":false}} /-->
+        <!-- /od:core/column -->
+        <!-- /od:core/row -->
+        <!-- /od:core/section -->
+        <!-- /od:layout -->
+
+        <div class="flex flex-wrap gap-3 pt-2">
+          <a href="/" class="shift-btn shift-btn-primary">{{ __("Back to Home", "shift-summit") }}</a>
+          <a href="/speakers" class="shift-btn shift-btn-outline">{{ __("Speaker Directory", "shift-summit") }}</a>
+          <a href="/schedule" class="shift-btn shift-btn-outline">{{ __("2-Day Schedule", "shift-summit") }}</a>
+        </div>
+      </div>
+    </div>
+  </main>
+  {{ od_part("footer") }}
+  {{ od_footer() }}
+</body>
+</html>

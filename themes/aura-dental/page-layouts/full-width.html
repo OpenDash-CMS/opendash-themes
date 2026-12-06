@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="{{ locale.language_tag }}" dir="{{ locale.direction }}" data-aura-locale="{{ locale.code }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+{% include "partials/tailwind-theme.html" %}
+{{ od_head() }}
+</head>
+<body>
+{{ od_part("header") }}
+<main id="main-content" class="aura-main">
+<!-- od:layout {"key":"main"} -->
+<!-- od:core/section {"id":"sec-layout-full-body","props":{"tag":"section","content_width":"full","padding":{"top":0,"right":0,"bottom":0,"left":0}}} -->
+<!-- od:core/row {"id":"row-layout-full-body","props":{"columns":1,"gap":0}} -->
+<!-- od:core/column {"id":"col-layout-full-body","props":{"span":12}} -->
+<!-- od:core/entry-content {"id":"el-layout-full-content","props":{"prose_style":"none"}} /-->
+<!-- /od:core/column -->
+<!-- /od:core/row -->
+<!-- /od:core/section -->
+<!-- /od:layout -->
+</main>
+{{ od_part("footer") }}
+{{ od_footer() }}
+</body>
+</html>

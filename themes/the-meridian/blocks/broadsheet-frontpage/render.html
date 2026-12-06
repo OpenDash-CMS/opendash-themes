@@ -1,0 +1,303 @@
+{% set all_posts = od_query(type="post", sort="published_at_desc", limit=32, include_body=true) %}
+{% set total_posts = all_posts | length %}
+{% set home_url = locale.home_url | default("/", true) %}
+
+<div class="tm-container">
+{% if total_posts == 0 %}
+  <section class="py-12 md:py-16 border-b border-[#111111]">
+    <div class="max-w-3xl space-y-5">
+      <span class="tm-badge-cobalt">{{ __("EDITION READY", "the-meridian") }}</span>
+      <h1 class="tm-serif text-4xl md:text-5xl font-bold tracking-tight leading-[1.1] text-[#111111] m-0">
+        {{ options.brand_title | default("The Meridian", true) if (not site.title or site.title == "OpenDash") else site.title }} — {{ __("Independent Print & Digital Broadsheet", "the-meridian") }}
+      </h1>
+      <p class="text-lg text-[#434655] leading-relaxed m-0">
+        {{ options.footer_summary | default("An independent print and digital broadsheet covering design, cities, open systems, and contemporary culture.", true) }}
+      </p>
+      <div class="flex flex-wrap gap-3 pt-2">
+        <a class="tm-tap-target inline-flex items-center px-5 py-2.5 bg-[#111111] text-[#FBFBF9] tm-mono text-xs uppercase tracking-wider font-semibold hover:bg-[#1D4ED8] transition-colors no-underline" href="/posts">
+          {{ __("Browse Stories", "the-meridian") }}
+        </a>
+        <a class="tm-tap-target inline-flex items-center px-5 py-2.5 border border-[#111111] bg-[#FFFFFF] text-[#111111] tm-mono text-xs uppercase tracking-wider font-semibold hover:border-[#1D4ED8] hover:text-[#1D4ED8] transition-colors no-underline" href="/about">
+          {{ __("About & Masthead", "the-meridian") }}
+        </a>
+      </div>
+    </div>
+  </section>
+{% else %}
+  {% set ns = namespace(lead=none, picks=[], dispatches=[], browse=[], used=[]) %}
+  {% set target_lead = lead_slug | default("local-first-craft-publishing", true) %}
+
+  {% for p in all_posts %}
+    {% if not ns.lead and p.slug == target_lead %}
+      {% set ns.lead = p %}
+      {% set ns.used = ns.used + [p.id] %}
+    {% endif %}
+  {% endfor %}
+  {% if not ns.lead %}
+    {% set ns.lead = all_posts[0] %}
+    {% set ns.used = ns.used + [ns.lead.id] %}
+  {% endif %}
+
+  {% for p in all_posts %}
+    {% if p.id not in ns.used and (ns.picks | length) < 2 and (p.slug in ["kyoto-silent-bookshops", "vietnamese-typography-architecture"]) %}
+      {% set ns.picks = ns.picks + [p] %}
+      {% set ns.used = ns.used + [p.id] %}
+    {% endif %}
+  {% endfor %}
+  {% for p in all_posts %}
+    {% if p.id not in ns.used and (ns.picks | length) < 2 and p.cover_url %}
+      {% set ns.picks = ns.picks + [p] %}
+      {% set ns.used = ns.used + [p.id] %}
+    {% endif %}
+  {% endfor %}
+
+  {% for p in all_posts %}
+    {% if p.id not in ns.used and (ns.dispatches | length) < 4 %}
+      {% set ns.dispatches = ns.dispatches + [p] %}
+      {% set ns.used = ns.used + [p.id] %}
+    {% endif %}
+  {% endfor %}
+
+  {% set d_slug = dossier_tag if dossier_tag else (options.dossier_tag_slug | default("architecture-of-daily-work", true)) %}
+  {% set dossier_posts = od_query(type="post", taxonomy="tag", term=d_slug, sort="published_at_desc", limit=3, include_body=true) %}
+  {% if (dossier_posts | length) == 0 %}
+    {% set d_fallback = namespace(items=[]) %}
+    {% for p in all_posts %}
+      {% if p.id not in ns.used and (d_fallback.items | length) < 3 %}
+        {% set d_fallback.items = d_fallback.items + [p] %}
+        {% set ns.used = ns.used + [p.id] %}
+      {% endif %}
+    {% endfor %}
+    {% set dossier_posts = d_fallback.items %}
+  {% else %}
+    {% for dp in dossier_posts %}
+      {% if dp.id not in ns.used %}
+        {% set ns.used = ns.used + [dp.id] %}
+      {% endif %}
+    {% endfor %}
+  {% endif %}
+
+  {% for p in all_posts %}
+    {% if p.id not in ns.used and (ns.browse | length) < 8 %}
+      {% set ns.browse = ns.browse + [p] %}
+      {% set ns.used = ns.used + [p.id] %}
+    {% endif %}
+  {% endfor %}
+  {% if (ns.browse | length) < 8 %}
+    {% for p in all_posts %}
+      {% if p.id != ns.lead.id and (p not in ns.browse) and (ns.browse | length) < 8 %}
+        {% set ns.browse = ns.browse + [p] %}
+      {% endif %}
+    {% endfor %}
+  {% endif %}
+
+  <!-- 2. 3-Column Broadsheet Hero Grid -->
+  <section class="py-8 border-b border-[#111111]">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-0">
+      <!-- Left Column: Latest Dispatches (3 cols) -->
+      <div class="lg:col-span-3 lg:pr-7 lg:border-r lg:border-[#D6D5D0] flex flex-col order-2 lg:order-1 min-w-0">
+        <div class="flex items-center justify-between border-b border-[#111111] pb-2 mb-5">
+          <h2 class="tm-mono text-xs font-semibold tracking-widest text-[#111111] m-0">{{ __("LATEST DISPATCHES", "the-meridian") }}</h2>
+          <span class="tm-mono text-[11px] text-[#434655]">0{{ ns.dispatches | length }}</span>
+        </div>
+        <div class="flex flex-col divide-y divide-[#D6D5D0]">
+          {% for item in ns.dispatches %}
+          {% set cat = item.primary_category %}
+          <article class="py-5 first:pt-1 last:pb-1 group">
+            <div class="flex items-center justify-between gap-2 mb-1.5">
+              {% if cat %}
+              <a href="{{ cat.url | default('/posts', true) }}" class="tm-mono text-[11px] font-semibold tracking-wider uppercase no-underline {% if loop.index is even %}text-[#B91C1C]{% else %}text-[#1D4ED8]{% endif %} hover:underline">
+                {{ cat.name }}
+              </a>
+              {% else %}
+              <span class="tm-mono text-[11px] font-semibold tracking-wider uppercase text-[#1D4ED8]">DISPATCH</span>
+              {% endif %}
+              {% if item.published_at %}
+              <time class="tm-mono text-[11px] text-[#434655] uppercase shrink-0">{{ item.published_at | date_format("%b %d, %Y") }}</time>
+              {% endif %}
+            </div>
+            <h3 class="tm-serif text-lg font-medium leading-snug text-[#111111] group-hover:text-[#1D4ED8] transition-colors m-0">
+              <a href="{{ item.url }}" class="no-underline">{{ item.title }}</a>
+            </h3>
+          </article>
+          {% endfor %}
+        </div>
+      </div>
+
+      <!-- Center Wide Column: Lead Story (6 cols) -->
+      <div class="lg:col-span-6 lg:px-8 lg:border-r lg:border-[#D6D5D0] order-1 lg:order-2 min-w-0">
+        {% set lead = ns.lead %}
+        <article class="group">
+          {% if lead.cover_url %}
+          <a href="{{ lead.url }}" class="block mb-4 overflow-hidden bg-[#F4F4F2] border border-[#D6D5D0]">
+            <img src="{{ lead.cover_url }}" alt="{{ lead.title }}" class="w-full h-[240px] sm:h-[320px] md:h-[380px] object-cover group-hover:scale-[1.01] transition-transform duration-300" loading="eager" decoding="async">
+          </a>
+          {% endif %}
+          <div class="flex flex-wrap items-center gap-3 mb-2.5">
+            <span class="tm-badge-cobalt">{{ lead.fields.issue_badge | default("COVER ESSAY", true) }}</span>
+            {% if lead.primary_category %}
+            <a href="{{ lead.primary_category.url | default('/posts', true) }}" class="tm-mono text-[11px] text-[#434655] tracking-wider uppercase no-underline hover:text-[#1D4ED8]">
+              {{ lead.primary_category.name }}
+            </a>
+            {% endif %}
+          </div>
+          <h1 class="tm-serif text-3xl md:text-4xl font-bold leading-[1.12] tracking-tight text-[#111111] mb-3 group-hover:text-[#1D4ED8] transition-colors mt-0">
+            <a href="{{ lead.url }}" class="no-underline">{{ lead.title }}</a>
+          </h1>
+          {% if lead.excerpt %}
+          <p class="text-base md:text-lg text-[#434655] leading-relaxed mb-4 mt-0">
+            {{ lead.excerpt }}
+          </p>
+          {% endif %}
+          <div class="tm-mono text-xs text-[#434655]">
+            {% set byline_name = lead.fields.byline | default(lead.author.username if lead.author else "Editorial Desk", true) %}
+            {% set rt = lead.fields.read_time_override if (lead.fields and lead.fields.read_time_override) else (lead.reading_time_minutes | default(5, true)) %}
+            By <span class="text-[#111111] font-medium">{{ byline_name }}</span> · {{ rt }} min read
+          </div>
+        </article>
+      </div>
+
+      <!-- Right Column: Visual Picks (3 cols) -->
+      <div class="lg:col-span-3 lg:pl-7 flex flex-col order-3 min-w-0">
+        <div class="flex items-center justify-between border-b border-[#111111] pb-2 mb-5">
+          <h2 class="tm-mono text-xs font-semibold tracking-widest text-[#111111] m-0">{{ __("VISUAL PICKS", "the-meridian") }}</h2>
+          <span class="tm-mono text-[11px] text-[#434655]">0{{ ns.picks | length }}</span>
+        </div>
+        <div class="flex flex-col gap-6">
+          {% for pick in ns.picks %}
+          <article class="group {% if not loop.last %}pb-6 border-b border-[#D6D5D0]{% endif %}">
+            {% if pick.cover_url %}
+            <a href="{{ pick.url }}" class="block mb-3 overflow-hidden bg-[#F4F4F2] border border-[#D6D5D0]">
+              <img src="{{ pick.cover_url }}" alt="{{ pick.title }}" class="w-full h-44 object-cover group-hover:scale-[1.02] transition-transform duration-300" loading="eager" decoding="async">
+            </a>
+            {% endif %}
+            {% set pcat = pick.primary_category %}
+            <span class="tm-mono text-[11px] font-semibold tracking-wider uppercase block mb-1 {% if loop.index == 1 %}text-[#B91C1C]{% else %}text-[#1D4ED8]{% endif %}">
+              {{ pcat.name if pcat else "FEATURE" }}
+            </span>
+            <h3 class="tm-serif text-xl font-semibold leading-snug text-[#111111] group-hover:text-[#1D4ED8] transition-colors mb-1.5 mt-0">
+              <a href="{{ pick.url }}" class="no-underline">{{ pick.title }}</a>
+            </h3>
+            {% if pick.excerpt %}
+            <p class="text-sm text-[#434655] line-clamp-2 m-0">
+              {{ pick.excerpt }}
+            </p>
+            {% endif %}
+          </article>
+          {% endfor %}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Special Series Band (High-Contrast Ink / Cobalt Accent) -->
+  {% if (dossier_posts | length) > 0 %}
+  <section class="my-10 bg-[#111111] text-[#FBFBF9] p-6 md:p-10" id="series-band">
+    <div class="flex flex-col md:flex-row md:items-end justify-between border-b border-[#474646] pb-4 mb-8 gap-4">
+      <div>
+        <span class="tm-mono text-xs tracking-widest text-[#B7C4FF] block mb-1.5">{{ options.dossier_eyebrow | default("SPECIAL EDITORIAL DOSSIER", true) }}</span>
+        <h2 class="tm-serif text-2xl md:text-3xl font-bold tracking-tight text-[#FBFBF9] m-0">
+          {{ dossier_heading if dossier_heading else (options.dossier_heading | default("The Architecture of Daily Work", true)) }}
+        </h2>
+      </div>
+      <a class="tm-tap-target tm-mono text-xs text-[#B7C4FF] hover:text-[#FFFFFF] transition-colors inline-flex items-center gap-1.5 no-underline" href="/tag/{{ d_slug }}">
+        <span>{{ __("VIEW FULL DOSSIER", "the-meridian") }}</span>
+        <span aria-hidden="true">→</span>
+      </a>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8 divide-y md:divide-y-0 md:divide-x divide-[#474646]">
+      {% for essay in dossier_posts %}
+      <article class="{% if loop.index == 1 %}pt-2 md:pt-0 md:pr-6{% elif loop.index == 2 %}pt-6 md:pt-0 md:px-6{% else %}pt-6 md:pt-0 md:pl-6{% endif %} group min-w-0">
+        <span class="tm-mono text-[11px] text-[#B7C4FF] tracking-wider uppercase block mb-2">
+          PART 0{{ loop.index }} · {{ essay.primary_category.name if essay.primary_category else "ESSAY" }}
+        </span>
+        <h3 class="tm-serif text-xl font-semibold leading-snug text-[#FBFBF9] mb-2.5 group-hover:text-[#B7C4FF] transition-colors mt-0">
+          <a href="{{ essay.url }}" class="no-underline">{{ essay.title }}</a>
+        </h3>
+        {% if essay.excerpt %}
+        <p class="text-sm text-[#D7D4D4] leading-relaxed mb-4 mt-0">
+          {{ essay.excerpt }}
+        </p>
+        {% endif %}
+        <a class="tm-tap-target tm-mono text-xs text-[#B7C4FF] hover:underline inline-flex items-center gap-1 no-underline" href="{{ essay.url }}">
+          <span>{{ __("Read Essay", "the-meridian") }}</span>
+          <span aria-hidden="true">→</span>
+        </a>
+      </article>
+      {% endfor %}
+    </div>
+  </section>
+  {% endif %}
+
+  <!-- 4. Browse by Section (4-Column Modular Editorial Grid) -->
+  {% if (ns.browse | length) > 0 %}
+  <section class="py-8 border-b border-[#111111]" id="browse-section">
+    <div class="flex flex-col sm:flex-row sm:items-center justify-between border-b border-[#111111] pb-3 mb-8 gap-2">
+      <h2 class="tm-serif text-2xl font-bold text-[#111111] m-0">{{ __("Browse by Section", "the-meridian") }}</h2>
+      <span class="tm-mono text-xs text-[#434655] uppercase">SHOWING {{ ns.browse | length }} OF {{ total_posts }} PUBLISHED STORIES</span>
+    </div>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-6 gap-y-10">
+      {% for card in ns.browse %}
+      {% set ccat = card.primary_category %}
+      <article class="group flex flex-col min-w-0">
+        {% if card.cover_url %}
+        <a href="{{ card.url }}" class="block mb-3 overflow-hidden bg-[#F4F4F2] border border-[#D6D5D0]">
+          <img src="{{ card.cover_url }}" alt="{{ card.title }}" class="w-full h-44 object-cover group-hover:scale-[1.02] transition-transform duration-300" loading="eager" decoding="async">
+        </a>
+        {% endif %}
+        <span class="tm-mono text-[11px] font-semibold tracking-wider uppercase mb-1.5 {% if loop.index % 3 == 2 %}text-[#B91C1C]{% else %}text-[#1D4ED8]{% endif %}">
+          {{ ccat.name if ccat else "DISPATCH" }}
+        </span>
+        <h3 class="tm-serif text-lg font-semibold leading-snug text-[#111111] group-hover:text-[#1D4ED8] transition-colors mb-2 mt-0">
+          <a href="{{ card.url }}" class="no-underline">{{ card.title }}</a>
+        </h3>
+        {% if card.excerpt %}
+        <p class="text-sm text-[#434655] leading-relaxed line-clamp-2 m-0">
+          {{ card.excerpt }}
+        </p>
+        {% endif %}
+      </article>
+      {% endfor %}
+    </div>
+    <div class="mt-10 flex items-center justify-center">
+      <a class="tm-tap-target px-5 py-2.5 border border-[#111111] bg-[#FFFFFF] text-[#111111] hover:bg-[#1D4ED8] hover:text-[#FFFFFF] hover:border-[#1D4ED8] tm-mono text-xs uppercase tracking-wider font-semibold transition-colors inline-flex items-center gap-2 no-underline" href="/posts">
+        <span>{{ __("Browse Full Archive", "the-meridian") }}</span>
+        <span aria-hidden="true">→</span>
+      </a>
+    </div>
+  </section>
+  {% endif %}
+
+  <!-- 5. Topics & Editorial Pitch Band -->
+  {% if show_pitch_card %}
+  {% set topics = od_terms("tag", limit=12) %}
+  <section class="py-10 border-b border-[#111111]">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+      <div class="lg:col-span-8 min-w-0">
+        <h2 class="tm-mono text-xs font-semibold tracking-widest text-[#434655] mb-4 mt-0">{{ __("TOPICS DIRECTORY", "the-meridian") }}</h2>
+        <div class="flex flex-wrap gap-2.5">
+          {% for topic in topics %}
+          <a class="tm-tap-target px-3.5 py-1.5 border border-[#111111] bg-[#FBFBF9] hover:bg-[#111111] hover:text-[#FBFBF9] tm-mono text-xs transition-colors no-underline" href="{{ topic.url }}">
+            {{ topic.name }}
+          </a>
+          {% else %}
+          <a class="tm-tap-target px-3.5 py-1.5 border border-[#111111] bg-[#FBFBF9] hover:bg-[#111111] hover:text-[#FBFBF9] tm-mono text-xs transition-colors no-underline" href="/posts">
+            {{ __("All Stories", "the-meridian") }}
+          </a>
+          {% endfor %}
+        </div>
+      </div>
+      <div class="lg:col-span-4 bg-[#F4F4F2] border border-[#111111] p-5 flex items-center justify-between gap-4 min-w-0">
+        <div class="min-w-0">
+          <span class="tm-mono text-[11px] text-[#1D4ED8] font-medium tracking-wider block mb-1">{{ __("EDITORIAL DESK", "the-meridian") }}</span>
+          <h3 class="tm-serif text-lg font-semibold text-[#111111] m-0">{{ __("Pitch a Story / Contact Newsroom", "the-meridian") }}</h3>
+        </div>
+        <a aria-label="Pitch a Story" class="tm-tap-target tm-pitch-arrow shrink-0 w-11 h-11 bg-[#111111] text-[#FBFBF9] hover:bg-[#1D4ED8] flex items-center justify-center transition-colors no-underline" href="/about#pitch-heading">
+          <span aria-hidden="true" class="tm-mono text-base">→</span>
+        </a>
+      </div>
+    </div>
+  </section>
+  {% endif %}
+{% endif %}
+</div>

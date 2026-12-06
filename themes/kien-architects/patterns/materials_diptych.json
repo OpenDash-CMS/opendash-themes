@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "blocks": [
+    {
+      "id": "pat-mat-sec",
+      "block_id": "core/section",
+      "meta": {
+        "class_name": "border-y border-border"
+      },
+      "props": {
+        "tag": "section",
+        "content_width": "wide",
+        "surface": "alt",
+        "padding": { "top": 72, "right": 24, "bottom": 72, "left": 24 }
+      },
+      "children": [
+        {
+          "id": "pat-mat-row",
+          "block_id": "core/row",
+          "props": {
+            "layout_mode": "equal",
+            "columns": 2,
+            "stack_below": "md",
+            "v_align": "center",
+            "gap": { "desktop": 48, "tablet": 32, "mobile": 24 }
+          },
+          "children": [
+            {
+              "id": "pat-mat-col-1",
+              "block_id": "core/column",
+              "props": {},
+              "children": [
+                {
+                  "id": "pat-mat-h",
+                  "block_id": "core/heading",
+                  "props": {
+                    "level": "h2",
+                    "text": "Honest Tropical Craft & Passive Cooling"
+                  }
+                },
+                {
+                  "id": "pat-mat-p",
+                  "block_id": "core/text",
+                  "props": {
+                    "content": "<p class=\"text-muted mt-4 mb-6 leading-relaxed\">Our assemblies favor breathable lime plaster, deep timber overhangs, and split local basalt calibrated to age naturally under monsoon rain and high sun.</p>"
+                  }
+                },
+                {
+                  "id": "pat-mat-btn",
+                  "block_id": "core/button",
+                  "props": {
+                    "link_source": "custom",
+                    "cta": {
+                      "label": "Explore Material Archive",
+                      "url": "/practice#materials"
+                    },
+                    "variant": "outline"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "pat-mat-col-2",
+              "block_id": "core/column",
+              "props": {},
+              "children": [
+                {
+                  "id": "pat-mat-list-h",
+                  "block_id": "core/heading",
+                  "props": {
+                    "level": "h3",
+                    "text": "Primary Material Assemblies"
+                  }
+                },
+                {
+                  "id": "pat-mat-list-p",
+                  "block_id": "core/text",
+                  "props": {
+                    "content": "<ul class=\"mt-4 space-y-2 text-sm text-muted list-disc pl-5\"><li>Rammed laterite earth and hydrated lime wash</li><li>Hand-split Ninh Binh basalt courtyard plinths</li><li>Kiln-dried reclaimed teak structural joinery</li><li>Deep recessed acoustic timber screens</li></ul>"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

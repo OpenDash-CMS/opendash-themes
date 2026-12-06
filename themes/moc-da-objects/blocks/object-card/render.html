@@ -1,0 +1,38 @@
+{% set tag = heading_tag | default("h3", true) %}
+{% if tag not in ["h2", "h3"] %}{% set tag = "h3" %}{% endif %}
+{% set card_url = entry.url | default("/catalogue", true) %}
+{% set sku_val = entry.fields.sku | default("", true) %}
+{% set dim_val = entry.fields.dimensions | default("", true) %}
+{% set finish_val = entry.fields.finish | default("", true) %}
+<article class="moc-object-card group">
+  <div>
+    <div class="moc-object-card-media">
+      {% if entry.cover_media %}
+        {{ od_image(entry.cover_media, alt=entry.title, class="w-full h-full object-cover", sizes="(max-width: 768px) 100vw, 360px", loading="eager") }}
+      {% elif entry.cover_url %}
+        <img src="{{ entry.cover_url }}" alt="{{ entry.title }}" class="w-full h-full object-cover" loading="eager" decoding="async">
+      {% else %}
+        <div class="w-full h-full flex items-center justify-center font-label text-xs text-[#7A7267]">{{ sku_val | default("OBJECT", true) }}</div>
+      {% endif %}
+    </div>
+    <div class="flex items-center justify-between gap-2 mb-2 font-label text-[11px] text-[#4E4444]">
+      <span class="font-medium text-[#3B2F2F]">{{ sku_val }}</span>
+      <span class="truncate">{{ dim_val }}</span>
+    </div>
+    <{{ tag }} class="font-headline text-base font-semibold tracking-tight text-[#3B2F2F] mb-4">
+      <a href="{{ card_url }}" class="hover:text-[#B4532A] transition-colors duration-150 no-underline text-inherit">{{ entry.title }}</a>
+    </{{ tag }}>
+  </div>
+  <div class="pt-3 border-t border-[#DCD8CF]/80 flex items-center justify-between gap-2">
+    {% if show_swatches %}
+      <div class="flex items-center gap-1.5" title="{{ finish_val | default('Walnut, Ash, Basalt', true) }}">
+        <span class="w-3 h-3 rounded-full bg-[#3B2F2F] border border-[#DCD8CF]" aria-hidden="true"></span>
+        <span class="w-3 h-3 rounded-full bg-[#CFC5B8] border border-[#DCD8CF]" aria-hidden="true"></span>
+        <span class="w-3 h-3 rounded-full bg-[#807474] border border-[#DCD8CF]" aria-hidden="true"></span>
+      </div>
+    {% endif %}
+    <a class="moc-object-card-link" href="{{ card_url }}">
+      <span>{{ cta_label | default("View Spec & Inquire ->", true) }}</span>
+    </a>
+  </div>
+</article>

@@ -1,0 +1,30 @@
+{% if entry is defined and entry %}
+<div class="border-b border-[#C1C8C5]/60 pb-8 mb-8">
+  <div class="flex flex-wrap items-center gap-3 mb-4">
+    {% if entry.fields.listing_status == "new_listing" %}
+      <span class="ml-status-badge ml-status-new-listing">{{ __("New Listing", "maison-living") }}</span>
+    {% elif entry.fields.listing_status == "under_offer" %}
+      <span class="ml-status-badge ml-status-under-offer">{{ __("Under Offer", "maison-living") }}</span>
+    {% else %}
+      <span class="ml-status-badge ml-status-for-sale">{{ __("For Sale", "maison-living") }}</span>
+    {% endif %}
+    {% if entry.fields.reference_code %}
+      <span class="text-xs font-medium text-[#414846] tracking-wide">{{ __("Ref.", "maison-living") }} {{ entry.fields.reference_code }}</span>
+    {% endif %}
+  </div>
+  <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+    <div>
+      <h1 class="font-od-heading text-3xl md:text-4xl lg:text-[42px] font-semibold text-[#00241F] leading-tight tracking-tight m-0">{{ entry.title }}</h1>
+      {% if entry.fields.location_label %}
+      <p class="text-sm text-[#414846] mt-2 mb-0">{{ entry.fields.location_label }}</p>
+      {% endif %}
+    </div>
+    {% if entry.fields.price %}
+    <div class="text-left md:text-right shrink-0">
+      <p class="text-xs uppercase tracking-widest text-[#414846] font-medium mb-1 mt-0">{{ __("Asking Price", "maison-living") }}</p>
+      <p class="font-od-heading text-3xl font-semibold text-[#00241F] m-0">{{ entry.fields.price }}</p>
+    </div>
+    {% endif %}
+  </div>
+</div>
+{% endif %}

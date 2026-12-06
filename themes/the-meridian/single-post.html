@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="{{ locale.language_tag }}" dir="{{ locale.direction }}" data-theme-locale="{{ locale.code }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  {{ od_head() }}
+</head>
+<body class="bg-[#FBFBF9] text-[#111111] antialiased">
+  {{ od_part("header") }}
+  <main id="main-content" class="tm-container pt-10 pb-20">
+    {% set cat = entry.primary_category %}
+    {% set kicker = (entry.fields.issue_badge if (entry.fields and entry.fields.issue_badge) else (cat.name if cat else "ESSAY")) %}
+    {% set byline_name = (entry.fields.byline if (entry.fields and entry.fields.byline) else (entry.author.username if entry.author else "Editorial Desk")) %}
+    {% set rt_num = (entry.fields.read_time_override if (entry.fields and entry.fields.read_time_override) else (entry.reading_time_minutes | default(6, true))) %}
+    {% set read_label = rt_num ~ " min read" %}
+    {% set dossier_slug = options.dossier_tag_slug | default("architecture-of-daily-work", true) %}
+    {% set series_posts = od_query(type="post", taxonomy="tag", term=dossier_slug, sort="published_at_desc", limit=3) %}
+    {% set all_posts = od_query(type="post", sort="published_at_desc", limit=32) %}
+
+    <article>
+      <!-- Article Header -->
+      <header class="max-w-4xl mx-auto text-center mb-12">
+        <div class="flex flex-wrap items-center justify-center gap-3 mb-5 tm-mono text-xs tracking-wider text-[#434655] uppercase">
+          <a href="{{ locale.home_url | default('/', true) }}" class="hover:text-[#1D4ED8] no-underline">{{ __("HOME", "the-meridian") }}</a>
+          <span>/</span>
+          {% if cat %}
+          <a href="{{ cat.url | default('/posts', true) }}" class="hover:text-[#1D4ED8] no-underline">{{ cat.name | upper }}</a>
+          <span>/</span>
+          {% endif %}
+          <span class="text-[#111111] font-medium">{{ kicker | upper }}</span>
+        </div>
+        <div class="mb-5">
+          <span class="tm-badge-cobalt">{{ kicker | upper }}</span>
+        </div>
+        <h1 class="tm-serif text-4xl md:text-5xl lg:text-[3.5rem] font-bold tracking-tight leading-[1.08] text-[#111111] mb-6 mt-0">
+          {{ entry.title }}
+        </h1>
+        {% if entry.excerpt %}
+        <p class="text-lg md:text-xl text-[#434655] leading-relaxed max-w-3xl mx-auto mb-8 mt-0">
+          {{ entry.excerpt }}
+        </p>
+        {% endif %}
+        <div class="border-y border-[#111111] py-3.5 flex flex-wrap items-center justify-center gap-x-4 gap-y-2 tm-mono text-xs text-[#111111]">
+          <span>By <strong class="font-semibold">{{ byline_name }}</strong></span>
+          {% if entry.published_at %}
+          <span class="text-[#747686]">·</span>
+          <span>Published {{ entry.published_at | date_format("%b %d, %Y") }}</span>
+          {% endif %}
+          <span class="text-[#747686]">·</span>
+          <span>{{ read_label }}</span>
+        </div>
+      </header>
+
+      <!-- 3-Column Editorial Reading Layout -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
+        <!-- Left Narrow Rail: Share -->
+        <aside class="lg:col-span-2 hidden lg:flex flex-col items-center lg:sticky lg:top-10 pt-2">
+          <span class="tm-mono text-[11px] tracking-[0.2em] text-[#434655] mb-4">SHARE</span>
+          <div class="flex flex-col gap-2.5">
+            <button type="button" data-copy-link data-copy-feedback="copy-feedback" class="w-11 h-11 border border-[#111111] bg-[#FBFBF9] hover:bg-[#1D4ED8] hover:text-[#FFFFFF] hover:border-[#1D4ED8] transition-colors flex items-center justify-center cursor-pointer" title="Copy Link" aria-label="Copy article link">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path>
+                <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path>
+              </svg>
+            </button>
+            <a class="w-11 h-11 border border-[#111111] bg-[#FBFBF9] hover:bg-[#1D4ED8] hover:text-[#FFFFFF] hover:border-[#1D4ED8] transition-colors flex items-center justify-center tm-mono text-xs font-semibold no-underline" href="mailto:?subject={{ entry.title | urlencode }}" title="Share via Email" aria-label="Share via Email">
+              @
+            </a>
+          </div>
+          <span id="copy-feedback" role="status" aria-live="polite" class="tm-mono text-[11px] text-[#1D4ED8] mt-3 opacity-0 transition-opacity duration-200"></span>
+        </aside>
+
+        <!-- Center Optimal-Measure Prose Column -->
+        <div class="lg:col-span-7 max-w-[680px] mx-auto w-full min-w-0">
+          {% if entry.cover_url %}
+          <figure class="mb-10 mt-0">
+            <div class="border border-[#111111] bg-[#F4F4F2] overflow-hidden">
+              <img class="w-full h-[260px] sm:h-[360px] md:h-[440px] object-cover" src="{{ entry.cover_url }}" alt="{{ entry.title }}" loading="eager" decoding="async">
+            </div>
+            {% set photo_cred = (entry.fields.photo_credit if (entry.fields and entry.fields.photo_credit) else none) %}
+            {% if entry.excerpt or photo_cred %}
+            <figcaption class="mt-3 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs border-b border-[#D6D5D0] pb-3">
+              <span class="text-[#434655]">{{ entry.excerpt | default(entry.title, true) }}</span>
+              {% if photo_cred %}
+              <span class="tm-mono text-[#747686] shrink-0 uppercase">PHOTO: {{ photo_cred }}</span>
+              {% endif %}
+            </figcaption>
+            {% endif %}
+          </figure>
+          {% endif %}
+
+          <div class="tm-article-prose od-prose tm-drop-cap">
+            {{ od_content() }}
+          </div>
+
+          {% if entry.terms and entry.terms.tag and (entry.terms.tag | length) > 0 %}
+          <div class="pt-6 mt-10 border-t border-[#111111] flex flex-wrap items-center gap-2.5 mb-10">
+            <span class="tm-mono text-xs text-[#434655] mr-2">{{ __("TOPICS:", "the-meridian") }}</span>
+            {% for t in entry.terms.tag %}
+            <a class="tm-tap-target tm-mono text-xs px-3 py-1.5 border border-[#111111] bg-[#FBFBF9] hover:bg-[#1D4ED8] hover:text-[#FFFFFF] hover:border-[#1D4ED8] transition-colors no-underline" href="{{ t.url }}">
+              {{ t.name }}
+            </a>
+            {% endfor %}
+          </div>
+          {% endif %}
+
+          <!-- Hairline-Separated Prev / Next Article Row -->
+          {% set adj = namespace(prev=none, next=none, found=false) %}
+          {% for p in all_posts %}
+            {% if adj.found and not adj.next %}
+              {% set adj.next = p %}
+            {% elif p.id == entry.id %}
+              {% set adj.found = true %}
+            {% elif not adj.found %}
+              {% set adj.prev = p %}
+            {% endif %}
+          {% endfor %}
+          {% if adj.prev or adj.next %}
+          <nav aria-label="Article Navigation" class="border-y border-[#111111] py-6 grid grid-cols-1 sm:grid-cols-2 gap-6 mt-8">
+            <div>
+              {% if adj.prev %}
+              <a class="group block pr-4 sm:border-r sm:border-[#D6D5D0] no-underline" href="{{ adj.prev.url }}">
+                <span class="tm-mono text-[11px] tracking-widest text-[#434655] group-hover:text-[#1D4ED8] transition-colors block mb-1.5">
+                  ← {{ __("PREVIOUS ESSAY", "the-meridian") }}
+                </span>
+                <span class="tm-serif text-lg font-semibold text-[#111111] group-hover:text-[#1D4ED8] transition-colors leading-snug block">
+                  {{ adj.prev.title }}
+                </span>
+              </a>
+              {% endif %}
+            </div>
+            <div>
+              {% if adj.next %}
+              <a class="group block sm:text-right pl-0 sm:pl-4 no-underline" href="{{ adj.next.url }}">
+                <span class="tm-mono text-[11px] tracking-widest text-[#434655] group-hover:text-[#1D4ED8] transition-colors block mb-1.5">
+                  {{ __("NEXT ESSAY", "the-meridian") }} →
+                </span>
+                <span class="tm-serif text-lg font-semibold text-[#111111] group-hover:text-[#1D4ED8] transition-colors leading-snug block">
+                  {{ adj.next.title }}
+                </span>
+              </a>
+              {% endif %}
+            </div>
+          </nav>
+          {% endif %}
+        </div>
+
+        <!-- Right Sticky Rail -->
+        <aside class="lg:col-span-3 lg:sticky lg:top-10 space-y-8 min-w-0">
+          {% if options.enable_toc is not defined or options.enable_toc %}
+          <div id="tm-toc-rail" class="pb-6 border-b border-[#D6D5D0]">
+            <details open>
+              <summary class="tm-mono text-xs font-semibold tracking-widest text-[#111111] mb-4 cursor-pointer list-none">
+                {{ __("ON THIS PAGE", "the-meridian") }}
+              </summary>
+              <ul id="tm-toc-list" class="space-y-2.5 text-sm list-none p-0 m-0"></ul>
+            </details>
+          </div>
+          {% endif %}
+
+          {% if (series_posts | length) > 0 %}
+          <div class="border border-[#111111] bg-[#F4F4F2] p-5">
+            <div class="tm-mono text-[11px] tracking-widest text-[#434655] mb-1">
+              {{ __("SERIES", "the-meridian") }}
+            </div>
+            <h3 class="tm-serif text-lg font-bold text-[#111111] mb-4 leading-snug mt-0">
+              Architecture of Daily Work
+            </h3>
+            <ol class="space-y-3 text-sm border-t border-[#D6D5D0] pt-4 mb-5 list-none p-0 m-0">
+              {% for sp in series_posts %}
+              <li class="flex items-baseline gap-2.5 {% if sp.id == entry.id %}text-[#1D4ED8] font-semibold{% else %}text-[#434655]{% endif %}">
+                <span class="tm-mono text-xs shrink-0">0{{ loop.index }}</span>
+                {% if sp.id == entry.id %}
+                <span>{{ sp.title }}</span>
+                {% else %}
+                <a class="hover:text-[#1D4ED8] transition-colors no-underline" href="{{ sp.url }}">{{ sp.title }}</a>
+                {% endif %}
+              </li>
+              {% endfor %}
+            </ol>
+            <a class="tm-tap-target inline-flex items-center tm-mono text-xs font-semibold text-[#111111] hover:text-[#1D4ED8] transition-colors no-underline" href="/tag/{{ dossier_slug }}">
+              {{ __("View Full Dossier", "the-meridian") }} →
+            </a>
+          </div>
+          {% endif %}
+        </aside>
+      </div>
+    </article>
+
+    <!-- 3-Column Related Stories Strip -->
+    {% set rel_list = related_entries if (related_entries and (related_entries | length) > 0) else od_query(type="post", exclude_ids=[entry.id], limit=3) %}
+    {% if (rel_list | length) > 0 %}
+    <section class="mt-20 pt-10 border-t border-[#111111]">
+      <div class="flex flex-wrap items-baseline justify-between gap-4 mb-8">
+        <h2 class="tm-serif text-2xl md:text-3xl font-bold text-[#111111] m-0">{{ __("Related Stories", "the-meridian") }}</h2>
+        <a class="tm-tap-target tm-mono text-xs text-[#1D4ED8] hover:underline no-underline" href="{{ cat.url if cat else '/posts' }}">
+          {{ __("ALL SECTION ESSAYS", "the-meridian") }} →
+        </a>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        {% for rel in rel_list[:3] %}
+        <article class="group flex flex-col min-w-0">
+          {% if rel.cover_url %}
+          <a class="block border border-[#111111] overflow-hidden mb-4 bg-[#F4F4F2]" href="{{ rel.url }}">
+            <img class="w-full h-48 object-cover group-hover:scale-[1.02] transition-transform duration-300" src="{{ rel.cover_url }}" alt="{{ rel.title }}" loading="eager" decoding="async">
+          </a>
+          {% endif %}
+          <span class="tm-mono text-[11px] tracking-widest text-[#1D4ED8] font-semibold uppercase mb-2">
+            {{ rel.primary_category.name if rel.primary_category else "ESSAY" }}
+          </span>
+          <h3 class="tm-serif text-xl font-bold text-[#111111] group-hover:text-[#1D4ED8] transition-colors leading-snug mb-2 mt-0">
+            <a href="{{ rel.url }}" class="no-underline">{{ rel.title }}</a>
+          </h3>
+          <p class="tm-mono text-xs text-[#434655] mt-auto pt-2 m-0">
+            {% set r_by = rel.fields.byline | default(rel.author.username if rel.author else "Editorial Desk", true) %}
+            {% set r_num = (rel.fields.read_time_override if (rel.fields and rel.fields.read_time_override) else (rel.reading_time_minutes | default(6, true))) %}
+            By {{ r_by }} · {{ r_num }} min read
+          </p>
+        </article>
+        {% endfor %}
+      </div>
+    </section>
+    {% endif %}
+  </main>
+  {{ od_part("footer") }}
+  {{ od_footer() }}
+</body>
+</html>

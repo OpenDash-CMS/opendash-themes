@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "id": "aura-dental/faq-sidebar",
+  "title": "FAQ Quick Jump & Support Card",
+  "category": "content",
+  "icon": "help-circle",
+  "render": "render.html",
+  "allowed_contexts": ["*", "page", "template", "theme_pattern"],
+  "fields": [
+    {
+      "type": "text",
+      "key": "card_heading",
+      "label": "Support Card Heading",
+      "max_chars": 80,
+      "default": "Still have a question?"
+    },
+    {
+      "type": "textarea",
+      "key": "card_body",
+      "label": "Support Card Body",
+      "max_chars": 240,
+      "default": "Our patient care coordinators are happy to walk you through insurance, comfort options, or scheduling—no pressure at all."
+    }
+  ]
+}

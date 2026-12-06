@@ -1,0 +1,192 @@
+{
+  "schema_version": 1,
+  "title": "Editorial Corporate Home",
+  "category": "landing",
+  "description": "Split corporate counsel hero, 6-card practice areas matrix, deep navy firm perspective band, 4 partner portraits, briefings list, and confidential intake CTA.",
+  "blocks": [
+    {
+      "id": "pat-home-sec-hero",
+      "block_id": "core/section",
+      "props": {
+        "tag": "section",
+        "content_width": "full",
+        "padding": { "top": 0, "right": 0, "bottom": 0, "left": 0 }
+      },
+      "children": [
+        {
+          "id": "pat-home-row-hero",
+          "block_id": "core/row",
+          "props": { "columns": 1, "gap": 0 },
+          "children": [
+            {
+              "id": "pat-home-col-hero",
+              "block_id": "core/column",
+              "props": { "span": 12 },
+              "children": [
+                {
+                  "id": "pat-home-hero",
+                  "block_id": "vanguard-legal/editorial-hero",
+                  "props": {
+                    "eyebrow": "CROSS-BORDER CORPORATE COUNSEL",
+                    "headline": "Clear counsel for complex transactions and regional expansion.",
+                    "lead": "Vanguard Legal is an independent corporate law and strategic advisory firm guiding technology enterprises, industrial groups, and institutional investors across Southeast Asia."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pat-home-sec-practices",
+      "block_id": "core/section",
+      "props": {
+        "tag": "section",
+        "content_width": "full",
+        "padding": { "top": 0, "right": 0, "bottom": 0, "left": 0 }
+      },
+      "children": [
+        {
+          "id": "pat-home-row-practices",
+          "block_id": "core/row",
+          "props": { "columns": 1, "gap": 0 },
+          "children": [
+            {
+              "id": "pat-home-col-practices",
+              "block_id": "core/column",
+              "props": { "span": 12 },
+              "children": [
+                {
+                  "id": "pat-home-practices",
+                  "block_id": "vanguard-legal/practice-matrix",
+                  "props": { "variant": "compact" }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pat-home-sec-firm",
+      "block_id": "core/section",
+      "props": {
+        "tag": "section",
+        "content_width": "full",
+        "padding": { "top": 0, "right": 0, "bottom": 0, "left": 0 }
+      },
+      "children": [
+        {
+          "id": "pat-home-row-firm",
+          "block_id": "core/row",
+          "props": { "columns": 1, "gap": 0 },
+          "children": [
+            {
+              "id": "pat-home-col-firm",
+              "block_id": "core/column",
+              "props": { "span": 12 },
+              "children": [
+                {
+                  "id": "pat-home-firm",
+                  "block_id": "vanguard-legal/firm-perspective",
+                  "props": { "layout_variant": "split" }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pat-home-sec-partners",
+      "block_id": "core/section",
+      "props": {
+        "tag": "section",
+        "content_width": "full",
+        "padding": { "top": 0, "right": 0, "bottom": 0, "left": 0 }
+      },
+      "children": [
+        {
+          "id": "pat-home-row-partners",
+          "block_id": "core/row",
+          "props": { "columns": 1, "gap": 0 },
+          "children": [
+            {
+              "id": "pat-home-col-partners",
+              "block_id": "core/column",
+              "props": { "span": 12 },
+              "children": [
+                {
+                  "id": "pat-home-partners",
+                  "block_id": "vanguard-legal/partner-grid",
+                  "props": { "variant": "home" }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pat-home-sec-insights",
+      "block_id": "core/section",
+      "props": {
+        "tag": "section",
+        "content_width": "full",
+        "padding": { "top": 0, "right": 0, "bottom": 0, "left": 0 }
+      },
+      "children": [
+        {
+          "id": "pat-home-row-insights",
+          "block_id": "core/row",
+          "props": { "columns": 1, "gap": 0 },
+          "children": [
+            {
+              "id": "pat-home-col-insights",
+              "block_id": "core/column",
+              "props": { "span": 12 },
+              "children": [
+                {
+                  "id": "pat-home-insights",
+                  "block_id": "vanguard-legal/insights-list",
+                  "props": { "limit": 3 }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pat-home-sec-cta",
+      "block_id": "core/section",
+      "props": {
+        "tag": "section",
+        "content_width": "full",
+        "padding": { "top": 0, "right": 0, "bottom": 0, "left": 0 }
+      },
+      "children": [
+        {
+          "id": "pat-home-row-cta",
+          "block_id": "core/row",
+          "props": { "columns": 1, "gap": 0 },
+          "children": [
+            {
+              "id": "pat-home-col-cta",
+              "block_id": "core/column",
+              "props": { "span": 12 },
+              "children": [
+                {
+                  "id": "pat-home-cta",
+                  "block_id": "vanguard-legal/consultation-cta",
+                  "props": {}
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

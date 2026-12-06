@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "blocks": [
+    {
+      "id": "pat-philosophy-sec",
+      "block_id": "core/section",
+      "props": {
+        "tag": "section",
+        "content_width": "narrow",
+        "surface": "surface",
+        "padding": { "top": 72, "right": 24, "bottom": 72, "left": 24 }
+      },
+      "children": [
+        {
+          "id": "pat-philosophy-h",
+          "block_id": "core/heading",
+          "props": {
+            "level": "h2",
+            "text": "Architecture is the quiet vessel for light, rain, and daily ritual.",
+            "align": "center"
+          }
+        },
+        {
+          "id": "pat-philosophy-p",
+          "block_id": "core/text",
+          "props": {
+            "content": "<p class=\"text-center text-muted max-w-2xl mx-auto mt-5 mb-8 leading-relaxed\">Practicing across Hanoi and Ho Chi Minh City, Kien Architects shapes calm spatial sequences from local quarry stone, hand-troweled lime, and temperate timber.</p>"
+          }
+        },
+        {
+          "id": "pat-philosophy-btn",
+          "block_id": "core/button",
+          "props": {
+            "link_source": "custom",
+            "cta": {
+              "label": "Our Practice & Ethos",
+              "url": "/practice"
+            },
+            "variant": "outline",
+            "align": "center"
+          }
+        }
+      ]
+    }
+  ]
+}

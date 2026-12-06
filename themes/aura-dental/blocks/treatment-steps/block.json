@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "id": "aura-dental/treatment-steps",
+  "title": "What to Expect Steps",
+  "category": "content",
+  "icon": "list",
+  "render": "render.html",
+  "allowed_contexts": ["*", "single", "single_custom", "template"],
+  "fields": [
+    {
+      "type": "text",
+      "key": "heading",
+      "label": "Section Heading",
+      "max_chars": 80,
+      "default": "What to Expect"
+    },
+    {
+      "type": "text",
+      "key": "subtitle",
+      "label": "Subtitle",
+      "max_chars": 160,
+      "default": "Every step is explained before we begin, so you always feel informed and in control."
+    }
+  ]
+}

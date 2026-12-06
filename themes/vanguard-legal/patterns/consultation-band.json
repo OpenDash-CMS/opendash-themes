@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "title": "Confidential Consultation Band",
+  "category": "marketing",
+  "description": "Client intake notice, regional offices summary, direct partner email, and consultation CTA.",
+  "blocks": [
+    {
+      "id": "pat-cta-sec",
+      "block_id": "core/section",
+      "props": {
+        "tag": "section",
+        "content_width": "full",
+        "padding": { "top": 0, "right": 0, "bottom": 0, "left": 0 }
+      },
+      "children": [
+        {
+          "id": "pat-cta-row",
+          "block_id": "core/row",
+          "props": { "columns": 1, "gap": 0 },
+          "children": [
+            {
+              "id": "pat-cta-col",
+              "block_id": "core/column",
+              "props": { "span": 12 },
+              "children": [
+                {
+                  "id": "pat-cta-block",
+                  "block_id": "vanguard-legal/consultation-cta",
+                  "props": {}
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

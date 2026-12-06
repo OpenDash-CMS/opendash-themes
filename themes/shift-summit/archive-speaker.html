@@ -1,0 +1,66 @@
+<!doctype html>
+<html class="dark" lang="{{ locale.language_tag }}" dir="{{ locale.direction }}" data-theme-locale="{{ locale.code }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  {{ od_head() }}
+  {{ od_part("head-theme") }}
+</head>
+<body class="bg-[var(--od-token-color-surface)] text-[var(--od-token-color-text)] font-body antialiased">
+  <a class="shift-skip-link" href="#main-content">{{ __("Skip to main content", "shift-summit") }}</a>
+  {{ od_part("header") }}
+  <main id="main-content" class="shift-swiss-grid">
+    <section class="shift-container pt-14 pb-10">
+      <div class="flex flex-col gap-6">
+        <div class="inline-flex items-center gap-2 self-start px-3 py-1.5 rounded-lg bg-[var(--od-token-color-surface-alt)] border border-[var(--od-token-color-border)]">
+          <span class="w-2 h-2 rounded-full bg-[var(--od-token-color-primary)]"></span>
+          <span class="font-label text-xs text-[var(--od-token-color-primary)] tracking-widest">{{ __("DIRECTORY · 2026 ROSTER", "shift-summit") }}</span>
+        </div>
+        <h1 class="font-headline font-black text-5xl sm:text-7xl md:text-8xl uppercase tracking-tight text-[var(--od-token-color-text)] leading-[0.9] m-0">{{ __("KEYNOTE & TRACK SPEAKERS", "shift-summit") }}</h1>
+        <p class="font-body text-base md:text-lg text-[var(--od-token-color-muted)] max-w-2xl leading-relaxed m-0">{{ __("Principal designers, frontend architects, and AI builders sharing deep technical craft and resilient systems.", "shift-summit") }}</p>
+        {% set track_terms = od_terms("track", limit=12) %}
+        <div class="flex flex-wrap items-center gap-3 pt-2" role="navigation" aria-label="{{ __('Filter speakers by track', 'shift-summit') }}">
+          <a href="/speakers" class="shift-chip is-active" aria-current="page">{{ __("ALL TRACKS", "shift-summit") }}</a>
+          {% for trk in track_terms %}
+            <a href="{{ trk.url }}" class="shift-chip">{{ trk.name }}</a>
+          {% endfor %}
+        </div>
+      </div>
+    </section>
+
+    <section class="shift-container pb-16">
+      <!-- od:layout {"key":"main"} -->
+      <!-- od:core/section {"id":"section-speakers-loop","props":{"tag":"section","content_width":"full","padding":{"top":0,"right":0,"bottom":0,"left":0}}} -->
+      <!-- od:core/row {"id":"row-speakers-loop","props":{"columns":1,"gap":24}} -->
+      <!-- od:core/column {"id":"column-speakers-loop","props":{"span":12}} -->
+      <!-- od:core/archive-loop {"id":"loop-speakers","props":{"columns":{"desktop":4,"tablet":2,"mobile":1},"gap":{"desktop":24,"tablet":20,"mobile":16},"empty_message":"No speakers published yet."}} -->
+      <!-- od:core/loop-item {"id":"item-speaker","props":{"surface_style":"bordered","padding":{"top":0,"right":0,"bottom":20,"left":0},"card_link_to_entry":true}} -->
+      <!-- od:core/entry-featured-image {"id":"card-spk-img","props":{"aspect_ratio":"4_3","hide_if_empty":true}} /-->
+      <!-- od:core/entry-terms {"id":"card-spk-track","props":{"taxonomy_key":"track","style":"pill","max_items":1}} /-->
+      <!-- od:core/entry-title {"id":"card-spk-name","props":{"tag":"h2","size":"xl","link_to_entry":true}} /-->
+      <!-- od:core/entry-field {"id":"card-spk-role","props":{"field_key":"role","label_mode":"hide","hide_if_empty":true}} /-->
+      <!-- od:core/entry-field {"id":"card-spk-talk","props":{"field_key":"talk_title","label_mode":"hide","hide_if_empty":true}} /-->
+      <!-- /od:core/loop-item -->
+      <!-- /od:core/archive-loop -->
+      <!-- od:core/archive-pagination {"id":"pagination-speakers","props":{"style":"numbers","appearance":"outlined"}} /-->
+      <!-- /od:core/column -->
+      <!-- /od:core/row -->
+      <!-- /od:core/section -->
+      <!-- /od:layout -->
+    </section>
+
+    <section class="shift-container pb-20">
+      <div class="bg-[var(--od-token-color-surface-alt)] border border-[var(--od-token-color-border)] rounded-lg p-8 md:p-12 flex flex-col md:flex-row items-start md:items-center justify-between gap-8">
+        <div class="flex flex-col gap-3 max-w-2xl">
+          <span class="font-label text-xs font-bold tracking-widest text-[var(--od-token-color-primary)]">{{ __("OPEN CALL · 5-MINUTE DEMOS", "shift-summit") }}</span>
+          <h2 class="font-headline font-black text-4xl md:text-5xl uppercase tracking-tight text-[var(--od-token-color-text)] leading-none m-0">{{ __("SUBMIT A LIGHTNING TALK", "shift-summit") }}</h2>
+          <p class="font-body text-sm md:text-base text-[var(--od-token-color-muted)] leading-relaxed m-0">{{ __("Have a sharp 5-minute live demo, architecture breakdown, or interface experiment? Propose your session to our program desk.", "shift-summit") }}</p>
+        </div>
+        <a class="shift-btn shift-btn-primary shrink-0" href="/register#register-form">{{ __("Apply to Speak", "shift-summit") }}</a>
+      </div>
+    </section>
+  </main>
+  {{ od_part("footer") }}
+  {{ od_footer() }}
+</body>
+</html>

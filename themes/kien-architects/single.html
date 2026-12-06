@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="{{ locale.language_tag }}" dir="{{ locale.direction }}" data-theme-locale="{{ locale.code }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  {{ od_head() }}
+  <style type="text/tailwindcss">
+    @theme {
+      --color-surface: var(--od-color-surface, #FAF8F4);
+      --color-surface-alt: var(--od-color-surface-alt, var(--od-color-surface_alt, #F5F2EC));
+      --color-surface-card: var(--od-color-surface-card, var(--od-color-surface_card, #FFFFFF));
+      --color-ink: var(--od-color-text, #2A2825);
+      --color-muted: var(--od-color-muted, #5C5750);
+      --color-primary: var(--od-color-primary, #2A2825);
+      --color-primary-text: var(--od-color-primary-text, var(--od-color-primary_text, #FAF8F4));
+      --color-secondary: var(--od-color-secondary, #8C7A6B);
+      --color-tertiary: var(--od-color-tertiary, #5E6459);
+      --color-accent: var(--od-color-accent, #6C5B4D);
+      --color-border: var(--od-color-border, #DFD9CE);
+      --font-heading: var(--od-font-heading, 'EB Garamond', Georgia, serif);
+      --font-body: var(--od-font-body, 'Work Sans', system-ui, sans-serif);
+    }
+  </style>
+</head>
+<body class="bg-surface text-ink font-body antialiased selection:bg-primary selection:text-primary-text">
+  <a href="#main-content" class="kien-skip-link">Skip to content</a>
+  {{ od_part("header") }}
+  <main id="main-content" class="py-12 md:py-20">
+    <div class="kien-container">
+      <nav aria-label="Breadcrumb" class="flex flex-wrap items-center gap-2 text-xs uppercase tracking-[0.16em] text-muted mb-8">
+        <a href="/journal" class="no-underline hover:text-ink transition-colors">Journal</a>
+        {% if entry.terms and entry.terms.category and entry.terms.category | length > 0 %}
+        <span aria-hidden="true">/</span>
+        <a href="{{ entry.terms.category[0].url }}" class="no-underline hover:text-ink transition-colors">{{ entry.terms.category[0].name }}</a>
+        {% endif %}
+      </nav>
+
+      <article>
+        <header class="kien-narrow pb-10">
+          <div class="flex flex-wrap items-center gap-3 text-xs uppercase tracking-[0.18em] text-accent mb-4">
+            {% if entry.terms and entry.terms.category and entry.terms.category | length > 0 %}
+            <span>{{ entry.terms.category[0].name }}</span>
+            {% else %}
+            <span>Practice Note</span>
+            {% endif %}
+            {% if entry.published_at %}
+            <span aria-hidden="true">·</span>
+            <time datetime="{{ entry.published_at }}">{{ entry.published_at | date_format("%B %d, %Y") }}</time>
+            {% endif %}
+          </div>
+          <h1 class="kien-heading text-4xl sm:text-5xl md:text-[3.25rem] leading-[1.08] mb-5">{{ entry.title }}</h1>
+          {% if entry.excerpt %}
+          <p class="text-lg md:text-xl text-muted leading-relaxed">{{ entry.excerpt }}</p>
+          {% endif %}
+        </header>
+
+        {% set essay_media = entry.cover_media or entry.cover_url %}
+        {% if essay_media %}
+        <div class="overflow-hidden rounded-[var(--od-radius-card,4px)] border border-border bg-surface-alt aspect-[16/9] mb-12">
+          {{ od_image(essay_media, alt=entry.title, class="kien-cover-img", picture_class="kien-picture", sizes="(max-width: 1280px) 100vw, 1280px", loading="eager") }}
+        </div>
+        {% endif %}
+
+        <div class="kien-narrow kien-prose">
+          {{ od_content() }}
+        </div>
+      </article>
+
+      {% set related_posts = od_query(type="post", exclude_id=entry.id, sort="id_desc", limit=3) %}
+      {% if related_posts and related_posts | length > 0 %}
+      <section class="mt-20 pt-14 border-t border-border">
+        <div class="flex items-baseline justify-between gap-4 mb-10">
+          <h2 class="kien-heading text-3xl">Further Essays</h2>
+          <a href="/journal" class="text-xs uppercase tracking-[0.16em] text-ink border-b border-primary pb-1 no-underline hover:text-accent hover:border-accent">All Essays</a>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          {% for rel in related_posts %}
+          <article class="flex flex-col">
+            <a href="{{ rel.url }}" class="block overflow-hidden rounded-[var(--od-radius-card,4px)] border border-border bg-surface-alt aspect-[4/3] mb-4">
+              {% set rel_media = rel.cover_media or rel.cover_url %}
+              {% if rel_media %}
+              {{ od_image(rel_media, alt=rel.title, class="kien-cover-img", picture_class="kien-picture", sizes="(max-width: 768px) 100vw, 33vw", loading="eager") }}
+              {% endif %}
+            </a>
+            <h3 class="kien-heading text-xl leading-snug">
+              <a href="{{ rel.url }}" class="no-underline hover:text-accent transition-colors">{{ rel.title }}</a>
+            </h3>
+          </article>
+          {% endfor %}
+        </div>
+      </section>
+      {% endif %}
+    </div>
+  </main>
+  {{ od_part("footer") }}
+  {{ od_footer() }}
+</body>
+</html>

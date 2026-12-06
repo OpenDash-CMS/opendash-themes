@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "id": "the-meridian/broadsheet-frontpage",
+  "title": "Broadsheet Frontpage Grid",
+  "category": "layout",
+  "icon": "layout",
+  "render": "render.html",
+  "allowed_contexts": ["*"],
+  "fields": [
+    {
+      "type": "text",
+      "key": "lead_slug",
+      "label": "Lead Cover Essay Slug",
+      "max_chars": 80,
+      "default": "local-first-craft-publishing"
+    },
+    {
+      "type": "text",
+      "key": "dossier_tag",
+      "label": "Editorial Dossier Tag Slug",
+      "max_chars": 64,
+      "default": "architecture-of-daily-work"
+    },
+    {
+      "type": "text",
+      "key": "dossier_heading",
+      "label": "Editorial Dossier Heading",
+      "max_chars": 120,
+      "default": ""
+    },
+    {
+      "type": "boolean",
+      "key": "show_pitch_card",
+      "label": "Show Topics & Pitch Band",
+      "default": true
+    }
+  ]
+}

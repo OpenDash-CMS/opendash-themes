@@ -1,0 +1,570 @@
+# OpenDash Translation Template.
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: blocks/office-directory/render.html:27 blocks/office-directory/render.html:56 blocks/office-directory/render.html:85
+msgid "Address"
+msgstr ""
+
+#: blocks/insights-list/render.html:15 single-practice_area.html:110 template-part/briefings-index.html:21
+msgid "All Briefings"
+msgstr ""
+
+#: template-part/briefings-index.html:114
+msgid "Author:"
+msgstr ""
+
+#: single-post.html:87 theme.json
+msgid "Authoring Partners"
+msgstr ""
+
+#: template-part/briefings-index.html:64
+msgid "Authors"
+msgstr ""
+
+#: blocks/insights-list/render.html:26
+msgid "Briefing"
+msgstr ""
+
+#: blocks/insights-list/block.json
+msgid "Briefings Count"
+msgstr ""
+
+#: blocks/insights-list/render.html:57
+msgid "Browse Legal Insights"
+msgstr ""
+
+#: blocks/header-actions/block.json
+msgid "Button Label Fallback"
+msgstr ""
+
+#: blocks/consultation-cta/block.json
+msgid "CTA Button Label"
+msgstr ""
+
+#: blocks/consultation-cta/block.json
+msgid "CTA URL"
+msgstr ""
+
+#: blocks/partner-grid/block.json
+msgid "Card Presentation"
+msgstr ""
+
+#: theme.json
+msgid "Client intake summary, regional office overview, direct partner desk email, and inquiry CTA."
+msgstr ""
+
+#: blocks/consultation-cta/block.json theme.json
+msgid "Confidential Consultation Band"
+msgstr ""
+
+#: theme.json
+msgid "Core Capabilities (one per line)"
+msgstr ""
+
+#: single-practice_area.html:51
+msgid "Core Mandate Capabilities"
+msgstr ""
+
+#: theme.json
+msgid "Core corporate legal capabilities and cross-border advisory practices."
+msgstr ""
+
+#: single-post.html:151
+msgid "Corporate Advisory"
+msgstr ""
+
+#: blocks/office-directory/render.html:35 blocks/office-directory/render.html:64 blocks/office-directory/render.html:93
+msgid "Corporate Email"
+msgstr ""
+
+#: blocks/firm-perspective/block.json
+msgid "Cross-Border Desks (Practices)"
+msgstr ""
+
+#: template-part/briefings-index.html:162
+msgid "DIRECT PARTNER ACCESS"
+msgstr ""
+
+#: theme.json
+msgid "Default"
+msgstr ""
+
+#: blocks/practice-matrix/block.json
+msgid "Detailed Capabilities Matrix"
+msgstr ""
+
+#: blocks/office-directory/render.html:31 blocks/office-directory/render.html:60 blocks/office-directory/render.html:89
+msgid "Direct Desk Telephone"
+msgstr ""
+
+#: blocks/consultation-cta/render.html:35
+msgid "Direct Partner Desk"
+msgstr ""
+
+#: theme.json
+msgid "Direct Partner Desk Email"
+msgstr ""
+
+#: blocks/practice-matrix/block.json
+msgid "Display Density"
+msgstr ""
+
+#: blocks/editorial-hero/block.json
+msgid "Editorial Corporate Hero"
+msgstr ""
+
+#: theme.json
+msgid "Editorial Corporate Home"
+msgstr ""
+
+#: blocks/partner-grid/block.json
+msgid "Editorial Portraits (Home)"
+msgstr ""
+
+#: theme.json
+msgid "Editorial authority corporate law and cross-border strategic advisory theme for OpenDash CMS."
+msgstr ""
+
+#: single-post.html:70 theme.json
+msgid "Executive Summary"
+msgstr ""
+
+#: theme.json
+msgid "Expanded 2x3 legal capabilities matrix paired with cross-border regional desks band."
+msgstr ""
+
+#: blocks/editorial-hero/render.html:18
+msgid "Explore Practice Areas"
+msgstr ""
+
+#: blocks/consultation-cta/block.json blocks/editorial-hero/block.json blocks/firm-perspective/block.json blocks/insights-list/block.json blocks/office-directory/block.json
+msgid "Eyebrow"
+msgstr ""
+
+#: template-part/briefings-index.html:48
+msgid "FEATURED BRIEFING"
+msgstr ""
+
+#: theme.json
+msgid "Featured Briefing"
+msgstr ""
+
+#: theme.json
+msgid "Featured Legal Briefing"
+msgstr ""
+
+#: blocks/footer-brand/block.json
+msgid "Firm Name"
+msgstr ""
+
+#: blocks/header-brand/block.json
+msgid "Firm Name Override"
+msgstr ""
+
+#: blocks/firm-perspective/block.json
+msgid "Firm Perspective Navy Band"
+msgstr ""
+
+#: archive-practice_area.html:17
+msgid "Focused legal counsel for corporate transactions and regulatory clarity."
+msgstr ""
+
+#: theme.json
+msgid "Footer"
+msgstr ""
+
+#: blocks/footer-brand/block.json
+msgid "Footer Brand & Notice"
+msgstr ""
+
+#: theme.json
+msgid "Footer Legal Notice"
+msgstr ""
+
+#: template-part/briefings-index.html:167
+msgid "For urgent regulatory inquiries, cross-border transaction mandates, or bespoke compliance briefings, contact our regional partners directly at"
+msgstr ""
+
+#: theme.json
+msgid "Full Width"
+msgstr ""
+
+#: theme.json
+msgid "Header"
+msgstr ""
+
+#: blocks/header-actions/block.json
+msgid "Header Actions & CTA"
+msgstr ""
+
+#: blocks/header-brand/block.json
+msgid "Header Brand Lockup"
+msgstr ""
+
+#: theme.json
+msgid "Header Descriptor"
+msgstr ""
+
+#: blocks/consultation-cta/block.json blocks/firm-perspective/block.json
+msgid "Heading"
+msgstr ""
+
+#: blocks/editorial-hero/block.json
+msgid "Headline"
+msgstr ""
+
+#: theme.json
+msgid "Hero Architectural Image"
+msgstr ""
+
+#: blocks/editorial-hero/block.json
+msgid "Hero Architectural Photograph"
+msgstr ""
+
+#: blocks/editorial-hero/block.json
+msgid "Hero Image Alt Text"
+msgstr ""
+
+#: single-practice_area.html:20
+msgid "Home"
+msgstr ""
+
+#: blocks/practice-matrix/block.json
+msgid "Home 3x2 Overview"
+msgstr ""
+
+#: theme.json
+msgid "IBM Plex Sans, system-ui, -apple-system, sans-serif"
+msgstr ""
+
+#: single-practice_area.html:90
+msgid "Initiate Mandate Inquiry"
+msgstr ""
+
+#: template-part/briefings-index.html:164
+msgid "Initiate a Confidential Consultation"
+msgstr ""
+
+#: theme.json
+msgid "Insight Topics"
+msgstr ""
+
+#: single-post.html:20
+msgid "Insights"
+msgstr ""
+
+#: blocks/consultation-cta/block.json
+msgid "Intake Guidance"
+msgstr ""
+
+#: archive-practice_area.html:109
+msgid "Integrated Cross-Border Desks"
+msgstr ""
+
+#: blocks/office-directory/block.json
+msgid "Introduction"
+msgstr ""
+
+#: theme.json
+msgid "Jurisdiction"
+msgstr ""
+
+#: single-practice_area.html:84 theme.json
+msgid "Jurisdiction Coverage"
+msgstr ""
+
+#: template-part/briefings-index.html:9
+msgid "LEGAL INSIGHTS & REGULATORY BRIEFINGS"
+msgstr ""
+
+#: theme.json
+msgid "Landing Full-Bleed"
+msgstr ""
+
+#: blocks/firm-perspective/block.json
+msgid "Layout Variant"
+msgstr ""
+
+#: archive-practice_area.html:81 blocks/practice-matrix/render.html:80 single-practice_area.html:78 theme.json
+msgid "Lead Partner"
+msgstr ""
+
+#: blocks/editorial-hero/block.json
+msgid "Lead Summary"
+msgstr ""
+
+#: theme.json
+msgid "Legal Briefing Metadata"
+msgstr ""
+
+#: template-part/briefings-index.html:12
+msgid "Legal Briefings"
+msgstr ""
+
+#: blocks/insights-list/block.json
+msgid "Legal Insights Editorial List"
+msgstr ""
+
+#: theme.json
+msgid "Legal Insights Index"
+msgstr ""
+
+#: blocks/office-directory/render.html:101 blocks/office-directory/render.html:43 blocks/office-directory/render.html:72
+msgid "Local Business Hours"
+msgstr ""
+
+#: blocks/partner-grid/block.json
+msgid "Managing Partners & Counsel Grid"
+msgstr ""
+
+#: template-part/briefings-index.html:147
+msgid "Next"
+msgstr ""
+
+#: template-part/briefings-index.html:155
+msgid "No briefings found under this topic yet."
+msgstr ""
+
+#: archive-practice_area.html:96
+msgid "No practice areas have been published yet."
+msgstr ""
+
+#: blocks/partner-grid/block.json
+msgid "Optional Subtitle"
+msgstr ""
+
+#: blocks/editorial-hero/render.html:27
+msgid "Our Regional Footprint"
+msgstr ""
+
+#: single-practice_area.html:28
+msgid "PRACTICE"
+msgstr ""
+
+#: archive-practice_area.html:15
+msgid "PRACTICE AREAS & SECTOR COUNSEL"
+msgstr ""
+
+#: template-part/briefings-index.html:131
+msgid "Page"
+msgstr ""
+
+#: blocks/office-directory/block.json
+msgid "Page Heading"
+msgstr ""
+
+#: theme.json
+msgid "Partner 1 Portrait (Minh-Tri Nguyen)"
+msgstr ""
+
+#: blocks/partner-grid/block.json
+msgid "Partner 1 Portrait Override"
+msgstr ""
+
+#: theme.json
+msgid "Partner 2 Portrait (Claire Tan)"
+msgstr ""
+
+#: blocks/partner-grid/block.json
+msgid "Partner 2 Portrait Override"
+msgstr ""
+
+#: theme.json
+msgid "Partner 3 Portrait (Henrik Lindqvist)"
+msgstr ""
+
+#: blocks/partner-grid/block.json
+msgid "Partner 3 Portrait Override"
+msgstr ""
+
+#: theme.json
+msgid "Partner 4 Portrait (Linh-Chi Pham)"
+msgstr ""
+
+#: blocks/partner-grid/block.json
+msgid "Partner 4 Portrait Override"
+msgstr ""
+
+#: blocks/editorial-hero/render.html:47
+msgid "Partner-led representation across transactional, regulatory, and arbitration mandates."
+msgstr ""
+
+#: blocks/firm-perspective/block.json
+msgid "Perspective Summary"
+msgstr ""
+
+#: blocks/footer-brand/render.html:5
+msgid "Powered by OpenDash CMS."
+msgstr ""
+
+#: theme.json
+msgid "Practice Area Metadata"
+msgstr ""
+
+#: single-practice_area.html:22 theme.json
+msgid "Practice Areas"
+msgstr ""
+
+#: theme.json
+msgid "Practice Areas & Desks"
+msgstr ""
+
+#: blocks/practice-matrix/block.json
+msgid "Practice Areas Matrix"
+msgstr ""
+
+#: theme.json
+msgid "Practice Icon Key"
+msgstr ""
+
+#: single-practice_area.html:74
+msgid "Practice Leadership"
+msgstr ""
+
+#: theme.json
+msgid "Practice Number"
+msgstr ""
+
+#: blocks/practice-matrix/render.html:93
+msgid "Practice Overview"
+msgstr ""
+
+#: blocks/practice-matrix/render.html:107
+msgid "Practice areas will appear here once published in the CMS."
+msgstr ""
+
+#: template-part/briefings-index.html:135
+msgid "Prev"
+msgstr ""
+
+#: blocks/editorial-hero/block.json
+msgid "Primary Button"
+msgstr ""
+
+#: theme.json
+msgid "Primary Inquiry CTA"
+msgstr ""
+
+#: archive-practice_area.html:107
+msgid "REGIONAL COORDINATION"
+msgstr ""
+
+#: single-post.html:154
+msgid "RELATED PRACTICE"
+msgstr ""
+
+#: blocks/insights-list/render.html:43 single-post.html:202 single-practice_area.html:126 template-part/briefings-index.html:120 template-part/briefings-index.html:69
+msgid "Read Briefing"
+msgstr ""
+
+#: archive-practice_area.html:87 blocks/practice-matrix/render.html:86 single-practice_area.html:94
+msgid "Read Practice Briefings"
+msgstr ""
+
+#: theme.json
+msgid "Reading Time Label"
+msgstr ""
+
+#: blocks/partner-grid/block.json
+msgid "Regional Directory Cards (Contact)"
+msgstr ""
+
+#: blocks/office-directory/block.json
+msgid "Regional Offices Directory"
+msgstr ""
+
+#: blocks/insights-list/render.html:55
+msgid "Regulatory briefings and legal insights will appear here once published."
+msgstr ""
+
+#: single-practice_area.html:109
+msgid "Related Briefings & Commentary"
+msgstr ""
+
+#: theme.json
+msgid "Related Insight Topic Slug"
+msgstr ""
+
+#: single-post.html:179
+msgid "Related Legal Briefings"
+msgstr ""
+
+#: theme.json
+msgid "Related Practice Label"
+msgstr ""
+
+#: theme.json
+msgid "Related Practice URL"
+msgstr ""
+
+#: template-part/briefings-index.html:178
+msgid "Request a Consultation"
+msgstr ""
+
+#: single-post.html:164
+msgid "Schedule a Confidential Briefing"
+msgstr ""
+
+#: archive-practice_area.html:113
+msgid "Seamless execution across Southeast Asia’s primary commercial, regulatory, and arbitration jurisdictions."
+msgstr ""
+
+#: blocks/editorial-hero/block.json
+msgid "Secondary Button"
+msgstr ""
+
+#: blocks/insights-list/block.json blocks/partner-grid/block.json blocks/practice-matrix/block.json
+msgid "Section Heading"
+msgstr ""
+
+#: blocks/practice-matrix/block.json
+msgid "Section Subtitle"
+msgstr ""
+
+#: blocks/header-brand/block.json
+msgid "Show Advisory Descriptor"
+msgstr ""
+
+#: blocks/header-actions/block.json
+msgid "Show Search Icon Link"
+msgstr ""
+
+#: blocks/practice-matrix/block.json
+msgid "Show Section Heading"
+msgstr ""
+
+#: blocks/header-brand/render.html:2
+msgid "Skip to main content"
+msgstr ""
+
+#: blocks/firm-perspective/block.json
+msgid "Split Perspective (Home)"
+msgstr ""
+
+#: theme.json
+msgid "Split corporate counsel hero, practice matrix, deep navy firm perspective band, managing partners directory, briefings list, and confidential intake CTA."
+msgstr ""
+
+#: template-part/briefings-index.html:14
+msgid "Timely analysis on corporate law, cross-border investment, and governance."
+msgstr ""
+
+#: archive-practice_area.html:20
+msgid "Vanguard Legal delivers partner-led representation across Vietnam and Singapore. Our multidisciplinary teams advise institutional investors, multinational corporations, and regional enterprises on complex cross-border structuring, regulatory compliance, and high-stakes dispute resolution."
+msgstr ""
+
+#: blocks/practice-matrix/render.html:109
+msgid "View Practices Directory"
+msgstr ""
+
+#: single-post.html:181
+msgid "View all insights"
+msgstr ""
+
+#: template-part/briefings-index.html:131
+msgid "of"
+msgstr ""

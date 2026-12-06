@@ -1,0 +1,16 @@
+<div class="vl-header-actions">
+  {% if show_search is not defined or show_search %}
+    <a class="vl-search-icon-btn" href="/search" aria-label="{{ __('Search briefings and practices', 'vanguard-legal') }}">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <circle cx="11" cy="11" r="7"/>
+        <path d="m20 20-3.5-3.5"/>
+      </svg>
+    </a>
+  {% endif %}
+  {% set opt_cta = options.inquiry_cta %}
+  {% set btn_url = opt_cta.url if (opt_cta is defined and opt_cta and opt_cta.url) else "/contact#confidential-inquiry" %}
+  {% set btn_lbl = opt_cta.label if (opt_cta is defined and opt_cta and opt_cta.label) else (cta_label | default("Confidential Inquiry", true)) %}
+  <a class="vl-btn vl-btn-primary vl-header-cta" href="{{ btn_url }}">
+    {{ btn_lbl }}
+  </a>
+</div>

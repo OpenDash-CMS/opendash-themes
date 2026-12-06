@@ -1,0 +1,75 @@
+<article class="bg-[var(--eh-surface-container)] rounded-lg border border-[var(--eh-border)] p-3 shadow-sm flex flex-col h-full">
+  <div class="border border-[var(--eh-border)] rounded-lg overflow-hidden bg-[var(--eh-surface-low)] flex-1 flex flex-col">
+    {% if image and image.url %}
+      <div class="relative h-72 w-full overflow-hidden">
+        {{ od_image(image, sizes="(min-width: 1024px) 600px, 100vw", class="w-full h-full object-cover transition-transform duration-500 hover:scale-105", alt=title) }}
+        {% if badge %}
+          <span class="absolute top-4 left-4 bg-[var(--eh-surface-bright)]/95 text-[var(--eh-text)] text-xs font-semibold tracking-wider px-3 py-1.5 rounded border border-[var(--eh-border)]">
+            {{ badge }}
+          </span>
+        {% endif %}
+      </div>
+    {% elif badge %}
+      <div class="px-7 pt-6">
+        <span class="inline-block bg-[var(--eh-surface-bright)] text-[var(--eh-text)] text-xs font-semibold tracking-wider px-3 py-1.5 rounded border border-[var(--eh-border)]">
+          {{ badge }}
+        </span>
+      </div>
+    {% endif %}
+
+    <div class="p-6 md:p-8 flex-1 flex flex-col justify-between">
+      <div>
+        <h2 class="font-od-heading text-3xl font-bold text-[var(--eh-text)] mb-2">{{ title }}</h2>
+        {% if summary %}
+          <p class="text-sm text-[var(--eh-muted)] mb-6 leading-relaxed">{{ summary }}</p>
+        {% endif %}
+
+        <div class="space-y-4 text-sm border-t border-[var(--eh-border)] pt-5">
+          {% if address %}
+            <div class="flex items-start gap-3">
+              <span class="text-[var(--eh-primary)] mt-0.5 shrink-0">{{ od_icon("map-pin", "w-5 h-5") }}</span>
+              <div>
+                <p class="font-semibold text-[var(--eh-text)] m-0">{{ address }}</p>
+                {% if city %}<p class="text-[var(--eh-muted)] m-0 mt-0.5">{{ city }}</p>{% endif %}
+              </div>
+            </div>
+          {% endif %}
+
+          {% if morning_hours or dinner_hours %}
+            <div class="flex items-start gap-3">
+              <span class="text-[var(--eh-primary)] mt-0.5 shrink-0">{{ od_icon("clock", "w-5 h-5") }}</span>
+              <div class="space-y-1">
+                {% if morning_hours %}<p class="text-[var(--eh-text)] m-0"><span class="font-semibold">{{ __("Morning Roastery:", "ember-hearth") }}</span> {{ morning_hours }}</p>{% endif %}
+                {% if dinner_hours %}<p class="text-[var(--eh-text)] m-0"><span class="font-semibold">{{ __("Wood-Fired Dinner:", "ember-hearth") }}</span> {{ dinner_hours }}</p>{% endif %}
+              </div>
+            </div>
+          {% endif %}
+
+          {% if phone %}
+            <div class="flex items-center gap-3">
+              <span class="text-[var(--eh-primary)] shrink-0">{{ od_icon("phone", "w-5 h-5") }}</span>
+              <a class="font-medium text-[var(--eh-text)] hover:text-[var(--eh-primary)] transition-colors no-underline inline-flex items-center min-h-[44px]" href="tel:{{ phone | replace(' ', '') }}">{{ phone }}</a>
+            </div>
+          {% endif %}
+
+          {% if parking_note %}
+            <div class="flex items-start gap-3 bg-[var(--eh-surface-high)] p-3.5 rounded-lg border border-[var(--eh-border)]">
+              <span class="text-[var(--eh-tertiary-ink)] mt-0.5 shrink-0">{{ od_icon("car", "w-5 h-5") }}</span>
+              <p class="text-xs text-[var(--eh-muted)] leading-relaxed m-0">
+                <strong class="text-[var(--eh-text)]">{{ __("Transit & Parking:", "ember-hearth") }}</strong> {{ parking_note }}
+              </p>
+            </div>
+          {% endif %}
+        </div>
+      </div>
+
+      <div class="mt-7 pt-5 border-t border-[var(--eh-border)] flex flex-wrap items-center justify-between gap-3">
+        {% if capacity %}<span class="text-xs font-medium text-[var(--eh-muted)]">{{ capacity }}</span>{% endif %}
+        <button type="button" class="inline-flex items-center gap-1.5 text-sm font-semibold text-[var(--eh-primary)] hover:text-[var(--eh-primary-dark)] transition-colors cursor-pointer bg-transparent border-0 min-h-[44px] px-2" data-eh-select-room="{{ room_value | default(title, true) }}">
+          <span>{{ cta_label | default("Request a Table", true) }}</span>
+          {{ od_icon("arrow-right", "w-4 h-4") }}
+        </button>
+      </div>
+    </div>
+  </div>
+</article>

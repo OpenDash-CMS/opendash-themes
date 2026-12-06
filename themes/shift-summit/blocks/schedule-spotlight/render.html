@@ -1,0 +1,59 @@
+{% set spk = none %}
+{% if speaker_slug is defined and speaker_slug %}
+  {% set spk = od_entry("speaker", speaker_slug) %}
+{% endif %}
+{% set spk_name = spk.title if spk else speaker_name %}
+{% set spk_role = spk.fields.role if spk and spk.fields is defined and spk.fields.role is defined and spk.fields.role else speaker_role %}
+{% set spk_city = spk.fields.city if spk and spk.fields is defined and spk.fields.city is defined and spk.fields.city else speaker_city %}
+{% set spk_handle = spk.fields.handle if spk and spk.fields is defined and spk.fields.handle is defined and spk.fields.handle else speaker_handle %}
+
+<div class="bg-[var(--od-token-color-surface-alt)] border border-[var(--od-token-color-border)] border-l-4 border-l-[var(--od-token-color-primary)] rounded-xl p-6 md:p-10 space-y-8">
+  <div class="flex flex-wrap items-center justify-between gap-4">
+    <div class="flex flex-wrap items-center gap-3">
+      <span class="px-3 py-1 rounded bg-[var(--od-token-color-primary)] text-[var(--od-token-color-primary-text)] font-label text-xs font-bold tracking-wider">{{ badge }}</span>
+      <span class="font-label text-xs text-[var(--od-token-color-muted)]">{{ time_label }}</span>
+    </div>
+    <span class="shift-track-pill shift-track-interface-craft">{{ track_label }}</span>
+  </div>
+
+  <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
+    <div class="lg:col-span-8 space-y-6">
+      <h2 class="text-3xl md:text-5xl font-headline font-black uppercase tracking-tight text-[var(--od-token-color-text)] leading-none m-0">{{ title }}</h2>
+      <p class="text-[var(--od-token-color-muted)] text-base md:text-lg leading-relaxed m-0">{{ abstract_text }}</p>
+      <div class="bg-[var(--od-token-color-surface)] border border-[var(--od-token-color-border)] rounded-lg p-6 space-y-4">
+        <h3 class="font-label text-xs font-bold uppercase tracking-widest text-[var(--od-token-color-primary)] m-0">{{ __("3 KEY TAKEAWAYS", "shift-summit") }}</h3>
+        <ul class="space-y-3 text-sm md:text-base text-[var(--od-token-color-text)] list-none p-0 m-0">
+          {% for tk in takeaways %}
+            <li class="flex items-start gap-3">
+              <span class="text-[var(--od-token-color-primary)] shrink-0 mt-0.5">{{ od_icon("check-circle", "w-5 h-5") }}</span>
+              <span>{{ tk.text }}</span>
+            </li>
+          {% endfor %}
+        </ul>
+      </div>
+      <div class="flex flex-wrap items-center gap-4 pt-2">
+        <a href="/register#register-form" class="shift-btn shift-btn-primary">{{ __("Reserve Seat for Keynote", "shift-summit") }}</a>
+        <a href="/tracks/interface-craft" class="shift-btn shift-btn-outline">{{ __("Explore Interface Craft", "shift-summit") }}</a>
+      </div>
+    </div>
+
+    <div class="lg:col-span-4 bg-[var(--od-token-color-surface)] border border-[var(--od-token-color-border)] rounded-xl p-6 space-y-5">
+      <div class="flex items-center gap-4">
+        {% if spk and spk.cover_media %}
+          {{ od_image(spk.cover_media, "64px", "w-16 h-16 rounded-full object-cover object-top border-2 border-od-primary shrink-0", spk_name, "eager") }}
+        {% endif %}
+        <div class="min-w-0">
+          <p class="font-headline text-2xl font-bold uppercase tracking-tight text-[var(--od-token-color-text)] m-0">
+            {% if spk %}<a href="{{ spk.url }}" class="hover:text-[var(--od-token-color-primary)]">{{ spk_name }}</a>{% else %}{{ spk_name }}{% endif %}
+          </p>
+          <p class="font-label text-xs text-[var(--od-token-color-primary)] m-0 mt-1">{{ spk_role }}</p>
+        </div>
+      </div>
+      <p class="text-sm text-[var(--od-token-color-muted)] leading-relaxed m-0">{{ speaker_bio }}</p>
+      <div class="pt-3 border-t border-[var(--od-token-color-border)] flex flex-wrap items-center justify-between gap-2 font-label text-xs text-[var(--od-token-color-muted)]">
+        <span>{{ spk_city }}</span>
+        <span class="text-[var(--od-token-color-text)]">{{ spk_handle }}</span>
+      </div>
+    </div>
+  </div>
+</div>

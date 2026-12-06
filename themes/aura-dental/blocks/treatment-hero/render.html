@@ -1,0 +1,65 @@
+{% if entry is defined and entry %}
+<section aria-labelledby="treatment-title" class="aura-card overflow-hidden">
+  <div class="grid grid-cols-1 lg:grid-cols-12 items-stretch">
+    <div class="lg:col-span-7 p-6 sm:p-8 lg:p-12 flex flex-col justify-between space-y-8">
+      <div class="space-y-5">
+        <nav aria-label="Breadcrumb" class="flex flex-wrap items-center gap-2 text-xs font-medium text-on-surface-variant">
+          <a class="hover:text-primary transition-colors min-h-[44px] inline-flex items-center" href="/treatments">Treatments</a>
+          {% if entry.terms and entry.terms.treatment_category %}
+          {% for cat in entry.terms.treatment_category %}
+          {% if loop.first %}
+          <span class="text-outline" aria-hidden="true">/</span>
+          {% if cat.url %}<a class="hover:text-primary transition-colors min-h-[44px] inline-flex items-center" href="{{ cat.url }}">{{ cat.name }}</a>{% else %}<span>{{ cat.name }}</span>{% endif %}
+          {% endif %}
+          {% endfor %}
+          {% endif %}
+          <span class="text-outline" aria-hidden="true">/</span>
+          <span class="text-primary font-semibold">{{ entry.title }}</span>
+        </nav>
+
+        <div class="space-y-3">
+          <h1 class="font-headline text-3xl sm:text-4xl lg:text-[42px] font-bold text-on-surface tracking-tight leading-tight" id="treatment-title">{{ entry.title }}</h1>
+          {% if entry.excerpt %}<p class="font-body text-base lg:text-lg text-on-surface-variant leading-relaxed max-w-xl">{{ entry.excerpt }}</p>{% endif %}
+        </div>
+
+        <div class="flex flex-wrap gap-3 pt-1">
+          {% if entry.fields.duration %}
+          <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-surface-container-low text-on-surface text-xs sm:text-sm font-medium">
+            {{ od_icon("clock", "w-4 h-4 text-primary") }}
+            <span>Duration: {{ entry.fields.duration }}</span>
+          </div>
+          {% endif %}
+          {% if entry.fields.fee_range %}
+          <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-surface-container-low text-on-surface text-xs sm:text-sm font-medium">
+            {{ od_icon("file-text", "w-4 h-4 text-primary") }}
+            <span>Estimated Fee: {{ entry.fields.fee_range }}</span>
+          </div>
+          {% endif %}
+          {% if entry.fields.comfort_note %}
+          <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-surface-container-low text-on-surface text-xs sm:text-sm font-medium">
+            {{ od_icon("sparkles", "w-4 h-4 text-primary") }}
+            <span>Comfort: {{ entry.fields.comfort_note }}</span>
+          </div>
+          {% endif %}
+        </div>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-4 pt-2">
+        <a class="aura-btn-primary inline-flex items-center gap-2 px-7 py-3.5 rounded-xl bg-primary-container text-on-primary font-label text-base font-semibold shadow-sm hover:bg-primary transition-colors" href="/locations#appointment-form">
+          <span>{{ cta_label | default("Book This Visit", true) }}</span>
+          {{ od_icon("arrow-right", "w-4 h-4") }}
+        </a>
+        {% if insurance_note %}<span class="text-xs text-on-surface-variant font-medium">{{ insurance_note }}</span>{% endif %}
+      </div>
+    </div>
+
+    {% if entry.cover_media %}
+    <div class="lg:col-span-5 relative min-h-[260px] lg:min-h-full bg-surface-container">
+      {{ od_image(entry.cover_media, "(min-width: 1024px) 42vw, 100vw", "w-full h-full object-cover", entry.title, loading="eager") }}
+    </div>
+    {% endif %}
+  </div>
+</section>
+{% else %}
+<div class="aura-card p-8"><h1 class="font-headline text-3xl font-bold text-on-surface">Treatment Details</h1></div>
+{% endif %}

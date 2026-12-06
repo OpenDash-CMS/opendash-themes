@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="{{ locale.language_tag }}" dir="{{ locale.direction }}" data-aura-locale="{{ locale.code }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+{% include "partials/tailwind-theme.html" %}
+{{ od_head() }}
+</head>
+<body>
+{{ od_part("header") }}
+<main id="main-content" class="aura-main max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16">
+<!-- od:layout {"key":"main"} -->
+<!-- od:core/section {"id":"sec-layout-def-head","props":{"tag":"section","content_width":"full","padding":{"top":0,"right":0,"bottom":24,"left":0}}} -->
+<!-- od:core/row {"id":"row-layout-def-head","props":{"columns":1,"gap":12}} -->
+<!-- od:core/column {"id":"col-layout-def-head","props":{"span":12}} -->
+<!-- od:core/breadcrumbs {"id":"el-layout-def-bread","props":{"separator":"chevron","hide_on_home":true}} /-->
+<!-- od:core/entry-title {"id":"el-layout-def-title","props":{"tag":"h1","size":"4xl"}} /-->
+<!-- /od:core/column -->
+<!-- /od:core/row -->
+<!-- /od:core/section -->
+<!-- od:core/section {"id":"sec-layout-def-body","props":{"tag":"section","content_width":"full","padding":{"top":0,"right":0,"bottom":0,"left":0}}} -->
+<!-- od:core/row {"id":"row-layout-def-body","props":{"columns":1,"gap":0}} -->
+<!-- od:core/column {"id":"col-layout-def-body","props":{"span":12}} -->
+<!-- od:core/entry-content {"id":"el-layout-def-content","props":{"prose_style":"none"},"meta":{"class_name":"aura-card p-6 sm:p-10 od-prose"}} /-->
+<!-- /od:core/column -->
+<!-- /od:core/row -->
+<!-- /od:core/section -->
+<!-- /od:layout -->
+</main>
+{{ od_part("footer") }}
+{{ od_footer() }}
+</body>
+</html>

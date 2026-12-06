@@ -1,0 +1,20 @@
+{% if entry is defined and entry and entry.fields is defined and (entry.fields.diptych_left or entry.fields.diptych_right) %}
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4 my-8">
+  {% if entry.fields.diptych_left %}
+  <figure class="m-0">
+    <div class="aspect-[4/3] rounded-lg overflow-hidden bg-[#F3F3F4]">
+      {{ od_image(entry.fields.diptych_left, alt=entry.title ~ " architectural detail", class="w-full h-full object-cover", loading="eager") }}
+    </div>
+    <figcaption class="text-xs text-[#414846] mt-2">{{ __("Timber and perforated masonry framing daylight across the veranda threshold.", "maison-living") }}</figcaption>
+  </figure>
+  {% endif %}
+  {% if entry.fields.diptych_right %}
+  <figure class="m-0">
+    <div class="aspect-[4/3] rounded-lg overflow-hidden bg-[#F3F3F4]">
+      {{ od_image(entry.fields.diptych_right, alt=entry.title ~ " courtyard lightwell", class="w-full h-full object-cover", loading="eager") }}
+    </div>
+    <figcaption class="text-xs text-[#414846] mt-2">{{ __("Afternoon shadow pattern across kiln-fired brick screens and warm joinery.", "maison-living") }}</figcaption>
+  </figure>
+  {% endif %}
+</div>
+{% endif %}

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="{{ locale.language_tag }}" dir="{{ locale.direction }}" data-theme-locale="{{ locale.code }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  {{ od_head() }}
+</head>
+<body class="bg-[#FBFBF9] text-[#111111] antialiased">
+  {{ od_part("header") }}
+  <main id="main-content" class="tm-container py-10 md:py-16">
+    <article class="max-w-3xl mx-auto">
+      <header class="mb-10 border-b border-[#111111] pb-6 space-y-4">
+        {% if breadcrumbs and (breadcrumbs | length) > 1 %}
+        <div class="tm-mono text-xs tracking-wider text-[#434655] uppercase">
+          {% for crumb in breadcrumbs %}
+            {% if not loop.first %}<span class="mx-1.5 text-[#747686]">/</span>{% endif %}
+            {% if crumb.is_current or not crumb.url %}
+              <span class="text-[#111111] font-medium">{{ crumb.name }}</span>
+            {% else %}
+              <a class="hover:text-[#1D4ED8] no-underline" href="{{ crumb.url }}">{{ crumb.name }}</a>
+            {% endif %}
+          {% endfor %}
+        </div>
+        {% endif %}
+        <h1 class="tm-serif text-4xl md:text-5xl font-bold tracking-tight leading-[1.1] text-[#111111] m-0">
+          {{ entry.title }}
+        </h1>
+        {% if entry.excerpt %}
+        <p class="text-lg text-[#434655] leading-relaxed m-0">{{ entry.excerpt }}</p>
+        {% endif %}
+      </header>
+      {% if entry.cover_url %}
+      <figure class="mb-8 mt-0 border border-[#111111] bg-[#F4F4F2] overflow-hidden">
+        <img class="w-full h-auto object-cover" src="{{ entry.cover_url }}" alt="{{ entry.title }}" loading="eager" decoding="async">
+      </figure>
+      {% endif %}
+      <div class="tm-article-prose od-prose">
+        {{ od_content() }}
+      </div>
+    </article>
+  </main>
+  {{ od_part("footer") }}
+  {{ od_footer() }}
+</body>
+</html>

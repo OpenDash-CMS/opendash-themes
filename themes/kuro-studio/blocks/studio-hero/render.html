@@ -1,0 +1,29 @@
+{% set _eyebrow = eyebrow if (eyebrow is defined and eyebrow) else "Tokyo • Zurich • New York" %}
+{% set _heading = heading if (heading is defined and heading) else "A disciplined practice built for digital longevity." %}
+{% set _lead = lead if (lead is defined and lead) else "Operating across three time zones, Kuro Studio unites editorial brand thinkers, interface architects, and systems engineers in senior-led product teams." %}
+{% set _img = image if (image is defined and image) else none %}
+
+<section class="pt-14 pb-16 md:pt-20 md:pb-24 border-b border-[#26292E] bg-[#0B0C0E]">
+  <div class="kuro-container">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-end mb-12">
+      <div class="lg:col-span-8">
+        <p class="kuro-eyebrow mb-4">{{ _eyebrow }}</p>
+        <h1 class="kuro-display text-4xl sm:text-6xl lg:text-[4.25rem] text-[#F5F3EE] leading-[1.02] m-0">{{ _heading }}</h1>
+      </div>
+      <div class="lg:col-span-4">
+        <p class="text-base text-[#9A968E] leading-relaxed m-0">{{ _lead }}</p>
+      </div>
+    </div>
+
+    <div class="kuro-card-media aspect-[16/8] w-full bg-[#141619]">
+      {% if _img %}
+        {{ od_image(_img, class="w-full h-full object-cover kuro-img-editorial", loading="eager", sizes="(min-width: 1280px) 1344px, 100vw") }}
+      {% else %}
+        <div class="w-full h-full flex items-center justify-between p-8 md:p-14 bg-gradient-to-r from-[#141619] via-[#0B0C0E] to-[#1B1E23]">
+          <span class="kuro-display text-2xl sm:text-4xl text-[#F5F3EE]">Senior-led teams. Zero handoffs.</span>
+          <span class="font-mono text-xs uppercase tracking-[0.18em] text-[#FF4D1C]">Est. 2018</span>
+        </div>
+      {% endif %}
+    </div>
+  </div>
+</section>

@@ -1,0 +1,106 @@
+<section class="border-b border-[#C5C6CE] bg-[#F9F8F5]">
+  <div class="vl-container pt-14 pb-12 lg:pt-20 lg:pb-16">
+    {% if eyebrow %}
+      <p class="vl-eyebrow mb-4 m-0">{{ eyebrow }}</p>
+    {% endif %}
+    <h1 class="text-3xl sm:text-4xl lg:text-[42px] font-bold text-[#000616] leading-tight tracking-tight max-w-3xl m-0">
+      {{ heading | default("Regional Offices & Confidential Inquiry", true) }}
+    </h1>
+    {% if lead %}
+      <p class="mt-5 text-base lg:text-lg text-[#44474D] leading-relaxed max-w-2xl mb-0">
+        {{ lead }}
+      </p>
+    {% endif %}
+  </div>
+</section>
+
+<section class="vl-container py-14 lg:py-16">
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
+    <article class="vl-practice-card">
+      <div>
+        <div class="flex items-center justify-between mb-6">
+          <h2 class="text-xl font-bold text-[#000616] m-0">Ho Chi Minh City</h2>
+          <span class="text-[#755A31]" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span>
+        </div>
+        <dl class="space-y-4 text-sm m-0">
+          <div>
+            <dt class="text-xs font-medium text-[#44474D] tracking-wide mb-1">{{ __("Address", "vanguard-legal") }}</dt>
+            <dd class="text-[#1A1C1A] leading-relaxed m-0">District 1, Saigon Centre Tower 2, 67 Le Loi</dd>
+          </div>
+          <div>
+            <dt class="text-xs font-medium text-[#44474D] tracking-wide mb-1">{{ __("Direct Desk Telephone", "vanguard-legal") }}</dt>
+            <dd class="text-[#000616] font-medium m-0">+84 28 3821 0400</dd>
+          </div>
+          <div>
+            <dt class="text-xs font-medium text-[#44474D] tracking-wide mb-1">{{ __("Corporate Email", "vanguard-legal") }}</dt>
+            <dd class="m-0">
+              <a class="text-[#000616] font-medium hover:text-[#755A31] no-underline" href="mailto:hcmc@vanguardlegal.com">hcmc@vanguardlegal.com</a>
+            </dd>
+          </div>
+        </dl>
+      </div>
+      <div class="mt-6 pt-4 border-t border-[#E3E2E0] flex items-center justify-between text-xs text-[#44474D]">
+        <span>{{ __("Local Business Hours", "vanguard-legal") }}</span>
+        <span class="font-medium text-[#1A1C1A]">Mon–Fri, 08:30 – 18:00 ICT</span>
+      </div>
+    </article>
+
+    <article class="vl-practice-card">
+      <div>
+        <div class="flex items-center justify-between mb-6">
+          <h2 class="text-xl font-bold text-[#000616] m-0">Hanoi</h2>
+          <span class="text-[#755A31]" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span>
+        </div>
+        <dl class="space-y-4 text-sm m-0">
+          <div>
+            <dt class="text-xs font-medium text-[#44474D] tracking-wide mb-1">{{ __("Address", "vanguard-legal") }}</dt>
+            <dd class="text-[#1A1C1A] leading-relaxed m-0">Hoan Kiem District, Pacific Place, 83B Ly Thuong Kiet</dd>
+          </div>
+          <div>
+            <dt class="text-xs font-medium text-[#44474D] tracking-wide mb-1">{{ __("Direct Desk Telephone", "vanguard-legal") }}</dt>
+            <dd class="text-[#000616] font-medium m-0">+84 24 3946 1200</dd>
+          </div>
+          <div>
+            <dt class="text-xs font-medium text-[#44474D] tracking-wide mb-1">{{ __("Corporate Email", "vanguard-legal") }}</dt>
+            <dd class="m-0">
+              <a class="text-[#000616] font-medium hover:text-[#755A31] no-underline" href="mailto:hanoi@vanguardlegal.com">hanoi@vanguardlegal.com</a>
+            </dd>
+          </div>
+        </dl>
+      </div>
+      <div class="mt-6 pt-4 border-t border-[#E3E2E0] flex items-center justify-between text-xs text-[#44474D]">
+        <span>{{ __("Local Business Hours", "vanguard-legal") }}</span>
+        <span class="font-medium text-[#1A1C1A]">Mon–Fri, 08:30 – 18:00 ICT</span>
+      </div>
+    </article>
+
+    <article class="vl-practice-card">
+      <div>
+        <div class="flex items-center justify-between mb-6">
+          <h2 class="text-xl font-bold text-[#000616] m-0">Singapore</h2>
+          <span class="text-[#755A31]" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span>
+        </div>
+        <dl class="space-y-4 text-sm m-0">
+          <div>
+            <dt class="text-xs font-medium text-[#44474D] tracking-wide mb-1">{{ __("Address", "vanguard-legal") }}</dt>
+            <dd class="text-[#1A1C1A] leading-relaxed m-0">Marina Bay Financial Centre, Tower 2, #28-04</dd>
+          </div>
+          <div>
+            <dt class="text-xs font-medium text-[#44474D] tracking-wide mb-1">{{ __("Direct Desk Telephone", "vanguard-legal") }}</dt>
+            <dd class="text-[#000616] font-medium m-0">+65 6812 4500</dd>
+          </div>
+          <div>
+            <dt class="text-xs font-medium text-[#44474D] tracking-wide mb-1">{{ __("Corporate Email", "vanguard-legal") }}</dt>
+            <dd class="m-0">
+              <a class="text-[#000616] font-medium hover:text-[#755A31] no-underline" href="mailto:singapore@vanguardlegal.com">singapore@vanguardlegal.com</a>
+            </dd>
+          </div>
+        </dl>
+      </div>
+      <div class="mt-6 pt-4 border-t border-[#E3E2E0] flex items-center justify-between text-xs text-[#44474D]">
+        <span>{{ __("Local Business Hours", "vanguard-legal") }}</span>
+        <span class="font-medium text-[#1A1C1A]">Mon–Fri, 09:00 – 18:30 SGT</span>
+      </div>
+    </article>
+  </div>
+</section>

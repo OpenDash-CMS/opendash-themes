@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "kuro-studio/header-cta",
+  "title": "Kuro Header CTA",
+  "category": "template",
+  "render": "render.html",
+  "fields": [
+    {
+      "key": "label",
+      "type": "text",
+      "label": "Button Label"
+    },
+    {
+      "key": "url",
+      "type": "url",
+      "label": "Button URL"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{% set tone = entry.fields.accent_tone | default("teal", true) %}
+<div class="aura-card overflow-hidden h-full flex flex-col transition-shadow duration-200 hover:shadow-md">
+  <div class="aspect-square bg-surface-container-low overflow-hidden">
+    {% if entry.cover_media %}{{ od_image(entry.cover_media, "(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw", "w-full h-full object-cover object-top", entry.title, loading="eager") }}{% endif %}
+  </div>
+  <div class="p-5 flex-1 flex flex-col justify-between gap-3">
+    <div>
+      <div class="flex items-center justify-between gap-2 mb-1">
+        <h3 class="font-headline text-base font-bold text-on-surface leading-snug">{% if entry.url %}<a class="hover:text-primary transition-colors" href="{{ entry.url }}">{{ entry.title }}</a>{% else %}{{ entry.title }}{% endif %}</h3>
+        {% if entry.fields.languages_spoken %}<span class="shrink-0 text-xs font-label font-medium text-on-surface-variant">{{ entry.fields.languages_spoken }}</span>{% endif %}
+      </div>
+      {% if entry.fields.role_title %}<p class="text-xs text-on-surface-variant mb-3">{{ entry.fields.role_title }}</p>{% endif %}
+      {% if show_bio and entry.excerpt %}<p class="text-sm text-on-surface-variant leading-relaxed mb-3">{{ entry.excerpt }}</p>{% endif %}
+    </div>
+    {% if entry.fields.specialty_badge %}
+    <div>
+      <span class="inline-block px-3 py-1 rounded-full text-xs font-label font-medium {% if tone == 'peach' %}bg-secondary-fixed text-on-secondary-fixed-variant{% else %}bg-primary-fixed/60 text-on-primary-fixed-variant{% endif %}">{{ entry.fields.specialty_badge }}</span>
+    </div>
+    {% endif %}
+  </div>
+</div>

@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "id": "vanguard-legal/office-directory",
+  "title": "Regional Offices Directory",
+  "category": "content",
+  "icon": "map-pin",
+  "render": "render.html",
+  "allowed_contexts": ["*", "!loop_item"],
+  "fields": [
+    {
+      "type": "text",
+      "key": "eyebrow",
+      "label": "Eyebrow",
+      "max_chars": 80,
+      "default": "REGIONAL OFFICES & CLIENT INTAKE"
+    },
+    {
+      "type": "text",
+      "key": "heading",
+      "label": "Page Heading",
+      "max_chars": 160,
+      "default": "Regional Offices & Confidential Inquiry"
+    },
+    {
+      "type": "textarea",
+      "key": "lead",
+      "label": "Introduction",
+      "max_chars": 400,
+      "default": "Partner-led cross-border representation across Vietnam and Singapore, advising institutional investors, multinational enterprises, and sovereign counterparties on complex transactions and disputes."
+    }
+  ]
+}

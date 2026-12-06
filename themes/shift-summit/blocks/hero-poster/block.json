@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "id": "shift-summit/hero-poster",
+  "title": "Swiss Poster Hero",
+  "category": "marketing",
+  "icon": "layout",
+  "render": "render.html",
+  "allowed_contexts": ["*", "!loop_item"],
+  "fields": [
+    {
+      "type": "text",
+      "key": "eyebrow_primary",
+      "label": "Primary Eyebrow",
+      "max_chars": 64,
+      "default": "OPENDASH CMS DEMO SUMMIT"
+    },
+    {
+      "type": "text",
+      "key": "eyebrow_secondary",
+      "label": "Secondary Eyebrow",
+      "max_chars": 64,
+      "default": "SINGAPORE EDITION"
+    },
+    {
+      "type": "text",
+      "key": "headline",
+      "label": "Poster Headline",
+      "max_chars": 160,
+      "default": "BUILDING THE NEXT DECADE OF INTERFACES"
+    },
+    {
+      "type": "textarea",
+      "key": "lead",
+      "label": "Lead Summary",
+      "rows": 3,
+      "max_chars": 360,
+      "default": "Two days of deep technical craft, resilient design systems, and applied AI engineering with principal designers, frontend architects, and AI builders in Singapore."
+    },
+    {
+      "type": "link",
+      "key": "primary_cta",
+      "label": "Primary CTA",
+      "default": { "url": "/register", "label": "Request Conference Pass", "new_tab": false, "nofollow": false }
+    },
+    {
+      "type": "link",
+      "key": "secondary_cta",
+      "label": "Secondary CTA",
+      "default": { "url": "/schedule", "label": "View 2-Day Schedule", "new_tab": false, "nofollow": false }
+    },
+    {
+      "type": "text",
+      "key": "meta_format",
+      "label": "Format Metadata",
+      "max_chars": 64,
+      "default": "2 DAYS · 3 TRACKS"
+    },
+    {
+      "type": "text",
+      "key": "meta_venue",
+      "label": "Venue Metadata",
+      "max_chars": 80,
+      "default": "MARINA ART HALL, SINGAPORE"
+    },
+    {
+      "type": "text",
+      "key": "meta_dates",
+      "label": "Dates Metadata",
+      "max_chars": 64,
+      "default": "DECEMBER 18–19, 2026"
+    }
+  ]
+}

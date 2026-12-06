@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="{{ locale.language_tag }}" dir="{{ locale.direction }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {{ od_head() }}
+</head>
+<body>
+  <a class="ml-skip" href="#main-content">{{ __("Skip to content", "maison-living") }}</a>
+  {{ od_part("header") }}
+  <main id="main-content" class="ml-main ml-container py-16 lg:py-24">
+    <!-- od:layout {"key":"main"} -->
+    <!-- od:core/section {"id":"notfound-sec","props":{"tag":"section","content_width":"narrow","surface":"alt","spacing_y":"xl"}} -->
+    <!-- od:core/row {"id":"notfound-row","props":{"columns":1,"gap":0}} -->
+    <!-- od:core/column {"id":"notfound-col","props":{"span":12}} -->
+    <!-- od:core/badge {"id":"notfound-badge","props":{"text":"404 · DOSSIER NOT FOUND","variant":"eyebrow","tone":"primary"}} /-->
+    <!-- od:core/heading {"id":"notfound-title","props":{"level":"h1","text":"Residence or Essay Unavailable","size":"4xl","font_family":"heading"}} /-->
+    <!-- od:core/text {"id":"notfound-copy","props":{"content":"The page you requested may have moved into a private off-market archive or been renamed."}} /-->
+    <!-- od:core/button {"id":"notfound-home-btn","props":{"link_source":"custom","cta":{"url":"/","label":"Return Home","new_tab":false,"nofollow":false},"variant":"primary","size":"lg"}} /-->
+    <!-- /od:core/column -->
+    <!-- /od:core/row -->
+    <!-- /od:core/section -->
+    <!-- /od:layout -->
+  </main>
+  {{ od_part("footer") }}
+  {{ od_footer() }}
+</body>
+</html>

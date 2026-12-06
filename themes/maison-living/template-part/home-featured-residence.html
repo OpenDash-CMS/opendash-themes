@@ -1,0 +1,90 @@
+{% set feat_slug = options.featured_residence_slug if options is defined and options.featured_residence_slug else "the-veranda-house" %}
+{% set all_props = od_query(type="property", limit=10) %}
+{% set ns = namespace(feat=none) %}
+{% if all_props and all_props | length > 0 %}
+  {% for item in all_props %}
+    {% if item.slug == feat_slug and ns.feat is none %}
+      {% set ns.feat = item %}
+    {% endif %}
+  {% endfor %}
+  {% if ns.feat is none %}
+    {% set ns.feat = all_props[0] %}
+  {% endif %}
+{% endif %}
+
+<section class="py-12 lg:py-16 bg-white">
+  <div class="ml-container">
+    {% if ns.feat %}
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+      <div class="lg:col-span-7">
+        <a href="{{ ns.feat.url }}" class="block relative aspect-[4/3] rounded-lg overflow-hidden bg-[#F3F3F4] group">
+          {% if ns.feat.cover_media %}
+            {{ od_image(ns.feat.cover_media, alt=ns.feat.title, class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.03]", loading="eager") }}
+          {% endif %}
+          <span class="absolute top-4 left-4 ml-status-badge ml-status-for-sale">{{ __("Featured Residence", "maison-living") }}</span>
+        </a>
+      </div>
+      <div class="lg:col-span-5 flex flex-col justify-center">
+        <span class="ml-eyebrow mb-3">{{ __("ARCHITECTURAL DOSSIER", "maison-living") }}</span>
+        <h1 class="font-od-heading text-4xl lg:text-[2.75rem] font-semibold text-[#00241F] leading-[1.12] m-0 mb-3">{{ ns.feat.title }}</h1>
+        {% if ns.feat.fields and ns.feat.fields.location_label %}
+        <p class="text-sm font-medium text-[#414846] m-0 mb-4">{{ ns.feat.fields.location_label }}</p>
+        {% endif %}
+        {% if ns.feat.fields and ns.feat.fields.price %}
+        <p class="font-od-heading text-2xl lg:text-3xl font-semibold text-[#163A34] m-0 mb-6">{{ ns.feat.fields.price }}</p>
+        {% endif %}
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 py-4 border-y border-[#E2E2E2] mb-6">
+          {% if ns.feat.fields and ns.feat.fields.bedrooms %}
+          <div>
+            <span class="block text-[11px] font-semibold uppercase tracking-[0.08em] text-[#414846]">{{ __("Beds", "maison-living") }}</span>
+            <span class="text-sm font-semibold text-[#1F2927]">{{ ns.feat.fields.bedrooms }}</span>
+          </div>
+          {% endif %}
+          {% if ns.feat.fields and ns.feat.fields.bathrooms %}
+          <div>
+            <span class="block text-[11px] font-semibold uppercase tracking-[0.08em] text-[#414846]">{{ __("Baths", "maison-living") }}</span>
+            <span class="text-sm font-semibold text-[#1F2927]">{{ ns.feat.fields.bathrooms }}</span>
+          </div>
+          {% endif %}
+          {% if ns.feat.fields and ns.feat.fields.area %}
+          <div>
+            <span class="block text-[11px] font-semibold uppercase tracking-[0.08em] text-[#414846]">{{ __("Interior", "maison-living") }}</span>
+            <span class="text-sm font-semibold text-[#1F2927]">{{ ns.feat.fields.area }}</span>
+          </div>
+          {% endif %}
+          {% if ns.feat.fields and ns.feat.fields.tenure %}
+          <div>
+            <span class="block text-[11px] font-semibold uppercase tracking-[0.08em] text-[#414846]">{{ __("Tenure", "maison-living") }}</span>
+            <span class="text-sm font-semibold text-[#1F2927]">{{ ns.feat.fields.tenure }}</span>
+          </div>
+          {% endif %}
+        </div>
+        {% if ns.feat.excerpt %}
+        <p class="text-[15px] leading-relaxed text-[#414846] m-0 mb-7">{{ ns.feat.excerpt }}</p>
+        {% endif %}
+        <div class="flex flex-wrap items-center gap-3">
+          <a class="ml-btn ml-btn-primary" href="{{ ns.feat.url }}">{{ __("View Full Dossier", "maison-living") }}</a>
+          <a class="ml-btn ml-btn-outline" href="/properties">{{ __("Explore Portfolio", "maison-living") }}</a>
+        </div>
+      </div>
+    </div>
+    {% else %}
+    <div class="rounded-lg bg-[#F6F4EF] border border-[#C1C8C5]/70 p-8 lg:p-14 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+      <div class="lg:col-span-8">
+        <span class="ml-eyebrow mb-3">{{ __("ARCHITECTURAL REAL ESTATE", "maison-living") }}</span>
+        <h1 class="font-od-heading text-4xl lg:text-5xl font-semibold text-[#00241F] leading-tight m-0 mb-4">{{ site.title if site is defined and site.title else "Maison Living" }}</h1>
+        <p class="text-base text-[#414846] max-w-2xl m-0 mb-6">{{ site.tagline if site is defined and site.tagline else __("Curated tropical modernist villas, heritage courtyard houses, and design-led residences across Vietnam.", "maison-living") }}</p>
+        <div class="flex flex-wrap items-center gap-3">
+          <a class="ml-btn ml-btn-primary" href="/properties">{{ __("Browse Properties", "maison-living") }}</a>
+          <a class="ml-btn ml-btn-outline" href="/posts">{{ __("Living Journal", "maison-living") }}</a>
+        </div>
+      </div>
+      <div class="lg:col-span-4 rounded-lg bg-[#163A34] text-white p-6">
+        <span class="ml-eyebrow ml-eyebrow-light mb-2">{{ __("PRIVATE ADVISORY", "maison-living") }}</span>
+        <p class="font-od-heading text-xl font-medium m-0 mb-2">{{ __("Architectural Evaluation & Off-Market Dispositions", "maison-living") }}</p>
+        <p class="text-sm text-[#C4EAE1] m-0">{{ __("Publish property listings and editorial dispatches from OpenDash Studio.", "maison-living") }}</p>
+      </div>
+    </div>
+    {% endif %}
+  </div>
+</section>

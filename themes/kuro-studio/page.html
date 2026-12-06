@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="{{ locale | default('en') }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page_title | default(entry.title | default(site.name | default('Kuro Studio'))) }}</title>
+  {{ od_head() }}
+  {% include "partials/tailwind-theme.html" %}
+</head>
+<body class="bg-[#0B0C0E] text-[#F5F3EE] antialiased">
+  <a href="#main-content" class="kuro-skip">Skip to content</a>
+  {{ od_part("header") }}
+  <main id="main-content" class="bg-[#0B0C0E] text-[#F5F3EE]">
+    <div class="kuro-container py-16 md:py-24">
+      <div class="kuro-container-narrow">
+        <div class="mb-8">
+          <!-- od:core/breadcrumbs {"id":"page-breadcrumbs"} /-->
+        </div>
+        {% if entry and entry.title %}
+        <h1 class="kuro-display text-4xl sm:text-5xl text-[#F5F3EE] leading-tight mb-6">{{ entry.title }}</h1>
+        {% endif %}
+        {% if entry and entry.excerpt %}
+        <p class="text-lg text-[#9A968E] leading-relaxed mb-10">{{ entry.excerpt }}</p>
+        {% endif %}
+        <div class="od-prose">
+          <!-- od:layout {"key":"main"} -->
+          <!-- od:core/entry-content {"id":"page-entry-content"} /-->
+          <!-- /od:layout -->
+        </div>
+      </div>
+    </div>
+  </main>
+  {{ od_part("footer") }}
+  {{ od_footer() }}
+</body>
+</html>

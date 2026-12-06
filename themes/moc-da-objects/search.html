@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="{{ locale.language_tag }}" dir="{{ locale.direction }}" data-theme-locale="{{ locale.code }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  {{ od_head() }}
+  {% include "partials/head-assets.html" %}
+</head>
+<body class="bg-[#F8F7F4] text-[#1A1C1A] antialiased">
+  <a class="moc-skip-link" href="#main-content">{{ __("Skip to content", "moc-da-objects") }}</a>
+  {{ od_part("header") }}
+  <main id="main-content" class="moc-frame moc-container py-10 md:py-14">
+    <!-- od:layout {"key":"main"} -->
+    <!-- od:core/section {"id":"sec-search-head","props":{"tag":"section","content_width":"full","padding":{"top":0,"right":0,"bottom":24,"left":0}},"meta":{"class_name":"border-b border-[#DCD8CF] mb-8"}} -->
+    <!-- od:core/row {"id":"row-search-head","props":{"columns":1,"gap":16}} -->
+    <!-- od:core/column {"id":"col-search-head","props":{"span":12}} -->
+    <!-- od:core/breadcrumbs {"id":"bc-search","props":{"separator":"slash","hide_on_home":true}} /-->
+    <!-- od:core/heading {"id":"heading-search","props":{"level":"h1","text":"Search Objects & Materials","size":"4xl","weight":"semibold"}} /-->
+    <!-- od:core/search-form {"id":"form-search","props":{"submit_label":"Search","show_type_filter":true,"preserve_type_filter":true,"label":"Search catalogue, SKU, materials, and showroom notes","placeholder":"Search ash, basalt, MD-01..."}} /-->
+    <!-- /od:core/column -->
+    <!-- /od:core/row -->
+    <!-- /od:core/section -->
+    <!-- od:core/section {"id":"sec-search-results","props":{"tag":"section","content_width":"full","padding":{"top":0,"right":0,"bottom":0,"left":0}}} -->
+    <!-- od:core/row {"id":"row-search-results","props":{"columns":1,"gap":0}} -->
+    <!-- od:core/column {"id":"col-search-results","props":{"span":12}} -->
+    <!-- od:core/search-results {"id":"results-search","props":{"show_facets":true,"show_excerpt":true,"pagination_style":"numbers","empty_message":"No matching architectural objects or pages found."}} /-->
+    <!-- /od:core/column -->
+    <!-- /od:core/row -->
+    <!-- /od:core/section -->
+    <!-- /od:layout -->
+  </main>
+  {{ od_part("footer") }}
+  {{ od_footer() }}
+</body>
+</html>

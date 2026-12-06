@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "maison-living/header-brand",
+  "title": "Maison Living Brand",
+  "category": "layout",
+  "icon": "building",
+  "render": "render.html",
+  "supports_children": false,
+  "allowed_contexts": ["*"],
+  "fields": [
+    {
+      "key": "brand_name",
+      "label": "Brand Name Override",
+      "type": "text",
+      "default": ""
+    }
+  ]
+}

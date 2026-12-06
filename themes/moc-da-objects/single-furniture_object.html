@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="{{ locale.language_tag }}" dir="{{ locale.direction }}" data-theme-locale="{{ locale.code }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  {{ od_head() }}
+  {% include "partials/head-assets.html" %}
+</head>
+<body class="bg-[#F8F7F4] text-[#1A1C1A] antialiased">
+  <a class="moc-skip-link" href="#main-content">{{ __("Skip to content", "moc-da-objects") }}</a>
+  {{ od_part("header") }}
+  <main id="main-content" class="moc-frame moc-container py-8 md:py-10">
+    {% set sku = entry.fields.sku | default("OBJECT", true) %}
+    {% set edition_status = entry.fields.edition_status | default("MADE TO ORDER", true) %}
+    {% set dimensions = entry.fields.dimensions | default("Custom Millimeter Sizing", true) %}
+    {% set lead_time = entry.fields.lead_time | default("4–6 Weeks", true) %}
+    {% set origin = entry.fields.origin | default("Made to Order, Ho Chi Minh City", true) %}
+    {% set finish_raw = entry.fields.finish | default("Natural Ash, Smoked Oak, Charred Walnut", true) %}
+    {% set finishes = finish_raw | split(",") %}
+    {% set first_finish = finishes | first | trim %}
+    {% set cat_terms = entry.terms.object_category | default([], true) %}
+    {% set primary_cat = cat_terms | first %}
+
+    <!-- 2-Column Swiss Split Specification Layout -->
+    <section class="grid grid-cols-1 lg:grid-cols-12 border border-[#DCD8CF] bg-white" data-moc-object-sku="{{ sku }} · {{ entry.title }}">
+      <!-- Left Column: Breadcrumbs, Main Photograph & Detail Gallery -->
+      <div class="lg:col-span-7 border-b lg:border-b-0 lg:border-r border-[#DCD8CF] flex flex-col min-w-0">
+        <div class="px-5 md:px-6 py-3.5 border-b border-[#DCD8CF] flex flex-wrap items-center justify-between gap-2 bg-[#F8F7F4]">
+          <nav aria-label="Breadcrumb" class="font-label text-xs tracking-wider text-[#4E4444] flex flex-wrap items-center gap-2">
+            <a class="inline-flex items-center min-h-[44px] hover:text-[#B4532A] transition-colors" href="/catalogue">CATALOGUE</a>
+            {% if primary_cat %}
+              <span class="text-[#807474]" aria-hidden="true">/</span>
+              <a class="inline-flex items-center min-h-[44px] hover:text-[#B4532A] transition-colors uppercase" href="{{ primary_cat.url }}">{{ primary_cat.name }}</a>
+            {% endif %}
+            <span class="text-[#807474]" aria-hidden="true">/</span>
+            <span class="text-[#3B2F2F] font-medium">{{ sku }}</span>
+          </nav>
+          <span class="font-label text-[11px] text-[#4E4444]">SPECIFICATION SHEET</span>
+        </div>
+
+        <!-- Primary Studio Photograph -->
+        <div class="relative bg-[#F4F3F0] aspect-[4/3] w-full overflow-hidden border-b border-[#DCD8CF]" id="moc-spec-main-media">
+          {% if entry.cover_media %}
+            {{ od_image(entry.cover_media, alt=entry.title, class="w-full h-full object-cover object-center", sizes="(max-width: 1024px) 100vw, 60vw", loading="eager") }}
+          {% elif entry.cover_url %}
+            <img id="moc-spec-main-image" src="{{ entry.cover_url }}" alt="{{ entry.title }}" class="w-full h-full object-cover object-center" loading="eager">
+          {% else %}
+            <div class="w-full h-full flex items-center justify-center font-label text-sm text-[#7A7267]">{{ sku }} · {{ entry.title }}</div>
+          {% endif %}
+          <div class="absolute bottom-4 left-4 bg-[#F8F7F4]/95 border border-[#DCD8CF] px-3 py-1.5 rounded-[4px]">
+            <span class="font-label text-[11px] text-[#3B2F2F] tracking-wide" id="moc-spec-main-caption">FIG 01.0 — {{ first_finish | upper }} EDITION</span>
+          </div>
+        </div>
+
+        <!-- 3 Crisp Detail Thumbnails -->
+        {% set gallery_items = entry.fields.gallery | default([], true) %}
+        {% if gallery_items %}
+          <div class="grid grid-cols-1 sm:grid-cols-3 divide-y sm:divide-y-0 sm:divide-x divide-[#DCD8CF] bg-white">
+            {% for item in gallery_items[:3] %}
+              {% set thumb_url = item.url | default("", true) %}
+              {% set thumb_alt = item.alt | default(entry.title, true) %}
+              {% set thumb_idx = loop.index %}
+              {% set thumb_caption = "FIG 01." ~ thumb_idx ~ " — " ~ (thumb_alt | upper) %}
+              <button
+                type="button"
+                class="moc-thumb-btn group text-left w-full flex flex-col justify-between bg-white hover:bg-[#F8F7F4] transition-colors cursor-pointer"
+                data-moc-thumb-src="{{ thumb_url }}"
+                data-moc-thumb-alt="{{ thumb_alt }}"
+                data-moc-thumb-caption="{{ thumb_caption }}"
+                aria-pressed="false"
+              >
+                <div class="aspect-[4/3] w-full overflow-hidden bg-[#F4F3F0] border-b border-[#DCD8CF]">
+                  {{ od_image(item, alt=thumb_alt, class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300", sizes="(max-width: 640px) 100vw, 220px", loading="eager") }}
+                </div>
+                <div class="px-4 py-3 flex items-center justify-between min-h-[44px]">
+                  <span class="font-label text-[11px] text-[#4E4444] group-hover:text-[#3B2F2F]">0{{ thumb_idx }} / {{ item.title | default("DETAIL", true) | upper }}</span>
+                  <span class="font-label text-xs text-[#7A7267] group-hover:text-[#B4532A]" aria-hidden="true">↗</span>
+                </div>
+              </button>
+            {% endfor %}
+          </div>
+        {% endif %}
+      </div>
+
+      <!-- Right Column: Specs, Finishes & Real Trade Quote Form -->
+      <div class="lg:col-span-5 flex flex-col justify-between bg-white min-w-0">
+        <div class="p-6 md:p-8 space-y-6">
+          <div class="space-y-2 border-b border-[#DCD8CF] pb-6">
+            <div class="flex items-center justify-between gap-2">
+              <span class="font-label text-xs tracking-widest text-[#B4532A] font-medium">{{ sku }}</span>
+              <span class="font-label text-[11px] text-[#4E4444]">{{ edition_status }}</span>
+            </div>
+            <h1 class="font-headline text-2xl md:text-3xl font-semibold tracking-tight text-[#3B2F2F]">{{ entry.title }}</h1>
+          </div>
+
+          {% if entry.excerpt %}
+            <p class="font-body text-sm leading-relaxed text-[#4E4444]">{{ entry.excerpt }}</p>
+          {% endif %}
+
+          <!-- Interactive Finish Swatches -->
+          <div class="space-y-3 pt-1">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-xs text-[#4E4444] tracking-wider">FINISH</span>
+              <span class="font-label text-xs text-[#3B2F2F] font-medium" id="moc-selected-finish-label">{{ first_finish }}</span>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+              {% for fin in finishes[:3] %}
+                {% set f_name = fin | trim %}
+                {% set swatch_bg = "#ECE1D3" %}
+                {% if "Smoked" in f_name or "Slate" in f_name or "Oak" in f_name %}{% set swatch_bg = "#514444" %}{% endif %}
+                {% if "Walnut" in f_name or "Basalt" in f_name or "Charred" in f_name or "Iron" in f_name %}{% set swatch_bg = "#251A1A" %}{% endif %}
+                {% if "Terracotta" in f_name %}{% set swatch_bg = "#B4532A" %}{% endif %}
+                <button
+                  type="button"
+                  class="moc-swatch-btn flex items-center gap-2.5 px-3 py-2.5 border {% if loop.first %}border-[#3B2F2F] bg-[#F8F7F4]{% else %}border-[#DCD8CF] bg-white{% endif %} rounded-[4px] text-left transition-colors cursor-pointer"
+                  data-moc-finish="{{ f_name }}"
+                  aria-pressed="{% if loop.first %}true{% else %}false{% endif %}"
+                >
+                  <span class="w-4 h-4 rounded-full border border-[#DCD8CF] shrink-0" style="background-color: {{ swatch_bg }};" aria-hidden="true"></span>
+                  <span class="font-headline text-xs font-medium text-[#3B2F2F] truncate">{{ f_name }}</span>
+                </button>
+              {% endfor %}
+            </div>
+          </div>
+
+          <!-- 1px Bordered Specification Table -->
+          <div class="moc-table-scroll border border-[#DCD8CF] rounded-[4px]">
+            <table class="w-full border-collapse text-xs font-label">
+              <tbody class="divide-y divide-[#DCD8CF]">
+                <tr class="bg-[#F8F7F4]">
+                  <th scope="row" class="px-4 py-2.5 text-left font-normal text-[#4E4444]">Dimensions</th>
+                  <td class="px-4 py-2.5 text-right text-[#3B2F2F]">{{ dimensions }}</td>
+                </tr>
+                {% if entry.fields.seat_height %}
+                  <tr class="bg-white">
+                    <th scope="row" class="px-4 py-2.5 text-left font-normal text-[#4E4444]">Elevation / Detail</th>
+                    <td class="px-4 py-2.5 text-right text-[#3B2F2F]">{{ entry.fields.seat_height }}</td>
+                  </tr>
+                {% endif %}
+                {% if entry.fields.weight %}
+                  <tr class="bg-[#F8F7F4]">
+                    <th scope="row" class="px-4 py-2.5 text-left font-normal text-[#4E4444]">Weight</th>
+                    <td class="px-4 py-2.5 text-right text-[#3B2F2F]">{{ entry.fields.weight }}</td>
+                  </tr>
+                {% endif %}
+                <tr class="bg-white">
+                  <th scope="row" class="px-4 py-2.5 text-left font-normal text-[#4E4444]">Lead Time</th>
+                  <td class="px-4 py-2.5 text-right text-[#3B2F2F]">{{ lead_time }}</td>
+                </tr>
+                <tr class="bg-[#F8F7F4]">
+                  <th scope="row" class="px-4 py-2.5 text-left font-normal text-[#4E4444]">Origin</th>
+                  <td class="px-4 py-2.5 text-right text-[#3B2F2F]">{{ origin }}</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <a class="moc-tap-target w-full inline-flex items-center justify-between px-4 py-3 border border-[#DCD8CF] rounded-[4px] text-xs font-label text-[#3B2F2F] hover:border-[#3B2F2F] hover:bg-[#F8F7F4] transition-colors no-underline" href="/showroom#appointment-form">
+            <span>Request Technical Tear Sheet &amp; Trade Samples</span>
+            <span aria-hidden="true">↓</span>
+          </a>
+        </div>
+
+        <!-- Request Quote / Trade Inquiry Form (Studio-editable core/contact-form) -->
+        <div class="border-t border-[#DCD8CF] bg-[#F8F7F4] p-6 md:p-8" id="quote-form">
+          <div class="flex items-center justify-between gap-2 mb-4">
+            <h2 class="font-headline text-sm font-semibold text-[#3B2F2F]">Request Quote / Trade Inquiry</h2>
+            <span class="font-label text-[11px] text-[#B4532A]">TRADE &amp; PRIVATE</span>
+          </div>
+          <!-- od:layout {"key":"main"} -->
+          <!-- od:core/section {"id":"sec-spec-quote-form","props":{"tag":"section","content_width":"full","padding":{"top":0,"right":0,"bottom":0,"left":0}}} -->
+          <!-- od:core/row {"id":"row-spec-quote-form","props":{"columns":1,"gap":12}} -->
+          <!-- od:core/column {"id":"col-spec-quote-form","props":{"span":12}} -->
+          <!-- od:core/entry-content {"id":"spec-entry-content","props":{"prose_style":"none"},"meta":{"class_name":"moc-prose text-sm"}} /-->
+          <!-- od:core/contact-form {"id":"spec-quote-form","props":{"form_id":"1","submit_label":"Submit Quote Request ->","style":"compact"}} /-->
+          <!-- /od:core/column -->
+          <!-- /od:core/row -->
+          <!-- /od:core/section -->
+          <!-- /od:layout -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 / Related Objects Section -->
+    {% if related_entries %}
+      <section class="mt-14">
+        <div class="flex flex-wrap items-end justify-between gap-4 border-b border-[#DCD8CF] pb-4 mb-8">
+          <div>
+            <span class="font-label text-xs text-[#4E4444] tracking-wider block mb-1">CATALOGUE / COMPANION PIECES</span>
+            <h2 class="font-headline text-2xl font-semibold tracking-tight text-[#3B2F2F]">02 / Related Objects</h2>
+          </div>
+          <a class="moc-tap-target inline-flex items-center gap-1 font-label text-xs text-[#3B2F2F] hover:text-[#B4532A] transition-colors no-underline" href="/catalogue">
+            <span>VIEW ALL OBJECTS</span>
+            <span aria-hidden="true">-></span>
+          </a>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 border-t border-l border-[#DCD8CF] bg-white">
+          {% for rel in related_entries[:4] %}
+            <article class="moc-object-card border-r border-b border-[#DCD8CF] group">
+              <div>
+                <div class="moc-object-card-media">
+                  {% if rel.cover_media %}
+                    {{ od_image(rel.cover_media, alt=rel.title, class="w-full h-full object-cover", sizes="(max-width: 768px) 100vw, 320px", loading="eager") }}
+                  {% elif rel.cover_url %}
+                    <img src="{{ rel.cover_url }}" alt="{{ rel.title }}" class="w-full h-full object-cover" loading="eager" decoding="async">
+                  {% endif %}
+                </div>
+                <div class="flex items-center justify-between gap-2 font-label text-[11px] text-[#4E4444] mb-2">
+                  <span class="text-[#B4532A] font-medium">{{ rel.fields.sku | default("OBJECT", true) }}</span>
+                  <span class="truncate">{{ rel.fields.dimensions | default("", true) }}</span>
+                </div>
+                <h3 class="font-headline text-base font-medium text-[#3B2F2F] mb-4">
+                  <a href="{{ rel.url }}" class="hover:text-[#B4532A] transition-colors no-underline text-inherit">{{ rel.title }}</a>
+                </h3>
+              </div>
+              <div class="pt-3 border-t border-[#DCD8CF]/80 flex items-center justify-between gap-2">
+                <div class="flex items-center gap-1.5" aria-hidden="true">
+                  <span class="w-2.5 h-2.5 rounded-full bg-[#3B2F2F] border border-[#DCD8CF]"></span>
+                  <span class="w-2.5 h-2.5 rounded-full bg-[#CFC5B8] border border-[#DCD8CF]"></span>
+                </div>
+                <a class="moc-object-card-link" href="{{ rel.url }}">View Spec &amp; Inquire -></a>
+              </div>
+            </article>
+          {% endfor %}
+        </div>
+      </section>
+    {% endif %}
+  </main>
+  {{ od_part("footer") }}
+  {{ od_footer() }}
+</body>
+</html>

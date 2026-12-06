@@ -1,0 +1,78 @@
+<!doctype html>
+<html class="scroll-smooth" lang="{{ locale.language_tag }}" dir="{{ locale.direction }}" data-theme-locale="{{ locale.code }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  {{ od_head() }}
+</head>
+<body>
+  <a class="eh-skip" href="#main-content">{{ __("Skip to main content", "ember-hearth") }}</a>
+  {{ od_part("header") }}
+  <main id="main-content" class="eh-main">
+    <!-- od:layout {"key":"main"} -->
+    <!-- od:core/section {"id":"eh-idx-hero-sec","props":{"tag":"section","content_width":"boxed","surface":"surface","spacing_y":"lg","padding":{"desktop":{"top":64,"right":32,"bottom":64,"left":32},"mobile":{"top":40,"right":16,"bottom":40,"left":16}}}} -->
+    <!-- od:core/row {"id":"eh-idx-hero-row","props":{"layout_mode":"grid_12","gap":{"desktop":48,"tablet":32,"mobile":24},"v_align":"center"}} -->
+    <!-- od:core/column {"id":"eh-idx-hero-copy","props":{"span":{"desktop":7,"tablet":12,"mobile":12}}} -->
+    <!-- od:core/text {"id":"eh-idx-hero-eyebrow","props":{"content":"<p class=\"eh-eyebrow\">SEASONAL WOOD-FIRED KITCHEN · OPEN DAILY</p>","font_size":"sm"}} /-->
+    <!-- od:core/heading {"id":"eh-idx-hero-title","props":{"level":"h1","text":"Slow embers, morning roasts, and honest local plates.","size":"5xl","weight":"semibold","line_height":"tight"}} /-->
+    <!-- od:core/text {"id":"eh-idx-hero-lead","props":{"content":"<p>From early morning single-origin pour-overs to evening dishes kissed by oak and tamarind wood, Ember &amp; Hearth gathers neighbors around a warm, unhurried table.</p>","font_size":"lg","tone":"muted"}} /-->
+    <!-- od:core/stack {"id":"eh-idx-hero-actions","props":{"direction":"row","wrap":true,"gap":16,"align":"center"}} -->
+    <!-- od:core/button {"id":"eh-idx-btn-dishes","props":{"link_source":"custom","cta":{"url":"/dishes","label":"Explore Seasonal Dishes","new_tab":false,"nofollow":false},"variant":"primary","size":"md","radius":"lg"}} /-->
+    <!-- od:core/button {"id":"eh-idx-btn-search","props":{"link_source":"custom","cta":{"url":"/search","label":"Search Menu & Notes","new_tab":false,"nofollow":false},"variant":"outline","size":"md","radius":"lg"}} /-->
+    <!-- /od:core/stack -->
+    <!-- /od:core/column -->
+    <!-- od:core/column {"id":"eh-idx-hero-panel","props":{"span":{"desktop":5,"tablet":12,"mobile":12},"surface":"subtle","radius":"lg"}} -->
+    <!-- od:core/card {"id":"eh-idx-roastery-card","props":{"surface_style":"bordered","tone":"muted","media_position":"none","radius":"lg"}} -->
+    <!-- od:core/badge {"id":"eh-idx-roastery-badge","props":{"text":"CAST-IRON DRUM ROASTERY","variant":"eyebrow","tone":"primary"}} /-->
+    <!-- od:core/heading {"id":"eh-idx-roastery-heading","props":{"level":"h2","text":"Small-batch highland Arabica & 48-hour sourdough","size":"xl","weight":"semibold"}} /-->
+    <!-- od:core/text {"id":"eh-idx-roastery-copy","props":{"content":"<p>Single-origin beans roasted weekly over oak hearth coals alongside wood-fired coastal seafood and heirloom market harvests.</p>","font_size":"sm","tone":"muted"}} /-->
+    <!-- /od:core/card -->
+    <!-- /od:core/column -->
+    <!-- /od:core/row -->
+    <!-- /od:core/section -->
+
+    <!-- od:core/section {"id":"eh-idx-menu-sec","props":{"tag":"section","content_width":"boxed","surface":"alt","border":"both","spacing_y":"lg","padding":{"desktop":{"top":64,"right":32,"bottom":64,"left":32},"mobile":{"top":44,"right":16,"bottom":44,"left":16}}},"meta":{"class_name":"eh-menu-tabs"}} -->
+    <!-- od:core/row {"id":"eh-idx-menu-row","props":{"columns":1,"gap":24}} -->
+    <!-- od:core/column {"id":"eh-idx-menu-col","props":{"span":12,"text_align":"center"}} -->
+    <!-- od:core/text {"id":"eh-idx-menu-eyebrow","props":{"content":"<p class=\"eh-eyebrow\">FROM THE HEARTH &amp; BAR</p>","align":"center","font_size":"sm"}} /-->
+    <!-- od:core/heading {"id":"eh-idx-menu-title","props":{"level":"h2","text":"Seasonal Menu","size":"4xl","weight":"semibold","align":"center"}} /-->
+    <!-- od:core/tabs {"id":"eh-idx-tabs","props":{"style":"pills","default_tab":1,"aria_label":"Seasonal Menu Categories"}} -->
+    <!-- od:core/tab-panel {"id":"eh-idx-tab-mains","props":{"title":"Wood-Fired Mains"}} -->
+    <!-- od:ember-hearth/menu-spec-grid {"id":"eh-idx-spec-mains","props":{"columns":"2","items":[{"label":"Hearth-Roasted Half Chicken","dietary":"GF","detail":"Lemongrass jus, charred baby carrots, crispy shallots","price":"$26"},{"label":"Wood-Fired Sea Bass","dietary":"GF","detail":"Fennel pollen, smoked tomato butter, grilled lime","price":"$31"},{"label":"Dry-Aged Ribeye (300g)","dietary":"GF","detail":"Black peppercorn emulsion, roasted bone marrow, watercress","price":"$34"},{"label":"Charred Maitake & Polenta","dietary":"V · GF","detail":"Heirloom corn grits, thyme oil, aged pecorino","price":"$22"}]}} /-->
+    <!-- /od:core/tab-panel -->
+    <!-- od:core/tab-panel {"id":"eh-idx-tab-small","props":{"title":"Small Plates"}} -->
+    <!-- od:ember-hearth/menu-spec-grid {"id":"eh-idx-spec-small","props":{"columns":"2","items":[{"label":"Country Sourdough & Cultured Butter","dietary":"V","detail":"48-hour fermented loaf, smoked sea salt","price":"$14"},{"label":"Charred Octopus Skewer","dietary":"GF","detail":"Green chili oil, fingerling potato, preserved lemon","price":"$19"}]}} /-->
+    <!-- /od:core/tab-panel -->
+    <!-- od:core/tab-panel {"id":"eh-idx-tab-roastery","props":{"title":"Morning Roastery"}} -->
+    <!-- od:ember-hearth/menu-spec-grid {"id":"eh-idx-spec-roastery","props":{"columns":"2","items":[{"label":"Da Lat Highland Pour-Over","dietary":"V · GF","detail":"Washed Bourbon, notes of jasmine, bergamot, cane sugar","price":"$7"},{"label":"Smoked Cinnamon Cortado","dietary":"V · GF","detail":"Double ristretto, steamed milk, torched cassia bark","price":"$6"}]}} /-->
+    <!-- /od:core/tab-panel -->
+    <!-- od:core/tab-panel {"id":"eh-idx-tab-wine","props":{"title":"Natural Wine & Tea"}} -->
+    <!-- od:ember-hearth/menu-spec-grid {"id":"eh-idx-spec-wine","props":{"columns":"2","items":[{"label":"Loire Valley Skin-Contact Chenin","dietary":"V · GF","detail":"Unfiltered, dried apricot, chamomile, crisp mineral finish","price":"$16"},{"label":"Smoked Oolong & Ginger Infusion","dietary":"V · GF","detail":"High-mountain roasted leaves, wildflower honey","price":"$8"}]}} /-->
+    <!-- /od:core/tab-panel -->
+    <!-- /od:core/tabs -->
+    <!-- /od:core/column -->
+    <!-- /od:core/row -->
+    <!-- /od:core/section -->
+
+    <!-- od:core/section {"id":"eh-idx-dishes-sec","props":{"tag":"section","content_width":"boxed","surface":"surface","spacing_y":"lg","padding":{"desktop":{"top":64,"right":32,"bottom":72,"left":32},"mobile":{"top":44,"right":16,"bottom":56,"left":16}}}} -->
+    <!-- od:core/row {"id":"eh-idx-dishes-row","props":{"columns":1,"gap":24}} -->
+    <!-- od:core/column {"id":"eh-idx-dishes-col","props":{"span":12}} -->
+    <!-- od:core/text {"id":"eh-idx-dishes-eyebrow","props":{"content":"<p class=\"eh-eyebrow\">KITCHEN &amp; ROASTERY ARCHIVE</p>","font_size":"sm"}} /-->
+    <!-- od:core/heading {"id":"eh-idx-dishes-title","props":{"level":"h2","text":"Recent Seasonal Plates & Roasts","size":"3xl","weight":"semibold"}} /-->
+    <!-- od:core/list {"id":"eh-idx-dishes-list","props":{"query_mode":"dynamic","type_key":"menu_item","sort":"menu_order_asc","page_size":6,"layout":"grid","columns":{"desktop":3,"tablet":2,"mobile":1},"gap":{"desktop":24,"tablet":20,"mobile":16}}} -->
+    <!-- od:core/loop-item {"id":"eh-idx-dish-item","props":{"surface_style":"bordered","padding":{"top":20,"right":20,"bottom":20,"left":20},"card_link_to_entry":true}} -->
+    <!-- od:core/entry-terms {"id":"eh-idx-dish-sec","props":{"taxonomy_key":"menu_section","style":"pill","max_items":1}} /-->
+    <!-- od:core/entry-title {"id":"eh-idx-dish-name","props":{"tag":"h3","size":"lg","link_to_entry":true}} /-->
+    <!-- od:core/entry-field {"id":"eh-idx-dish-price","props":{"field_key":"price","label_mode":"inline","display_format":"text","hide_if_empty":true}} /-->
+    <!-- od:core/entry-excerpt {"id":"eh-idx-dish-desc","props":{"max_chars":140,"font_size":"sm"}} /-->
+    <!-- /od:core/loop-item -->
+    <!-- /od:core/list -->
+    <!-- /od:core/column -->
+    <!-- /od:core/row -->
+    <!-- /od:core/section -->
+    <!-- /od:layout -->
+  </main>
+  {{ od_part("footer") }}
+  {{ od_footer() }}
+</body>
+</html>

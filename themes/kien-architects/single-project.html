@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="{{ locale.language_tag }}" dir="{{ locale.direction }}" data-theme-locale="{{ locale.code }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  {{ od_head() }}
+  <style type="text/tailwindcss">
+    @theme {
+      --color-surface: var(--od-color-surface, #FAF8F4);
+      --color-surface-alt: var(--od-color-surface-alt, var(--od-color-surface_alt, #F5F2EC));
+      --color-surface-card: var(--od-color-surface-card, var(--od-color-surface_card, #FFFFFF));
+      --color-ink: var(--od-color-text, #2A2825);
+      --color-muted: var(--od-color-muted, #5C5750);
+      --color-primary: var(--od-color-primary, #2A2825);
+      --color-primary-text: var(--od-color-primary-text, var(--od-color-primary_text, #FAF8F4));
+      --color-secondary: var(--od-color-secondary, #8C7A6B);
+      --color-tertiary: var(--od-color-tertiary, #5E6459);
+      --color-accent: var(--od-color-accent, #6C5B4D);
+      --color-border: var(--od-color-border, #DFD9CE);
+      --font-heading: var(--od-font-heading, 'EB Garamond', Georgia, serif);
+      --font-body: var(--od-font-body, 'Work Sans', system-ui, sans-serif);
+    }
+  </style>
+</head>
+<body class="bg-surface text-ink font-body antialiased selection:bg-primary selection:text-primary-text">
+  <a href="#main-content" class="kien-skip-link">Skip to content</a>
+  {{ od_part("header") }}
+  <main id="main-content" class="py-10 md:py-16">
+    <div class="kien-container">
+      <nav aria-label="Breadcrumb" class="flex flex-wrap items-center gap-2 text-xs uppercase tracking-[0.16em] text-muted mb-8">
+        <a href="/projects" class="no-underline hover:text-ink transition-colors">Selected Works</a>
+        {% if entry.terms and entry.terms.project_type and entry.terms.project_type | length > 0 %}
+        <span aria-hidden="true">/</span>
+        <a href="{{ entry.terms.project_type[0].url }}" class="no-underline hover:text-ink transition-colors">{{ entry.terms.project_type[0].name }}</a>
+        {% endif %}
+      </nav>
+
+      <header class="pb-10">
+        <h1 class="kien-heading text-4xl sm:text-5xl md:text-6xl leading-[1.06] tracking-tight">{{ entry.title }}</h1>
+        {% if entry.fields and entry.fields.subtitle %}
+        <p class="mt-4 text-lg md:text-xl text-muted max-w-3xl leading-relaxed">{{ entry.fields.subtitle }}</p>
+        {% elif entry.excerpt %}
+        <p class="mt-4 text-lg md:text-xl text-muted max-w-3xl leading-relaxed">{{ entry.excerpt }}</p>
+        {% endif %}
+      </header>
+
+      {% set cover_obj = entry.cover_media or entry.cover_url %}
+      {% if cover_obj %}
+      <div class="overflow-hidden rounded-[var(--od-radius-card,4px)] border border-border bg-surface-alt aspect-[16/9] mb-14">
+        {{ od_image(cover_obj, alt=entry.title, class="kien-cover-img", picture_class="kien-picture", sizes="(max-width: 1280px) 100vw, 1280px", loading="eager") }}
+      </div>
+      {% endif %}
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 pb-16 border-b border-border items-start">
+        <aside class="lg:col-span-4 bg-surface-alt border border-border rounded-[var(--od-radius-card,4px)] p-6 md:p-8">
+          <h2 class="kien-eyebrow mb-6">Project Dossier</h2>
+          <dl class="space-y-4 text-sm">
+            {% if entry.fields and entry.fields.location %}
+            <div class="pt-3 border-t border-border/80">
+              <dt class="text-xs uppercase tracking-[0.14em] text-muted mb-1">Location</dt>
+              <dd class="m-0 text-ink">{{ entry.fields.location }}</dd>
+            </div>
+            {% endif %}
+            {% if entry.terms and entry.terms.project_type and entry.terms.project_type | length > 0 %}
+            <div class="pt-3 border-t border-border/80">
+              <dt class="text-xs uppercase tracking-[0.14em] text-muted mb-1">Typology</dt>
+              <dd class="m-0 text-ink">{{ entry.terms.project_type[0].name }}</dd>
+            </div>
+            {% endif %}
+            {% if entry.fields and entry.fields.year %}
+            <div class="pt-3 border-t border-border/80">
+              <dt class="text-xs uppercase tracking-[0.14em] text-muted mb-1">Completed</dt>
+              <dd class="m-0 text-ink">{{ entry.fields.year }}</dd>
+            </div>
+            {% endif %}
+            {% if entry.fields and entry.fields.area %}
+            <div class="pt-3 border-t border-border/80">
+              <dt class="text-xs uppercase tracking-[0.14em] text-muted mb-1">Floor Area</dt>
+              <dd class="m-0 text-ink">{{ entry.fields.area }}</dd>
+            </div>
+            {% endif %}
+            {% if entry.fields and entry.fields.materials %}
+            <div class="pt-3 border-t border-border/80">
+              <dt class="text-xs uppercase tracking-[0.14em] text-muted mb-1">Material Palette</dt>
+              <dd class="m-0 text-ink leading-relaxed">{{ entry.fields.materials }}</dd>
+            </div>
+            {% endif %}
+          </dl>
+        </aside>
+
+        <article class="lg:col-span-8 kien-prose">
+          {{ od_content() }}
+        </article>
+      </div>
+
+      {% if entry.fields and entry.fields.gallery and entry.fields.gallery | length > 0 %}
+      {% set caption_lines = entry.fields.gallery_captions | default("") | split("\n") %}
+      <section class="py-16 border-b border-border">
+        <div class="mb-10">
+          <p class="kien-eyebrow mb-2">Photographic Sequence</p>
+          <h2 class="kien-heading text-3xl">Spatial Progression &amp; Light</h2>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+          {% for g_item in entry.fields.gallery %}
+            {% set is_wide = (loop.index0 % 3 == 0) %}
+            {% set g_cap = caption_lines[loop.index0] if loop.index0 < (caption_lines | length) else "" %}
+            <figure class="m-0{% if is_wide %} md:col-span-2{% endif %}">
+              <div class="overflow-hidden rounded-[var(--od-radius-card,4px)] border border-border bg-surface-alt {% if is_wide %}aspect-[16/9]{% else %}aspect-[4/3]{% endif %}">
+                {{ od_image(g_item, alt=(g_cap if g_cap else entry.title ~ " architectural photograph"), class="kien-cover-img", picture_class="kien-picture", sizes="(max-width: 768px) 100vw, 66vw", loading="eager") }}
+              </div>
+              {% if g_cap %}
+              <figcaption class="mt-3 text-xs uppercase tracking-[0.14em] text-muted">{{ g_cap }}</figcaption>
+              {% endif %}
+            </figure>
+          {% endfor %}
+        </div>
+      </section>
+      {% endif %}
+
+      {% if entry.fields and entry.fields.plan_drawing %}
+      <section class="py-16 border-b border-border">
+        <div class="kien-narrow">
+          <p class="kien-eyebrow mb-2">Orthographic Drawing</p>
+          <h2 class="kien-heading text-3xl mb-8">Plan &amp; Cross-Section</h2>
+          <figure class="m-0 border border-border bg-surface-card rounded-[var(--od-radius-card,4px)] p-6 md:p-10">
+            <div class="aspect-[16/10] bg-surface-card">
+              {{ od_image(entry.fields.plan_drawing, alt=(entry.fields.plan_caption | default(entry.title ~ " orthographic drawing")), class="kien-contain-img", picture_class="kien-picture", sizes="(max-width: 896px) 100vw, 896px", loading="eager") }}
+            </div>
+            {% if entry.fields.plan_caption %}
+            <figcaption class="mt-4 pt-4 border-t border-border text-xs uppercase tracking-[0.14em] text-muted">{{ entry.fields.plan_caption }}</figcaption>
+            {% endif %}
+          </figure>
+        </div>
+      </section>
+      {% endif %}
+
+      {% set more_projects = od_query(type="project", exclude_id=entry.id, sort="menu_order_asc", limit=2) %}
+      {% if more_projects and more_projects | length > 0 %}
+      <section class="pt-16 pb-6">
+        <div class="flex items-baseline justify-between gap-4 mb-10">
+          <h2 class="kien-heading text-3xl">Further Works</h2>
+          <a href="/projects" class="text-xs uppercase tracking-[0.16em] text-ink border-b border-primary pb-1 no-underline hover:text-accent hover:border-accent">All Projects</a>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+          {% for proj in more_projects %}
+          <article class="flex flex-col">
+            <a href="{{ proj.url }}" class="block overflow-hidden rounded-[var(--od-radius-card,4px)] border border-border bg-surface-alt aspect-[4/3] mb-4">
+              {% set p_media = proj.cover_media or proj.cover_url %}
+              {% if p_media %}
+              {{ od_image(p_media, alt=proj.title, class="kien-cover-img", picture_class="kien-picture", sizes="(max-width: 768px) 100vw, 50vw", loading="eager") }}
+              {% endif %}
+            </a>
+            <h3 class="kien-heading text-2xl leading-snug">
+              <a href="{{ proj.url }}" class="no-underline hover:text-accent transition-colors">{{ proj.title }}</a>
+            </h3>
+            {% if proj.fields and proj.fields.location %}
+            <p class="text-sm text-muted mt-1">{{ proj.fields.location }}{% if proj.fields.year %} · {{ proj.fields.year }}{% endif %}</p>
+            {% endif %}
+          </article>
+          {% endfor %}
+        </div>
+      </section>
+      {% endif %}
+    </div>
+  </main>
+  {{ od_part("footer") }}
+  {{ od_footer() }}
+</body>
+</html>

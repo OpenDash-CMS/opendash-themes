@@ -1,0 +1,41 @@
+<!doctype html>
+<html class="dark" lang="{{ locale.language_tag }}" dir="{{ locale.direction }}" data-theme-locale="{{ locale.code }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  {{ od_head() }}
+  {{ od_part("head-theme") }}
+</head>
+<body class="bg-[var(--od-token-color-surface)] text-[var(--od-token-color-text)] font-body antialiased">
+  <a class="shift-skip-link" href="#main-content">{{ __("Skip to main content", "shift-summit") }}</a>
+  {{ od_part("header") }}
+  <main id="main-content" class="shift-container py-12 md:py-16 space-y-10">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+      <div class="space-y-3">
+        <span class="shift-eyebrow">{{ __("SESSIONS ARCHIVE · 2026", "shift-summit") }}</span>
+        <h1 class="font-headline font-black uppercase tracking-tight text-5xl md:text-7xl text-[var(--od-token-color-text)] leading-none m-0">{{ __("ALL SUMMIT SESSIONS", "shift-summit") }}</h1>
+      </div>
+      <a href="/schedule" class="shift-btn shift-btn-primary shrink-0">{{ __("Interactive 2-Day Schedule", "shift-summit") }}</a>
+    </div>
+    <!-- od:layout {"key":"main"} -->
+    <!-- od:core/section {"id":"section-session-archive","props":{"tag":"section","content_width":"full","padding":{"top":0,"right":0,"bottom":0,"left":0}}} -->
+    <!-- od:core/row {"id":"row-session-archive","props":{"columns":1,"gap":24}} -->
+    <!-- od:core/column {"id":"column-session-archive","props":{"span":12}} -->
+    <!-- od:core/archive-loop {"id":"loop-sessions","props":{"columns":{"desktop":3,"tablet":2,"mobile":1},"gap":{"desktop":24,"tablet":20,"mobile":16},"empty_message":"No sessions published yet."}} -->
+    <!-- od:core/loop-item {"id":"item-session","props":{"surface_style":"bordered","padding":{"top":20,"right":0,"bottom":20,"left":0},"card_link_to_entry":true}} -->
+    <!-- od:core/entry-field {"id":"card-ses-time","props":{"field_key":"time","label_mode":"hide","display_format":"badge","hide_if_empty":true}} /-->
+    <!-- od:core/entry-terms {"id":"card-ses-track","props":{"taxonomy_key":"track","style":"pill","max_items":1}} /-->
+    <!-- od:core/entry-title {"id":"card-ses-title","props":{"tag":"h2","size":"xl","link_to_entry":true}} /-->
+    <!-- od:core/entry-field {"id":"card-ses-stage","props":{"field_key":"stage","label_mode":"hide","hide_if_empty":true}} /-->
+    <!-- /od:core/loop-item -->
+    <!-- /od:core/archive-loop -->
+    <!-- od:core/archive-pagination {"id":"pagination-sessions","props":{"style":"numbers","appearance":"outlined"}} /-->
+    <!-- /od:core/column -->
+    <!-- /od:core/row -->
+    <!-- /od:core/section -->
+    <!-- /od:layout -->
+  </main>
+  {{ od_part("footer") }}
+  {{ od_footer() }}
+</body>
+</html>

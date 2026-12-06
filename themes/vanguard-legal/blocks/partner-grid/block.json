@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "id": "vanguard-legal/partner-grid",
+  "title": "Managing Partners & Counsel Grid",
+  "category": "content",
+  "icon": "users",
+  "render": "render.html",
+  "allowed_contexts": ["*", "!loop_item"],
+  "fields": [
+    {
+      "type": "select",
+      "key": "variant",
+      "label": "Card Presentation",
+      "options": [
+        { "value": "home", "label": "Editorial Portraits (Home)" },
+        { "value": "directory", "label": "Regional Directory Cards (Contact)" }
+      ],
+      "default": "home"
+    },
+    {
+      "type": "text",
+      "key": "eyebrow",
+      "label": "Eyebrow",
+      "max_chars": 64,
+      "default": "LEADERSHIP"
+    },
+    {
+      "type": "text",
+      "key": "heading",
+      "label": "Section Heading",
+      "max_chars": 140,
+      "default": "Managing Partners & Counsel"
+    },
+    {
+      "type": "textarea",
+      "key": "subtitle",
+      "label": "Optional Subtitle",
+      "max_chars": 260,
+      "default": ""
+    },
+    {
+      "type": "media",
+      "key": "partner_1_image",
+      "label": "Partner 1 Portrait Override",
+      "media_kind": "image"
+    },
+    {
+      "type": "media",
+      "key": "partner_2_image",
+      "label": "Partner 2 Portrait Override",
+      "media_kind": "image"
+    },
+    {
+      "type": "media",
+      "key": "partner_3_image",
+      "label": "Partner 3 Portrait Override",
+      "media_kind": "image"
+    },
+    {
+      "type": "media",
+      "key": "partner_4_image",
+      "label": "Partner 4 Portrait Override",
+      "media_kind": "image"
+    }
+  ]
+}

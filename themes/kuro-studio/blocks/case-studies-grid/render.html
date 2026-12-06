@@ -1,0 +1,63 @@
+{% set _eyebrow = eyebrow if (eyebrow is defined and eyebrow) else "Selected Work" %}
+{% set _heading = heading if (heading is defined and heading) else "Featured Case Studies" %}
+{% set _cta_label = cta_label if (cta_label is defined and cta_label) else "View All Projects" %}
+{% set _limit = limit if (limit is defined and limit) else 4 %}
+{% set projects = od_query("project", limit=_limit, sort="id_asc") %}
+
+<section class="py-20 md:py-28 border-b border-[#26292E] bg-[#0B0C0E]">
+  <div class="kuro-container">
+    <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-6 mb-14 md:mb-20">
+      <div>
+        <p class="kuro-eyebrow mb-3">{{ _eyebrow }}</p>
+        <h2 class="kuro-display text-3xl sm:text-5xl text-[#F5F3EE] leading-tight m-0">{{ _heading }}</h2>
+      </div>
+      <a href="/work" class="kuro-btn-ghost shrink-0">
+        <span>{{ _cta_label }}</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+    </div>
+
+    {% if projects and (projects | length > 0) %}
+    <div class="kuro-work-grid">
+      {% for item in projects %}
+      <article class="kuro-project-card min-w-0">
+        <a href="{{ item.url }}" class="block no-underline group focus:outline-none">
+          <div class="kuro-card-media aspect-[4/3] w-full mb-6">
+            {% if item.featured_image %}
+              {{ od_image(item.featured_image, class="w-full h-full object-cover kuro-img-editorial", loading="eager", sizes="(min-width: 768px) 46vw, 100vw") }}
+            {% else %}
+              <div class="w-full h-full flex items-center justify-center bg-[#141619] p-8">
+                <span class="font-mono text-xs uppercase tracking-[0.2em] text-[#9A968E]">Case Study {{ loop.index }}</span>
+              </div>
+            {% endif %}
+          </div>
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+            <span class="font-mono text-xs uppercase tracking-[0.16em] text-[#FF4D1C]">
+              {% if item.all_terms and (item.all_terms | length > 0) %}{{ item.all_terms[0].name }}{% else %}Case Study{% endif %}
+            </span>
+            {% if item.fields and item.fields.year %}
+            <span class="font-mono text-xs uppercase tracking-[0.14em] text-[#9A968E]">{{ item.fields.year }}</span>
+            {% endif %}
+          </div>
+          <h3 class="kuro-display text-2xl sm:text-3xl text-[#F5F3EE] group-hover:text-[#FF4D1C] transition-colors mb-2">{{ item.title }}</h3>
+          {% if item.excerpt %}
+          <p class="text-sm sm:text-base text-[#9A968E] leading-relaxed line-clamp-2 m-0">{{ item.excerpt }}</p>
+          {% endif %}
+        </a>
+      </article>
+      {% endfor %}
+    </div>
+    {% else %}
+    <div class="rounded border border-[#26292E] bg-[#141619] p-10 md:p-14 flex flex-col sm:flex-row sm:items-center justify-between gap-6">
+      <div>
+        <p class="font-mono text-xs uppercase tracking-[0.18em] text-[#FF4D1C] mb-2">Portfolio Archive</p>
+        <p class="kuro-display text-2xl text-[#F5F3EE] mb-2">Case studies are ready for publication.</p>
+        <p class="text-sm text-[#9A968E] m-0">Create published entries in the Work collection or apply the Kuro Studio blueprint seed.</p>
+      </div>
+      <a href="/work" class="kuro-btn-primary shrink-0">Browse Work</a>
+    </div>
+    {% endif %}
+  </div>
+</section>

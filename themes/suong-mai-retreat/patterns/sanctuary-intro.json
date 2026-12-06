@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "title": "Sanctuary Editorial Introduction",
+  "category": "editorial",
+  "description": "Centered Playfair Display sanctuary overview band on warm sand.",
+  "blocks": [
+    {
+      "id": "pat-intro-sec",
+      "block_id": "core/section",
+      "props": {
+        "tag": "section",
+        "content_width": "narrow",
+        "surface": "surface",
+        "spacing_y": "xl"
+      },
+      "children": [
+        {
+          "id": "pat-intro-row",
+          "block_id": "core/row",
+          "props": { "columns": 1, "gap": 16 },
+          "children": [
+            {
+              "id": "pat-intro-col",
+              "block_id": "core/column",
+              "props": { "span": 12, "text_align": "center" },
+              "children": [
+                {
+                  "id": "pat-intro-eyebrow",
+                  "block_id": "core/text",
+                  "props": {
+                    "content": "<p class=\"smr-eyebrow\">THE SANCTUARY</p>",
+                    "align": "center",
+                    "font_size": "sm"
+                  }
+                },
+                {
+                  "id": "pat-intro-heading",
+                  "block_id": "core/heading",
+                  "props": {
+                    "level": "h2",
+                    "text": "Eighteen private residences shaped by cedar, granite, and mountain air.",
+                    "size": "4xl",
+                    "weight": "normal",
+                    "line_height": "snug",
+                    "align": "center"
+                  }
+                },
+                {
+                  "id": "pat-intro-lead",
+                  "block_id": "core/text",
+                  "props": {
+                    "content": "<p>Perched between ancient pine ridges and a quiet coastal bay, Suong Mai Retreat is designed for unhurried living. Each residence is crafted from reclaimed local cedar and hand-dressed granite, opening directly onto private forest decks and horizon views—allowing the rhythm of mist, tides, and stillness to set the pace of your stay.</p>",
+                    "font_size": "lg",
+                    "tone": "muted",
+                    "align": "center",
+                    "max_width": "2xl"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

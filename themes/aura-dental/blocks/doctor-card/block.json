@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "id": "aura-dental/doctor-card",
+  "title": "Doctor Portrait Card",
+  "category": "content",
+  "icon": "users",
+  "render": "render.html",
+  "allowed_contexts": ["*", "loop_item"],
+  "fields": [
+    {
+      "type": "boolean",
+      "key": "show_bio",
+      "label": "Show Short Bio Excerpt",
+      "default": false
+    }
+  ]
+}

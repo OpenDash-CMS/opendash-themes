@@ -1,0 +1,18 @@
+{% set _heading = title if (title is defined and title) else "Navigation" %}
+{% set _default_links = [
+  {"label": "Work Archive", "url": "/work"},
+  {"label": "Studio Practice", "url": "/practice"},
+  {"label": "Journal", "url": "/journal"},
+  {"label": "Search", "url": "/?s="}
+] %}
+{% set _items = links if (links is defined and links and (links | length > 0)) else _default_links %}
+<div class="flex flex-col gap-1">
+  <h3 class="font-mono text-xs uppercase tracking-[0.18em] text-[#9A968E] mb-3 m-0">{{ _heading }}</h3>
+  <ul class="list-none p-0 m-0 flex flex-col gap-0.5">
+    {% for item in _items %}
+    <li>
+      <a href="{{ item.url if (item.url is defined and item.url) else '/' }}" class="kuro-footer-link">{{ item.label }}</a>
+    </li>
+    {% endfor %}
+  </ul>
+</div>

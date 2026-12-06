@@ -1,0 +1,795 @@
+{
+  "blueprint_version": 1,
+  "site": {
+    "title": "Vanguard Legal",
+    "tagline": "Cross-Border Corporate Counsel & Strategic Advisory",
+    "timezone": "Asia/Ho_Chi_Minh"
+  },
+  "theme": {
+    "activate": "folder:vanguard-legal",
+    "options": {
+      "brand_tagline": "LEGAL & ADVISORY",
+      "inquiry_cta": {
+        "url": "/contact#confidential-inquiry",
+        "label": "Confidential Inquiry",
+        "new_tab": false,
+        "nofollow": false
+      },
+      "direct_desk_email": "counsel@vanguardlegal.com",
+      "footer_copyright": "© 2025 Vanguard Legal LLP. Attorney Advertising.",
+      "hero_boardroom_image": "$media:boardroom_hero",
+      "partner_1_portrait": "$media:partner_1",
+      "partner_2_portrait": "$media:partner_2",
+      "partner_3_portrait": "$media:partner_3",
+      "partner_4_portrait": "$media:partner_4"
+    }
+  },
+  "media": [
+    {
+      "key": "boardroom_hero",
+      "file": "seed-media/img-01.webp",
+      "title": "Vanguard Legal Corporate Boardroom",
+      "alt": "Architectural glass-and-stone corporate law boardroom and library with warm limestone walls, walnut shelving, antique bronze details, and a stone conference table."
+    },
+    {
+      "key": "partner_1",
+      "file": "seed-media/img-02.webp",
+      "title": "Minh-Tri Nguyen Portrait",
+      "alt": "Editorial portrait of Minh-Tri Nguyen, Managing Partner, wearing a tailored midnight navy suit against a warm ivory studio backdrop."
+    },
+    {
+      "key": "partner_2",
+      "file": "seed-media/img-03.webp",
+      "title": "Claire Tan Portrait",
+      "alt": "Editorial portrait of Claire Tan, Senior Partner Singapore, wearing a dark charcoal blazer against a warm ivory studio backdrop."
+    },
+    {
+      "key": "partner_3",
+      "file": "seed-media/img-04.webp",
+      "title": "Henrik Lindqvist Portrait",
+      "alt": "Editorial portrait of Henrik Lindqvist, Partner Dispute Resolution, wearing a navy suit against a warm ivory backdrop."
+    },
+    {
+      "key": "partner_4",
+      "file": "seed-media/img-05.webp",
+      "title": "Linh-Chi Pham Portrait",
+      "alt": "Editorial portrait of Linh-Chi Pham, Partner Regulatory and Energy, wearing an ivory blouse and navy blazer."
+    },
+    {
+      "key": "briefing_author_1",
+      "file": "seed-media/img-06.webp",
+      "title": "Claire Tan Briefing Author Portrait",
+      "alt": "Editorial corporate portrait of Claire Tan, Senior Partner in Singapore."
+    },
+    {
+      "key": "briefing_author_2",
+      "file": "seed-media/img-07.webp",
+      "title": "Minh-Tri Nguyen Briefing Author Portrait",
+      "alt": "Editorial corporate portrait of Minh-Tri Nguyen, Managing Partner."
+    },
+    {
+      "key": "office_partner_1",
+      "file": "seed-media/img-08.webp",
+      "title": "Minh-Tri Nguyen Ho Chi Minh City Office",
+      "alt": "Editorial corporate portrait of Minh-Tri Nguyen in a wood-paneled Ho Chi Minh City executive office."
+    },
+    {
+      "key": "office_partner_2",
+      "file": "seed-media/img-09.webp",
+      "title": "Claire Tan Singapore Office",
+      "alt": "Editorial corporate portrait of Claire Tan in a Singapore financial district law office."
+    },
+    {
+      "key": "office_partner_3",
+      "file": "seed-media/img-10.webp",
+      "title": "Henrik Lindqvist Law Library",
+      "alt": "Editorial corporate portrait of Henrik Lindqvist in a sunlit international arbitration law library."
+    },
+    {
+      "key": "office_partner_4",
+      "file": "seed-media/img-11.webp",
+      "title": "Linh-Chi Pham Hanoi Boardroom",
+      "alt": "Editorial corporate portrait of Linh-Chi Pham in a minimalist Hanoi regulatory boardroom."
+    }
+  ],
+  "contact_forms": [
+    {
+      "slug": "confidential-inquiry",
+      "title": "Confidential Client Inquiry",
+      "status": "active",
+      "schema": {
+        "version": 1,
+        "reply_to_field": "corporate_email",
+        "fields": [
+          {
+            "key": "full_name",
+            "label": "Full Name",
+            "kind": "text",
+            "required": true,
+            "placeholder": "e.g., Nguyen Van A",
+            "col_span": 6
+          },
+          {
+            "key": "organization_role",
+            "label": "Organization / Role",
+            "kind": "text",
+            "required": false,
+            "placeholder": "Company & Title",
+            "col_span": 6
+          },
+          {
+            "key": "corporate_email",
+            "label": "Corporate Email",
+            "kind": "email",
+            "required": true,
+            "placeholder": "name@enterprise.com",
+            "col_span": 12
+          },
+          {
+            "key": "primary_jurisdiction",
+            "label": "Primary Jurisdiction",
+            "kind": "select",
+            "required": true,
+            "options": [
+              "Vietnam",
+              "Singapore",
+              "Cross-Border Regional (ASEAN)"
+            ],
+            "col_span": 6
+          },
+          {
+            "key": "practice_area",
+            "label": "Practice Area",
+            "kind": "select",
+            "required": true,
+            "options": [
+              "Mergers & Acquisitions",
+              "Cross-Border FDI & Structuring",
+              "Technology, Data & IP",
+              "Commercial Dispute Resolution",
+              "Infrastructure & Energy",
+              "Regulatory & Governance"
+            ],
+            "col_span": 6
+          },
+          {
+            "key": "matter_overview",
+            "label": "Brief Matter Overview",
+            "kind": "textarea",
+            "required": true,
+            "placeholder": "Please provide a high-level summary of the transaction, dispute, or regulatory timeline without transmitting confidential attachments...",
+            "col_span": 12
+          }
+        ]
+      }
+    }
+  ],
+  "terms": [
+    { "taxonomy": "insight_topic", "slug": "ma", "name": "M&A" },
+    { "taxonomy": "insight_topic", "slug": "cross-border-fdi", "name": "Cross-Border FDI" },
+    { "taxonomy": "insight_topic", "slug": "tech-ip", "name": "Tech & IP" },
+    { "taxonomy": "insight_topic", "slug": "disputes", "name": "Disputes" },
+    { "taxonomy": "insight_topic", "slug": "energy-regulatory", "name": "Energy & Regulatory" }
+  ],
+  "entries": [
+    {
+      "content_type": "practice_area",
+      "slug": "mergers-acquisitions",
+      "title": "Mergers & Acquisitions",
+      "status": "published",
+      "excerpt": "Buy-side and sell-side representation, joint venture governance, private equity exits, and merger control clearance across Vietnam and Singapore.",
+      "fields": {
+        "practice_number": "01",
+        "lead_partner": "Minh-Tri Nguyen",
+        "jurisdiction": "Vietnam, Singapore & Cross-Border",
+        "topic_slug": "ma",
+        "icon_name": "briefcase",
+        "capabilities": "Cross-border share & asset acquisitions\nJoint venture & SHA structuring\nPrivate equity buyouts & exits\nNational competition clearance",
+        "body": "<h2>Transactional Mandate &amp; Execution</h2><p>Our Mergers &amp; Acquisitions practice advises institutional funds, strategic multinational buyers, and regional sponsors across control buyouts, structured minority investments, carve-outs, and joint venture realignments.</p><h3>Core Capabilities</h3><ul><li>Cross-border share and asset purchase agreements governed by Vietnamese, Singaporean, or English law</li><li>Shareholders' agreements with enforceable drag-along, tag-along, put/call mechanics, and deadlock resolution</li><li>Merger control filings under the Law on Competition with the Vietnam Competition Commission</li><li>Sector-specific foreign ownership structuring and ministerial M&amp;A approval filings</li></ul><h3>Representative Counsel Model</h3><p>Senior partners remain directly embedded from indicative term-sheet negotiation through regulatory clearance, closing mechanics, and post-completion integration.</p>"
+      }
+    },
+    {
+      "content_type": "practice_area",
+      "slug": "cross-border-fdi-structuring",
+      "title": "Cross-Border FDI & Structuring",
+      "status": "published",
+      "excerpt": "Market entry vehicles, Singapore-Vietnam holding platforms, investment registration, and cross-border capital repatriation frameworks.",
+      "fields": {
+        "practice_number": "02",
+        "lead_partner": "Minh-Tri Nguyen",
+        "jurisdiction": "Vietnam & Singapore",
+        "topic_slug": "cross-border-fdi",
+        "icon_name": "globe",
+        "capabilities": "Singapore-Vietnam holding vehicles\nERC/IRC enterprise & investment licensing\nCapital account & repatriation compliance\nCorporate governance & M&A readiness",
+        "body": "<h2>Regional Holding &amp; Market Entry Architecture</h2><p>We structure tax-efficient and treaty-aligned cross-border holding companies linking Singapore financial vehicles with operating subsidiaries across Vietnam's industrial, technology, and commercial zones.</p><h3>Key Advisory Streams</h3><ul><li>Dual-layer corporate structuring balancing ASEAN investment treaty protections and exit flexibility</li><li>Investment Registration Certificate (IRC) and Enterprise Registration Certificate (ERC) applications across provincial authorities</li><li>Direct Investment Capital Account (DICA) onboarding, cross-border loan registration, and dividend repatriation</li><li>Pre-exit corporate clean-up and diligence readiness</li></ul>"
+      }
+    },
+    {
+      "content_type": "practice_area",
+      "slug": "technology-data-ip",
+      "title": "Technology, Data & IP",
+      "status": "published",
+      "excerpt": "Decree 13 & PDPA compliance programs, transfer impact assessments, AI governance, SaaS licensing, and enterprise IP protection.",
+      "fields": {
+        "practice_number": "03",
+        "lead_partner": "Claire Tan",
+        "jurisdiction": "Vietnam, Singapore & APAC",
+        "topic_slug": "tech-ip",
+        "icon_name": "shield",
+        "capabilities": "Decree 13 & PDPA compliance audits\nCross-border transfer impact assessments\nAI governance & SaaS licensing\nIP portfolio structuring & protection",
+        "body": "<h2>Digital Economy &amp; Cross-Border Data Governance</h2><p>Our Technology, Data &amp; IP group guides enterprise software vendors, fintech platforms, cloud operators, and multinational regional headquarters through intersecting personal data and digital sovereignty frameworks.</p><h3>Regulatory &amp; Commercial Scope</h3><ul><li>Dossier drafting and filing under Vietnam Decree 13/2023/ND-CP, including DPIA and Cross-Border Transfer Impact Assessments (CTIA)</li><li>Harmonized APAC compliance aligning Vietnam rules with Singapore PDPA standards</li><li>Enterprise SaaS, cloud hosting, source code escrow, and technology licensing agreements</li><li>Patent, trademark, and trade secret allocation across cross-border engineering teams</li></ul>"
+      }
+    },
+    {
+      "content_type": "practice_area",
+      "slug": "commercial-dispute-resolution",
+      "title": "Commercial Dispute Resolution",
+      "status": "published",
+      "excerpt": "International arbitration under SIAC, VIAC, and ICC rules, shareholder deadlocks, M&A warranty claims, and cross-border award enforcement.",
+      "fields": {
+        "practice_number": "04",
+        "lead_partner": "Henrik Lindqvist",
+        "jurisdiction": "Singapore (SIAC), VIAC & ICC",
+        "topic_slug": "disputes",
+        "icon_name": "scale",
+        "capabilities": "SIAC, VIAC & ICC arbitration\nPost-M&A warranty & shareholder disputes\nCross-border award enforcement\nCrisis & regulatory investigations",
+        "body": "<h2>International Arbitration &amp; Complex Litigation</h2><p>We represent sponsors, infrastructure developers, and institutional investors in high-value cross-border arbitrations seated in Singapore and Hanoi, alongside strategic settlement structuring and award recognition actions.</p><h3>Dispute Practice Areas</h3><ul><li>Advocacy in SIAC, VIAC, and ICC arbitral proceedings across corporate, energy, and construction contracts</li><li>Emergency interim relief, asset preservation, and anti-suit coordination</li><li>Post-closing purchase price adjustments, earn-out disputes, and breach-of-warranty claims</li><li>Recognition and enforcement of foreign arbitral awards in regional jurisdictions</li></ul>"
+      }
+    },
+    {
+      "content_type": "practice_area",
+      "slug": "infrastructure-energy",
+      "title": "Infrastructure & Energy",
+      "status": "published",
+      "excerpt": "PDP8 renewable energy, Direct Power Purchase Agreements, PPP concessions, project finance bankability, and EPC contracting.",
+      "fields": {
+        "practice_number": "05",
+        "lead_partner": "Linh-Chi Pham",
+        "jurisdiction": "Vietnam & Regional ASEAN",
+        "topic_slug": "energy-regulatory",
+        "icon_name": "zap",
+        "capabilities": "PDP8 renewable & DPPA structuring\nPPP concessions & project finance\nEPC contracts & bankability advisory\nLand use & environmental permitting",
+        "body": "<h2>Energy Transition &amp; Capital Projects</h2><p>Advising international developers, export credit agencies, and industrial offtakers on utility-scale power generation, grid connection, Direct Power Purchase Agreements (DPPA), and transport infrastructure concessions.</p><h3>Project Lifecycle Counsel</h3><ul><li>DPPA structuring under Vietnam's private-wire and grid-connected frameworks</li><li>Power purchase agreement (PPA), EPC, and O&amp;M risk allocation for project finance bankability</li><li>Master plan inclusion, land allocation, and environmental impact clearances</li><li>Sovereign guarantee coordination and ministerial concession negotiations</li></ul>"
+      }
+    },
+    {
+      "content_type": "practice_area",
+      "slug": "regulatory-governance",
+      "title": "Regulatory & Corporate Governance",
+      "status": "published",
+      "excerpt": "Market access licensing, competition clearances, anti-bribery compliance reviews, board fiduciary mandates, and ministerial advocacy.",
+      "fields": {
+        "practice_number": "06",
+        "lead_partner": "Linh-Chi Pham",
+        "jurisdiction": "Vietnam & Singapore",
+        "topic_slug": "cross-border-fdi",
+        "icon_name": "landmark",
+        "capabilities": "Market access & M&A regulatory clearances\nAnti-bribery & internal compliance audits\nBoard fiduciary & governance frameworks\nMinisterial policy engagement",
+        "body": "<h2>Fiduciary Governance &amp; Public Policy Interface</h2><p>Supporting regional boards, general counsel, and compliance committees in navigating evolving sectoral licensing, anti-corruption mandates, and cross-border regulatory inspections.</p><h3>Advisory Pillars</h3><ul><li>Board governance charters, related-party transaction protocols, and internal control frameworks</li><li>Cross-border FCPA, UK Bribery Act, and local anti-corruption internal investigations</li><li>Regulatory impact monitoring and formal policy submissions to economic ministries</li><li>Sanctions screening and supply-chain compliance diligence</li></ul>"
+      }
+    },
+    {
+      "content_type": "post",
+      "slug": "vietnam-cross-border-data-framework-2026",
+      "title": "Cross-Border Data Governance & Enterprise Compliance: 2026 Regulatory Briefing",
+      "status": "published",
+      "excerpt": "An examination of updated outbound data transfer impact assessments, ministerial review timelines, and enterprise data localization obligations across Vietnam and Singapore.",
+      "terms": [
+        { "taxonomy": "insight_topic", "slug": "tech-ip" }
+      ],
+      "fields": {
+        "author": "Claire Tan & Minh-Tri Nguyen",
+        "jurisdiction": "Vietnam & Singapore",
+        "read_time": "7 min read",
+        "related_practice_label": "Technology, Data & IP",
+        "related_practice_url": "/practices/technology-data-ip",
+        "featured_briefing": true,
+        "executive_summary": "This briefing examines how multinational technology operators and regional holding groups can align outbound data transfer dossiers under Vietnam Decree 13/2023/ND-CP with Singapore PDPA accountability requirements during the 2026 enforcement cycle.",
+        "body": "<h2>1. Statutory Framework &amp; Threshold Obligations</h2><p>Multinational corporations operating cloud infrastructure, SaaS platforms, and regional shared-service centers face heightened regulatory scrutiny over personal data leaving Vietnam. Both data controllers and data processors transferring personal data of Vietnamese citizens or residents offshore must maintain an updated Cross-Border Transfer Impact Assessment (CTIA) dossier ready for inspection by the Department of Cybersecurity and High-Tech Crime Prevention (A05).</p><p>In parallel, entities utilizing Singapore as an ASEAN regional hub remain bound by the Transfer Limitation Obligation under Singapore's Personal Data Protection Act (PDPA), requiring legally enforceable commitments delivering a comparable standard of protection across group affiliates and cloud subprocessors.</p><blockquote><p>&ldquo;Enterprise compliance in 2026 hinges on treating impact assessment dossiers not as static filing artifacts, but as living data-governance architecture synchronized across HCMC, Hanoi, and Singapore servers.&rdquo;</p></blockquote><h2>2. Mandatory Dossier Content &amp; Contractual Safeguards</h2><p>To withstand regulatory review, legal and privacy teams should verify that internal CTIA files and intercompany data transfer agreements contain complete operational transparency:</p><ul><li><strong>Transfer Mapping &amp; Legal Basis:</strong> Granular identification of data categories (basic vs. sensitive personal data), specific statutory consent or contractual exceptions, and verified destination jurisdictions.</li><li><strong>Enforceable Binding Commitments:</strong> Executed intercompany data processing addenda allocating breach-notification windows, security safeguards, and deletion duties upon cessation of processing.</li><li><strong>Technical Controls Verification:</strong> Alignment between legal representations and encryption-in-transit, access-logging, and data-residency architecture implemented by engineering teams.</li></ul><h3>2026 Enterprise Compliance Timeline</h3><table><thead><tr><th>Milestone</th><th>Statutory Requirement</th><th>Target Cadence</th></tr></thead><tbody><tr><td>Dossier Audit</td><td>Reconcile DPIA &amp; CTIA disclosures against live vendor SaaS inventory</td><td>Q1 2026</td></tr><tr><td>Submission &amp; Updates</td><td>File updated outbound transfer dossier within 60 days of material change</td><td>Ongoing (60-day window)</td></tr><tr><td>Subprocessor Addendum</td><td>Execute ASEAN Model Contractual Clauses with offshore hosting entities</td><td>Prior to Go-Live</td></tr><tr><td>Breach Readiness Test</td><td>Conduct 72-hour regulatory notification drill across HCMC &amp; Singapore counsel</td><td>Semi-Annual</td></tr></tbody></table><h2>3. Strategic Takeaways for Regional General Counsel</h2><p>Groups planning regional M&amp;A integrations or platform migrations in 2026 should embed personal data transfer reviews directly into transaction diligence. Unfiled CTIA dossiers or unmapped offshore data backups increasingly trigger closing conditions and post-closing indemnity holdbacks in corporate technology transactions.</p>"
+      }
+    },
+    {
+      "content_type": "post",
+      "slug": "ma-competition-filing-thresholds-2025",
+      "title": "M&A Merger Control & Competition Commission Filing Thresholds: 2025 Update",
+      "status": "published",
+      "excerpt": "Practical guidance on asset, turnover, and combined market share triggers requiring pre-closing notification to the Vietnam Competition Commission.",
+      "terms": [
+        { "taxonomy": "insight_topic", "slug": "ma" }
+      ],
+      "fields": {
+        "author": "Minh-Tri Nguyen",
+        "jurisdiction": "Vietnam & ASEAN",
+        "read_time": "6 min read",
+        "related_practice_label": "Mergers & Acquisitions",
+        "related_practice_url": "/practices/mergers-acquisitions",
+        "featured_briefing": false,
+        "executive_summary": "Summary of Vietnam Competition Commission Phase I and Phase II review mechanics and contractual condition-precedent drafting for cross-border buyouts.",
+        "body": "<h2>Notification Triggers in Cross-Border M&amp;A</h2><p>Global and regional transactions involving groups with material Vietnamese turnover or domestic asset footprints frequently trigger mandatory pre-closing merger control notification under the Law on Competition, even where the target company is incorporated offshore.</p><ul><li>Evaluate worldwide and domestic consolidated group revenue thresholds early during SPA negotiation.</li><li>Structure realistic long-stop dates accommodating 30-day preliminary appraisal and potential Phase II reviews.</li><li>Avoid premature operational integration ('gun-jumping') prior to formal clearance receipt.</li></ul>"
+      }
+    },
+    {
+      "content_type": "post",
+      "slug": "siac-arbitration-rules-2025-reforms",
+      "title": "Navigating SIAC Arbitration Reforms for Vietnam-Related Joint Venture Disputes",
+      "status": "published",
+      "excerpt": "How streamlined procedures, coordinated multi-contract arbitrations, and emergency arbitrator relief reshape shareholder exit enforcement.",
+      "terms": [
+        { "taxonomy": "insight_topic", "slug": "disputes" }
+      ],
+      "fields": {
+        "author": "Henrik Lindqvist",
+        "jurisdiction": "Singapore (SIAC) & Vietnam",
+        "read_time": "8 min read",
+        "related_practice_label": "Commercial Dispute Resolution",
+        "related_practice_url": "/practices/commercial-dispute-resolution",
+        "featured_briefing": false,
+        "executive_summary": "Practical analysis of arbitration clause drafting for cross-border shareholders' agreements and onshore enforcement coordination in Vietnam.",
+        "body": "<h2>Aligning Governing Law &amp; Arbitral Seat</h2><p>When cross-border sponsors pair Vietnamese operating subsidiaries with Singapore holding agreements, drafting consistent multi-tier dispute clauses is critical to preventing parallel proceedings across jurisdictions.</p><ul><li>Consolidate related SHA and subscription agreement disputes under harmonized SIAC seats.</li><li>Draft clear interim relief carve-outs preserving asset-freezing options where needed.</li><li>Anticipate onshore award recognition standards under Vietnam's Civil Procedure Code.</li></ul>"
+      }
+    },
+    {
+      "content_type": "post",
+      "slug": "vietnam-dppa-renewable-energy-structuring",
+      "title": "Direct Power Purchase Agreements (DPPA) for Industrial Offtakers Under PDP8",
+      "status": "published",
+      "excerpt": "Bankability and regulatory allocation checklist for private-wire and grid-connected renewable power transactions in industrial parks.",
+      "terms": [
+        { "taxonomy": "insight_topic", "slug": "energy-regulatory" }
+      ],
+      "fields": {
+        "author": "Linh-Chi Pham",
+        "jurisdiction": "Vietnam",
+        "read_time": "7 min read",
+        "related_practice_label": "Infrastructure & Energy",
+        "related_practice_url": "/practices/infrastructure-energy",
+        "featured_briefing": false,
+        "executive_summary": "Structuring framework for multinational manufacturers contracting directly with renewable generators via private wire or Contracts for Difference.",
+        "body": "<h2>Two Pathways Under the DPPA Decree</h2><p>Large industrial electricity consumers now have clearer statutory options to procure renewable power directly from solar and wind generators under both private-wire infrastructure and virtual Contracts for Difference over the national grid.</p><ul><li>Assess monthly consumption thresholds for grid-connected CfD eligibility.</li><li>Verify industrial park substation ownership before structuring private-wire arrangements.</li><li>Allocate curtailment and grid-balancing cost risks cleanly in offtake contracts.</li></ul>"
+      }
+    },
+    {
+      "content_type": "post",
+      "slug": "singapore-vietnam-fdi-holding-structures",
+      "title": "Structuring Dual-Layer Singapore-Vietnam Holding Vehicles for Institutional Exits",
+      "status": "published",
+      "excerpt": "Capital account compliance, treaty protections, and drag-along governance considerations for growth equity investments.",
+      "terms": [
+        { "taxonomy": "insight_topic", "slug": "cross-border-fdi" }
+      ],
+      "fields": {
+        "author": "Minh-Tri Nguyen & Claire Tan",
+        "jurisdiction": "Singapore & Vietnam",
+        "read_time": "5 min read",
+        "related_practice_label": "Cross-Border FDI & Structuring",
+        "related_practice_url": "/practices/cross-border-fdi-structuring",
+        "featured_briefing": false,
+        "executive_summary": "Comparative review of Singapore HoldCo share-transfer liquidity versus onshore Vietnamese capital gains mechanics and foreign exchange controls.",
+        "body": "<h2>Holding Platform Governance &amp; Exit Optionality</h2><p>Institutional sponsors increasingly deploy Singapore private limited companies above Vietnamese LLC operating vehicles to enable rapid share transfers, preferred equity waterfalls, and international lender security packages.</p><ul><li>Align onshore Charter voting quorums with offshore HoldCo SHA reserved matters.</li><li>Account for indirect capital transfer tax disclosures during secondary exits.</li><li>Verify clean DICA funding trails from initial charter capital injection.</li></ul>"
+      }
+    },
+    {
+      "content_type": "post",
+      "slug": "asean-ai-governance-enterprise-procurement",
+      "title": "AI Governance & Enterprise SaaS Liability Allocation in ASEAN Cross-Border Contracts",
+      "status": "published",
+      "excerpt": "Benchmarking training-data indemnities, model accountability clauses, and regulatory transparency across regional tech procurement.",
+      "terms": [
+        { "taxonomy": "insight_topic", "slug": "tech-ip" }
+      ],
+      "fields": {
+        "author": "Claire Tan",
+        "jurisdiction": "Singapore & APAC",
+        "read_time": "6 min read",
+        "related_practice_label": "Technology, Data & IP",
+        "related_practice_url": "/practices/technology-data-ip",
+        "featured_briefing": false,
+        "executive_summary": "Key risk-allocation clauses for corporate buyers deploying third-party generative and predictive AI models in regulated regional operations.",
+        "body": "<h2>Contractual Guardrails for Enterprise AI Adoption</h2><p>Financial institutions and enterprise buyers across Singapore and Vietnam are tightening procurement schedules governing vendor foundation-model usage, customer data isolation, and intellectual property indemnification.</p><ul><li>Prohibit unauthorized fine-tuning of enterprise inputs across multi-tenant vendor models.</li><li>Require human-in-the-loop audit trails for regulated credit, HR, and compliance scoring.</li><li>Harmonize IP indemnity caps with enterprise cyber liability coverage.</li></ul>"
+      }
+    },
+    {
+      "content_type": "post",
+      "slug": "ministerial-licensing-fdi-real-estate-law",
+      "title": "Land Law & Real Estate Business Reforms: Implications for Industrial & Logistics FDI",
+      "status": "published",
+      "excerpt": "Key changes in land-use right eligibility, foreign-invested developer financing, and industrial park sublease transfers.",
+      "terms": [
+        { "taxonomy": "insight_topic", "slug": "energy-regulatory" }
+      ],
+      "fields": {
+        "author": "Linh-Chi Pham",
+        "jurisdiction": "Vietnam",
+        "read_time": "6 min read",
+        "related_practice_label": "Regulatory & Corporate Governance",
+        "related_practice_url": "/practices/regulatory-governance",
+        "featured_briefing": false,
+        "executive_summary": "Assessment of updated statutory rules governing land lease payment structures and foreign-invested real estate enterprise scope.",
+        "body": "<h2>Clarifying Land Access for Foreign-Invested Logistics Groups</h2><p>Recent statutory reforms unify land valuation mechanisms, clarify annual versus lump-sum lease transferability, and refine capital thresholds for foreign-invested logistics and industrial developers.</p><ul><li>Confirm whether existing industrial park subleases carry lump-sum paid status for mortgageability.</li><li>Review transition rules for ongoing project M&amp;A asset transfers.</li><li>Coordinate ministerial pre-clearance where national defense or coastal zones apply.</li></ul>"
+      }
+    },
+    {
+      "content_type": "page",
+      "slug": "home",
+      "title": "Vanguard Legal — Cross-Border Corporate Counsel",
+      "status": "published",
+      "page_layout_key": "landing",
+      "excerpt": "Independent corporate law and strategic advisory guiding technology enterprises, industrial groups, and institutional investors across Vietnam and Singapore.",
+      "builder_blocks": [
+        {
+          "id": "home-sec-hero",
+          "block_id": "core/section",
+          "props": {
+            "tag": "section",
+            "content_width": "full",
+            "padding": { "top": 0, "right": 0, "bottom": 0, "left": 0 }
+          },
+          "children": [
+            {
+              "id": "home-row-hero",
+              "block_id": "core/row",
+              "props": { "columns": 1, "gap": 0 },
+              "children": [
+                {
+                  "id": "home-col-hero",
+                  "block_id": "core/column",
+                  "props": { "span": 12 },
+                  "children": [
+                    {
+                      "id": "home-hero",
+                      "block_id": "vanguard-legal/editorial-hero",
+                      "props": {
+                        "eyebrow": "CROSS-BORDER CORPORATE COUNSEL",
+                        "headline": "Clear counsel for complex transactions and regional expansion.",
+                        "lead": "Vanguard Legal is an independent corporate law and strategic advisory firm guiding technology enterprises, industrial groups, and institutional investors across Southeast Asia."
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "home-sec-practices",
+          "block_id": "core/section",
+          "props": {
+            "tag": "section",
+            "content_width": "full",
+            "padding": { "top": 0, "right": 0, "bottom": 0, "left": 0 }
+          },
+          "children": [
+            {
+              "id": "home-row-practices",
+              "block_id": "core/row",
+              "props": { "columns": 1, "gap": 0 },
+              "children": [
+                {
+                  "id": "home-col-practices",
+                  "block_id": "core/column",
+                  "props": { "span": 12 },
+                  "children": [
+                    {
+                      "id": "home-practices",
+                      "block_id": "vanguard-legal/practice-matrix",
+                      "props": {
+                        "variant": "compact",
+                        "eyebrow": "PRACTICES",
+                        "heading": "Practice Areas",
+                        "subtitle": "Multidisciplinary legal capabilities structured for regulatory clarity and transactional certainty."
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "home-sec-firm",
+          "block_id": "core/section",
+          "props": {
+            "tag": "section",
+            "content_width": "full",
+            "padding": { "top": 0, "right": 0, "bottom": 0, "left": 0 }
+          },
+          "children": [
+            {
+              "id": "home-row-firm",
+              "block_id": "core/row",
+              "props": { "columns": 1, "gap": 0 },
+              "children": [
+                {
+                  "id": "home-col-firm",
+                  "block_id": "core/column",
+                  "props": { "span": 12 },
+                  "children": [
+                    {
+                      "id": "home-firm",
+                      "block_id": "vanguard-legal/firm-perspective",
+                      "props": { "layout_variant": "split" }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "home-sec-partners",
+          "block_id": "core/section",
+          "props": {
+            "tag": "section",
+            "content_width": "full",
+            "padding": { "top": 0, "right": 0, "bottom": 0, "left": 0 }
+          },
+          "children": [
+            {
+              "id": "home-row-partners",
+              "block_id": "core/row",
+              "props": { "columns": 1, "gap": 0 },
+              "children": [
+                {
+                  "id": "home-col-partners",
+                  "block_id": "core/column",
+                  "props": { "span": 12 },
+                  "children": [
+                    {
+                      "id": "home-partners",
+                      "block_id": "vanguard-legal/partner-grid",
+                      "props": {
+                        "variant": "home",
+                        "eyebrow": "LEADERSHIP",
+                        "heading": "Managing Partners & Counsel"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "home-sec-insights",
+          "block_id": "core/section",
+          "props": {
+            "tag": "section",
+            "content_width": "full",
+            "padding": { "top": 0, "right": 0, "bottom": 0, "left": 0 }
+          },
+          "children": [
+            {
+              "id": "home-row-insights",
+              "block_id": "core/row",
+              "props": { "columns": 1, "gap": 0 },
+              "children": [
+                {
+                  "id": "home-col-insights",
+                  "block_id": "core/column",
+                  "props": { "span": 12 },
+                  "children": [
+                    {
+                      "id": "home-insights",
+                      "block_id": "vanguard-legal/insights-list",
+                      "props": { "limit": 3 }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "home-sec-cta",
+          "block_id": "core/section",
+          "props": {
+            "tag": "section",
+            "content_width": "full",
+            "padding": { "top": 0, "right": 0, "bottom": 0, "left": 0 }
+          },
+          "children": [
+            {
+              "id": "home-row-cta",
+              "block_id": "core/row",
+              "props": { "columns": 1, "gap": 0 },
+              "children": [
+                {
+                  "id": "home-col-cta",
+                  "block_id": "core/column",
+                  "props": { "span": 12 },
+                  "children": [
+                    {
+                      "id": "home-cta",
+                      "block_id": "vanguard-legal/consultation-cta",
+                      "props": {}
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "content_type": "page",
+      "slug": "insights",
+      "title": "Legal Insights & Regulatory Briefings",
+      "status": "published",
+      "page_layout_key": "insights",
+      "excerpt": "Timely legal analysis on corporate M&A, cross-border investment structuring, data privacy, and dispute resolution across ASEAN.",
+      "fields": {
+        "body": ""
+      }
+    },
+    {
+      "content_type": "page",
+      "slug": "contact",
+      "title": "Regional Offices & Confidential Inquiry",
+      "status": "published",
+      "page_layout_key": "full_width",
+      "excerpt": "Ho Chi Minh City, Hanoi, and Singapore corporate law offices with direct partner intake and conflict check coordination.",
+      "builder_blocks": [
+        {
+          "id": "contact-sec-offices",
+          "block_id": "core/section",
+          "props": {
+            "tag": "section",
+            "content_width": "full",
+            "padding": { "top": 0, "right": 0, "bottom": 0, "left": 0 }
+          },
+          "children": [
+            {
+              "id": "contact-row-offices",
+              "block_id": "core/row",
+              "props": { "columns": 1, "gap": 0 },
+              "children": [
+                {
+                  "id": "contact-col-offices",
+                  "block_id": "core/column",
+                  "props": { "span": 12 },
+                  "children": [
+                    {
+                      "id": "contact-offices",
+                      "block_id": "vanguard-legal/office-directory",
+                      "props": {
+                        "eyebrow": "REGIONAL OFFICES & CLIENT INTAKE",
+                        "heading": "Regional Offices & Confidential Inquiry",
+                        "lead": "Partner-led cross-border representation across Vietnam and Singapore, advising institutional investors, multinational enterprises, and sovereign counterparties on complex transactions and disputes."
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "contact-sec-directory",
+          "block_id": "core/section",
+          "props": {
+            "tag": "section",
+            "content_width": "full",
+            "padding": { "top": 0, "right": 0, "bottom": 0, "left": 0 }
+          },
+          "children": [
+            {
+              "id": "contact-row-directory",
+              "block_id": "core/row",
+              "props": { "columns": 1, "gap": 0 },
+              "children": [
+                {
+                  "id": "contact-col-directory",
+                  "block_id": "core/column",
+                  "props": { "span": 12 },
+                  "children": [
+                    {
+                      "id": "contact-partners",
+                      "block_id": "vanguard-legal/partner-grid",
+                      "props": {
+                        "variant": "directory",
+                        "eyebrow": "REGIONAL LEADERSHIP",
+                        "heading": "Partner Directory",
+                        "subtitle": "Direct leadership across Vietnam and Singapore practices.",
+                        "partner_1_image": "$media:office_partner_1",
+                        "partner_2_image": "$media:office_partner_2",
+                        "partner_3_image": "$media:office_partner_3",
+                        "partner_4_image": "$media:office_partner_4"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "contact-sec-intake",
+          "block_id": "core/section",
+          "props": {
+            "tag": "section",
+            "content_width": "boxed",
+            "padding": { "top": 64, "right": 0, "bottom": 80, "left": 0 }
+          },
+          "meta": {
+            "html_id": "confidential-inquiry",
+            "class_name": "vl-intake-band"
+          },
+          "children": [
+            {
+              "id": "contact-row-intake",
+              "block_id": "core/row",
+              "props": {
+                "layout_mode": "grid_12",
+                "gap": { "desktop": 40, "tablet": 28, "mobile": 24 },
+                "v_align": "start"
+              },
+              "children": [
+                {
+                  "id": "contact-col-notice",
+                  "block_id": "core/column",
+                  "props": {
+                    "span": { "desktop": 5, "tablet": 12, "mobile": 12 }
+                  },
+                  "children": [
+                    {
+                      "id": "contact-intake-heading",
+                      "block_id": "core/heading",
+                      "props": {
+                        "level": "h2",
+                        "text": "Client Intake & Confidentiality Notice",
+                        "size": "2xl",
+                        "margin": { "bottom": 16 }
+                      }
+                    },
+                    {
+                      "id": "contact-intake-copy",
+                      "block_id": "core/text",
+                      "props": {
+                        "content": "<p>Preliminary inquiries submitted through this portal are reviewed by our regional intake desk for conflict checks prior to establishing an attorney-client relationship.</p><p><strong>Conflict Check Protocol:</strong> Please do not transmit proprietary documents or privileged work product until a formal engagement letter is countersigned. Partner response target is one business day across ICT (GMT+7) and SGT (GMT+8).</p><p><strong>Direct Partner Desk:</strong> counsel@vanguardlegal.com</p>"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "contact-col-form",
+                  "block_id": "core/column",
+                  "props": {
+                    "span": { "desktop": 7, "tablet": 12, "mobile": 12 }
+                  },
+                  "children": [
+                    {
+                      "id": "contact-confidential-form",
+                      "block_id": "core/contact-form",
+                      "props": {
+                        "form_id": "$form:confidential-inquiry",
+                        "submit_label": "Submit Confidential Inquiry"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "menus": [
+    {
+      "key": "primary",
+      "title": "Primary Navigation",
+      "slot": "primary",
+      "items": [
+        { "label": "Practice Areas", "url": "/practices" },
+        { "label": "Partners", "url": "/#partners" },
+        { "label": "Insights", "url": "/insights" },
+        { "label": "Firm", "url": "/#firm" },
+        { "label": "Contact", "url": "/contact" }
+      ]
+    }
+  ],
+  "reading": {
+    "home_page_slug": "home"
+  }
+}

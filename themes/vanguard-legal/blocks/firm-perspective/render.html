@@ -1,0 +1,80 @@
+<section class="py-16 lg:py-20 vl-navy-band" id="firm">
+  <div class="vl-container">
+    {% if layout_variant == "desks" %}
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 pb-10 border-b border-[#9A7B4F]">
+        <div class="max-w-2xl">
+          <p class="vl-eyebrow-on-dark mb-3 m-0">{{ eyebrow | default("REGIONAL COORDINATION", true) }}</p>
+          <h2 class="text-2xl sm:text-3xl font-bold text-white leading-snug m-0">
+            {{ heading | default("Integrated Cross-Border Desks", true) }}
+          </h2>
+        </div>
+        <p class="text-sm text-[#B8C7E7] max-w-md leading-relaxed m-0">
+          {{ summary | default("Seamless execution across Southeast Asia’s primary commercial, regulatory, and arbitration jurisdictions.", true) }}
+        </p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 lg:gap-12 pt-10">
+        <div>
+          <div class="flex items-center gap-2.5 mb-3">
+            <span class="w-2 h-2 rounded-full bg-[#E5C18F]" aria-hidden="true"></span>
+            <h3 class="text-lg font-bold text-white m-0">Ho Chi Minh City</h3>
+          </div>
+          <p class="text-sm text-[#B8C7E7] leading-relaxed m-0">
+            Commercial hub for M&amp;A, technology, and industrial FDI. Advising private equity sponsors, multinational entrants, and domestic conglomerates on transactional execution.
+          </p>
+        </div>
+        <div>
+          <div class="flex items-center gap-2.5 mb-3">
+            <span class="w-2 h-2 rounded-full bg-[#E5C18F]" aria-hidden="true"></span>
+            <h3 class="text-lg font-bold text-white m-0">Hanoi</h3>
+          </div>
+          <p class="text-sm text-[#B8C7E7] leading-relaxed m-0">
+            Regulatory, energy, and sovereign policy engagement. Providing direct counsel on ministerial licensing, infrastructure concessions, and national competition filings.
+          </p>
+        </div>
+        <div>
+          <div class="flex items-center gap-2.5 mb-3">
+            <span class="w-2 h-2 rounded-full bg-[#E5C18F]" aria-hidden="true"></span>
+            <h3 class="text-lg font-bold text-white m-0">Singapore</h3>
+          </div>
+          <p class="text-sm text-[#B8C7E7] leading-relaxed m-0">
+            Regional holding structures and SIAC arbitration practice. Structuring tax-efficient capital deployment vehicles and managing international commercial disputes.
+          </p>
+        </div>
+      </div>
+    {% else %}
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+        <div class="lg:col-span-5 space-y-4">
+          <p class="vl-eyebrow-on-dark m-0">{{ eyebrow | default("FIRM PERSPECTIVE", true) }}</p>
+          <h2 class="text-2xl sm:text-3xl font-bold text-white leading-snug m-0">
+            {{ heading | default("Senior partner-led counsel across key ASEAN corridors.", true) }}
+          </h2>
+        </div>
+        <div class="lg:col-span-7 space-y-8">
+          <p class="text-base text-[#D6E3FF] leading-relaxed m-0">
+            {{ summary }}
+          </p>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 pt-6 border-t border-[#9A7B4F]">
+            <div>
+              <h3 class="text-base font-bold text-white m-0">Ho Chi Minh City</h3>
+              <p class="mt-1.5 text-xs text-[#B8C7E7] leading-relaxed mb-0">
+                Commercial hub for M&amp;A, technology, and industrial FDI.
+              </p>
+            </div>
+            <div>
+              <h3 class="text-base font-bold text-white m-0">Hanoi</h3>
+              <p class="mt-1.5 text-xs text-[#B8C7E7] leading-relaxed mb-0">
+                Regulatory, energy, and sovereign policy engagement.
+              </p>
+            </div>
+            <div>
+              <h3 class="text-base font-bold text-white m-0">Singapore</h3>
+              <p class="mt-1.5 text-xs text-[#B8C7E7] leading-relaxed mb-0">
+                Regional holding structures and SIAC arbitration practice.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    {% endif %}
+  </div>
+</section>

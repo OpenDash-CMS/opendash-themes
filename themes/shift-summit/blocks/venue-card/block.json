@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "id": "shift-summit/venue-card",
+  "title": "Conference Venue Card",
+  "category": "content",
+  "icon": "map-pin",
+  "render": "render.html",
+  "allowed_contexts": ["*", "!loop_item"],
+  "fields": [
+    {
+      "type": "text",
+      "key": "eyebrow",
+      "label": "Eyebrow",
+      "max_chars": 64,
+      "default": "THE VENUE"
+    },
+    {
+      "type": "text",
+      "key": "venue_title",
+      "label": "Venue Name",
+      "max_chars": 100,
+      "default": "MARINA ART HALL"
+    },
+    {
+      "type": "text",
+      "key": "address",
+      "label": "Address",
+      "max_chars": 160,
+      "default": "18 Bayfront Way, Singapore 018956"
+    },
+    {
+      "type": "text",
+      "key": "transit_title",
+      "label": "Transit Label",
+      "max_chars": 48,
+      "default": "MRT ACCESS"
+    },
+    {
+      "type": "text",
+      "key": "transit_detail",
+      "label": "Transit Info",
+      "max_chars": 160,
+      "default": "Bayfront MRT Exit C (Circle & Downtown Lines), 3-minute walk"
+    },
+    {
+      "type": "text",
+      "key": "secondary_title",
+      "label": "Secondary Card Label",
+      "max_chars": 48,
+      "default": "ACCESSIBILITY"
+    },
+    {
+      "type": "text",
+      "key": "secondary_detail",
+      "label": "Secondary Info",
+      "max_chars": 180,
+      "default": "Step-free access across all levels, live human captioning, and quiet room on Level 2."
+    },
+    {
+      "type": "media",
+      "key": "photo",
+      "label": "Venue Photo",
+      "media_kind": "image"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+<!doctype html>
+<html class="dark" lang="{{ locale.language_tag }}" dir="{{ locale.direction }}" data-theme-locale="{{ locale.code }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  {{ od_head() }}
+  {{ od_part("head-theme") }}
+</head>
+<body class="bg-[var(--od-token-color-surface)] text-[var(--od-token-color-text)] font-body antialiased">
+  <a class="shift-skip-link" href="#main-content">{{ __("Skip to main content", "shift-summit") }}</a>
+  {{ od_part("header") }}
+  <main id="main-content" class="w-full">
+    <!-- od:layout {"key":"main"} -->
+    <!-- od:core/section {"id":"section-index-hero","props":{"tag":"section","content_width":"full","padding":{"top":0,"right":0,"bottom":0,"left":0}}} -->
+    <!-- od:core/row {"id":"row-index-hero","props":{"columns":1,"gap":0}} -->
+    <!-- od:core/column {"id":"column-index-hero","props":{"span":12}} -->
+    <!-- od:shift-summit/hero-poster {"id":"block-index-hero"} /-->
+    <!-- /od:core/column -->
+    <!-- /od:core/row -->
+    <!-- /od:core/section -->
+    <!-- od:core/section {"id":"section-index-tracks","props":{"tag":"section","content_width":"full","padding":{"top":0,"right":0,"bottom":0,"left":0}}} -->
+    <!-- od:core/row {"id":"row-index-tracks","props":{"columns":1,"gap":0}} -->
+    <!-- od:core/column {"id":"column-index-tracks","props":{"span":12}} -->
+    <!-- od:shift-summit/track-grid {"id":"block-index-tracks"} /-->
+    <!-- /od:core/column -->
+    <!-- /od:core/row -->
+    <!-- /od:core/section -->
+    <!-- od:core/section {"id":"section-index-speakers","props":{"tag":"section","content_width":"boxed","padding":{"top":64,"right":0,"bottom":64,"left":0}},"meta":{"class_name":"shift-container"}} -->
+    <!-- od:core/row {"id":"row-index-speakers-head","props":{"columns":1,"gap":16}} -->
+    <!-- od:core/column {"id":"column-index-speakers-head","props":{"span":12}} -->
+    <!-- od:core/heading {"id":"heading-index-speakers","props":{"level":"h2","text":"FEATURED SPEAKERS","size":"4xl"}} /-->
+    <!-- od:core/list {"id":"list-index-speakers","props":{"type_key":"speaker","sort":"menu_order_asc","page_size":8,"layout":"grid","columns":{"desktop":4,"tablet":2,"mobile":1},"gap":{"desktop":24,"tablet":20,"mobile":16},"show_pagination":false}} -->
+    <!-- od:core/loop-item {"id":"loop-index-speaker","props":{"surface_style":"bordered","padding":{"top":0,"right":0,"bottom":16,"left":0},"card_link_to_entry":true}} -->
+    <!-- od:core/entry-featured-image {"id":"card-index-spk-img","props":{"aspect_ratio":"1_1","hide_if_empty":true}} /-->
+    <!-- od:core/entry-terms {"id":"card-index-spk-track","props":{"taxonomy_key":"track","style":"pill","max_items":1}} /-->
+    <!-- od:core/entry-title {"id":"card-index-spk-title","props":{"tag":"h3","size":"xl","link_to_entry":true}} /-->
+    <!-- od:core/entry-field {"id":"card-index-spk-role","props":{"field_key":"role","label_mode":"hide","hide_if_empty":true}} /-->
+    <!-- /od:core/loop-item -->
+    <!-- /od:core/list -->
+    <!-- /od:core/column -->
+    <!-- /od:core/row -->
+    <!-- /od:core/section -->
+    <!-- /od:layout -->
+  </main>
+  {{ od_part("footer") }}
+  {{ od_footer() }}
+</body>
+</html>

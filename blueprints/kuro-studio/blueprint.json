@@ -1,0 +1,732 @@
+{
+  "blueprint_version": 1,
+  "site": {
+    "title": "Kuro Studio",
+    "tagline": "Architecture for digital products and cultural institutions.",
+    "timezone": "UTC"
+  },
+  "theme": {
+    "activate": "folder:kuro-studio",
+    "options": {
+      "brand_mark": "KURO.",
+      "studio_tagline": "Architecture for digital products and cultural institutions.",
+      "header_cta_label": "Start a Project",
+      "header_cta_url": "/practice#project-brief",
+      "studio_email": "hello@kurostudio.example",
+      "studio_locations": "Tokyo • Zurich • New York"
+    }
+  },
+  "media": [
+    {
+      "key": "img-01",
+      "file": "seed-media/img-01.webp",
+      "title": "Monolith Architectural Flagship",
+      "alt": "Dark obsidian architectural installation illuminated by directional warm light"
+    },
+    {
+      "key": "img-02",
+      "file": "seed-media/img-02.webp",
+      "title": "Solis Audio Hardware Monolith",
+      "alt": "Matte black acoustic reference unit photographed in dramatic studio lighting"
+    },
+    {
+      "key": "img-03",
+      "file": "seed-media/img-03.webp",
+      "title": "Koto Ventures Architecture",
+      "alt": "Minimalist glass and dark steel facade reflecting twilight skyline"
+    },
+    {
+      "key": "img-04",
+      "file": "seed-media/img-04.webp",
+      "title": "Vespera Gallery Exhibition",
+      "alt": "Contemporary sculptural exhibition framed in dark monochrome gallery illumination"
+    },
+    {
+      "key": "img-05",
+      "file": "seed-media/img-05.webp",
+      "title": "Nordik Botanicals Apothecary",
+      "alt": "Amber botanical apothecary vessel set against dark textured basalt slate"
+    },
+    {
+      "key": "img-06",
+      "file": "seed-media/img-06.webp",
+      "title": "Aether Systems Interface Lab",
+      "alt": "Precision industrial interface and modular robotics control display"
+    },
+    {
+      "key": "img-07",
+      "file": "seed-media/img-07.webp",
+      "title": "Chrono Labs Horology Specimen",
+      "alt": "Macro study of brushed dark titanium chronograph movement and geometric dial"
+    },
+    {
+      "key": "img-08",
+      "file": "seed-media/img-08.webp",
+      "title": "Solis Audio Acoustic Chamber",
+      "alt": "Minimalist reference listening room and acoustic speaker enclosure study"
+    },
+    {
+      "key": "img-09",
+      "file": "seed-media/img-09.webp",
+      "title": "Solis Tactile Interface Grid",
+      "alt": "Dark calibrated user interface controls and modular frequency spectrum"
+    },
+    {
+      "key": "img-10",
+      "file": "seed-media/img-10.webp",
+      "title": "Solis Milled Chassis Detail",
+      "alt": "Close-up detail of anodized dark aluminum rotary dial and precision chamfer"
+    },
+    {
+      "key": "img-11",
+      "file": "seed-media/img-11.webp",
+      "title": "Kuro Studio Workspace Tokyo",
+      "alt": "Open-plan concrete and dark timber architecture of the Kuro Tokyo design floor"
+    },
+    {
+      "key": "img-12",
+      "file": "seed-media/img-12.webp",
+      "title": "Portrait Kenji Takahashi",
+      "alt": "Monochrome editorial portrait of Founding Partner Kenji Takahashi"
+    },
+    {
+      "key": "img-13",
+      "file": "seed-media/img-13.webp",
+      "title": "Portrait Elena Vance",
+      "alt": "Monochrome editorial portrait of Brand Strategy Partner Elena Vance"
+    },
+    {
+      "key": "img-14",
+      "file": "seed-media/img-14.webp",
+      "title": "Portrait Marcus Richter",
+      "alt": "Monochrome editorial portrait of Principal Systems Architect Marcus Richter"
+    },
+    {
+      "key": "img-15",
+      "file": "seed-media/img-15.webp",
+      "title": "Portrait Aoi Nakamura",
+      "alt": "Monochrome editorial portrait of Design Systems Lead Aoi Nakamura"
+    },
+    {
+      "key": "img-16",
+      "file": "seed-media/img-16.webp",
+      "title": "Editorial Monograph Spread",
+      "alt": "Minimalist open monograph featuring asymmetric Swiss grid typography on black paper"
+    },
+    {
+      "key": "img-17",
+      "file": "seed-media/img-17.webp",
+      "title": "Kengo Cultural Press Specimen",
+      "alt": "Minimalist hardcover exhibition catalog resting on brushed concrete surface"
+    },
+    {
+      "key": "img-18",
+      "file": "seed-media/img-18.webp",
+      "title": "Marrow Atelier Study",
+      "alt": "Brutalist architectural concrete geometry lit by sharp high-contrast afternoon shadow"
+    }
+  ],
+  "contact_forms": [
+    {
+      "slug": "project-brief",
+      "title": "Project Brief Inquiry",
+      "status": "active",
+      "schema": {
+        "version": 1,
+        "reply_to_field": "email",
+        "fields": [
+          {
+            "key": "full_name",
+            "label": "Full Name",
+            "kind": "text",
+            "required": true,
+            "col_span": 6,
+            "placeholder": "Kenji Sato"
+          },
+          {
+            "key": "email",
+            "label": "Work Email",
+            "kind": "email",
+            "required": true,
+            "col_span": 6,
+            "placeholder": "kenji@organization.example"
+          },
+          {
+            "key": "company",
+            "label": "Organization",
+            "kind": "text",
+            "required": false,
+            "col_span": 6,
+            "placeholder": "Solis Acoustic Labs"
+          },
+          {
+            "key": "discipline",
+            "label": "Primary Discipline",
+            "kind": "select",
+            "required": true,
+            "col_span": 6,
+            "options": [
+              "Brand Systems & Identity",
+              "Digital Product & Architecture",
+              "Editorial Web Flagship",
+              "Design System & Motion"
+            ]
+          },
+          {
+            "key": "timeline",
+            "label": "Engagement Window",
+            "kind": "select",
+            "required": false,
+            "col_span": 12,
+            "options": [
+              "Immediate (Next 30 Days)",
+              "Upcoming Quarter (2-4 Months)",
+              "Exploratory Advisory"
+            ]
+          },
+          {
+            "key": "overview",
+            "label": "Project Scope & Objectives",
+            "kind": "textarea",
+            "required": true,
+            "col_span": 12,
+            "placeholder": "Outline architectural goals, deliverables, and target schedule..."
+          }
+        ]
+      }
+    }
+  ],
+  "terms": [
+    {
+      "taxonomy": "work_category",
+      "slug": "branding",
+      "name": "Branding"
+    },
+    {
+      "taxonomy": "work_category",
+      "slug": "web-platform",
+      "name": "Web Platform"
+    },
+    {
+      "taxonomy": "work_category",
+      "slug": "design-system",
+      "name": "Design System"
+    },
+    {
+      "taxonomy": "work_category",
+      "slug": "editorial",
+      "name": "Editorial"
+    },
+    {
+      "taxonomy": "category",
+      "slug": "systems",
+      "name": "Systems"
+    },
+    {
+      "taxonomy": "category",
+      "slug": "branding",
+      "name": "Branding"
+    },
+    {
+      "taxonomy": "category",
+      "slug": "engineering",
+      "name": "Engineering"
+    },
+    {
+      "taxonomy": "category",
+      "slug": "essays",
+      "name": "Essays"
+    }
+  ],
+  "entries": [
+    {
+      "content_type": "page",
+      "slug": "home",
+      "title": "Kuro Studio — Digital Craft & Architecture",
+      "status": "published",
+      "excerpt": "Independent design and engineering studio architecting digital products and brand flagships.",
+      "page_layout_key": "landing",
+      "builder_blocks": [
+        {
+          "id": "home-hero-block",
+          "block_id": "kuro-studio/hero-editorial",
+          "props": {
+            "eyebrow": "Independent Design & Engineering Practice — Est. 2018",
+            "heading": "We Architect Digital Craft at Scale.",
+            "lead": "Kuro Studio partners with ambitious founders and cultural institutions to engineer category-defining brands, flagship platforms, and enduring digital experiences.",
+            "cta_label": "Explore Case Studies",
+            "cta_url": "/work",
+            "secondary_label": "Initiate a Brief",
+            "secondary_url": "/practice#project-brief",
+            "image": "$media:img-01",
+            "image_caption": "Fig. 01 — Monolith Flagship Installation / Tokyo Studio"
+          }
+        },
+        {
+          "id": "home-capabilities-block",
+          "block_id": "kuro-studio/capabilities-strip",
+          "props": {}
+        },
+        {
+          "id": "home-cases-block",
+          "block_id": "kuro-studio/case-studies-grid",
+          "props": {
+            "limit": 4
+          }
+        },
+        {
+          "id": "home-manifesto-block",
+          "block_id": "kuro-studio/manifesto-band",
+          "props": {}
+        },
+        {
+          "id": "home-journal-block",
+          "block_id": "kuro-studio/journal-notes",
+          "props": {
+            "limit": 3
+          }
+        },
+        {
+          "id": "home-cta-block",
+          "block_id": "kuro-studio/project-cta-band",
+          "props": {}
+        }
+      ]
+    },
+    {
+      "content_type": "page",
+      "slug": "practice",
+      "title": "Practice & Project Brief",
+      "status": "published",
+      "excerpt": "Practice leadership, core capabilities, and commission brief intake across Tokyo, Zurich, and New York.",
+      "page_layout_key": "full_width",
+      "builder_blocks": [
+        {
+          "id": "studio-hero-block",
+          "block_id": "kuro-studio/studio-hero",
+          "props": {
+            "image": "$media:img-11"
+          }
+        },
+        {
+          "id": "studio-capabilities-block",
+          "block_id": "kuro-studio/capabilities-strip",
+          "props": {}
+        },
+        {
+          "id": "studio-team-block",
+          "block_id": "kuro-studio/team-grid",
+          "props": {
+            "members": [
+              {
+                "name": "Kenji Takahashi",
+                "role": "Founding Partner & Design Director",
+                "location": "Tokyo",
+                "image": "$media:img-12"
+              },
+              {
+                "name": "Elena Vance",
+                "role": "Partner, Brand Strategy",
+                "location": "New York",
+                "image": "$media:img-13"
+              },
+              {
+                "name": "Marcus Richter",
+                "role": "Principal Systems Architect",
+                "location": "Zurich",
+                "image": "$media:img-14"
+              },
+              {
+                "name": "Aoi Nakamura",
+                "role": "Design Systems Lead",
+                "location": "Tokyo",
+                "image": "$media:img-15"
+              }
+            ]
+          }
+        },
+        {
+          "id": "studio-brief-section",
+          "block_id": "core/section",
+          "props": {
+            "tag": "section",
+            "content_width": "wide",
+            "surface": "default",
+            "spacing_y": "xl",
+            "border": "top"
+          },
+          "meta": {
+            "html_id": "project-brief"
+          },
+          "children": [
+            {
+              "id": "studio-brief-row",
+              "block_id": "core/row",
+              "props": {
+                "layout_mode": "grid_12",
+                "gap": {
+                  "desktop": 48,
+                  "tablet": 32,
+                  "mobile": 24
+                }
+              },
+              "meta": {
+                "class_name": "kuro-container"
+              },
+              "children": [
+                {
+                  "id": "studio-brief-intro-col",
+                  "block_id": "core/column",
+                  "props": {
+                    "span": {
+                      "desktop": 5,
+                      "mobile": 12
+                    }
+                  },
+                  "children": [
+                    {
+                      "id": "studio-brief-heading",
+                      "block_id": "core/heading",
+                      "props": {
+                        "level": "h2",
+                        "text": "Initiate a Project Brief",
+                        "size": "3xl"
+                      }
+                    },
+                    {
+                      "id": "studio-brief-lead",
+                      "block_id": "core/text",
+                      "props": {
+                        "content": "<p>Every partnership begins directly with our senior directors. Outline your architectural ambition, schedule, and team scope—we respond within two business days.</p>",
+                        "tone": "muted",
+                        "font_size": "lg"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "studio-brief-form-col",
+                  "block_id": "core/column",
+                  "props": {
+                    "span": {
+                      "desktop": 7,
+                      "mobile": 12
+                    }
+                  },
+                  "children": [
+                    {
+                      "id": "studio-brief-form",
+                      "block_id": "core/contact-form",
+                      "props": {
+                        "form_id": "$form:project-brief",
+                        "submit_label": "Submit Project Brief"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "content_type": "page",
+      "slug": "journal",
+      "title": "Studio Journal",
+      "status": "published",
+      "excerpt": "Critical writing on brand architecture, editorial systems, typography, and resilient engineering.",
+      "page_layout_key": "full_width",
+      "builder_blocks": [
+        {
+          "id": "journal-archive-block",
+          "block_id": "kuro-studio/journal-archive",
+          "props": {}
+        },
+        {
+          "id": "journal-cta-block",
+          "block_id": "kuro-studio/project-cta-band",
+          "props": {}
+        }
+      ]
+    },
+    {
+      "content_type": "project",
+      "slug": "solis-audio",
+      "title": "Solis Audio",
+      "status": "published",
+      "excerpt": "Monolithic hardware identity and spatial web flagship for Munich-based acoustic engineering collective Solis.",
+      "terms": [
+        { "taxonomy": "work_category", "slug": "branding" },
+        { "taxonomy": "work_category", "slug": "web-platform" }
+      ],
+      "fields": {
+        "featured_image": "$media:img-02",
+        "client": "Solis Acoustic Labs",
+        "year": "2025",
+        "services": "Brand Architecture, Digital Flagship, Design System",
+        "summary_quote": "Silence is never empty—our digital flagship had to carry the exact acoustic weight of brushed aluminum and calibrated glass.",
+        "gallery": ["$media:img-08", "$media:img-09", "$media:img-10"],
+        "body": "<h2>Acoustic Restraint as Digital Architecture</h2><p>Solis Audio manufactures reference-grade studio monitors from single-billet anodized aluminum. Ahead of their Series IV flagship release, the engineering collective engaged Kuro Studio to unify their industrial brand identity and rebuild their direct editorial presence.</p><p>Rather than imitating consumer electronics storefronts cluttered with synthetic comparisons, we stripped the digital experience back to raw material clarity: macro surface studies, calibrated Swiss typographic tables, and unhurried technical monographs.</p><h2>Systems &amp; Editorial Delivery</h2><ul><li>Monolithic geometric wordmark and custom numeric dial specimens across packaging and hardware silk-screening.</li><li>Modular product showcase pages separating engineering acoustic measurements from speculative narrative essays.</li><li>Tokenized dark-canvas component library built for multi-language press kits and dealer technical portals.</li></ul><blockquote><p>Every transition behaves like a damped physical switch—immediate, tactile, and completely free of decorative ornament.</p></blockquote>"
+      }
+    },
+    {
+      "content_type": "project",
+      "slug": "koto-ventures",
+      "title": "Koto Ventures",
+      "status": "published",
+      "excerpt": "Architectural editorial platform and thesis index for a Tokyo and Zurich deep-technology investment partnership.",
+      "terms": [
+        { "taxonomy": "work_category", "slug": "web-platform" }
+      ],
+      "fields": {
+        "featured_image": "$media:img-03",
+        "client": "Koto Capital Partners",
+        "year": "2025",
+        "services": "Editorial Platform, Information Architecture, Identity",
+        "summary_quote": "Technical founders read between the lines of visual discipline before they read an investment memo.",
+        "gallery": ["$media:img-18"],
+        "body": "<h2>Structuring Deep-Tech Conviction</h2><p>Koto Ventures invests early in precision manufacturing, photonics, and autonomous infrastructure across East Asia and Central Europe. Kuro Studio redesigned their public research index and partner essay publishing stack.</p><p>We paired an architectural dark-stone visual palette with tabular financial and technical taxonomy cross-linking so visiting engineers can trace portfolio theses directly to published field research.</p>"
+      }
+    },
+    {
+      "content_type": "project",
+      "slug": "vespera-gallery",
+      "title": "Vespera Gallery",
+      "status": "published",
+      "excerpt": "Exhibition archive, curatorial catalog, and nocturnal digital identity for Fondazione Vespera in Milan.",
+      "terms": [
+        { "taxonomy": "work_category", "slug": "editorial" }
+      ],
+      "fields": {
+        "featured_image": "$media:img-04",
+        "client": "Fondazione Vespera",
+        "year": "2024",
+        "services": "Curatorial Archive, Typography, Motion Direction",
+        "summary_quote": "Darkness in a gallery is not an aesthetic preference—it is the optical frame that lets sculptural light breathe.",
+        "body": "<h2>Nocturnal Exhibition Publishing</h2><p>Fondazione Vespera stages site-specific light and stone installations inside a converted nineteenth-century foundry. Our mandate was to create a digital archive capable of housing decades of installation plates alongside curatorial essays without flattening physical scale.</p>"
+      }
+    },
+    {
+      "content_type": "project",
+      "slug": "nordik-botanicals",
+      "title": "Nordik Botanicals",
+      "status": "published",
+      "excerpt": "Tactile packaging system and editorial digital flagship for cold-pressed Stockholm skincare formulations.",
+      "terms": [
+        { "taxonomy": "work_category", "slug": "branding" }
+      ],
+      "fields": {
+        "featured_image": "$media:img-05",
+        "client": "Nordik Apothecary",
+        "year": "2024",
+        "services": "Brand Identity, Packaging Typography, Digital Editorial",
+        "summary_quote": "Formulation provenance belongs at the surface of the brand, printed with laboratory precision.",
+        "body": "<h2>Cold-Climate Apothecary Storytelling</h2><p>Working closely with Nordik's Stockholm formulation lab, Kuro Studio established an unambiguous typographic hierarchy uniting physical amber glass labels with a high-contrast digital formulation index.</p>"
+      }
+    },
+    {
+      "content_type": "project",
+      "slug": "aether-systems",
+      "title": "Aether Systems",
+      "status": "published",
+      "excerpt": "Unified multi-surface design system governing robotics telemetry interfaces and developer documentation.",
+      "terms": [
+        { "taxonomy": "work_category", "slug": "design-system" },
+        { "taxonomy": "work_category", "slug": "web-platform" }
+      ],
+      "fields": {
+        "featured_image": "$media:img-06",
+        "client": "Aether Robotics AG",
+        "year": "2025",
+        "services": "Design System Architecture, Token Governance, Documentation UI",
+        "summary_quote": "Operator safety depends on typography remaining unmistakable under factory glare and split-second fatigue.",
+        "body": "<h2>Design Tokens for Autonomous Hardware</h2><p>We engineered a contrast-verified component architecture spanning warehouse control consoles, web telemetry portals, and public engineering documentation under one canonical design token specification.</p>"
+      }
+    },
+    {
+      "content_type": "project",
+      "slug": "chrono-labs",
+      "title": "Chrono Labs",
+      "status": "published",
+      "excerpt": "Bespoke horological specimen archive and calibre specification system for an independent Geneva watchmaker.",
+      "terms": [
+        { "taxonomy": "work_category", "slug": "design-system" },
+        { "taxonomy": "work_category", "slug": "editorial" }
+      ],
+      "fields": {
+        "featured_image": "$media:img-07",
+        "client": "Chrono Horology Geneva",
+        "year": "2024",
+        "services": "Calibre Index UI, Editorial Direction, Brand Typography",
+        "summary_quote": "Every mechanical tolerance finds its visual equivalent in a hairline grid.",
+        "body": "<h2>Documenting Independent Horology</h2><p>Chrono Labs produces fewer than two hundred mechanical calibres each year. We structured an archival digital catalog pairing macro titanium movement photography with interactive specification plates.</p>"
+      }
+    },
+    {
+      "content_type": "project",
+      "slug": "kengo-monograph",
+      "title": "Kengo Monograph",
+      "status": "published",
+      "excerpt": "Long-form architectural monograph series and print-to-web editorial system for Kengo Cultural Press.",
+      "terms": [
+        { "taxonomy": "work_category", "slug": "editorial" }
+      ],
+      "fields": {
+        "featured_image": "$media:img-17",
+        "client": "Kengo Cultural Press",
+        "year": "2024",
+        "services": "Publication System, Grid Engineering, Typography",
+        "summary_quote": "Digital monographs deserve the exact rhythmic breathing room of Japanese sewn bindings.",
+        "body": "<h2>Translating Print Grids to Fluid Viewports</h2><p>Kengo Cultural Press publishes architectural monographs across Kyoto and London. Kuro Studio designed their online index, connecting exhibition plate galleries cleanly with long-form architectural essays.</p>"
+      }
+    },
+    {
+      "content_type": "project",
+      "slug": "marrow-architecture",
+      "title": "Marrow Architecture",
+      "status": "published",
+      "excerpt": "Brutalist spatial identity and project directory for Zurich architectural practice Marrow Atelier.",
+      "terms": [
+        { "taxonomy": "work_category", "slug": "branding" }
+      ],
+      "fields": {
+        "featured_image": "$media:img-18",
+        "client": "Marrow Atelier Zurich",
+        "year": "2023",
+        "services": "Spatial Identity, Digital Portfolio, Typography",
+        "summary_quote": "Structure should carry the weight of expression without applied surface ornament.",
+        "body": "<h2>Monolithic Digital Identity</h2><p>For Marrow Atelier, Kuro Studio pared back navigation, color, and grid intervals to pure architectural contrast, allowing poured concrete geometry and site elevations to anchor every view.</p>"
+      }
+    },
+    {
+      "content_type": "post",
+      "slug": "restraint-in-interface-typography",
+      "title": "Restraint as Structure in Interface Typography",
+      "status": "published",
+      "excerpt": "Why limiting a design system to two expressive voices creates sharper hierarchy than twelve decorative font weights.",
+      "terms": [
+        { "taxonomy": "category", "slug": "systems" },
+        { "taxonomy": "category", "slug": "essays" }
+      ],
+      "fields": {
+        "featured_image": "$media:img-16",
+        "body": "<h2>Discipline Over Novelty</h2><p>Most digital interfaces collapse visually long before their business logic grows complex. The culprit is rarely color alone—it is typographic entropy accumulated across dozens of ad-hoc font sizes, line heights, and competing sans-serif weights.</p><p>At Kuro Studio, our systems pair one architectural display grotesk with a neutral body workhorse and a monospace specification register. When every label has a structural role, hierarchy reads instantaneously on a 27-inch monitor or a 320px handset alike.</p><blockquote><p>Typography becomes invisible precisely when every proportion has been earned.</p></blockquote>"
+      }
+    },
+    {
+      "content_type": "post",
+      "slug": "beyond-flat-surfaces-tactile-web",
+      "title": "Beyond Flat Surfaces: Engineering a Tactile Dark Canvas",
+      "status": "published",
+      "excerpt": "How subtle border luminance, low-chroma stone blacks, and restrained motion restore depth without heavy runtime shadows.",
+      "terms": [
+        { "taxonomy": "category", "slug": "engineering" }
+      ],
+      "fields": {
+        "featured_image": "$media:img-17",
+        "body": "<h2>Replacing Drop Shadows with Hairline Architecture</h2><p>Pure `#000000` backgrounds fatigue the eye when paired with pure white text. Stepping the canvas to obsidian `#0B0C0E` and elevated cards to slate `#141619` separated by crisp 1px borders yields unmistakable spatial layering with zero GPU blur tax.</p>"
+      }
+    },
+    {
+      "content_type": "post",
+      "slug": "architecture-of-grid-asymmetry",
+      "title": "The Architecture of Asymmetric Two-Column Grids",
+      "status": "published",
+      "excerpt": "Staggered rhythm on desktop viewports creates editorial tension—while collapsing cleanly into linear clarity on mobile.",
+      "terms": [
+        { "taxonomy": "category", "slug": "branding" }
+      ],
+      "fields": {
+        "featured_image": "$media:img-18",
+        "body": "<h2>Asymmetry as Measured Tension</h2><p>Uniform card grids treat every photograph like an inventory SKU. Introducing deliberate vertical offset to alternating columns gives featured photography museum breathing room on wide displays, provided media queries restore zero offset on narrow screens.</p>"
+      }
+    },
+    {
+      "content_type": "post",
+      "slug": "kinetic-brand-systems-in-production",
+      "title": "Kinetic Brand Systems Without Runtime Bloat",
+      "status": "published",
+      "excerpt": "Delivering editorial hover kinematics and accessible drawer interactions using native browser primitives instead of megabyte bundles.",
+      "terms": [
+        { "taxonomy": "category", "slug": "systems" }
+      ],
+      "fields": {
+        "featured_image": "$media:img-08",
+        "body": "<h2>Native Browser Motion First</h2><p>Hardware-accelerated transforms, CSS cubic-bezier curves, and native HTML `&lt;dialog&gt;` drawers eliminate layout thrashing and honor reduced-motion preferences out of the box.</p>"
+      }
+    },
+    {
+      "content_type": "post",
+      "slug": "zero-runtime-overhead-editorial-flagships",
+      "title": "Zero-CDN Self-Hosting for Editorial Flagships",
+      "status": "published",
+      "excerpt": "Bundling subset WOFF2 typography and zero external font requests cuts latency and safeguards visual permanence.",
+      "terms": [
+        { "taxonomy": "category", "slug": "engineering" }
+      ],
+      "fields": {
+        "featured_image": "$media:img-09",
+        "body": "<h2>Self-Contained Digital Artifacts</h2><p>An archival brand flagship should never fail to render its primary headline because a third-party stylesheet domain throttled or shifted URL structure. Local WOFF2 subsets ensure deterministic first-paint geometry.</p>"
+      }
+    },
+    {
+      "content_type": "post",
+      "slug": "color-discipline-monochrome-contrast",
+      "title": "Chromatic Restraint: Using Accent Ink Like a Precision Marker",
+      "status": "published",
+      "excerpt": "Why reserving international orange strictly for directional affordances and section indexes amplifies brand memory.",
+      "terms": [
+        { "taxonomy": "category", "slug": "branding" }
+      ],
+      "fields": {
+        "featured_image": "$media:img-10",
+        "body": "<h2>Signal vs. Noise</h2><p>When an accent hue occupies less than five percent of the viewport, a single button or numeral immediately directs attention across dark monochrome space.</p>"
+      }
+    },
+    {
+      "content_type": "post",
+      "slug": "design-tokens-as-governance",
+      "title": "Singular Design Tokens as Cross-Surface Governance",
+      "status": "published",
+      "excerpt": "Bridging CSS custom properties between editorial studio themes and product UI without duplicating source definitions.",
+      "terms": [
+        { "taxonomy": "category", "slug": "systems" }
+      ],
+      "fields": {
+        "featured_image": "$media:img-11",
+        "body": "<h2>Single Source of Chromatic Truth</h2><p>Mapping theme manifest tokens directly to CSS custom properties enables seamless runtime adjustments while maintaining strict accessible contrast ratios.</p>"
+      }
+    },
+    {
+      "content_type": "post",
+      "slug": "longform-publishing-without-clutter",
+      "title": "Long-Form Cultural Publishing Without Sidebar Clutter",
+      "status": "published",
+      "excerpt": "Designing reading columns measured for sustained attention across monographs, engineering field notes, and essays.",
+      "terms": [
+        { "taxonomy": "category", "slug": "essays" }
+      ],
+      "fields": {
+        "featured_image": "$media:img-12",
+        "body": "<h2>65 Characters of Uninterrupted Focus</h2><p>Eliminating sticky banners and multi-rail clutter lets thoughtful writing hold readers from title plate through closing notes.</p>"
+      }
+    }
+  ],
+  "menus": [
+    {
+      "key": "primary",
+      "title": "Primary Navigation",
+      "slot": "primary",
+      "items": [
+        { "label": "Work", "url": "/work" },
+        { "label": "Capabilities", "url": "/practice#capabilities" },
+        { "label": "Studio", "url": "/practice" },
+        { "label": "Journal", "url": "/journal" }
+      ]
+    }
+  ],
+  "reading": {
+    "home_page_slug": "home"
+  }
+}

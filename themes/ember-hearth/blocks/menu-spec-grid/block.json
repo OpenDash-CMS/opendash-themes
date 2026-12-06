@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "ember-hearth/menu-spec-grid",
+  "title": "Printed Menu Item Grid",
+  "category": "content",
+  "icon": "list",
+  "render": "render.html",
+  "allowed_contexts": ["*", "!loop_item"],
+  "fields": [
+    {
+      "type": "select",
+      "key": "columns",
+      "label": "Columns",
+      "options": [
+        { "value": "2", "label": "2 Columns" },
+        { "value": "1", "label": "1 Column" }
+      ],
+      "default": "2"
+    },
+    {
+      "type": "repeater",
+      "key": "items",
+      "label": "Menu Items",
+      "min_items": 1,
+      "max_items": 24,
+      "button_label": "Add dish",
+      "item_label_field": "label",
+      "default": [
+        {
+          "label": "Hearth-Roasted Half Chicken",
+          "dietary": "GF",
+          "detail": "Lemongrass jus, charred baby carrots, crispy shallots",
+          "price": "$26"
+        },
+        {
+          "label": "Charred Maitake & Polenta",
+          "dietary": "V · GF",
+          "detail": "Heirloom corn grits, thyme oil, aged pecorino",
+          "price": "$22"
+        }
+      ],
+      "fields": [
+        { "type": "text", "key": "label", "label": "Dish / Drink Name", "required": true, "max_chars": 120, "default": "Seasonal Dish" },
+        { "type": "text", "key": "dietary", "label": "Dietary Tags (e.g. V, GF, V · GF)", "max_chars": 32, "default": "" },
+        { "type": "textarea", "key": "detail", "label": "Description", "rows": 2, "max_chars": 320, "default": "" },
+        { "type": "text", "key": "price", "label": "Price", "max_chars": 32, "default": "" }
+      ]
+    }
+  ]
+}

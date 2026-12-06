@@ -1,0 +1,7 @@
+Playfair Display
+License: SIL Open Font License, Version 1.1 (OFL-1.1)
+Self-hosted .woff2 subsets (latin, latin-ext, vietnamese; normal & italic) packaged locally.
+
+Manrope
+License: SIL Open Font License, Version 1.1 (OFL-1.1)
+Self-hosted .woff2 subsets (latin, latin-ext, vietnamese; weights 300-700) packaged locally.

@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "title": "Editorial Mission & Masthead Directory",
+  "category": "editorial",
+  "description": "2-column editorial independence charter paired with a 3-column hairline newsroom masthead grid.",
+  "blocks": [
+    {
+      "id": "pat-masthead-sec",
+      "block_id": "core/section",
+      "props": {
+        "tag": "section",
+        "content_width": "boxed",
+        "spacing_y": "md"
+      },
+      "children": [
+        {
+          "id": "pat-masthead-row",
+          "block_id": "core/row",
+          "props": { "columns": 1, "gap": 0 },
+          "children": [
+            {
+              "id": "pat-masthead-col",
+              "block_id": "core/column",
+              "props": { "span": 12 },
+              "children": [
+                {
+                  "id": "pat-masthead-blk",
+                  "block_id": "the-meridian/editorial-masthead",
+                  "props": {
+                    "show_mission": true,
+                    "mission_heading": "Independent reporting on design, systems, and the built world.",
+                    "bureaus": "NEW YORK · ZURICH · MONTREAL · LONDON"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

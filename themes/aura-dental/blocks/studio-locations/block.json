@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "id": "aura-dental/studio-locations",
+  "title": "Clinic Studio Locations",
+  "category": "content",
+  "icon": "map-pin",
+  "render": "render.html",
+  "allowed_contexts": ["*", "page", "template", "theme_pattern"],
+  "fields": [
+    {
+      "type": "select",
+      "key": "variant",
+      "label": "Display Mode",
+      "options": [
+        { "value": "compact", "label": "Compact (Home Split)" },
+        { "value": "full", "label": "Full Cards with Photos" }
+      ],
+      "default": "compact"
+    },
+    {
+      "type": "media",
+      "key": "studio_one_image",
+      "label": "District 1 Studio Photo",
+      "media_kind": "image"
+    },
+    {
+      "type": "media",
+      "key": "studio_two_image",
+      "label": "Thao Dien Studio Photo",
+      "media_kind": "image"
+    }
+  ]
+}

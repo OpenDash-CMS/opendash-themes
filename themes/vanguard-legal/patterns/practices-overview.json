@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "title": "Practice Areas & Desks",
+  "category": "features",
+  "description": "Detailed 2x3 capabilities matrix paired with cross-border regional desks band.",
+  "blocks": [
+    {
+      "id": "pat-prac-sec-matrix",
+      "block_id": "core/section",
+      "props": {
+        "tag": "section",
+        "content_width": "full",
+        "padding": { "top": 0, "right": 0, "bottom": 0, "left": 0 }
+      },
+      "children": [
+        {
+          "id": "pat-prac-row-matrix",
+          "block_id": "core/row",
+          "props": { "columns": 1, "gap": 0 },
+          "children": [
+            {
+              "id": "pat-prac-col-matrix",
+              "block_id": "core/column",
+              "props": { "span": 12 },
+              "children": [
+                {
+                  "id": "pat-prac-matrix",
+                  "block_id": "vanguard-legal/practice-matrix",
+                  "props": {
+                    "variant": "detailed",
+                    "eyebrow": "PRACTICE AREAS & SECTOR COUNSEL",
+                    "heading": "Focused legal counsel for corporate transactions and regulatory clarity."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pat-prac-sec-desks",
+      "block_id": "core/section",
+      "props": {
+        "tag": "section",
+        "content_width": "full",
+        "padding": { "top": 0, "right": 0, "bottom": 0, "left": 0 }
+      },
+      "children": [
+        {
+          "id": "pat-prac-row-desks",
+          "block_id": "core/row",
+          "props": { "columns": 1, "gap": 0 },
+          "children": [
+            {
+              "id": "pat-prac-col-desks",
+              "block_id": "core/column",
+              "props": { "span": 12 },
+              "children": [
+                {
+                  "id": "pat-prac-desks",
+                  "block_id": "vanguard-legal/firm-perspective",
+                  "props": {
+                    "layout_variant": "desks",
+                    "eyebrow": "REGIONAL COORDINATION",
+                    "heading": "Integrated Cross-Border Desks",
+                    "summary": "Seamless execution across Southeast Asia’s primary commercial, regulatory, and arbitration jurisdictions."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="{{ locale.language_tag }}" dir="{{ locale.direction }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {{ od_head() }}
+</head>
+<body>
+  <a class="ml-skip" href="#main-content">{{ __("Skip to content", "maison-living") }}</a>
+  {{ od_part("header") }}
+  <main id="main-content" class="ml-main">
+    <!-- od:layout {"key":"main"} -->
+    <!-- od:core/section {"id":"search-sec-head","props":{"tag":"section","content_width":"wide","surface":"alt","spacing_y":"lg"}} -->
+    <!-- od:core/row {"id":"search-row-head","props":{"columns":1,"gap":0}} -->
+    <!-- od:core/column {"id":"search-col-head","props":{"span":12}} -->
+    <!-- od:core/badge {"id":"search-eyebrow","props":{"text":"ARCHIVE SEARCH","variant":"eyebrow","tone":"primary"}} /-->
+    <!-- od:core/heading {"id":"search-title","props":{"level":"h1","text":"Search Residences & Living Journal","size":"4xl","font_family":"heading"}} /-->
+    <!-- od:core/search-form {"id":"search-page-form","props":{"placeholder":"Search architectural residences, districts, or essays...","submit_label":"Search","show_type_filter":true,"preserve_type_filter":true,"label":"Search portfolio"}} /-->
+    <!-- /od:core/column -->
+    <!-- /od:core/row -->
+    <!-- /od:core/section -->
+
+    <!-- od:core/section {"id":"search-sec-results","props":{"tag":"section","content_width":"wide","spacing_y":"lg"}} -->
+    <!-- od:core/row {"id":"search-row-results","props":{"columns":1,"gap":0}} -->
+    <!-- od:core/column {"id":"search-col-results","props":{"span":12}} -->
+    <!-- od:core/search-results {"id":"search-page-results","props":{"show_facets":true,"show_excerpt":true,"pagination_style":"numbers","empty_message":"No residences, advisors, or essays match that query. Browse our full portfolio or try another term."}} /-->
+    <!-- /od:core/column -->
+    <!-- /od:core/row -->
+    <!-- /od:core/section -->
+    <!-- /od:layout -->
+  </main>
+  {{ od_part("footer") }}
+  {{ od_footer() }}
+</body>
+</html>

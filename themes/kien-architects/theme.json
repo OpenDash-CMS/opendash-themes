@@ -1,0 +1,360 @@
+{
+  "manifest_version": 1,
+  "theme_id": "kien-architects",
+  "name": "Kien Architects",
+  "version": "1.0.0",
+  "default_locale": "en",
+  "text_domain": "kien-architects",
+  "description": "Scandinavian soft minimalism for contemporary architecture and interior studios — warm limestone surfaces, EB Garamond serif headings, and Work Sans UI metadata.",
+  "author": "Nova",
+  "license": "MIT",
+  "tags": ["architecture", "interior", "portfolio", "minimal", "scandinavian"],
+  "screenshot": "assets/screenshot.webp",
+  "core_tailwind": false,
+  "tailwind": "runtime",
+  "recent_posts_limit": 6,
+  "templates": [
+    { "kind": "index", "file": "index.html" },
+    { "kind": "page", "file": "page.html" },
+    { "kind": "single", "file": "single.html" },
+    { "kind": "single", "content_type": "project", "file": "single-project.html" },
+    { "kind": "archive", "file": "archive.html" },
+    { "kind": "archive", "content_type": "project", "file": "archive-project.html" },
+    { "kind": "taxonomy", "file": "taxonomy.html" },
+    { "kind": "taxonomy", "taxonomy": "project_type", "file": "taxonomy-project_type.html" },
+    { "kind": "search", "file": "search.html" },
+    { "kind": "not_found", "file": "404.html" }
+  ],
+  "parts": {
+    "header": "template-part/header.html",
+    "footer": "template-part/footer.html",
+    "journal-feed": "template-part/journal-feed.html",
+    "project-grid": "template-part/project-grid.html"
+  },
+  "part_formats": {
+    "header": "blocks",
+    "footer": "blocks"
+  },
+  "part_editor": {
+    "header": {
+      "label": "Header",
+      "group": "primary",
+      "data_context": "site",
+      "preview_target": "index"
+    },
+    "footer": {
+      "label": "Footer",
+      "group": "primary",
+      "data_context": "site",
+      "preview_target": "index"
+    },
+    "journal-feed": {
+      "label": "Practice Journal Archive Feed",
+      "group": "advanced",
+      "data_context": "site",
+      "preview_target": "index"
+    },
+    "project-grid": {
+      "label": "Projects Archive Grid",
+      "group": "advanced",
+      "data_context": "site",
+      "preview_target": "index"
+    }
+  },
+  "page_layouts": [
+    { "key": "default", "label": "Default", "file": "page-layouts/default.html" },
+    { "key": "full_width", "label": "Full Width", "file": "page-layouts/full-width.html" },
+    { "key": "landing", "label": "Landing Full-Bleed", "file": "page-layouts/landing.html" }
+  ],
+  "patterns": [
+    {
+      "key": "philosophy_band",
+      "title": "Studio Philosophy Statement",
+      "category": "editorial",
+      "description": "Centered EB Garamond architectural philosophy band with practice introduction and link.",
+      "file": "patterns/philosophy_band.json"
+    },
+    {
+      "key": "materials_diptych",
+      "title": "Materiality & Craft Overview",
+      "category": "showcase",
+      "description": "Warm limestone split overview of passive tropical assemblies and tactile craft.",
+      "file": "patterns/materials_diptych.json"
+    },
+    {
+      "key": "consultation_cta",
+      "title": "Minimal Commission Consultation CTA",
+      "category": "cta",
+      "description": "Hairline-bordered architectural commission inquiry callout and button.",
+      "file": "patterns/consultation_cta.json"
+    }
+  ],
+  "menus": [
+    "primary",
+    "footer_navigation"
+  ],
+  "design_tokens": {
+    "colors": {
+      "primary": "#2A2825",
+      "primary_text": "#FAF8F4",
+      "secondary": "#8C7A6B",
+      "tertiary": "#5E6459",
+      "neutral": "#F5F2EC",
+      "surface": "#FAF8F4",
+      "surface_alt": "#F5F2EC",
+      "surface_card": "#FFFFFF",
+      "text": "#2A2825",
+      "muted": "#5C5750",
+      "border": "#DFD9CE",
+      "accent": "#6C5B4D",
+      "contrast": "#2A2825",
+      "contrast_text": "#FAF8F4"
+    },
+    "fonts": {
+      "heading": "'EB Garamond', Georgia, serif",
+      "body": "'Work Sans', system-ui, sans-serif",
+      "label": "'Work Sans', system-ui, sans-serif"
+    },
+    "radii": {
+      "sm": "2px",
+      "md": "4px",
+      "lg": "4px",
+      "card": "4px",
+      "button": "4px",
+      "pill": "4px"
+    },
+    "spacing": {
+      "container": "1280px",
+      "narrow": "896px",
+      "header_height": "76px"
+    },
+    "shadows": {
+      "card": "0 1px 2px rgba(42, 40, 37, 0.04)",
+      "subtle": "0 8px 24px rgba(42, 40, 37, 0.06)"
+    }
+  },
+  "declarations": {
+    "taxonomy_definitions": [
+      {
+        "key": "project_type",
+        "label": "Project Typologies",
+        "hierarchical": false,
+        "public": true,
+        "rewrite_base": "project-type",
+        "settings": {
+          "singular_label": "Project Typology",
+          "selection_mode": "single",
+          "picker_style": "select",
+          "show_in_menu": true,
+          "show_admin_column": true
+        }
+      }
+    ],
+    "content_types": [
+      {
+        "key": "project",
+        "label": "Projects",
+        "singular_label": "Project",
+        "taxonomies": ["project_type"],
+        "rewrite_base": "projects",
+        "settings": {
+          "public": true,
+          "has_archive": true,
+          "publication": "draft_publish",
+          "hierarchical": false,
+          "archive_per_page": 12,
+          "default_sort": "menu_order_asc",
+          "exclude_from_sitemap": false,
+          "menu_icon": "home",
+          "menu_position": 24,
+          "show_in_menu": true,
+          "supports": ["editor", "featured_image", "builder", "excerpt", "menu_order"],
+          "list_columns": [
+            { "kind": "taxonomy", "key": "project_type", "label": "Typology" },
+            { "kind": "menu_order", "label": "Order" }
+          ]
+        }
+      }
+    ],
+    "field_groups": [
+      {
+        "local_key": "project_specs",
+        "title": "Architectural Specifications",
+        "default_region": "main_top",
+        "location": [
+          [{ "param": "content_type", "op": "eq", "value": "project" }]
+        ],
+        "fields": [
+          {
+            "key": "location",
+            "label": "Location",
+            "type": "text",
+            "max_chars": 120,
+            "acl": { "min_view_role": "editor", "min_edit_role": "editor", "public_exposure": "public" }
+          },
+          {
+            "key": "year",
+            "label": "Completed",
+            "type": "text",
+            "max_chars": 24,
+            "acl": { "min_view_role": "editor", "min_edit_role": "editor", "public_exposure": "public" }
+          },
+          {
+            "key": "area",
+            "label": "Floor Area",
+            "type": "text",
+            "max_chars": 40,
+            "acl": { "min_view_role": "editor", "min_edit_role": "editor", "public_exposure": "public" }
+          },
+          {
+            "key": "materials",
+            "label": "Materials",
+            "type": "text",
+            "max_chars": 200,
+            "acl": { "min_view_role": "editor", "min_edit_role": "editor", "public_exposure": "public" }
+          },
+          {
+            "key": "subtitle",
+            "label": "Architectural Thesis",
+            "type": "text",
+            "max_chars": 240,
+            "acl": { "min_view_role": "editor", "min_edit_role": "editor", "public_exposure": "public" }
+          },
+          {
+            "key": "plan_drawing",
+            "label": "Floor Plan & Section Drawing",
+            "type": "media",
+            "media_kind": "image",
+            "acl": { "min_view_role": "editor", "min_edit_role": "editor", "public_exposure": "public" }
+          },
+          {
+            "key": "plan_caption",
+            "label": "Drawing Caption & Scale",
+            "type": "text",
+            "max_chars": 160,
+            "acl": { "min_view_role": "editor", "min_edit_role": "editor", "public_exposure": "public" }
+          },
+          {
+            "key": "gallery",
+            "label": "Photographic Sequence",
+            "type": "gallery",
+            "media_kind": "image",
+            "max_items": 24,
+            "acl": { "min_view_role": "editor", "min_edit_role": "editor", "public_exposure": "public" }
+          },
+          {
+            "key": "gallery_captions",
+            "label": "Sequence Captions (One per Line)",
+            "type": "textarea",
+            "max_chars": 2000,
+            "acl": { "min_view_role": "editor", "min_edit_role": "editor", "public_exposure": "public" }
+          }
+        ]
+      }
+    ]
+  },
+  "options": [
+    {
+      "key": "studio_tagline",
+      "label": "Studio Philosophy Statement",
+      "type": "text",
+      "public": true,
+      "translatable": true,
+      "max_chars": 240,
+      "default": "Architecture shaped by daylight, local stone, and quiet proportion."
+    },
+    {
+      "key": "consultation_cta",
+      "label": "Consultation CTA Link",
+      "type": "link",
+      "public": true,
+      "default": {
+        "url": "/practice#contact",
+        "label": "Arrange a Studio Consultation",
+        "new_tab": false,
+        "nofollow": false
+      }
+    },
+    {
+      "key": "studio_email",
+      "label": "Studio Contact Email",
+      "type": "text",
+      "public": true,
+      "max_chars": 120,
+      "default": "studio@kienarchitects.vn"
+    },
+    {
+      "key": "studio_phone",
+      "label": "Studio Telephone",
+      "type": "text",
+      "public": true,
+      "max_chars": 60,
+      "default": "+84 24 3718 9045"
+    },
+    {
+      "key": "studio_hanoi_address",
+      "label": "Hanoi Atelier Address",
+      "type": "textarea",
+      "public": true,
+      "translatable": true,
+      "max_chars": 200,
+      "default": "18 Dang Thai Mai, Quang An\nTay Ho District, Hanoi, Vietnam"
+    },
+    {
+      "key": "studio_hcmc_address",
+      "label": "Ho Chi Minh City Studio Address",
+      "type": "textarea",
+      "public": true,
+      "translatable": true,
+      "max_chars": 200,
+      "default": "42 Xuan Thuy, Thao Dien\nThu Duc City, Ho Chi Minh City, Vietnam"
+    },
+    {
+      "key": "footer_summary",
+      "label": "Footer Studio Bio",
+      "type": "textarea",
+      "public": true,
+      "translatable": true,
+      "max_chars": 280,
+      "default": "Architecture of quiet permanence, grounded in local craft, natural light, and tactile materiality."
+    },
+    {
+      "key": "footer_attribution",
+      "label": "Footer Attribution",
+      "type": "text",
+      "public": true,
+      "translatable": true,
+      "max_chars": 120,
+      "default": "Powered by OpenDash CMS"
+    }
+  ],
+  "assets": [
+    "assets/fonts/FONT-LICENSES.txt",
+    "assets/fonts/eb-garamond-latin-ext-italic-400-02.woff2",
+    "assets/fonts/eb-garamond-latin-italic-400-03.woff2",
+    "assets/fonts/eb-garamond-vietnamese-italic-400-01.woff2",
+    "assets/fonts/work-sans-latin-ext-normal-400-02.woff2",
+    "assets/fonts/work-sans-latin-normal-400-03.woff2",
+    "assets/fonts/work-sans-vietnamese-normal-400-01.woff2",
+    "assets/screenshot.webp",
+    "assets/site.mjs",
+    "assets/style.css"
+  ],
+  "styles": [
+    {
+      "handle": "kien-architects-style",
+      "src": "assets/style.css",
+      "conditions": ["all"]
+    }
+  ],
+  "scripts": [
+    {
+      "handle": "kien-architects-site",
+      "src": "assets/site.mjs",
+      "location": "footer",
+      "strategy": "defer",
+      "module": true,
+      "conditions": ["all"]
+    }
+  ]
+}

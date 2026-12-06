@@ -4,23 +4,24 @@ Official collection of **10 showcase and demo themes** (`Theme Format V1` + `Sit
 
 - **Authoring Guide & Rules:** [AGENTS.md](AGENTS.md)
 - **Theme Package Layout:** [themes/README.md](themes/README.md)
+- **Demo Blueprints Layout:** [blueprints/README.md](blueprints/README.md)
 - **Full 10-Theme & 46-Screen Stitch Catalog:** [docs/2026-12-06-ten-stitch-demo-themes.md](docs/2026-12-06-ten-stitch-demo-themes.md)
 - **Upstream CMS Research Record:** [docs/research/2026-12-06-ten-stitch-demo-themes.md](https://github.com/thientran2359/opendash-cms/blob/main/docs/research/2026-12-06-ten-stitch-demo-themes.md)
 
 ## Showcase Themes Catalog (10 Themes · 46 Screens)
 
-| # | Theme Slug | Brand & Niche | Visual Style | Stitch Project | Screens | Target Demo Subdomain | Status |
+| # | Theme Package & Blueprint | Brand & Niche | Visual Style | Stitch Project | Screens | Target Demo Subdomain | Status |
 | :-: | :--- | :--- | :--- | :--- | :-: | :--- | :-: |
-| 01 | `themes/kuro-studio` | **Kuro Studio** *(Creative / Digital Agency)* | Dark Neo-Editorial Bold | [OpenDash Demo 01 — Kuro Studio](https://stitch.google.com/projects/11982019684652416991) | 5 | `theme-kuro-studio.opendashcms.com` | `Planned` |
-| 02 | `themes/kien-architects` | **Kien Architects** *(Architecture & Interior)* | Scandinavian Soft Minimal | [OpenDash Demo 02 — Kien Architects](https://stitch.google.com/projects/6956924823896340367) | 5 | `theme-kien-architects.opendashcms.com` | `Planned` |
-| 03 | `themes/ember-hearth` | **Ember & Hearth** *(Bistro & Roastery)* | Warm Vintage Craft | [OpenDash Demo 03 — Ember & Hearth](https://stitch.google.com/projects/1291716825367263950) | 4 | `theme-ember-hearth.opendashcms.com` | `Planned` |
-| 04 | `themes/suong-mai-retreat` | **Suong Mai Retreat** *(Boutique Resort)* | Quiet Luxury Cinematic | [OpenDash Demo 04 — Suong Mai Retreat](https://stitch.google.com/projects/16289459773236965838) | 4 | `theme-suong-mai-retreat.opendashcms.com` | `Planned` |
-| 05 | `themes/the-meridian` | **The Meridian** *(Online Magazine)* | Print Broadsheet | [OpenDash Demo 05 — The Meridian](https://stitch.google.com/projects/16289459773236967391) | 5 | `theme-the-meridian.opendashcms.com` | `Planned` |
-| 06 | `themes/maison-living` | **Maison Living** *(Architectural Real Estate)* | Architectural Estate | [OpenDash Demo 06 — Maison Living](https://stitch.google.com/projects/5470401658833126256) | 5 | `theme-maison-living.opendashcms.com` | `Planned` |
-| 07 | `themes/aura-dental` | **Aura Dental** *(Dental & Wellness Clinic)* | Pastel Consumer Health | [OpenDash Demo 07 — Aura Dental](https://stitch.google.com/projects/4389192139440451050) | 5 | `theme-aura-dental.opendashcms.com` | `Planned` |
-| 08 | `themes/shift-summit` | **SHIFT Summit 2026** *(Design & AI Conference)* | Vibrant Swiss-Graphic Dark | [OpenDash Demo 08 — SHIFT Summit 2026](https://stitch.google.com/projects/12128186445854804228) | 4 | `theme-shift-summit.opendashcms.com` | `Planned` |
-| 09 | `themes/moc-da-objects` | **Moc & Da Objects** *(Furniture Showroom)* | Swiss Grid / Japandi | [OpenDash Demo 09 — Moc & Da Objects](https://stitch.google.com/projects/18243047151958050795) | 4 | `theme-moc-da-objects.opendashcms.com` | `Planned` |
-| 10 | `themes/vanguard-legal` | **Vanguard Legal** *(Corporate Law & Advisory)* | Editorial Authority Corporate | [OpenDash Demo 10 — Vanguard Legal](https://stitch.google.com/projects/7699819695484057375) | 5 | `theme-vanguard-legal.opendashcms.com` | `Planned` |
+| 01 | [`themes/kuro-studio`](themes/kuro-studio/README.md) · [`blueprint`](blueprints/kuro-studio/blueprint.json) | **Kuro Studio** *(Creative / Digital Agency)* | Dark Neo-Editorial Bold | [OpenDash Demo 01 — Kuro Studio](https://stitch.google.com/projects/11982019684652416991) | 5 | `theme-kuro-studio.opendashcms.com` | `Ready` |
+| 02 | [`themes/kien-architects`](themes/kien-architects/README.md) · [`blueprint`](blueprints/kien-architects/blueprint.json) | **Kien Architects** *(Architecture & Interior)* | Scandinavian Soft Minimal | [OpenDash Demo 02 — Kien Architects](https://stitch.google.com/projects/6956924823896340367) | 5 | `theme-kien-architects.opendashcms.com` | `Ready` |
+| 03 | [`themes/ember-hearth`](themes/ember-hearth/README.md) · [`blueprint`](blueprints/ember-hearth/blueprint.json) | **Ember & Hearth** *(Bistro & Roastery)* | Warm Vintage Craft | [OpenDash Demo 03 — Ember & Hearth](https://stitch.google.com/projects/1291716825367263950) | 4 | `theme-ember-hearth.opendashcms.com` | `Ready` |
+| 04 | [`themes/suong-mai-retreat`](themes/suong-mai-retreat/README.md) · [`blueprint`](blueprints/suong-mai-retreat/blueprint.json) | **Suong Mai Retreat** *(Boutique Resort)* | Quiet Luxury Cinematic | [OpenDash Demo 04 — Suong Mai Retreat](https://stitch.google.com/projects/16289459773236965838) | 4 | `theme-suong-mai-retreat.opendashcms.com` | `Ready` |
+| 05 | [`themes/the-meridian`](themes/the-meridian/README.md) · [`blueprint`](blueprints/the-meridian/blueprint.json) | **The Meridian** *(Online Magazine)* | Print Broadsheet | [OpenDash Demo 05 — The Meridian](https://stitch.google.com/projects/16289459773236967391) | 5 | `theme-the-meridian.opendashcms.com` | `Ready` |
+| 06 | [`themes/maison-living`](themes/maison-living/README.md) · [`blueprint`](blueprints/maison-living/blueprint.json) | **Maison Living** *(Architectural Real Estate)* | Architectural Estate | [OpenDash Demo 06 — Maison Living](https://stitch.google.com/projects/5470401658833126256) | 5 | `theme-maison-living.opendashcms.com` | `Ready` |
+| 07 | [`themes/aura-dental`](themes/aura-dental/README.md) · [`blueprint`](blueprints/aura-dental/blueprint.json) | **Aura Dental** *(Dental & Wellness Clinic)* | Pastel Consumer Health | [OpenDash Demo 07 — Aura Dental](https://stitch.google.com/projects/4389192139440451050) | 5 | `theme-aura-dental.opendashcms.com` | `Ready` |
+| 08 | [`themes/shift-summit`](themes/shift-summit/README.md) · [`blueprint`](blueprints/shift-summit/blueprint.json) | **SHIFT Summit 2026** *(Design & AI Conference)* | Vibrant Swiss-Graphic Dark | [OpenDash Demo 08 — SHIFT Summit 2026](https://stitch.google.com/projects/12128186445854804228) | 4 | `theme-shift-summit.opendashcms.com` | `Ready` |
+| 09 | [`themes/moc-da-objects`](themes/moc-da-objects/README.md) · [`blueprint`](blueprints/moc-da-objects/blueprint.json) | **Moc & Da Objects** *(Furniture Showroom)* | Swiss Grid / Japandi | [OpenDash Demo 09 — Moc & Da Objects](https://stitch.google.com/projects/18243047151958050795) | 4 | `theme-moc-da-objects.opendashcms.com` | `Ready` |
+| 10 | [`themes/vanguard-legal`](themes/vanguard-legal/README.md) · [`blueprint`](blueprints/vanguard-legal/blueprint.json) | **Vanguard Legal** *(Corporate Law & Advisory)* | Editorial Authority Corporate | [OpenDash Demo 10 — Vanguard Legal](https://stitch.google.com/projects/7699819695484057375) | 5 | `theme-vanguard-legal.opendashcms.com` | `Ready` |
 
 ## Repository Structure
 
@@ -32,21 +33,26 @@ opendash-themes/
 │   └── 2026-12-06-ten-stitch-demo-themes.md   # 10-project, 46-screen Stitch manifest & V1 mapping
 ├── themes/
 │   ├── README.md                              # Per-theme Theme Format V1 structure
-│   └── <slug>/                                # Self-contained theme package + blueprint.json + seed-media/
+│   └── <slug>/                                # Pure Theme Format V1 package (check & pack ready)
+├── blueprints/
+│   ├── README.md                              # Reproducible demo SiteBlueprintV1 structure
+│   └── <slug>/                                # blueprint.json + seed-media/ assets
 └── dist/                                      # (.gitignore) Packed <slug>.zip release bundles
 ```
 
 ## Quickstart (Local Authoring, Preview & Packaging)
 
-Each theme lives under `themes/<slug>/` and compiles/runs against the single-binary `opendash` CLI from [OpenDash CMS](https://github.com/thientran2359/opendash-cms):
+Each pure theme lives under `themes/<slug>/` with its matching demo seed dataset under `blueprints/<slug>/`, and runs against the single-binary `opendash` CLI from [OpenDash CMS](https://github.com/thientran2359/opendash-cms):
 
 ```bash
 # 1. Validate Theme Format V1 manifest, templates, blocks, and security gates
 opendash check theme themes/<slug>
 
-# 2. Seed and boot an isolated local preview (use a temporary site root and ephemeral port)
-opendash seed --site-root /tmp/preview-<slug> --blueprint themes/<slug>/blueprint.json
-opendash serve --site-root /tmp/preview-<slug> --port 18810 --dev --dev-theme themes/<slug>
+# 2. Initialize an isolated site, mount themes/<slug>/, seed blueprints/<slug>/blueprint.json, and serve
+opendash --site runtime/<slug> init --port 18810 --origin http://127.0.0.1:18810 --force
+cp -r themes/<slug> runtime/<slug>/themes/<slug>
+opendash --site runtime/<slug> blueprint apply blueprints/<slug>/blueprint.json --assets-dir blueprints/<slug> --mode upsert
+opendash --site runtime/<slug> serve --port 18810
 
 # 3. Package a clean distributable archive (re-validate the packed archive before upload)
 opendash pack theme themes/<slug> --out dist/<slug>.zip

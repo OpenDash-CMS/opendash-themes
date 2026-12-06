@@ -1,0 +1,151 @@
+{
+  "schema_version": 1,
+  "title": "Special Editorial Dossier Band",
+  "category": "editorial",
+  "description": "High-contrast dark broadsheet band featuring a 3-column essay series showcase.",
+  "blocks": [
+    {
+      "id": "pat-dossier-sec",
+      "block_id": "core/section",
+      "props": {
+        "tag": "section",
+        "content_width": "boxed",
+        "surface": "contrast",
+        "spacing_y": "lg",
+        "text_scheme": "light"
+      },
+      "children": [
+        {
+          "id": "pat-dossier-head-row",
+          "block_id": "core/row",
+          "props": {
+            "columns": 2,
+            "gap": 24,
+            "v_align": "end",
+            "h_align": "between"
+          },
+          "children": [
+            {
+              "id": "pat-dossier-head-col-1",
+              "block_id": "core/column",
+              "props": { "span": 8 },
+              "children": [
+                {
+                  "id": "pat-dossier-eyebrow",
+                  "block_id": "core/badge",
+                  "props": {
+                    "text": "SPECIAL EDITORIAL DOSSIER",
+                    "variant": "eyebrow",
+                    "tone": "contrast"
+                  }
+                },
+                {
+                  "id": "pat-dossier-title",
+                  "block_id": "core/heading",
+                  "props": {
+                    "level": "h2",
+                    "text": "SERIES: ARCHITECTURE OF DAILY WORK",
+                    "size": "3xl"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "pat-dossier-head-col-2",
+              "block_id": "core/column",
+              "props": { "span": 4, "text_align": "end" },
+              "children": [
+                {
+                  "id": "pat-dossier-cta",
+                  "block_id": "core/button",
+                  "props": {
+                    "link_source": "custom",
+                    "cta": { "url": "/posts", "label": "View Full Dossier →", "new_tab": false, "nofollow": false },
+                    "variant": "link"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pat-dossier-grid",
+          "block_id": "core/row",
+          "props": {
+            "columns": 3,
+            "gap": 24,
+            "v_align": "stretch"
+          },
+          "children": [
+            {
+              "id": "pat-dossier-c1",
+              "block_id": "core/column",
+              "props": { "span": 4 },
+              "children": [
+                {
+                  "id": "pat-dossier-c1-badge",
+                  "block_id": "core/badge",
+                  "props": { "text": "PART 01 · WORKSPACES", "variant": "eyebrow", "tone": "contrast" }
+                },
+                {
+                  "id": "pat-dossier-c1-title",
+                  "block_id": "core/heading",
+                  "props": { "level": "h3", "text": "The Return of the North-Lit Drafting Room", "size": "xl" }
+                },
+                {
+                  "id": "pat-dossier-c1-text",
+                  "block_id": "core/text",
+                  "props": { "content": "<p>Why contemporary industrial studios are trading open-plan glass towers for sawtooth roofs and diffused daylight.</p>", "font_size": "sm" }
+                }
+              ]
+            },
+            {
+              "id": "pat-dossier-c2",
+              "block_id": "core/column",
+              "props": { "span": 4 },
+              "children": [
+                {
+                  "id": "pat-dossier-c2-badge",
+                  "block_id": "core/badge",
+                  "props": { "text": "PART 02 · TOOLS", "variant": "eyebrow", "tone": "contrast" }
+                },
+                {
+                  "id": "pat-dossier-c2-title",
+                  "block_id": "core/heading",
+                  "props": { "level": "h3", "text": "Interfaces That Age Without Friction", "size": "xl" }
+                },
+                {
+                  "id": "pat-dossier-c2-text",
+                  "block_id": "core/text",
+                  "props": { "content": "<p>Examining twenty-year-old command-line utilities and hardware switches that still outperform modern touchscreens.</p>", "font_size": "sm" }
+                }
+              ]
+            },
+            {
+              "id": "pat-dossier-c3",
+              "block_id": "core/column",
+              "props": { "span": 4 },
+              "children": [
+                {
+                  "id": "pat-dossier-c3-badge",
+                  "block_id": "core/badge",
+                  "props": { "text": "PART 03 · CIVIC", "variant": "eyebrow", "tone": "contrast" }
+                },
+                {
+                  "id": "pat-dossier-c3-title",
+                  "block_id": "core/heading",
+                  "props": { "level": "h3", "text": "Public Workshops in an Era of Remote Labor", "size": "xl" }
+                },
+                {
+                  "id": "pat-dossier-c3-text",
+                  "block_id": "core/text",
+                  "props": { "content": "<p>How municipal tool libraries and shared print shops are anchoring neighborhood economies across Europe.</p>", "font_size": "sm" }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

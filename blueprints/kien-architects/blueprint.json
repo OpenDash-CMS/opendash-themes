@@ -1,0 +1,1289 @@
+{
+  "blueprint_version": 1,
+  "site": {
+    "title": "Kien Architects",
+    "tagline": "Architecture shaped by daylight, local stone, and quiet proportion.",
+    "timezone": "Asia/Ho_Chi_Minh"
+  },
+  "theme": {
+    "activate": "folder:kien-architects",
+    "options": {
+      "studio_tagline": "Architecture shaped by daylight, local stone, and quiet proportion.",
+      "consultation_cta": {
+        "url": "/practice#contact",
+        "label": "Arrange a Studio Consultation",
+        "new_tab": false,
+        "nofollow": false
+      },
+      "studio_email": "studio@kienarchitects.vn",
+      "studio_phone": "+84 24 3718 9045",
+      "studio_hanoi_address": "18 Dang Thai Mai, Quang An\nTay Ho District, Hanoi, Vietnam",
+      "studio_hcmc_address": "42 Xuan Thuy, Thao Dien\nThu Duc City, Ho Chi Minh City, Vietnam",
+      "footer_summary": "Architecture of quiet permanence, grounded in local craft, natural light, and tactile materiality.",
+      "footer_attribution": "Powered by OpenDash CMS"
+    }
+  },
+  "reading": {
+    "home_page_slug": "home"
+  },
+  "media": [
+    {
+      "key": "courtyard_hero",
+      "file": "seed-media/img-03.webp",
+      "title": "Courtyard House IV — East Gallery Corridor",
+      "alt": "Sunlit minimalist corridor framed by rammed earth wall, vertical timber screen, and oak bench"
+    },
+    {
+      "key": "courtyard_louver",
+      "file": "seed-media/img-04.webp",
+      "title": "Courtyard House IV — Timber Louver Study",
+      "alt": "Vertical solid timber slats casting warm late-afternoon shadows across textured rammed earth"
+    },
+    {
+      "key": "lotus_pavilion",
+      "file": "seed-media/img-07.webp",
+      "title": "Lotus Pond Pavilion — Exterior Elevation",
+      "alt": "Timber and terracotta pavilion framing a calm lily pond and tropical garden courtyard"
+    },
+    {
+      "key": "kyoto_threshold",
+      "file": "seed-media/img-08.webp",
+      "title": "Moss Threshold Sanctuary — Entrance Gate",
+      "alt": "Charred timber pavilion entrance with translucent shoji sliding screen over mossy stone path"
+    },
+    {
+      "key": "ridge_chapel",
+      "file": "seed-media/img-10.webp",
+      "title": "Chapel on the Ridge — Timber Rib Interior",
+      "alt": "Curved laminated timber ribs framing misty mountain valley views through a tall glass gable"
+    },
+    {
+      "key": "riverfront_library",
+      "file": "seed-media/img-11.webp",
+      "title": "Riverfront Cultural Library — Reading Hall",
+      "alt": "Double-height timber-screened cultural library overlooking a river with warm oak study tables"
+    },
+    {
+      "key": "courtyard_joinery",
+      "file": "seed-media/img-13.webp",
+      "title": "Oak Mortise and Tenon Joinery",
+      "alt": "Precision hand-fitted pale oak timber mortise-and-tenon joint without visible metal fasteners"
+    },
+    {
+      "key": "courtyard_pool",
+      "file": "seed-media/img-14.webp",
+      "title": "Courtyard House IV — Reflection Court",
+      "alt": "Limestone courtyard terrace and quiet water basin shaded by a slatted timber canopy"
+    },
+    {
+      "key": "material_lime_teak",
+      "file": "seed-media/img-15.webp",
+      "title": "Lime Plaster, Stone Ashlar and Reclaimed Teak",
+      "alt": "Hand-troweled lime plaster meeting limestone blocks and a weathered reclaimed teak beam"
+    },
+    {
+      "key": "courtyard_plan",
+      "file": "seed-media/img-18.webp",
+      "title": "Courtyard House IV — Ground Plan and Material Samples",
+      "alt": "Architectural floor plan and cross-section drawing on timber studio desk beside clay and stone swatches"
+    },
+    {
+      "key": "stone_garden_wall",
+      "file": "seed-media/img-19.webp",
+      "title": "Dry-Stacked Basalt Garden Enclosure",
+      "alt": "Volcanic basalt garden wall crowned with mossy terracotta tiles amid ferns and mist"
+    },
+    {
+      "key": "studio_workbench",
+      "file": "seed-media/img-21.webp",
+      "title": "Hanoi Atelier — Architectural Scale Models",
+      "alt": "Architectural basswood scale models arranged across a sunlit studio workbench beside tall steel windows"
+    },
+    {
+      "key": "material_earth",
+      "file": "seed-media/img-22.webp",
+      "title": "Stratified Rammed Laterite Earth Wall",
+      "alt": "Warm layered mineral textures of compacted rammed laterite earth meeting an oak doorway"
+    },
+    {
+      "key": "material_basalt",
+      "file": "seed-media/img-23.webp",
+      "title": "Hand-Split Ninh Binh Basalt Slab",
+      "alt": "Honed charcoal basalt architectural stone sample resting on natural limestone paper"
+    },
+    {
+      "key": "principal_minh",
+      "file": "seed-media/img-25.webp",
+      "title": "Minh Nguyen — Founding Principal",
+      "alt": "Architect Minh Nguyen seated beside architectural drawings and study models in the Hanoi studio"
+    },
+    {
+      "key": "principal_linh",
+      "file": "seed-media/img-26.webp",
+      "title": "Linh Tran — Design Director",
+      "alt": "Architect Linh Tran standing with material sketchbooks amid timber shelving in the Ho Chi Minh City studio"
+    },
+    {
+      "key": "bamboo_retreat",
+      "file": "seed-media/img-29.webp",
+      "title": "Forest Cedar Retreat — Garden Pavilion",
+      "alt": "Charred cedar timber pavilion set quietly against lush green forest slopes and gravel court"
+    }
+  ],
+  "contact_forms": [
+    {
+      "slug": "commission-inquiry",
+      "title": "Architectural Commission Inquiry",
+      "status": "active",
+      "schema": {
+        "version": 1,
+        "reply_to_field": "email",
+        "fields": [
+          {
+            "key": "full_name",
+            "label": "Full Name",
+            "kind": "text",
+            "required": true,
+            "placeholder": "Nguyen Minh Tuan"
+          },
+          {
+            "key": "email",
+            "label": "Email Address",
+            "kind": "email",
+            "required": true,
+            "placeholder": "name@example.com"
+          },
+          {
+            "key": "project_typology",
+            "label": "Commission Typology",
+            "kind": "select",
+            "required": true,
+            "options": [
+              "Private Residence",
+              "Hospitality & Retreat",
+              "Cultural & Civic Pavilion",
+              "Adaptive Reuse"
+            ]
+          },
+          {
+            "key": "site_location",
+            "label": "Site Location",
+            "kind": "text",
+            "required": true,
+            "placeholder": "City, region, or terrain"
+          },
+          {
+            "key": "brief",
+            "label": "Project Scope & Schedule",
+            "kind": "textarea",
+            "required": true,
+            "placeholder": "Describe site context, target floor area, and preferred timeline."
+          }
+        ]
+      }
+    }
+  ],
+  "terms": [
+    {
+      "taxonomy": "project_type",
+      "slug": "residential",
+      "name": "Residential"
+    },
+    {
+      "taxonomy": "project_type",
+      "slug": "cultural",
+      "name": "Cultural"
+    },
+    {
+      "taxonomy": "project_type",
+      "slug": "hospitality",
+      "name": "Hospitality"
+    },
+    {
+      "taxonomy": "category",
+      "slug": "material-research",
+      "name": "Material Research"
+    },
+    {
+      "taxonomy": "category",
+      "slug": "passive-design",
+      "name": "Passive Design"
+    },
+    {
+      "taxonomy": "category",
+      "slug": "field-notes",
+      "name": "Field Notes"
+    }
+  ],
+  "entries": [
+    {
+      "content_type": "project",
+      "slug": "courtyard-house-iv",
+      "title": "Courtyard House IV",
+      "status": "published",
+      "excerpt": "Timber and rammed-earth residence organized around a shaded reflection court and filtered tropical daylight.",
+      "fields": {
+        "location": "Tay Ho, Hanoi",
+        "year": "2024",
+        "area": "420 m²",
+        "materials": "Rammed laterite earth, Ninh Binh basalt, reclaimed teak, hydrated lime plaster",
+        "subtitle": "Quietude carved from highland earth and filtered tropical daylight.",
+        "plan_drawing": "$media:courtyard_plan",
+        "plan_caption": "Ground Floor Plan, Longitudinal Courtyard Section & Material Swatch Board · Scale 1:100",
+        "gallery": [
+          "$media:courtyard_louver",
+          "$media:courtyard_pool",
+          "$media:courtyard_joinery",
+          "$media:material_lime_teak"
+        ],
+        "gallery_captions": "Timber louver screen modulating western afternoon glare along the east gallery\nCentral reflection court cooling cross-breezes through deep shaded eaves\nHand-cut oak mortise-and-tenon joinery detailed without exposed fasteners\nHand-troweled lime wash plaster meeting weathered teak threshold framing",
+        "featured_image": "$media:courtyard_hero",
+        "body": "<p>Set along a quiet lane near West Lake, Courtyard House IV turns inward around a rainwater reflection basin and planted cedar canopy. Rather than sealing the dwelling behind glazed curtain walls, twin parallel galleries in compacted laterite earth and slatted teak moderate Hanoi's humid summers through stack ventilation and deep roof overhangs.</p><h2>Spatial Sequence &amp; Daylighting</h2><p>Entry occurs along a compressed stone threshold before opening to the sunlit east gallery corridor. Vertical timber louvers filter low western sun across lime-washed walls, allowing natural light to trace the passing hours without heat gain.</p><h2>Thermal Mass &amp; Joinery</h2><p>Load-bearing basalt plinths elevate timber posts above seasonal monsoon moisture. Every interior partition employs dry-fitted oak mortise-and-tenon joints finished in matte tung oil, permitting disassembly and gentle repair over generations.</p>"
+      },
+      "terms": [
+        {
+          "taxonomy": "project_type",
+          "slug": "residential"
+        }
+      ]
+    },
+    {
+      "content_type": "project",
+      "slug": "lotus-pond-pavilion",
+      "title": "Lotus Pond Pavilion",
+      "status": "published",
+      "excerpt": "Open-sided timber hospitality pavilion hovering lightly over an existing lotus basin in Hue.",
+      "fields": {
+        "location": "Hue, Vietnam",
+        "year": "2024",
+        "area": "680 m²",
+        "materials": "Reclaimed ironwood, handmade terracotta tile, dressed grey granite",
+        "subtitle": "Elevated eaves and calm water cooling beneath monsoon skies.",
+        "featured_image": "$media:lotus_pavilion",
+        "body": "<p>Designed for a family-run tea and botanical garden outside Hue, Lotus Pond Pavilion extends three slender timber wings above restored irrigation ponds. Deep cantilevered eaves shield woven-screen dining terraces from torrential autumn rain while framing uninterrupted reflections across the water.</p><p>Granite stepping piers replace continuous concrete foundations, letting lotus rhizomes and pond ecology circulate freely beneath the floor plane.</p>"
+      },
+      "terms": [
+        {
+          "taxonomy": "project_type",
+          "slug": "hospitality"
+        }
+      ]
+    },
+    {
+      "content_type": "project",
+      "slug": "moss-threshold-sanctuary",
+      "title": "Moss Threshold Sanctuary",
+      "status": "published",
+      "excerpt": "Intimate charred-cedar guest house nestled beneath misty pines in the Da Lat highlands.",
+      "fields": {
+        "location": "Da Lat, Lam Dong",
+        "year": "2023",
+        "area": "310 m²",
+        "materials": "Charred cedar siding, mossy highland granite, handmade paper screens",
+        "subtitle": "Compressed mountain threshold leading from pine forest into warm hearth.",
+        "featured_image": "$media:kyoto_threshold",
+        "body": "<p>Perched on a sloped pine clearing at 1,500 meters elevation, Moss Threshold Sanctuary explores seasonal mist through charred cedar facades and deep stone steps. Translucent sliding screens diffuse soft highland overcast into the living hall while retaining hearth warmth after dusk.</p>"
+      },
+      "terms": [
+        {
+          "taxonomy": "project_type",
+          "slug": "residential"
+        }
+      ]
+    },
+    {
+      "content_type": "project",
+      "slug": "chapel-on-the-ridge",
+      "title": "Chapel on the Ridge",
+      "status": "published",
+      "excerpt": "Contemplative timber-ribbed highland chapel framing morning clouds above the Hoang Lien range.",
+      "fields": {
+        "location": "Sapa, Lao Cai",
+        "year": "2023",
+        "area": "240 m²",
+        "materials": "Curved pine ribs, cleaved local slate, low-iron structural glass",
+        "subtitle": "Rhythmic structural timber ribs opening silently toward valley horizon.",
+        "featured_image": "$media:ridge_chapel",
+        "body": "<p>Built by village carpenters with curved laminated pine ribs, Chapel on the Ridge anchors a small mountain trail overlooking terraced rice valleys. Simple slatted benches trace the nave toward a full-height gable window where drifting valley clouds serve as the sole altarpiece.</p>"
+      },
+      "terms": [
+        {
+          "taxonomy": "project_type",
+          "slug": "cultural"
+        }
+      ]
+    },
+    {
+      "content_type": "project",
+      "slug": "riverfront-cultural-library",
+      "title": "Riverfront Cultural Library",
+      "status": "published",
+      "excerpt": "Civic reading hall and community archive bathed in diffused northern river daylight.",
+      "fields": {
+        "location": "Da Nang, Vietnam",
+        "year": "2022",
+        "area": "1,450 m²",
+        "materials": "Cross-laminated timber, acoustic oak shelving, pale limestone louvers",
+        "subtitle": "A democratic timber reading room suspended quietly above the Han River.",
+        "featured_image": "$media:riverfront_library",
+        "body": "<p>Conceived as a calm civic living room, Riverfront Cultural Library pairs double-height oak book stacks with wide communal study tables facing the water. Exterior stone fins bounce harsh afternoon glare onto warm timber ceilings, delivering uniform reading illumination with minimal artificial lighting.</p>"
+      },
+      "terms": [
+        {
+          "taxonomy": "project_type",
+          "slug": "cultural"
+        }
+      ]
+    },
+    {
+      "content_type": "project",
+      "slug": "forest-cedar-retreat",
+      "title": "Forest Cedar Retreat",
+      "status": "published",
+      "excerpt": "Restorative hillside retreat composed of charred timber pavilions and dry gravel gardens.",
+      "fields": {
+        "location": "Ba Vi, Hanoi",
+        "year": "2022",
+        "area": "540 m²",
+        "materials": "Charred cedar, river stone plinths, woven bamboo ceilings",
+        "subtitle": "Quiet woodland lodges stepped gently across existing contours.",
+        "featured_image": "$media:bamboo_retreat",
+        "body": "<p>Tucked into secondary forest foothills west of Hanoi, Forest Cedar Retreat replaces heavy retaining walls with stepped dry-stone plinths that preserve surface tree roots and natural stormwater channels. Guests move between bathhouse, library, and sleeping quarters along covered timber verandas.</p>"
+      },
+      "terms": [
+        {
+          "taxonomy": "project_type",
+          "slug": "hospitality"
+        }
+      ]
+    },
+    {
+      "content_type": "post",
+      "slug": "breathing-lime-and-weathered-timber",
+      "title": "Breathing Lime Walls in Monsoon Climates",
+      "status": "published",
+      "excerpt": "Why vapor-permeable slaked lime plaster outperforms synthetic acrylic coatings across humid Southeast Asian seasons.",
+      "fields": {
+        "featured_image": "$media:material_lime_teak",
+        "body": "<p>Across coastal and delta provinces, sealed synthetic paints inevitably blister once summer humidity climbs above eighty-five percent. In our studio mockups, three-coat slaked lime mixed with crushed limestone aggregate absorbs daytime condensation and releases it gently at night.</p><p>Rather than hiding time, mineral lime records monsoon rain patterns and afternoon shadows in subtle tonal shifts across weathered teak frames.</p>"
+      },
+      "terms": [
+        {
+          "taxonomy": "category",
+          "slug": "material-research"
+        }
+      ]
+    },
+    {
+      "content_type": "post",
+      "slug": "tactile-basalt-thermal-mass",
+      "title": "Thermal Mass & Hand-Split Basalt Thresholds",
+      "status": "published",
+      "excerpt": "Quarry observations on dark volcanic basalt, barefoot traction during wet seasons, and solar heat absorption.",
+      "fields": {
+        "featured_image": "$media:material_basalt",
+        "body": "<p>Hand-split Ninh Binh basalt provides natural slip resistance along open verandas where rain blows diagonally beneath roof overhangs. When shaded behind deep louvers, dense basalt floors act as passive cooling reservoirs throughout mid-afternoon peak heat.</p>"
+      },
+      "terms": [
+        {
+          "taxonomy": "category",
+          "slug": "passive-design"
+        }
+      ]
+    },
+    {
+      "content_type": "post",
+      "slug": "quiet-joinery-without-steel",
+      "title": "Timber Joinery Without Exposed Steel Hardware",
+      "status": "published",
+      "excerpt": "Field notes from northern joinery workshops detailing wedged mortise-and-tenon assemblies.",
+      "fields": {
+        "featured_image": "$media:courtyard_joinery",
+        "body": "<p>Concealed steel brackets corrode silently in humid coastal air and split timber grains when wood swells during wet months. Traditional draw-bored oak pins allow structural members to tighten gradually as timber seasons, yielding silent spans free of metallic fatigue.</p>"
+      },
+      "terms": [
+        {
+          "taxonomy": "category",
+          "slug": "material-research"
+        }
+      ]
+    },
+    {
+      "content_type": "post",
+      "slug": "layered-earth-pavilion-studies",
+      "title": "Stratified Laterite Earth & Seasonal Rain Gardens",
+      "status": "published",
+      "excerpt": "Documenting compaction lifts and natural iron-oxide variation in local highland soil walls.",
+      "fields": {
+        "featured_image": "$media:material_earth",
+        "body": "<p>Every lift inside wooden formwork records the exact quarry vein and moisture content on the day of tamping. Stabilized only with six percent natural lime, interior earth walls regulate indoor relative humidity to near-ideal comfort without mechanical dehumidifiers.</p>"
+      },
+      "terms": [
+        {
+          "taxonomy": "category",
+          "slug": "field-notes"
+        }
+      ]
+    },
+    {
+      "content_type": "post",
+      "slug": "moss-stone-garden-enclosures",
+      "title": "Dry-Stacked Basalt Walls & Evaporative Courtyards",
+      "status": "published",
+      "excerpt": "How porous perimeter masonry cools incoming urban breezes before they reach living rooms.",
+      "fields": {
+        "featured_image": "$media:stone_garden_wall",
+        "body": "<p>Mortarless stone garden walls encourage fern and moss colonization along damp shaded joints. As prevailing southerly breezes pass across damp moss surfaces and shallow reflection basins, ambient air drops measurably before entering sleeping quarters.</p>"
+      },
+      "terms": [
+        {
+          "taxonomy": "category",
+          "slug": "passive-design"
+        }
+      ]
+    },
+    {
+      "content_type": "post",
+      "slug": "model-making-before-drawings",
+      "title": "Working in Basswood & Clay Before Drafting Lines",
+      "status": "published",
+      "excerpt": "Why physical 1:50 daylight study models remain central to our schematic design reviews in Hanoi.",
+      "fields": {
+        "featured_image": "$media:studio_workbench",
+        "body": "<p>Screen renderings rarely capture how monsoon overcast wraps around a deep timber eave. Placing raw basswood and plaster models outdoors in real morning sun lets clients and craftspeople test shadow angles directly with their own eyes before a single structural detail is issued.</p>"
+      },
+      "terms": [
+        {
+          "taxonomy": "category",
+          "slug": "field-notes"
+        }
+      ]
+    },
+    {
+      "content_type": "page",
+      "slug": "home",
+      "title": "Home",
+      "status": "published",
+      "excerpt": "Architecture of quiet permanence, shaped by tropical daylight and regional stone craft.",
+      "page_layout_key": "landing",
+      "builder_blocks": [
+        {
+          "id": "home-hero",
+          "block_id": "kien-architects/hero-project",
+          "props": {
+            "eyebrow": "Residential Architecture · Hanoi, 2024",
+            "heading": "Courtyard House IV",
+            "caption": "Timber and basalt residence organized around an open rain court and filtered tropical daylight.",
+            "cta_label": "View Project Monograph",
+            "cta_url": "/projects/courtyard-house-iv",
+            "bg_image": "$media:courtyard_hero",
+            "bg_alt": "Courtyard House IV sunlit gallery corridor framed in rammed earth and timber screens"
+          }
+        },
+        {
+          "id": "home-philosophy-sec",
+          "block_id": "core/section",
+          "props": {
+            "tag": "section",
+            "content_width": "narrow",
+            "surface": "surface",
+            "padding": {
+              "top": 80,
+              "right": 24,
+              "bottom": 80,
+              "left": 24
+            }
+          },
+          "children": [
+            {
+              "id": "home-philosophy-h",
+              "block_id": "core/heading",
+              "props": {
+                "level": "h2",
+                "text": "Architecture shaped by daylight, local stone, and quiet proportion.",
+                "align": "center"
+              }
+            },
+            {
+              "id": "home-philosophy-p",
+              "block_id": "core/text",
+              "props": {
+                "content": "<p class=\"text-center text-muted max-w-2xl mx-auto mt-5 mb-8 leading-relaxed\">Practicing across Hanoi and Ho Chi Minh City, Kien Architects shapes calm spatial sequences from local quarry stone, hand-troweled lime, and reclaimed tropical timber.</p>"
+              }
+            },
+            {
+              "id": "home-philosophy-btn",
+              "block_id": "core/button",
+              "props": {
+                "variant": "outline",
+                "align": "center",
+                "link_source": "custom",
+                "cta": {
+                  "label": "Our Practice & Ethos",
+                  "url": "/practice"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "home-works-grid",
+          "block_id": "kien-architects/selected-works-grid",
+          "props": {
+            "eyebrow": "Selected Works",
+            "heading": "Architectural Monographs",
+            "view_all_label": "View All Projects",
+            "view_all_url": "/projects",
+            "skip_first": true
+          }
+        },
+        {
+          "id": "home-materials-diptych",
+          "block_id": "kien-architects/materials-diptych",
+          "props": {
+            "eyebrow": "Materiality & Tactility",
+            "heading": "Crafted to weather with grace.",
+            "body": "Every commission begins in the quarry, kiln, and joinery bench. We select rammed laterite earth, hand-split basalt, lime plaster, and salvaged timber for quiet thermal inertia and honest patina.",
+            "cta_label": "Explore Material Archive",
+            "cta_url": "/practice#materials",
+            "material_one_image": "$media:material_earth",
+            "material_one_caption": "Rammed Laterite Earth — Da Nang",
+            "material_two_image": "$media:material_basalt",
+            "material_two_caption": "Hand-Split Basalt Slab — Ninh Binh"
+          }
+        },
+        {
+          "id": "home-journal-cta",
+          "block_id": "core/section",
+          "props": {
+            "tag": "section",
+            "content_width": "narrow",
+            "surface": "surface",
+            "padding": {
+              "top": 72,
+              "right": 24,
+              "bottom": 88,
+              "left": 24
+            }
+          },
+          "children": [
+            {
+              "id": "home-journal-h",
+              "block_id": "core/heading",
+              "props": {
+                "level": "h2",
+                "text": "Practice Journal & Inquiries",
+                "align": "center"
+              }
+            },
+            {
+              "id": "home-journal-p",
+              "block_id": "core/text",
+              "props": {
+                "content": "<p class=\"text-center text-muted max-w-xl mx-auto mt-4 mb-8 leading-relaxed\">Essays on passive thermal mass, regional timber craft, and upcoming architectural commissions.</p>"
+              }
+            },
+            {
+              "id": "home-journal-row",
+              "block_id": "core/row",
+              "props": {
+                "layout_mode": "equal",
+                "columns": 2,
+                "stack_below": "md",
+                "h_align": "center",
+                "gap": {
+                  "desktop": 16,
+                  "tablet": 16,
+                  "mobile": 12
+                }
+              },
+              "children": [
+                {
+                  "id": "home-journal-col-1",
+                  "block_id": "core/column",
+                  "props": {
+                    "text_align": "center"
+                  },
+                  "children": [
+                    {
+                      "id": "home-journal-btn",
+                      "block_id": "core/button",
+                      "props": {
+                        "variant": "outline",
+                        "align": "center",
+                        "link_source": "custom",
+                        "cta": {
+                          "label": "Read Practice Journal",
+                          "url": "/journal"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "home-journal-col-2",
+                  "block_id": "core/column",
+                  "props": {
+                    "text_align": "center"
+                  },
+                  "children": [
+                    {
+                      "id": "home-inquire-btn",
+                      "block_id": "core/button",
+                      "props": {
+                        "variant": "primary",
+                        "align": "center",
+                        "link_source": "custom",
+                        "cta": {
+                          "label": "Commission Inquiry",
+                          "url": "/practice#contact"
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "content_type": "page",
+      "slug": "practice",
+      "title": "Practice & Materials",
+      "status": "published",
+      "excerpt": "Studio ethos, regional material research archive, architectural phases, and commission inquiries.",
+      "page_layout_key": "full_width",
+      "builder_blocks": [
+        {
+          "id": "prac-hero-sec",
+          "block_id": "core/section",
+          "props": {
+            "tag": "section",
+            "content_width": "wide",
+            "surface": "surface",
+            "padding": {
+              "top": 64,
+              "right": 24,
+              "bottom": 64,
+              "left": 24
+            }
+          },
+          "children": [
+            {
+              "id": "prac-hero-row",
+              "block_id": "core/row",
+              "props": {
+                "layout_mode": "grid_12",
+                "stack_below": "md",
+                "v_align": "center",
+                "gap": {
+                  "desktop": 48,
+                  "tablet": 32,
+                  "mobile": 24
+                }
+              },
+              "children": [
+                {
+                  "id": "prac-hero-col-1",
+                  "block_id": "core/column",
+                  "props": {
+                    "span": {
+                      "desktop": 7,
+                      "tablet": 7,
+                      "mobile": 12
+                    }
+                  },
+                  "children": [
+                    {
+                      "id": "prac-eyebrow",
+                      "block_id": "core/text",
+                      "props": {
+                        "content": "<p class=\"kien-eyebrow mb-3\">Practice &amp; Ethos</p>"
+                      }
+                    },
+                    {
+                      "id": "prac-h1",
+                      "block_id": "core/heading",
+                      "props": {
+                        "level": "h1",
+                        "text": "Space shaped by silence, climate, and honest hands."
+                      }
+                    },
+                    {
+                      "id": "prac-intro",
+                      "block_id": "core/text",
+                      "props": {
+                        "content": "<p class=\"text-muted mt-5 text-base leading-relaxed\">Founded in 2016 between Hanoi and Ho Chi Minh City, Kien Architects undertakes a small number of private residences, cultural sanctuaries, and restorative hospitality commissions each year. We work slowly from physical 1:50 study models and local quarry samples to design buildings that cool passively and age with dignity.</p>"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "prac-hero-col-2",
+                  "block_id": "core/column",
+                  "props": {
+                    "span": {
+                      "desktop": 5,
+                      "tablet": 5,
+                      "mobile": 12
+                    }
+                  },
+                  "children": [
+                    {
+                      "id": "prac-hero-img",
+                      "block_id": "core/image",
+                      "props": {
+                        "alt": "Architectural basswood models arranged on sunlit studio table",
+                        "aspect_ratio": "4_3",
+                        "image": "$media:studio_workbench",
+                        "radius": "md"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prac-materials-sec",
+          "block_id": "core/section",
+          "meta": {
+            "class_name": "border-y border-border",
+            "html_id": "materials"
+          },
+          "props": {
+            "tag": "section",
+            "content_width": "wide",
+            "surface": "alt",
+            "padding": {
+              "top": 72,
+              "right": 24,
+              "bottom": 72,
+              "left": 24
+            }
+          },
+          "children": [
+            {
+              "id": "prac-mat-eyebrow",
+              "block_id": "core/text",
+              "props": {
+                "content": "<p class=\"kien-eyebrow mb-2\">Material Archive</p>"
+              }
+            },
+            {
+              "id": "prac-mat-h2",
+              "block_id": "core/heading",
+              "props": {
+                "level": "h2",
+                "text": "Regional Earth, Stone & Joinery"
+              }
+            },
+            {
+              "id": "prac-mat-row",
+              "block_id": "core/row",
+              "meta": {
+                "class_name": "mt-8"
+              },
+              "props": {
+                "layout_mode": "equal",
+                "columns": 3,
+                "stack_below": "md",
+                "gap": {
+                  "desktop": 32,
+                  "tablet": 24,
+                  "mobile": 24
+                }
+              },
+              "children": [
+                {
+                  "id": "prac-mat-col-1",
+                  "block_id": "core/column",
+                  "props": {},
+                  "children": [
+                    {
+                      "id": "prac-mat-img-1",
+                      "block_id": "core/image",
+                      "props": {
+                        "alt": "Stratified rammed laterite earth wall study",
+                        "aspect_ratio": "4_3",
+                        "image": "$media:material_earth",
+                        "radius": "md"
+                      }
+                    },
+                    {
+                      "id": "prac-mat-h3-1",
+                      "block_id": "core/heading",
+                      "props": {
+                        "level": "h3",
+                        "text": "Rammed Laterite Earth"
+                      }
+                    },
+                    {
+                      "id": "prac-mat-p-1",
+                      "block_id": "core/text",
+                      "props": {
+                        "content": "<p class=\"text-sm text-muted leading-relaxed\">Hand-tamped highland clay blended with natural hydraulic lime for acoustic stillness and interior humidity balance.</p>"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "prac-mat-col-2",
+                  "block_id": "core/column",
+                  "props": {},
+                  "children": [
+                    {
+                      "id": "prac-mat-img-2",
+                      "block_id": "core/image",
+                      "props": {
+                        "alt": "Hand-split Ninh Binh basalt slab sample",
+                        "aspect_ratio": "4_3",
+                        "image": "$media:material_basalt",
+                        "radius": "md"
+                      }
+                    },
+                    {
+                      "id": "prac-mat-h3-2",
+                      "block_id": "core/heading",
+                      "props": {
+                        "level": "h3",
+                        "text": "Hand-Split Basalt"
+                      }
+                    },
+                    {
+                      "id": "prac-mat-p-2",
+                      "block_id": "core/text",
+                      "props": {
+                        "content": "<p class=\"text-sm text-muted leading-relaxed\">Volcanic basalt blocks quarried in Ninh Binh, finished with chisel-cut grooves for rain-safe exterior thresholds.</p>"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "prac-mat-col-3",
+                  "block_id": "core/column",
+                  "props": {},
+                  "children": [
+                    {
+                      "id": "prac-mat-img-3",
+                      "block_id": "core/image",
+                      "props": {
+                        "alt": "Lime plaster meeting weathered reclaimed teak joinery",
+                        "aspect_ratio": "4_3",
+                        "image": "$media:material_lime_teak",
+                        "radius": "md"
+                      }
+                    },
+                    {
+                      "id": "prac-mat-h3-3",
+                      "block_id": "core/heading",
+                      "props": {
+                        "level": "h3",
+                        "text": "Lime Wash & Reclaimed Teak"
+                      }
+                    },
+                    {
+                      "id": "prac-mat-p-3",
+                      "block_id": "core/text",
+                      "props": {
+                        "content": "<p class=\"text-sm text-muted leading-relaxed\">Vapor-permeable mineral lime plaster combined with kiln-seasoned salvaged Mekong timber joinery.</p>"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "prac-gallery-wrap",
+              "block_id": "core/gallery",
+              "meta": {
+                "class_name": "mt-12"
+              },
+              "props": {
+                "columns": "3",
+                "aspect_ratio": "4_3",
+                "gap": "16",
+                "lightbox": true,
+                "images": [
+                  "$media:courtyard_joinery",
+                  "$media:stone_garden_wall",
+                  "$media:courtyard_pool"
+                ],
+                "captions": "Wedged oak mortise joinery mockup\nDry-stacked volcanic basalt garden enclosure\nLimestone terrace & solar louver shading study",
+                "show_captions": true,
+                "radius": "md"
+              }
+            }
+          ]
+        },
+        {
+          "id": "prac-process-sec",
+          "block_id": "core/section",
+          "props": {
+            "tag": "section",
+            "content_width": "narrow",
+            "surface": "surface",
+            "padding": {
+              "top": 72,
+              "right": 24,
+              "bottom": 72,
+              "left": 24
+            }
+          },
+          "children": [
+            {
+              "id": "prac-proc-eyebrow",
+              "block_id": "core/text",
+              "props": {
+                "content": "<p class=\"kien-eyebrow mb-2\">Methodology</p>"
+              }
+            },
+            {
+              "id": "prac-proc-h2",
+              "block_id": "core/heading",
+              "props": {
+                "level": "h2",
+                "text": "Architectural Process & Phases"
+              }
+            },
+            {
+              "id": "prac-proc-acc",
+              "block_id": "core/accordion",
+              "props": {
+                "allow_multiple": false,
+                "open_first": true,
+                "style": "minimal",
+                "icon_style": "plus_minus"
+              },
+              "children": [
+                {
+                  "id": "prac-acc-1",
+                  "block_id": "core/accordion-item",
+                  "props": {
+                    "title": "01 · Site Listening & Microclimate Survey"
+                  },
+                  "children": [
+                    {
+                      "id": "prac-acc-1-txt",
+                      "block_id": "core/text",
+                      "props": {
+                        "content": "<p>We chart prevailing monsoon wind corridors, seasonal solar paths, soil drainage, and neighboring canopies before proposing massing.</p>"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "prac-acc-2",
+                  "block_id": "core/accordion-item",
+                  "props": {
+                    "title": "02 · Spatial Massing & Physical Study Models"
+                  },
+                  "children": [
+                    {
+                      "id": "prac-acc-2-txt",
+                      "block_id": "core/text",
+                      "props": {
+                        "content": "<p>1:50 basswood and plaster models let us evaluate threshold compression, courtyard light depth, and rainwater run-off in direct sunlight.</p>"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "prac-acc-3",
+                  "block_id": "core/accordion-item",
+                  "props": {
+                    "title": "03 · Quarry Sourcing & Tactile Mockups"
+                  },
+                  "children": [
+                    {
+                      "id": "prac-acc-3-txt",
+                      "block_id": "core/text",
+                      "props": {
+                        "content": "<p>Before construction drawings issue, masons and joiners produce 1:1 earth lifts, basalt finishes, and mortise samples on site.</p>"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "prac-acc-4",
+                  "block_id": "core/accordion-item",
+                  "props": {
+                    "title": "04 · Craft Supervision & Seasonal Calibration"
+                  },
+                  "children": [
+                    {
+                      "id": "prac-acc-4-txt",
+                      "block_id": "core/text",
+                      "props": {
+                        "content": "<p>Senior architects inspect structural joinery, lime curing, and landscape planting across all construction phases through occupancy.</p>"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prac-team-sec",
+          "block_id": "core/section",
+          "meta": {
+            "class_name": "border-y border-border"
+          },
+          "props": {
+            "tag": "section",
+            "content_width": "wide",
+            "surface": "alt",
+            "padding": {
+              "top": 72,
+              "right": 24,
+              "bottom": 72,
+              "left": 24
+            }
+          },
+          "children": [
+            {
+              "id": "prac-team-eyebrow",
+              "block_id": "core/text",
+              "props": {
+                "content": "<p class=\"kien-eyebrow mb-2\">Leadership &amp; Studios</p>"
+              }
+            },
+            {
+              "id": "prac-team-h2",
+              "block_id": "core/heading",
+              "props": {
+                "level": "h2",
+                "text": "Principals & Regional Ateliers"
+              }
+            },
+            {
+              "id": "prac-team-row",
+              "block_id": "core/row",
+              "meta": {
+                "class_name": "mt-8"
+              },
+              "props": {
+                "layout_mode": "equal",
+                "columns": 2,
+                "stack_below": "md",
+                "gap": {
+                  "desktop": 40,
+                  "tablet": 28,
+                  "mobile": 24
+                }
+              },
+              "children": [
+                {
+                  "id": "prac-team-1",
+                  "block_id": "core/column",
+                  "props": {},
+                  "children": [
+                    {
+                      "id": "prac-team-img-1",
+                      "block_id": "core/image",
+                      "props": {
+                        "alt": "Founding Principal Minh Nguyen in the Hanoi Atelier",
+                        "aspect_ratio": "4_3",
+                        "image": "$media:principal_minh",
+                        "radius": "md"
+                      }
+                    },
+                    {
+                      "id": "prac-team-h3-1",
+                      "block_id": "core/heading",
+                      "props": {
+                        "level": "h3",
+                        "text": "Minh Nguyen — Founding Principal (Hanoi)"
+                      }
+                    },
+                    {
+                      "id": "prac-team-p-1",
+                      "block_id": "core/text",
+                      "props": {
+                        "content": "<p class=\"text-sm text-muted leading-relaxed\">Directs tectonic craft, rammed-earth structural assemblies, and residential commissions from our Tay Ho studio.</p>"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "prac-team-2",
+                  "block_id": "core/column",
+                  "props": {},
+                  "children": [
+                    {
+                      "id": "prac-team-img-2",
+                      "block_id": "core/image",
+                      "props": {
+                        "alt": "Design Director Linh Tran in the Ho Chi Minh City Studio",
+                        "aspect_ratio": "4_3",
+                        "image": "$media:principal_linh",
+                        "radius": "md"
+                      }
+                    },
+                    {
+                      "id": "prac-team-h3-2",
+                      "block_id": "core/heading",
+                      "props": {
+                        "level": "h3",
+                        "text": "Linh Tran — Design Director (Ho Chi Minh City)"
+                      }
+                    },
+                    {
+                      "id": "prac-team-p-2",
+                      "block_id": "core/text",
+                      "props": {
+                        "content": "<p class=\"text-sm text-muted leading-relaxed\">Leads cultural architecture, adaptive reuse, and monsoon landscape hydrology from our Thao Dien studio.</p>"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prac-contact-sec",
+          "block_id": "core/section",
+          "meta": {
+            "html_id": "contact"
+          },
+          "props": {
+            "tag": "section",
+            "content_width": "narrow",
+            "surface": "surface",
+            "padding": {
+              "top": 72,
+              "right": 24,
+              "bottom": 88,
+              "left": 24
+            }
+          },
+          "children": [
+            {
+              "id": "prac-contact-eyebrow",
+              "block_id": "core/text",
+              "props": {
+                "content": "<p class=\"kien-eyebrow mb-2\">Commissions</p>"
+              }
+            },
+            {
+              "id": "prac-contact-h2",
+              "block_id": "core/heading",
+              "props": {
+                "level": "h2",
+                "text": "Initiate a Studio Dialogue"
+              }
+            },
+            {
+              "id": "prac-contact-p",
+              "block_id": "core/text",
+              "props": {
+                "content": "<p class=\"text-muted mt-3 mb-8 leading-relaxed\">Share your site context and architectural intentions below, or write directly to <a href=\"mailto:studio@kienarchitects.vn\">studio@kienarchitects.vn</a>.</p>"
+              }
+            },
+            {
+              "id": "prac-contact-form",
+              "block_id": "core/contact-form",
+              "props": {
+                "form_id": "$form:commission-inquiry",
+                "submit_label": "Send Studio Inquiry"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "content_type": "page",
+      "slug": "journal",
+      "title": "Practice Journal",
+      "status": "published",
+      "excerpt": "Essays on tropical daylighting, regional stone masonry, timber joinery, and passive thermal mass.",
+      "page_layout_key": "full_width",
+      "builder_blocks": [
+        {
+          "id": "journal-hero-sec",
+          "block_id": "core/section",
+          "meta": {
+            "class_name": "border-b border-border"
+          },
+          "props": {
+            "tag": "section",
+            "content_width": "wide",
+            "surface": "alt",
+            "padding": {
+              "top": 56,
+              "right": 24,
+              "bottom": 40,
+              "left": 24
+            }
+          },
+          "children": [
+            {
+              "id": "journal-eyebrow",
+              "block_id": "core/text",
+              "props": {
+                "content": "<p class=\"kien-eyebrow mb-3\">Practice Journal</p>"
+              }
+            },
+            {
+              "id": "journal-h1",
+              "block_id": "core/heading",
+              "props": {
+                "level": "h1",
+                "text": "Essays, Craft & Field Notes"
+              }
+            },
+            {
+              "id": "journal-sub",
+              "block_id": "core/text",
+              "props": {
+                "content": "<p class=\"text-muted mt-4 max-w-2xl leading-relaxed\">Ongoing studio research into breathable lime assemblies, quarry stone detailing, and quiet domestic climate design.</p>"
+              }
+            }
+          ]
+        },
+        {
+          "id": "journal-feed-part",
+          "block_id": "core/template-part",
+          "props": {
+            "part_key": "journal-feed"
+          }
+        }
+      ]
+    }
+  ],
+  "menus": [
+    {
+      "key": "primary",
+      "title": "Primary Navigation",
+      "slot": "primary",
+      "items": [
+        {
+          "label": "Works",
+          "url": "/projects"
+        },
+        {
+          "label": "Practice",
+          "url": "/practice"
+        },
+        {
+          "label": "Materials",
+          "url": "/practice#materials"
+        },
+        {
+          "label": "Journal",
+          "url": "/journal"
+        },
+        {
+          "label": "Inquire",
+          "url": "/practice#contact"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{% set hero_heading = heading | default("Courtyard House IV", true) %}
+{% set hero_eyebrow = eyebrow | default("Residential Architecture · Hanoi, 2024", true) %}
+{% set hero_caption = caption | default("Timber and basalt residence organized around an open rain court and filtered tropical daylight.", true) %}
+{% set hero_cta_label = cta_label | default("View Project Monograph", true) %}
+{% set hero_cta_url = cta_url | default("/projects", true) %}
+{% set hero_alt = bg_alt | default(hero_heading, true) %}
+
+{% set resolved_media = null %}
+{% if bg_image is defined and bg_image and bg_image.url is defined and bg_image.url %}
+  {% set resolved_media = bg_image %}
+{% else %}
+  {% set fallback_projects = od_query(type="project", sort="menu_order_asc", limit=1) %}
+  {% if fallback_projects and fallback_projects | length > 0 %}
+    {% set lead = fallback_projects | first %}
+    {% set resolved_media = lead.cover_media or lead.cover_url %}
+    {% if not caption and lead.excerpt %}
+      {% set hero_caption = lead.excerpt %}
+    {% endif %}
+  {% endif %}
+{% endif %}
+
+<section class="kien-hero"{% if not resolved_media %} style="background-color: var(--od-color-contrast, #2A2825);"{% endif %}>
+  {% if resolved_media %}
+    {{ od_image(resolved_media, alt=hero_alt, class="kien-cover-img", picture_class="kien-picture", sizes="100vw", loading="eager") }}
+  {% endif %}
+  <div class="kien-hero-scrim" aria-hidden="true"></div>
+  <div class="kien-hero-overlay">
+    <div class="kien-container">
+      <div class="max-w-3xl">
+        {% if hero_eyebrow %}
+        <p class="text-xs uppercase tracking-[0.2em] text-primary-text mb-3 opacity-90">{{ hero_eyebrow }}</p>
+        {% endif %}
+        <h1 class="kien-heading text-4xl sm:text-5xl md:text-6xl lg:text-[4.25rem] leading-[1.06] tracking-tight text-primary-text mb-4">{{ hero_heading }}</h1>
+        {% if hero_caption %}
+        <p class="text-sm sm:text-base text-primary-text/90 max-w-xl leading-relaxed mb-6">{{ hero_caption }}</p>
+        {% endif %}
+        {% if hero_cta_label and hero_cta_url %}
+        <a href="{{ hero_cta_url }}" class="inline-flex items-center justify-center min-h-[44px] px-6 border border-primary-text/80 text-primary-text text-xs uppercase tracking-[0.18em] rounded-[var(--od-radius-button,4px)] hover:bg-primary-text hover:text-primary transition-colors no-underline">
+          {{ hero_cta_label }}
+        </a>
+        {% endif %}
+      </div>
+    </div>
+  </div>
+</section>

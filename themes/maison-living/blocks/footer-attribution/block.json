@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "id": "maison-living/footer-attribution",
+  "title": "Footer Copyright & OpenDash Attribution",
+  "category": "layout",
+  "icon": "shield-check",
+  "render": "render.html",
+  "supports_children": false,
+  "allowed_contexts": ["*"],
+  "fields": []
+}

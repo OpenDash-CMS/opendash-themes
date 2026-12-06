@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="{{ locale.language_tag }}" dir="{{ locale.direction }}" data-theme-locale="{{ locale.code }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  {{ od_head() }}
+</head>
+<body class="bg-[#FBFBF9] text-[#111111] antialiased">
+  {{ od_part("header") }}
+  <main id="main-content" class="tm-container py-10">
+    <!-- od:layout {"key":"main"} -->
+    <!-- od:core/section {"id":"sec-search-hero","props":{"tag":"section","content_width":"full","padding":{"top":0,"right":0,"bottom":28,"left":0}},"meta":{"class_name":"tm-archive-head-sec tm-search-hero-form","name":"Search Masthead"}} -->
+    <!-- od:core/row {"id":"row-search-hero","props":{"columns":1,"gap":16}} -->
+    <!-- od:core/column {"id":"col-search-hero","props":{"span":12}} -->
+    <!-- od:core/breadcrumbs {"id":"blk-search-breadcrumbs","props":{"separator":"slash","hide_on_home":false}} /-->
+    <!-- od:core/heading {"id":"blk-search-title","props":{"level":"h1","text":"Search & Topics Directory","size":"4xl","font_family":"heading","weight":"bold","tracking":"tight"}} /-->
+    <!-- od:core/search-form {"id":"blk-search-page-form","props":{"placeholder":"Search essays, desks, authors, or keywords...","submit_label":"Search","show_type_filter":false,"preserve_type_filter":false}} /-->
+    <!-- /od:core/column -->
+    <!-- /od:core/row -->
+    <!-- /od:core/section -->
+    <!-- od:core/section {"id":"sec-search-results","props":{"tag":"section","content_width":"full","padding":{"top":28,"right":0,"bottom":28,"left":0}},"meta":{"class_name":"tm-search-results-sec","name":"Search Results"}} -->
+    <!-- od:core/row {"id":"row-search-results","props":{"columns":1,"gap":0}} -->
+    <!-- od:core/column {"id":"col-search-results","props":{"span":12}} -->
+    <!-- od:core/search-results {"id":"blk-search-results","props":{"show_facets":true,"show_excerpt":true,"pagination_style":"numbers","empty_message":"No matching articles or pages found. Try another keyword or browse a desk below."}} /-->
+    <!-- /od:core/column -->
+    <!-- /od:core/row -->
+    <!-- /od:core/section -->
+    <!-- od:core/section {"id":"sec-search-topics","props":{"tag":"section","content_width":"full","padding":{"top":28,"right":0,"bottom":24,"left":0}},"meta":{"class_name":"tm-topics-sec","name":"Topics Directory"}} -->
+    <!-- od:core/row {"id":"row-search-topics","props":{"columns":1,"gap":0}} -->
+    <!-- od:core/column {"id":"col-search-topics","props":{"span":12}} -->
+    <!-- od:the-meridian/topics-directory {"id":"blk-topics-directory","props":{"heading":"Topics & Archive Desks"}} /-->
+    <!-- /od:core/column -->
+    <!-- /od:core/row -->
+    <!-- /od:core/section -->
+    <!-- /od:layout -->
+  </main>
+  {{ od_part("footer") }}
+  {{ od_footer() }}
+</body>
+</html>

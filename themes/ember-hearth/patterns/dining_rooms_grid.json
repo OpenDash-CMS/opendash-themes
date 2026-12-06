@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "title": "Neighborhood Dining Rooms",
+  "category": "locations",
+  "description": "Two-column dining room cards with addresses, daily hours, transit notes, and reservation jump triggers.",
+  "blocks": [
+    {
+      "id": "pat-rooms-sec",
+      "block_id": "core/section",
+      "props": {
+        "tag": "section",
+        "content_width": "boxed",
+        "surface": "surface",
+        "spacing_y": "lg",
+        "padding": {
+          "desktop": { "top": 80, "right": 32, "bottom": 80, "left": 32 },
+          "mobile": { "top": 56, "right": 16, "bottom": 56, "left": 16 }
+        }
+      },
+      "children": [
+        {
+          "id": "pat-rooms-head-row",
+          "block_id": "core/row",
+          "props": { "columns": 1, "gap": 12 },
+          "children": [
+            {
+              "id": "pat-rooms-head-col",
+              "block_id": "core/column",
+              "props": { "span": 12, "text_align": "center" },
+              "children": [
+                {
+                  "id": "pat-rooms-eyebrow",
+                  "block_id": "core/text",
+                  "props": {
+                    "content": "<p class=\"eh-eyebrow\">NEIGHBORHOOD TABLES</p>",
+                    "align": "center",
+                    "font_size": "sm"
+                  }
+                },
+                {
+                  "id": "pat-rooms-heading",
+                  "block_id": "core/heading",
+                  "props": {
+                    "level": "h2",
+                    "text": "Dining Rooms & Hours",
+                    "size": "3xl",
+                    "weight": "semibold",
+                    "align": "center"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pat-rooms-grid",
+          "block_id": "core/row",
+          "props": {
+            "layout_mode": "equal",
+            "columns": { "desktop": 2, "tablet": 2, "mobile": 1 },
+            "gap": { "desktop": 32, "tablet": 24, "mobile": 20 }
+          },
+          "children": [
+            {
+              "id": "pat-rooms-col-1",
+              "block_id": "core/column",
+              "props": { "span": 6 },
+              "children": [
+                {
+                  "id": "pat-rooms-card-1",
+                  "block_id": "ember-hearth/dining-room-card",
+                  "props": {
+                    "badge": "HERITAGE COURTYARD",
+                    "title": "District 1 Courtyard",
+                    "summary": "Tucked behind a quiet alleyway, our original dining room centers around an open-air brick courtyard and cast-iron hearth.",
+                    "address": "42 Ly Tu Trong, Ben Nghe Ward, District 1",
+                    "city": "Ho Chi Minh City",
+                    "morning_hours": "07:30–14:30",
+                    "dinner_hours": "17:30–22:30",
+                    "phone": "+84 28 3822 4910",
+                    "parking_note": "Motorbike valet at the alley entrance. Car drop-off on Ly Tu Trong; underground parking 150m away.",
+                    "capacity": "48 Seats · Courtyard & Hearth Bar",
+                    "room_value": "District 1 Courtyard",
+                    "cta_label": "Request a Table"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "pat-rooms-col-2",
+              "block_id": "core/column",
+              "props": { "span": 6 },
+              "children": [
+                {
+                  "id": "pat-rooms-card-2",
+                  "block_id": "ember-hearth/dining-room-card",
+                  "props": {
+                    "badge": "GARDEN PAVILION",
+                    "title": "Thao Dien Garden House",
+                    "summary": "Set inside a restored villa surrounded by frangipani trees, offering veranda seating, pastry counter, and a private dining salon.",
+                    "address": "18 Xuan Thuy, Thao Dien, Thu Duc City",
+                    "city": "Ho Chi Minh City",
+                    "morning_hours": "07:30–14:30",
+                    "dinner_hours": "17:30–22:30",
+                    "phone": "+84 28 3744 8205",
+                    "parking_note": "Dedicated shaded courtyard parking for cars and motorbikes on-site.",
+                    "capacity": "64 Seats · Veranda & Garden Lawn",
+                    "room_value": "Thao Dien Garden House",
+                    "cta_label": "Request a Table"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

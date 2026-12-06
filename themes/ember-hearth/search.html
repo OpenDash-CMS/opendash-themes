@@ -1,0 +1,36 @@
+<!doctype html>
+<html class="scroll-smooth" lang="{{ locale.language_tag }}" dir="{{ locale.direction }}" data-theme-locale="{{ locale.code }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  {{ od_head() }}
+</head>
+<body>
+  <a class="eh-skip" href="#main-content">{{ __("Skip to main content", "ember-hearth") }}</a>
+  {{ od_part("header") }}
+  <main id="main-content" class="eh-main eh-shell">
+    <!-- od:layout {"key":"main"} -->
+    <!-- od:core/section {"id":"eh-search-head","props":{"tag":"section","content_width":"boxed","padding":{"top":48,"right":24,"bottom":16,"left":24}}} -->
+    <!-- od:core/row {"id":"eh-search-head-row","props":{"columns":1,"gap":12}} -->
+    <!-- od:core/column {"id":"eh-search-head-col","props":{"span":12}} -->
+    <!-- od:core/breadcrumbs {"id":"eh-search-crumbs","props":{"separator":"chevron","hide_on_home":true}} /-->
+    <!-- od:core/text {"id":"eh-search-eyebrow","props":{"content":"<p class=\"eh-eyebrow\">SEARCH THE HEARTH</p>","font_size":"sm"}} /-->
+    <!-- od:core/heading {"id":"eh-search-title","props":{"level":"h1","text":"Search Ember & Hearth","size":"4xl"}} /-->
+    <!-- od:core/search-form {"id":"eh-search-form","props":{"submit_label":"Search","show_type_filter":true,"preserve_type_filter":true,"label":"Search dishes, roasts, and dining rooms","placeholder":"Search wood-fired plates, roasts, or locations..."}} /-->
+    <!-- /od:core/column -->
+    <!-- /od:core/row -->
+    <!-- /od:core/section -->
+
+    <!-- od:core/section {"id":"eh-search-body","props":{"tag":"section","content_width":"boxed","padding":{"top":16,"right":24,"bottom":80,"left":24}}} -->
+    <!-- od:core/row {"id":"eh-search-body-row","props":{"columns":1,"gap":0}} -->
+    <!-- od:core/column {"id":"eh-search-body-col","props":{"span":12}} -->
+    <!-- od:core/search-results {"id":"eh-search-results","props":{"show_facets":true,"show_excerpt":true,"pagination_style":"numbers","empty_message":"No matching dishes, roasts, or pages found."}} /-->
+    <!-- /od:core/column -->
+    <!-- /od:core/row -->
+    <!-- /od:core/section -->
+    <!-- /od:layout -->
+  </main>
+  {{ od_part("footer") }}
+  {{ od_footer() }}
+</body>
+</html>

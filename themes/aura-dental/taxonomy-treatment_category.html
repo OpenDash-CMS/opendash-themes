@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="{{ locale.language_tag }}" dir="{{ locale.direction }}" data-aura-locale="{{ locale.code }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+{% include "partials/tailwind-theme.html" %}
+{{ od_head() }}
+</head>
+<body>
+{{ od_part("header") }}
+<main id="main-content" class="aura-main max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16 space-y-12">
+<!-- od:layout {"key":"main"} -->
+<!-- od:core/section {"id":"sec-trtax-head","props":{"tag":"section","content_width":"full","padding":{"top":0,"right":0,"bottom":0,"left":0}}} -->
+<!-- od:core/row {"id":"row-trtax-head","props":{"columns":1,"gap":0}} -->
+<!-- od:core/column {"id":"col-trtax-head","props":{"span":12}} -->
+<!-- od:aura-dental/treatment-filter-bar {"id":"el-trtax-filter-bar"} /-->
+<!-- /od:core/column -->
+<!-- /od:core/row -->
+<!-- /od:core/section -->
+
+<!-- od:core/section {"id":"sec-trtax-grid","props":{"tag":"section","content_width":"full","padding":{"top":0,"right":0,"bottom":0,"left":0}}} -->
+<!-- od:core/row {"id":"row-trtax-grid","props":{"columns":1,"gap":24}} -->
+<!-- od:core/column {"id":"col-trtax-grid","props":{"span":12}} -->
+<!-- od:core/archive-loop {"id":"loop-trtax","props":{"columns":{"desktop":4,"tablet":2,"mobile":1},"gap":{"desktop":24,"tablet":20,"mobile":16},"empty_message":"No treatments found in this category."}} -->
+<!-- od:core/loop-item {"id":"item-trtax","props":{"surface_style":"unstyled","padding":{"top":0,"right":0,"bottom":0,"left":0}}} -->
+<!-- od:aura-dental/treatment-card {"id":"card-trtax","props":{"cta_label":"View Treatment"}} /-->
+<!-- /od:core/loop-item -->
+<!-- /od:core/archive-loop -->
+<!-- od:core/archive-pagination {"id":"pag-trtax","props":{"style":"numbers","appearance":"outlined"}} /-->
+<!-- /od:core/column -->
+<!-- /od:core/row -->
+<!-- /od:core/section -->
+
+<!-- od:core/section {"id":"sec-trtax-banner","props":{"tag":"section","content_width":"full","padding":{"top":0,"right":0,"bottom":0,"left":0}}} -->
+<!-- od:core/row {"id":"row-trtax-banner","props":{"columns":1,"gap":0}} -->
+<!-- od:core/column {"id":"col-trtax-banner","props":{"span":12}} -->
+<!-- od:aura-dental/insurance-banner {"id":"el-trtax-insurance"} /-->
+<!-- /od:core/column -->
+<!-- /od:core/row -->
+<!-- /od:core/section -->
+<!-- /od:layout -->
+</main>
+{{ od_part("footer") }}
+{{ od_footer() }}
+</body>
+</html>

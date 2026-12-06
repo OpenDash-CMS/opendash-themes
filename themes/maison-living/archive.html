@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="{{ locale.language_tag }}" dir="{{ locale.direction }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {{ od_head() }}
+</head>
+<body>
+  <a class="ml-skip" href="#main-content">{{ __("Skip to content", "maison-living") }}</a>
+  {{ od_part("header") }}
+  <main id="main-content" class="ml-main">
+    <!-- od:layout {"key":"main"} -->
+    <!-- od:core/section {"id":"arch-sec-head","props":{"tag":"section","content_width":"wide","surface":"alt","spacing_y":"lg"}} -->
+    <!-- od:core/row {"id":"arch-row-head","props":{"columns":1,"gap":0}} -->
+    <!-- od:core/column {"id":"arch-col-head","props":{"span":12}} -->
+    <!-- od:core/badge {"id":"arch-eyebrow","props":{"text":"ARCHIVE","variant":"eyebrow","tone":"primary"}} /-->
+    <!-- od:core/archive-title {"id":"archive-title","props":{"tag":"h1","size":"4xl"}} /-->
+    <!-- od:core/archive-description {"id":"archive-desc"} /-->
+    <!-- /od:core/column -->
+    <!-- /od:core/row -->
+    <!-- /od:core/section -->
+
+    <!-- od:core/section {"id":"arch-sec-grid","props":{"tag":"section","content_width":"wide","spacing_y":"lg"}} -->
+    <!-- od:core/row {"id":"arch-row-grid","props":{"columns":1,"gap":0}} -->
+    <!-- od:core/column {"id":"arch-col-grid","props":{"span":12}} -->
+    <!-- od:core/archive-loop {"id":"archive-loop","props":{"columns":{"desktop":3,"tablet":2,"mobile":1},"gap":28,"empty_message":"No entries have been published in this archive yet."}} -->
+    <!-- od:core/loop-item {"id":"archive-loop-item","props":{"layout":"vertical","surface_style":"bordered","card_link_to_entry":true}} -->
+    <!-- od:core/entry-featured-image {"id":"arch-img","props":{"aspect_ratio":"4_3","radius":"md","link_to_entry":true,"hide_if_empty":true}} /-->
+    <!-- od:core/entry-meta {"id":"arch-meta","props":{"items":["published_date"]}} /-->
+    <!-- od:core/entry-title {"id":"arch-title","props":{"tag":"h2","size":"xl","link_to_entry":true}} /-->
+    <!-- od:core/entry-excerpt {"id":"arch-excerpt","props":{"max_chars":150,"max_lines":"2"}} /-->
+    <!-- /od:core/loop-item -->
+    <!-- /od:core/archive-loop -->
+    <!-- od:core/archive-pagination {"id":"archive-pagination","props":{"style":"numbers","appearance":"outlined","prev_label":"Previous","next_label":"Next"}} /-->
+    <!-- /od:core/column -->
+    <!-- /od:core/row -->
+    <!-- /od:core/section -->
+    <!-- /od:layout -->
+  </main>
+  {{ od_part("footer") }}
+  {{ od_footer() }}
+</body>
+</html>

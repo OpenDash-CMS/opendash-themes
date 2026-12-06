@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "aura-dental/treatment-card",
+  "title": "Treatment Card",
+  "category": "content",
+  "icon": "sparkles",
+  "render": "render.html",
+  "allowed_contexts": ["*", "loop_item"],
+  "fields": [
+    {
+      "type": "text",
+      "key": "cta_label",
+      "label": "Card Link Label",
+      "max_chars": 40,
+      "default": "Treatment Details"
+    }
+  ]
+}

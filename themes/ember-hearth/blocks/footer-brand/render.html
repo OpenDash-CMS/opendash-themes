@@ -1,0 +1,6 @@
+<div class="flex flex-col items-center md:items-start text-center md:text-left gap-1">
+  <span class="eh-footer-brand-title">{{ brand_override | default(site.title, true) | upper }}</span>
+  {% if options.dining_hours %}
+    <span class="text-xs text-od-muted">{{ options.dining_hours }}</span>
+  {% endif %}
+</div>

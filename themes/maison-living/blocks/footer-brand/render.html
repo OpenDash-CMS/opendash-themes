@@ -1,0 +1,7 @@
+{% set brand_label = site.title if (site is defined and site.title and site.title != "OpenDash") else "Maison Living" %}
+{% set studio_addr = options.studio_address if options is defined and options.studio_address else "42 Xuan Thuy, Thao Dien, District 2" %}
+{% set studio_tel = options.studio_phone if options is defined and options.studio_phone else "+84 (0) 28 3898 1234" %}
+<div class="space-y-1.5">
+  <a class="ml-brand-link text-[15px] tracking-[0.16em]" href="/">{{ brand_label }}</a>
+  <p class="m-0 text-xs text-[#414846]">{{ studio_addr }} · {{ studio_tel }}</p>
+</div>

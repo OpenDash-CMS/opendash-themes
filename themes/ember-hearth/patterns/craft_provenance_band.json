@@ -1,0 +1,163 @@
+{
+  "schema_version": 1,
+  "title": "Craft & Provenance Feature Band",
+  "category": "features",
+  "description": "Forest-green provenance storytelling section paired with two editorial craft cards.",
+  "blocks": [
+    {
+      "id": "pat-craft-sec",
+      "block_id": "core/section",
+      "props": {
+        "tag": "section",
+        "content_width": "boxed",
+        "surface": "contrast",
+        "text_scheme": "light",
+        "spacing_y": "lg",
+        "padding": {
+          "desktop": { "top": 80, "right": 32, "bottom": 80, "left": 32 },
+          "mobile": { "top": 56, "right": 16, "bottom": 56, "left": 16 }
+        }
+      },
+      "meta": { "class_name": "eh-forest-band" },
+      "children": [
+        {
+          "id": "pat-craft-row",
+          "block_id": "core/row",
+          "props": {
+            "layout_mode": "grid_12",
+            "gap": { "desktop": 48, "tablet": 32, "mobile": 24 },
+            "v_align": "center"
+          },
+          "children": [
+            {
+              "id": "pat-craft-copy-col",
+              "block_id": "core/column",
+              "props": { "span": { "desktop": 5, "tablet": 12, "mobile": 12 } },
+              "children": [
+                {
+                  "id": "pat-craft-eyebrow",
+                  "block_id": "core/text",
+                  "props": {
+                    "content": "<p class=\"eh-forest-eyebrow\">CRAFT &amp; PROVENANCE</p>",
+                    "font_size": "sm"
+                  }
+                },
+                {
+                  "id": "pat-craft-heading",
+                  "block_id": "core/heading",
+                  "props": {
+                    "level": "h2",
+                    "text": "Small-batch highland roasts & morning market harvests.",
+                    "size": "3xl",
+                    "weight": "semibold",
+                    "line_height": "tight"
+                  }
+                },
+                {
+                  "id": "pat-craft-body",
+                  "block_id": "core/text",
+                  "props": {
+                    "content": "<p class=\"eh-forest-copy\">Every morning begins at our cast-iron drum roaster, coaxing sweet caramelization from single-origin Arabica grown at 1,500 meters. By noon, our kitchen turns to heirloom produce delivered directly from partner family farms.</p>",
+                    "font_size": "base"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "pat-craft-cards-col",
+              "block_id": "core/column",
+              "props": { "span": { "desktop": 7, "tablet": 12, "mobile": 12 } },
+              "children": [
+                {
+                  "id": "pat-craft-cards-row",
+                  "block_id": "core/row",
+                  "props": {
+                    "layout_mode": "equal",
+                    "columns": { "desktop": 2, "tablet": 2, "mobile": 1 },
+                    "gap": { "desktop": 24, "tablet": 20, "mobile": 20 }
+                  },
+                  "children": [
+                    {
+                      "id": "pat-craft-card-1",
+                      "block_id": "core/column",
+                      "props": { "span": 6 },
+                      "children": [
+                        {
+                          "id": "pat-craft-card-1-box",
+                          "block_id": "core/card",
+                          "props": {
+                            "surface_style": "bordered",
+                            "tone": "contrast",
+                            "radius": "lg"
+                          },
+                          "meta": { "class_name": "eh-forest-card" },
+                          "children": [
+                            {
+                              "id": "pat-craft-card-1-title",
+                              "block_id": "core/heading",
+                              "props": {
+                                "level": "h3",
+                                "text": "In-House Highland Roastery",
+                                "size": "lg",
+                                "weight": "medium"
+                              }
+                            },
+                            {
+                              "id": "pat-craft-card-1-desc",
+                              "block_id": "core/text",
+                              "props": {
+                                "content": "<p class=\"eh-forest-copy\">Roasted Tuesdays &amp; Fridays in 12kg batches.</p>",
+                                "font_size": "sm"
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "pat-craft-card-2",
+                      "block_id": "core/column",
+                      "props": { "span": 6 },
+                      "children": [
+                        {
+                          "id": "pat-craft-card-2-box",
+                          "block_id": "core/card",
+                          "props": {
+                            "surface_style": "bordered",
+                            "tone": "contrast",
+                            "radius": "lg"
+                          },
+                          "meta": { "class_name": "eh-forest-card" },
+                          "children": [
+                            {
+                              "id": "pat-craft-card-2-title",
+                              "block_id": "core/heading",
+                              "props": {
+                                "level": "h3",
+                                "text": "Daily Market Provenance",
+                                "size": "lg",
+                                "weight": "medium"
+                              }
+                            },
+                            {
+                              "id": "pat-craft-card-2-desc",
+                              "block_id": "core/text",
+                              "props": {
+                                "content": "<p class=\"eh-forest-copy\">Harvested within 24 hours of service.</p>",
+                                "font_size": "sm"
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{% set journal_categories = od_terms("category") %}
+{% if entries is defined and entries and (content_type is not defined or not content_type or content_type.key == "post") %}
+  {% set feed_posts = entries %}
+{% else %}
+  {% set feed_posts = od_query(type="post", sort="id_desc", limit=12) %}
+{% endif %}
+
+<div class="kien-container py-10 md:py-16">
+  <nav aria-label="Journal Categories" class="kien-filter-bar pb-6 mb-10 border-b border-border">
+    <a href="/journal" class="kien-filter-link{% if term is not defined or not term %} is-active{% endif %}">All Essays</a>
+    {% for cat in journal_categories %}
+    <a href="{{ cat.url }}" class="kien-filter-link{% if term is defined and term and term.id == cat.id %} is-active{% endif %}">{{ cat.name }}</a>
+    {% endfor %}
+  </nav>
+
+  {% if feed_posts and feed_posts | length > 0 %}
+    {% set featured = feed_posts | first %}
+    <article class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center pb-14 mb-14 border-b border-border">
+      <div class="lg:col-span-7">
+        <a href="{{ featured.url }}" class="block overflow-hidden rounded-[var(--od-radius-card,4px)] bg-surface-alt aspect-[16/10] border border-border">
+          {% set feat_media = featured.cover_media or featured.cover_url %}
+          {% if feat_media %}
+          {{ od_image(feat_media, alt=featured.title, class="kien-cover-img transition-transform duration-700 hover:scale-[1.02]", picture_class="kien-picture", sizes="(max-width: 1024px) 100vw, 58vw", loading="eager") }}
+          {% endif %}
+        </a>
+      </div>
+      <div class="lg:col-span-5 space-y-4">
+        <div class="flex flex-wrap items-center gap-3 text-xs uppercase tracking-[0.18em] text-accent">
+          <span>Featured Monograph</span>
+          {% if featured.published_at %}
+          <span aria-hidden="true">/</span>
+          <time datetime="{{ featured.published_at }}">{{ featured.published_at | date_format("%B %d, %Y") }}</time>
+          {% endif %}
+        </div>
+        <h2 class="kien-heading text-3xl md:text-4xl leading-tight">
+          <a href="{{ featured.url }}" class="no-underline hover:text-accent transition-colors">{{ featured.title }}</a>
+        </h2>
+        {% if featured.excerpt %}
+        <p class="text-base leading-relaxed text-muted">{{ featured.excerpt }}</p>
+        {% endif %}
+        <div class="pt-2">
+          <a href="{{ featured.url }}" class="inline-flex items-center min-h-[44px] text-xs uppercase tracking-[0.16em] text-ink border-b border-primary pb-1 hover:text-accent hover:border-accent transition-colors no-underline">
+            Read Essay
+          </a>
+        </div>
+      </div>
+    </article>
+
+    {% if feed_posts | length > 1 %}
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-12">
+      {% for post in feed_posts %}
+        {% if loop.index0 > 0 %}
+        <article class="flex flex-col">
+          <a href="{{ post.url }}" class="block overflow-hidden rounded-[var(--od-radius-card,4px)] bg-surface-alt aspect-[4/3] mb-5 border border-border">
+            {% set post_media = post.cover_media or post.cover_url %}
+            {% if post_media %}
+            {{ od_image(post_media, alt=post.title, class="kien-cover-img transition-transform duration-700 hover:scale-[1.02]", picture_class="kien-picture", sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw", loading="eager") }}
+            {% endif %}
+          </a>
+          <div class="flex flex-wrap items-center gap-2 text-xs uppercase tracking-[0.16em] text-accent mb-2">
+            {% if post.terms and post.terms.category and post.terms.category | length > 0 %}
+            <span>{{ post.terms.category[0].name }}</span>
+            {% else %}
+            <span>Practice Note</span>
+            {% endif %}
+            {% if post.published_at %}
+            <span aria-hidden="true">·</span>
+            <time datetime="{{ post.published_at }}">{{ post.published_at | date_format("%b %d, %Y") }}</time>
+            {% endif %}
+          </div>
+          <h3 class="kien-heading text-2xl leading-snug mb-2">
+            <a href="{{ post.url }}" class="no-underline hover:text-accent transition-colors">{{ post.title }}</a>
+          </h3>
+          {% if post.excerpt %}
+          <p class="text-sm leading-relaxed text-muted line-clamp-3">{{ post.excerpt }}</p>
+          {% endif %}
+        </article>
+        {% endif %}
+      {% endfor %}
+    </div>
+    {% endif %}
+  {% else %}
+    <div class="border border-border bg-surface-card rounded-[var(--od-radius-card,4px)] p-10 text-center max-w-2xl mx-auto">
+      <p class="kien-eyebrow mb-3">Practice Journal</p>
+      <h2 class="kien-heading text-2xl mb-3">No essays published yet</h2>
+      <p class="text-sm leading-relaxed text-muted mb-6">Studio monographs, field research, and passive cooling studies will appear here as posts are added.</p>
+      <a href="/practice" class="inline-flex items-center justify-center min-h-[44px] px-6 border border-primary text-xs uppercase tracking-[0.16em] rounded-[var(--od-radius-button,4px)] hover:bg-primary hover:text-primary-text transition-colors no-underline">
+        Visit Practice &amp; Materials
+      </a>
+    </div>
+  {% endif %}
+
+  {% if pagination is defined and pagination and pagination.total_pages > 1 %}
+  <nav aria-label="Archive Pagination" class="kien-pagination pt-8 mt-12 border-t border-border flex flex-wrap items-center gap-3">
+    {% if pagination.prev_url %}
+    <a href="{{ pagination.prev_url }}" class="px-4 py-2 border border-border rounded-[var(--od-radius-button,4px)] text-xs uppercase tracking-[0.14em] no-underline hover:border-primary">Previous</a>
+    {% endif %}
+    {% for p in pagination.pages %}
+      {% if p.is_current %}
+      <span aria-current="page" class="px-3.5 py-2 bg-primary text-primary-text rounded-[var(--od-radius-button,4px)] text-xs">{{ p.page }}</span>
+      {% else %}
+      <a href="{{ p.url }}" class="px-3.5 py-2 border border-border rounded-[var(--od-radius-button,4px)] text-xs no-underline hover:border-primary">{{ p.page }}</a>
+      {% endif %}
+    {% endfor %}
+    {% if pagination.next_url %}
+    <a href="{{ pagination.next_url }}" class="px-4 py-2 border border-border rounded-[var(--od-radius-button,4px)] text-xs uppercase tracking-[0.14em] no-underline hover:border-primary">Next</a>
+    {% endif %}
+  </nav>
+  {% endif %}
+</div>

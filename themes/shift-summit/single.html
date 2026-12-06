@@ -1,0 +1,36 @@
+<!doctype html>
+<html class="dark" lang="{{ locale.language_tag }}" dir="{{ locale.direction }}" data-theme-locale="{{ locale.code }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  {{ od_head() }}
+  {{ od_part("head-theme") }}
+</head>
+<body class="bg-[var(--od-token-color-surface)] text-[var(--od-token-color-text)] font-body antialiased">
+  <a class="shift-skip-link" href="#main-content">{{ __("Skip to main content", "shift-summit") }}</a>
+  {{ od_part("header") }}
+  <main id="main-content" class="shift-container py-12 md:py-16">
+    <!-- od:layout {"key":"main"} -->
+    <!-- od:core/section {"id":"section-single-head","props":{"tag":"section","content_width":"full","padding":{"top":0,"right":0,"bottom":24,"left":0}}} -->
+    <!-- od:core/row {"id":"row-single-head","props":{"columns":1,"gap":12}} -->
+    <!-- od:core/column {"id":"column-single-head","props":{"span":12}} -->
+    <!-- od:core/breadcrumbs {"id":"element-single-breadcrumbs","props":{"separator":"chevron","hide_on_home":true}} /-->
+    <!-- od:core/entry-title {"id":"element-single-title","props":{"tag":"h1","size":"4xl"}} /-->
+    <!-- /od:core/column -->
+    <!-- /od:core/row -->
+    <!-- /od:core/section -->
+    <!-- od:core/section {"id":"section-single-body","props":{"tag":"section","content_width":"full","padding":{"top":0,"right":0,"bottom":0,"left":0}}} -->
+    <!-- od:core/row {"id":"row-single-body","props":{"columns":1,"gap":24}} -->
+    <!-- od:core/column {"id":"column-single-body","props":{"span":12}} -->
+    <!-- od:core/entry-featured-image {"id":"element-single-cover","props":{"aspect_ratio":"16_9","hide_if_empty":true}} /-->
+    <!-- od:core/entry-content {"id":"element-entry-content","props":{"prose_style":"none"},"meta":{"class_name":"od-entry-content"}} /-->
+    <!-- od:core/entry-nav {"id":"element-single-nav","props":{"style":"cards"}} /-->
+    <!-- /od:core/column -->
+    <!-- /od:core/row -->
+    <!-- /od:core/section -->
+    <!-- /od:layout -->
+  </main>
+  {{ od_part("footer") }}
+  {{ od_footer() }}
+</body>
+</html>

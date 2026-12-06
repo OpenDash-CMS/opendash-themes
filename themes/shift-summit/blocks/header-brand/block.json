@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "shift-summit/header-brand",
+  "title": "Header Brand & Date Badge",
+  "category": "template",
+  "icon": "sparkles",
+  "render": "render.html",
+  "allowed_contexts": ["template", "part"],
+  "fields": [
+    {
+      "type": "text",
+      "key": "brand_label",
+      "label": "Brand Title",
+      "max_chars": 40,
+      "default": "SHIFT '26"
+    },
+    {
+      "type": "boolean",
+      "key": "show_badge",
+      "label": "Show Date Pill",
+      "default": true
+    },
+    {
+      "type": "select",
+      "key": "badge_source",
+      "label": "Date Pill Source",
+      "options": [
+        { "value": "theme", "label": "Theme Option (header_badge)" },
+        { "value": "custom", "label": "Custom Text" }
+      ],
+      "default": "theme"
+    },
+    {
+      "type": "text",
+      "key": "custom_badge",
+      "label": "Custom Date Badge",
+      "max_chars": 48,
+      "default": "DEC 18–19 · SINGAPORE"
+    }
+  ]
+}

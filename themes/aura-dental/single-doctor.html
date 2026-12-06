@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="{{ locale.language_tag }}" dir="{{ locale.direction }}" data-aura-locale="{{ locale.code }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+{% include "partials/tailwind-theme.html" %}
+{{ od_head() }}
+</head>
+<body>
+{{ od_part("header") }}
+<main id="main-content" class="aura-main max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16">
+<!-- od:layout {"key":"main"} -->
+<!-- od:core/section {"id":"sec-doc-profile","props":{"tag":"section","content_width":"full","padding":{"top":0,"right":0,"bottom":0,"left":0}}} -->
+<!-- od:core/row {"id":"row-doc-profile","props":{"layout_mode":"grid_12","columns":2,"gap":{"desktop":32,"tablet":24,"mobile":20},"v_align":"start","stack_below":"md"},"meta":{"class_name":"aura-card p-6 sm:p-10"}} -->
+<!-- od:core/column {"id":"col-doc-photo","props":{"span":{"desktop":4,"tablet":4,"mobile":12}}} -->
+<!-- od:core/entry-featured-image {"id":"el-doc-photo","props":{"aspect_ratio":"1_1","radius":"xl","hide_if_empty":true}} /-->
+<!-- /od:core/column -->
+<!-- od:core/column {"id":"col-doc-bio","props":{"span":{"desktop":8,"tablet":8,"mobile":12}}} -->
+<!-- od:core/breadcrumbs {"id":"el-doc-bread","props":{"separator":"chevron","hide_on_home":true}} /-->
+<!-- od:core/entry-title {"id":"el-doc-title","props":{"tag":"h1","size":"3xl"}} /-->
+<!-- od:core/stack {"id":"stack-doc-fields","props":{"direction":"row","wrap":true,"gap":10,"align":"center"}} -->
+<!-- od:core/entry-field {"id":"fld-doc-role","props":{"field_key":"role_title","label_mode":"hide","display_format":"text","hide_if_empty":true}} /-->
+<!-- od:core/entry-field {"id":"fld-doc-lang","props":{"field_key":"languages_spoken","label_mode":"hide","display_format":"badge","hide_if_empty":true}} /-->
+<!-- od:core/entry-field {"id":"fld-doc-spec","props":{"field_key":"specialty_badge","label_mode":"hide","display_format":"badge","hide_if_empty":true}} /-->
+<!-- /od:core/stack -->
+<!-- od:core/entry-content {"id":"el-doc-content","props":{"prose_style":"none"},"meta":{"class_name":"od-prose mt-4"}} /-->
+<!-- od:core/button {"id":"btn-doc-book","props":{"cta":{"url":"/locations#appointment-form","label":"Request an Appointment","new_tab":false,"nofollow":false},"variant":"primary","size":"md","radius":"lg"}} /-->
+<!-- /od:core/column -->
+<!-- /od:core/row -->
+<!-- /od:core/section -->
+<!-- /od:layout -->
+</main>
+{{ od_part("footer") }}
+{{ od_footer() }}
+</body>
+</html>

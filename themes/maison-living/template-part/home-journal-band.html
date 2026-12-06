@@ -1,0 +1,80 @@
+{% set stories = od_query(type="post", limit=6) %}
+{% set ns = namespace(lead=none, rest=[]) %}
+{% if stories and stories | length > 0 %}
+  {% for item in stories %}
+    {% if item.slug == "morning-light-along-the-saigon-river" and ns.lead is none %}
+      {% set ns.lead = item %}
+    {% endif %}
+  {% endfor %}
+  {% if ns.lead is none %}
+    {% set ns.lead = stories[0] %}
+  {% endif %}
+  {% for item in stories %}
+    {% if item.slug != ns.lead.slug and (ns.rest | length) < 2 %}
+      {% set ns.rest = ns.rest + [item] %}
+    {% endif %}
+  {% endfor %}
+{% endif %}
+
+<section class="ml-band ml-band-alabaster">
+  <div class="ml-container">
+    <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+      <div>
+        <span class="ml-eyebrow mb-2">{{ __("THE LIVING JOURNAL", "maison-living") }}</span>
+        <h2 class="font-od-heading text-3xl lg:text-4xl font-semibold text-[#00241F] m-0">{{ __("Architectural Essays & Neighborhood Notes", "maison-living") }}</h2>
+      </div>
+      <a class="inline-flex items-center min-h-[44px] text-sm font-semibold text-[#163A34] hover:text-[#845326] transition-colors no-underline" href="/posts">{{ __("Read Living Journal →", "maison-living") }}</a>
+    </div>
+
+    {% if ns.lead %}
+    {% set lead = ns.lead %}
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+      <article class="lg:col-span-7 ml-card">
+        <a href="{{ lead.url }}" class="block relative aspect-[16/10] overflow-hidden bg-[#F3F3F4]">
+          {% if lead.cover_media %}
+            {{ od_image(lead.cover_media, alt=lead.title, class="w-full h-full object-cover", loading="eager") }}
+          {% endif %}
+        </a>
+        <div class="p-6 lg:p-8">
+          <span class="ml-eyebrow mb-2">{{ lead.fields.eyebrow if lead.fields and lead.fields.eyebrow else __("EDITORIAL FEATURE", "maison-living") }}</span>
+          <h3 class="font-od-heading text-2xl lg:text-3xl font-semibold text-[#00241F] m-0 mb-3">
+            <a href="{{ lead.url }}" class="no-underline hover:text-[#163A34]">{{ lead.title }}</a>
+          </h3>
+          {% set lead_summary = lead.fields.summary if (lead.fields and lead.fields.summary) else lead.excerpt %}
+          {% if lead_summary %}
+          <p class="text-[15px] text-[#414846] m-0 mb-5">{{ lead_summary }}</p>
+          {% endif %}
+          <a href="{{ lead.url }}" class="inline-flex items-center min-h-[44px] text-sm font-semibold text-[#163A34] hover:text-[#845326] no-underline">{{ __("Read Full Essay →", "maison-living") }}</a>
+        </div>
+      </article>
+
+      <div class="lg:col-span-5 space-y-5">
+        {% for essay in ns.rest %}
+        <article class="ml-card p-4 sm:p-5 flex flex-col sm:flex-row gap-4 items-start">
+          {% if essay.cover_media %}
+          <a href="{{ essay.url }}" class="ml-thumb-square block w-full sm:w-28 aspect-[4/3] sm:aspect-square rounded overflow-hidden shrink-0 bg-[#F3F3F4]">
+            {{ od_image(essay.cover_media, alt=essay.title, class="w-full h-full object-cover", loading="eager") }}
+          </a>
+          {% endif %}
+          <div class="min-w-0 flex-1">
+            <span class="block text-[11px] font-semibold uppercase tracking-[0.12em] text-[#845326] mb-1">{{ essay.fields.eyebrow if essay.fields and essay.fields.eyebrow else __("LIVING JOURNAL", "maison-living") }}</span>
+            <h3 class="font-od-heading text-lg font-semibold text-[#00241F] m-0 mb-2">
+              <a href="{{ essay.url }}" class="no-underline hover:text-[#163A34]">{{ essay.title }}</a>
+            </h3>
+            {% set essay_summary = essay.fields.summary if (essay.fields and essay.fields.summary) else essay.excerpt %}
+            {% if essay_summary %}
+            <p class="text-sm text-[#414846] m-0 line-clamp-2">{{ essay_summary }}</p>
+            {% endif %}
+          </div>
+        </article>
+        {% endfor %}
+      </div>
+    </div>
+    {% else %}
+    <div class="rounded-lg bg-white border border-[#C1C8C5]/70 p-8 text-center">
+      <p class="text-base text-[#414846] m-0 mb-4">{{ __("Editorial dispatches on tropical modernism and material craft will appear here once published.", "maison-living") }}</p>
+      <a class="ml-btn ml-btn-outline" href="/posts">{{ __("Visit Living Journal", "maison-living") }}</a>
+    </div>
+    {% endif %}
+  </div>
+</section>

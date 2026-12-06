@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "id": "kuro-studio/studio-hero",
+  "title": "Kuro Studio Overview Hero",
+  "category": "marketing",
+  "render": "render.html",
+  "fields": [
+    {
+      "key": "eyebrow",
+      "type": "text",
+      "label": "Eyebrow",
+      "default": "Tokyo • Zurich • New York"
+    },
+    {
+      "key": "heading",
+      "type": "text",
+      "label": "Headline",
+      "default": "A disciplined practice built for digital longevity."
+    },
+    {
+      "key": "lead",
+      "type": "textarea",
+      "label": "Practice Overview",
+      "default": "Operating across three time zones, Kuro Studio unites editorial brand thinkers, interface architects, and systems engineers in senior-led product teams."
+    },
+    {
+      "key": "image",
+      "type": "media",
+      "media_kind": "image",
+      "label": "Studio Photograph"
+    }
+  ]
+}

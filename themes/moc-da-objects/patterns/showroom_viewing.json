@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "title": "Trade & Private Viewings Split",
+  "category": "cta",
+  "description": "Two-column showroom spotlight with trade action rows and appointment link.",
+  "blocks": [
+    {
+      "id": "pat-showroom-sec",
+      "block_id": "core/section",
+      "props": {
+        "tag": "section",
+        "content_width": "full",
+        "padding": { "top": 0, "right": 0, "bottom": 0, "left": 0 }
+      },
+      "meta": { "class_name": "border-b border-[#DCD8CF]" },
+      "children": [
+        {
+          "id": "pat-showroom-row",
+          "block_id": "core/row",
+          "props": { "layout_mode": "grid_12", "gap": 0, "stack_below": "lg", "v_align": "stretch" },
+          "children": [
+            {
+              "id": "pat-showroom-left",
+              "block_id": "core/column",
+              "props": { "span": 7, "padding": { "top": 32, "right": 32, "bottom": 32, "left": 32 } },
+              "meta": { "class_name": "bg-[#F4F3F0] border-b lg:border-b-0 lg:border-r border-[#DCD8CF] justify-center" },
+              "children": [
+                {
+                  "id": "pat-showroom-note",
+                  "block_id": "core/text",
+                  "props": {
+                    "content": "<span class=\"font-label text-xs text-[#B4532A] tracking-wider block mb-2\">THAO DIEN VIEWING ROOM</span><h3 class=\"font-headline text-xl font-semibold text-[#3B2F2F] mb-2\">42 Xuan Thuy, Thao Dien, Ho Chi Minh City</h3><p class=\"font-body text-sm text-[#4E4444]\">Full-scale ash, smoked oak, and basalt archive open Tue–Sat 10:00–18:00 and by private appointment.</p>",
+                    "font_size": "sm"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "pat-showroom-right",
+              "block_id": "core/column",
+              "props": { "span": 5, "padding": { "top": 32, "right": 32, "bottom": 32, "left": 32 } },
+              "meta": { "class_name": "bg-white justify-between gap-6" },
+              "children": [
+                {
+                  "id": "pat-showroom-copy",
+                  "block_id": "core/text",
+                  "props": {
+                    "content": "<span class=\"font-label text-xs text-[#B4532A] font-medium tracking-wider block mb-3\">03 / TRADE &amp; PRIVATE VIEWINGS</span><h2 class=\"font-headline text-2xl font-semibold tracking-tight text-[#3B2F2F] mb-4\">Specify for residential &amp; hospitality projects.</h2><p class=\"font-body text-sm leading-relaxed text-[#4E4444]\">We partner with architects, interior studios, and private collectors. Request specification packets, physical material sample boxes, or bespoke millimeter adjustments.</p>",
+                    "font_size": "sm"
+                  }
+                },
+                {
+                  "id": "pat-showroom-cta",
+                  "block_id": "core/button",
+                  "props": {
+                    "link_source": "custom",
+                    "cta": { "url": "/showroom#appointment-form", "label": "Schedule Showroom Visit", "new_tab": false, "nofollow": false },
+                    "variant": "secondary",
+                    "size": "md",
+                    "radius": "md",
+                    "full_width": true
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

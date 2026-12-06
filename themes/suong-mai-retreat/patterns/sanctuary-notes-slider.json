@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "title": "Sanctuary Field Notes Carousel",
+  "category": "editorial",
+  "description": "Single-slide architectural and seasonal sanctuary notes carousel.",
+  "blocks": [
+    {
+      "id": "pat-notes-sec",
+      "block_id": "core/section",
+      "props": {
+        "tag": "section",
+        "content_width": "boxed",
+        "surface": "alt",
+        "spacing_y": "xl"
+      },
+      "meta": {
+        "class_name": "smr-notes-slider"
+      },
+      "children": [
+        {
+          "id": "pat-notes-row",
+          "block_id": "core/row",
+          "props": { "columns": 1, "gap": 24 },
+          "children": [
+            {
+              "id": "pat-notes-col",
+              "block_id": "core/column",
+              "props": { "span": 12, "text_align": "center" },
+              "children": [
+                {
+                  "id": "pat-notes-eyebrow",
+                  "block_id": "core/text",
+                  "props": {
+                    "content": "<p class=\"smr-eyebrow\">SANCTUARY FIELD NOTES</p>",
+                    "align": "center",
+                    "font_size": "sm"
+                  }
+                },
+                {
+                  "id": "pat-notes-slider",
+                  "block_id": "core/slider",
+                  "props": {
+                    "slides_per_view": { "desktop": "1", "tablet": "1", "mobile": "1" },
+                    "gap": 24,
+                    "show_arrows": true,
+                    "show_dots": true,
+                    "loop": true,
+                    "autoplay_seconds": 0,
+                    "aria_label": "Sanctuary architectural and seasonal field notes"
+                  },
+                  "children": [
+                    {
+                      "id": "pat-notes-slide-1",
+                      "block_id": "core/slide",
+                      "props": { "padding": { "top": 12, "right": 16, "bottom": 12, "left": 16 } },
+                      "children": [
+                        {
+                          "id": "pat-notes-quote-1",
+                          "block_id": "core/text",
+                          "props": {
+                            "content": "<blockquote class=\"smr-notes-quote\">“Where highland mist lingers above cedar eaves and granite terraces, time slows to the rhythm of dawn and tide.”</blockquote><p class=\"text-sm text-on-surface-variant text-center\">Architectural Note · Central Highlands Sanctuary</p>",
+                            "align": "center"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "pat-notes-slide-2",
+                      "block_id": "core/slide",
+                      "props": { "padding": { "top": 12, "right": 16, "bottom": 12, "left": 16 } },
+                      "children": [
+                        {
+                          "id": "pat-notes-quote-2",
+                          "block_id": "core/text",
+                          "props": {
+                            "content": "<blockquote class=\"smr-notes-quote\">“Hand-dressed local granite, reclaimed highland cedar, and wild botanicals shape rooms that listen quietly to the forest.”</blockquote><p class=\"text-sm text-on-surface-variant text-center\">Material Craft · Suong Mai Design Practice</p>",
+                            "align": "center"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "pat-notes-slide-3",
+                      "block_id": "core/slide",
+                      "props": { "padding": { "top": 12, "right": 16, "bottom": 12, "left": 16 } },
+                      "children": [
+                        {
+                          "id": "pat-notes-quote-3",
+                          "block_id": "core/text",
+                          "props": {
+                            "content": "<blockquote class=\"smr-notes-quote\">“From October mist along the pine ridge to clear coastal mornings, every season brings a distinct stillness.”</blockquote><p class=\"text-sm text-on-surface-variant text-center\">Seasonal Calendar · Autumn &amp; Highland Mist</p>",
+                            "align": "center"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

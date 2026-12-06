@@ -1,0 +1,110 @@
+<!doctype html>
+<html class="dark" lang="{{ locale.language_tag }}" dir="{{ locale.direction }}" data-theme-locale="{{ locale.code }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  {{ od_head() }}
+  {{ od_part("head-theme") }}
+</head>
+<body class="bg-[var(--od-token-color-surface)] text-[var(--od-token-color-text)] font-body antialiased">
+  <a class="shift-skip-link" href="#main-content">{{ __("Skip to main content", "shift-summit") }}</a>
+  {{ od_part("header") }}
+  <main id="main-content" class="shift-swiss-grid py-12 md:py-16">
+    <div class="shift-container space-y-10">
+      <nav aria-label="Breadcrumb" class="od-breadcrumbs">
+        <a href="/">{{ __("Home", "shift-summit") }}</a>
+        <span>/</span>
+        <a href="/speakers">{{ __("Speakers", "shift-summit") }}</a>
+        <span>/</span>
+        <span class="text-[var(--od-token-color-text)]">{{ entry.title }}</span>
+      </nav>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
+        <div class="lg:col-span-4">
+          <div class="bg-[var(--od-token-color-surface-alt)] border border-[var(--od-token-color-border)] rounded-xl overflow-hidden">
+            {% if entry.cover_media %}
+              <div class="aspect-[4/4] w-full overflow-hidden border-b border-[var(--od-token-color-border)]">
+                {{ od_image(entry.cover_media, "(min-width: 1024px) 380px, 100vw", "w-full h-full object-cover object-top grayscale contrast-125", entry.title, "eager") }}
+              </div>
+            {% endif %}
+            <div class="p-6 space-y-3">
+              {% if entry.terms is defined and entry.terms.track is defined %}
+                <div class="flex flex-wrap gap-2">
+                  {% for trk in entry.terms.track %}
+                    <a href="{{ trk.url }}" class="shift-track-pill shift-track-{{ trk.slug }}">{{ trk.name }}</a>
+                  {% endfor %}
+                </div>
+              {% endif %}
+              {% if entry.fields is defined and entry.fields.role is defined and entry.fields.role %}
+                <p class="font-body text-sm text-[var(--od-token-color-muted)] m-0">{{ entry.fields.role }}</p>
+              {% endif %}
+              {% if entry.fields is defined and (entry.fields.city is defined or entry.fields.handle is defined) %}
+                <div class="pt-3 border-t border-[var(--od-token-color-border)] flex flex-wrap items-center justify-between gap-2 font-label text-xs text-[var(--od-token-color-muted)]">
+                  <span>{{ entry.fields.city | default("", true) }}</span>
+                  <span class="text-[var(--od-token-color-text)]">{{ entry.fields.handle | default("", true) }}</span>
+                </div>
+              {% endif %}
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-8 space-y-8">
+          <div class="space-y-4">
+            <span class="shift-eyebrow">{{ __("SPEAKER PROFILE · SHIFT '26", "shift-summit") }}</span>
+            <h1 class="font-headline font-black uppercase tracking-tight text-5xl md:text-7xl text-[var(--od-token-color-text)] leading-[0.92] m-0">{{ entry.title }}</h1>
+            {% if entry.fields is defined and entry.fields.talk_title is defined and entry.fields.talk_title %}
+              <p class="font-headline text-2xl md:text-3xl font-bold uppercase text-[var(--od-token-color-primary)] m-0">{{ entry.fields.talk_title }}</p>
+            {% endif %}
+          </div>
+
+          <div class="bg-[var(--od-token-color-surface-alt)] border border-[var(--od-token-color-border)] rounded-xl p-6 md:p-8 od-entry-content">
+            {{ od_content() }}
+          </div>
+
+          {% set all_sessions = od_query(type="session", sort="field:time:asc", limit=32) %}
+          {% set spk_ns = namespace(has_ses=false) %}
+          {% for ses in all_sessions %}
+            {% set s_fields = ses.fields if ses.fields is defined else {} %}
+            {% set ref_obj = s_fields.speaker if s_fields.speaker is defined else none %}
+            {% set ref_slug = s_fields.speaker_slug if s_fields.speaker_slug is defined else "" %}
+            {% if (ref_obj and ref_obj.id is defined and ref_obj.id == entry.id) or (ref_slug == entry.slug) %}
+              {% set spk_ns.has_ses = true %}
+            {% endif %}
+          {% endfor %}
+
+          {% if spk_ns.has_ses %}
+            <div class="space-y-4">
+              <h2 class="font-headline font-black uppercase text-2xl text-[var(--od-token-color-text)] m-0">{{ __("Conference Sessions", "shift-summit") }}</h2>
+              <div class="space-y-3">
+                {% for ses in all_sessions %}
+                  {% set s_fields = ses.fields if ses.fields is defined else {} %}
+                  {% set ref_obj = s_fields.speaker if s_fields.speaker is defined else none %}
+                  {% set ref_slug = s_fields.speaker_slug if s_fields.speaker_slug is defined else "" %}
+                  {% if (ref_obj and ref_obj.id is defined and ref_obj.id == entry.id) or (ref_slug == entry.slug) %}
+                    <a href="{{ ses.url }}" class="block bg-[var(--od-token-color-surface-alt)] border border-[var(--od-token-color-border)] rounded-lg p-5 hover:border-[var(--od-token-color-primary)] transition-colors">
+                      <div class="flex flex-wrap items-center justify-between gap-3">
+                        <div>
+                          <span class="font-label text-xs font-bold text-[var(--od-token-color-primary)] block mb-1">{{ s_fields.time | default("", true) }} · {{ s_fields.stage | default("MAIN HALL", true) }}</span>
+                          <span class="font-headline text-2xl font-bold uppercase text-[var(--od-token-color-text)]">{{ ses.title }}</span>
+                        </div>
+                        <span class="font-label text-xs text-[var(--od-token-color-primary)]">{{ __("Session Details →", "shift-summit") }}</span>
+                      </div>
+                    </a>
+                  {% endif %}
+                {% endfor %}
+              </div>
+            </div>
+          {% endif %}
+
+          <div class="flex flex-wrap gap-3 pt-2">
+            <a href="/speakers" class="shift-btn shift-btn-outline">{{ __("← All Speakers", "shift-summit") }}</a>
+            <a href="/schedule" class="shift-btn shift-btn-primary">{{ __("View 2-Day Schedule", "shift-summit") }}</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+  {{ od_part("footer") }}
+  {{ od_footer() }}
+</body>
+</html>

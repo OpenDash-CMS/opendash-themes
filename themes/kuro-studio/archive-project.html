@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="{{ locale | default('en') }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page_title | default('Selected Work — Kuro Studio') }}</title>
+  {{ od_head() }}
+  {% include "partials/tailwind-theme.html" %}
+</head>
+<body class="bg-[#0B0C0E] text-[#F5F3EE] antialiased">
+  <a href="#main-content" class="kuro-skip">Skip to content</a>
+  {{ od_part("header") }}
+  <main id="main-content" class="bg-[#0B0C0E] text-[#F5F3EE]">
+    <section class="py-16 md:py-24 border-b border-[#26292E]">
+      <div class="kuro-container">
+        <div class="mb-8">
+          <!-- od:core/breadcrumbs {"id":"work-archive-breadcrumbs"} /-->
+        </div>
+        <div class="max-w-4xl mb-12">
+          <p class="kuro-eyebrow mb-4">Selected Case Studies</p>
+          <h1 class="kuro-display text-4xl sm:text-6xl text-[#F5F3EE] leading-[1.02] mb-6">Work Archive</h1>
+          <p class="text-base md:text-lg text-[#9A968E] leading-relaxed max-w-2xl m-0">
+            Brand identity architectures, digital platforms, and custom design systems engineered in partnership with global teams.
+          </p>
+        </div>
+
+        {% set cats = od_terms("work_category", hide_empty=true) %}
+        <nav aria-label="Filter projects by discipline" class="kuro-filter-bar mb-14 md:mb-20">
+          <a href="/work" class="kuro-filter-pill is-active">All Work</a>
+          {% if cats and (cats | length > 0) %}
+            {% for cat in cats %}
+            <a href="{{ cat.url }}" class="kuro-filter-pill">{{ cat.name }}</a>
+            {% endfor %}
+          {% endif %}
+        </nav>
+
+        <div class="kuro-work-archive">
+          <!-- od:core/archive-loop {"id":"work-archive-loop"} -->
+          <!-- od:core/loop-item {"id":"work-archive-loop-item","props":{"surface_style":"unstyled","card_link_to_entry":false}} -->
+          <!-- od:kuro-studio/case-study-card {"id":"work-archive-card","props":{"show_excerpt":true}} /-->
+          <!-- /od:core/loop-item -->
+          <!-- /od:core/archive-loop -->
+        </div>
+
+        <!-- od:core/archive-pagination {"id":"work-archive-pagination"} /-->
+      </div>
+    </section>
+
+    <!-- od:kuro-studio/project-cta-band {"id":"work-archive-cta"} /-->
+  </main>
+  {{ od_part("footer") }}
+  {{ od_footer() }}
+</body>
+</html>

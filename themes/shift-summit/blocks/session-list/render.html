@@ -1,0 +1,90 @@
+{% set target_day = day_slug | default("day-1", true) %}
+{% set max_items = limit | default(12, true) %}
+{% set sessions = od_query(type="session", taxonomy="day", term=target_day, sort="field:time:asc", limit=max_items) %}
+{% set speakers = od_query(type="speaker", limit=50) %}
+
+<div class="shift-session-list-wrap" data-shift-session-list>
+  {% if show_track_filter %}
+    <div class="flex flex-wrap items-center justify-between gap-4 mb-6">
+      <div class="flex flex-wrap items-center gap-2.5" role="group" aria-label="{{ __('Filter sessions by track', 'shift-summit') }}">
+        <span class="font-label text-xs text-[var(--od-token-color-muted)] uppercase tracking-wider mr-1">{{ __("Track:", "shift-summit") }}</span>
+        <button type="button" class="shift-chip is-active" data-shift-track-filter="all" aria-pressed="true">{{ __("All", "shift-summit") }}</button>
+        <button type="button" class="shift-chip" data-shift-track-filter="interface-craft" aria-pressed="false">{{ __("Interface Craft", "shift-summit") }}</button>
+        <button type="button" class="shift-chip" data-shift-track-filter="resilient-systems" aria-pressed="false">{{ __("Resilient Systems", "shift-summit") }}</button>
+        <button type="button" class="shift-chip" data-shift-track-filter="human-centered-ai" aria-pressed="false">{{ __("Human-Centered AI", "shift-summit") }}</button>
+      </div>
+      <div class="font-label text-xs text-[var(--od-token-color-muted)]">
+        <span data-shift-session-count>{{ sessions | length }}</span> {{ __("SESSIONS · SGT (UTC+8)", "shift-summit") }}
+      </div>
+    </div>
+  {% endif %}
+
+  {% if sessions %}
+    <div class="border border-[var(--od-token-color-border)] rounded-xl overflow-hidden bg-[var(--od-token-color-surface-alt)]">
+      {% if show_avatars %}
+        <div class="hidden lg:grid lg:grid-cols-12 gap-4 px-6 py-3.5 bg-[var(--od-token-color-surface-elevated)] border-b border-[var(--od-token-color-border)] font-label text-xs text-[var(--od-token-color-muted)] uppercase tracking-wider">
+          <div class="col-span-2">{{ __("Time / Stage", "shift-summit") }}</div>
+          <div class="col-span-5">{{ __("Session Title", "shift-summit") }}</div>
+          <div class="col-span-3">{{ __("Speaker", "shift-summit") }}</div>
+          <div class="col-span-2 text-right">{{ __("Track", "shift-summit") }}</div>
+        </div>
+      {% endif %}
+      <div class="divide-y divide-[var(--od-token-color-border)]">
+        {% for s in sessions %}
+          {% set sf = s.fields if s.fields is defined else {} %}
+          {% set stime = sf.time if sf.time is defined and sf.time else "09:30" %}
+          {% set sstage = sf.stage if sf.stage is defined and sf.stage else "MAIN STAGE" %}
+          {% set is_spot = sf.spotlight if sf.spotlight is defined else false %}
+          {% set track_list = s.terms.track if s.terms is defined and s.terms.track is defined else [] %}
+          {% set ref_slug = sf.speaker_slug if sf.speaker_slug is defined else "" %}
+          {% set ref_obj = sf.speaker if sf.speaker is defined else none %}
+          {% if ref_obj and ref_obj.slug is defined %}
+            {% set ref_slug = ref_obj.slug %}
+          {% endif %}
+
+          <article data-shift-session-row data-track-slugs="{% for trk in track_list %}{{ trk.slug }}{% if not loop.last %} {% endif %}{% endfor %}" class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-center px-5 md:px-6 py-5 transition-colors duration-150 hover:bg-[var(--od-token-color-surface-elevated)]{% if is_spot %} border-l-4 border-l-[var(--od-token-color-primary)] bg-[var(--od-token-color-surface-elevated)]/60{% endif %}">
+            <div class="lg:col-span-2 flex flex-wrap items-center lg:flex-col lg:items-start gap-3 lg:gap-1.5">
+              <span class="font-label text-base font-bold text-[var(--od-token-color-primary)]">{{ stime }}</span>
+              <span class="px-2 py-0.5 rounded bg-[var(--od-token-color-surface)] border border-[var(--od-token-color-border)] font-label text-[11px] text-[var(--od-token-color-muted)] tracking-wider uppercase">{{ sstage }}</span>
+            </div>
+            <div class="lg:col-span-5 min-w-0">
+              <h3 class="font-headline text-xl md:text-2xl font-bold uppercase tracking-tight m-0">
+                <a href="{{ s.url }}" class="inline-flex items-center min-h-[44px] text-[var(--od-token-color-text)] hover:text-[var(--od-token-color-primary)] transition-colors">{{ s.title }}</a>
+              </h3>
+            </div>
+            <div class="lg:col-span-3 flex items-center gap-3 min-w-0">
+              {% if ref_slug %}
+                {% for cand in speakers %}
+                  {% if cand.slug == ref_slug %}
+                    {% if show_avatars and cand.cover_media %}
+                      {{ od_image(cand.cover_media, "44px", "w-10 h-10 rounded-full object-cover object-top border border-od-border shrink-0", cand.title, "eager") }}
+                    {% endif %}
+                    <div class="min-w-0">
+                      <a href="{{ cand.url }}" class="text-sm font-semibold text-[var(--od-token-color-text)] hover:text-[var(--od-token-color-primary)] block truncate">{{ cand.title }}</a>
+                      {% if cand.fields is defined and cand.fields.role is defined and cand.fields.role %}
+                        <p class="text-xs text-[var(--od-token-color-muted)] m-0 truncate">{{ cand.fields.role }}</p>
+                      {% endif %}
+                    </div>
+                  {% endif %}
+                {% endfor %}
+              {% elif ref_obj and ref_obj.title is defined %}
+                <a href="{{ ref_obj.url }}" class="text-sm font-semibold text-[var(--od-token-color-text)] hover:text-[var(--od-token-color-primary)]">{{ ref_obj.title }}</a>
+              {% else %}
+                <span class="text-sm text-[var(--od-token-color-muted)]">{{ __("SHIFT Faculty", "shift-summit") }}</span>
+              {% endif %}
+            </div>
+            <div class="lg:col-span-2 flex flex-wrap lg:justify-end gap-2">
+              {% for trk in track_list %}
+                <a href="{{ trk.url }}" class="shift-track-pill shift-track-{{ trk.slug }} min-h-[44px] hover:opacity-90">{{ trk.name }}</a>
+              {% endfor %}
+            </div>
+          </article>
+        {% endfor %}
+      </div>
+    </div>
+  {% else %}
+    <div class="border border-[var(--od-token-color-border)] rounded-xl bg-[var(--od-token-color-surface-alt)] p-6 text-sm text-[var(--od-token-color-muted)]">
+      {{ empty_message | default("Sessions for this conference day will be published soon.", true) }}
+    </div>
+  {% endif %}
+</div>

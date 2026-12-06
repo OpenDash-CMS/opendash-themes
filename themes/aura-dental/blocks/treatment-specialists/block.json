@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "id": "aura-dental/treatment-specialists",
+  "title": "Treatment Specialists",
+  "category": "content",
+  "icon": "users",
+  "render": "render.html",
+  "allowed_contexts": ["*", "single", "single_custom", "template"],
+  "fields": [
+    {
+      "type": "text",
+      "key": "heading",
+      "label": "Heading",
+      "max_chars": 80,
+      "default": "Specialists Performing This Treatment"
+    },
+    {
+      "type": "text",
+      "key": "subtitle",
+      "label": "Subtitle",
+      "max_chars": 160,
+      "default": "Meet the gentle, experienced clinicians who lead our preventive care visits."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="{{ locale.language_tag }}" dir="{{ locale.direction }}" data-theme-locale="{{ locale.code }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  {{ od_head() }}
+  {% include "partials/head-tailwind.html" %}
+</head>
+<body class="bg-surface text-on-surface font-body font-light antialiased">
+  {{ od_part("header") }}
+  <main id="main-content" class="smr-main smr-layout-landing">
+    <!-- od:layout {"key":"main"} -->
+    <!-- od:core/section {"id":"section-layout-landing-body","props":{"tag":"section","bleed":true,"content_width":"full","padding":{"top":0,"right":0,"bottom":0,"left":0}}} -->
+    <!-- od:core/row {"id":"row-layout-landing-body","props":{"columns":1,"gap":0}} -->
+    <!-- od:core/column {"id":"column-layout-landing-body","props":{"span":12}} -->
+    <!-- od:core/entry-content {"id":"element-entry-content","props":{"prose_style":"none"}} /-->
+    <!-- /od:core/column -->
+    <!-- /od:core/row -->
+    <!-- /od:core/section -->
+    <!-- /od:layout -->
+  </main>
+  {{ od_part("footer") }}
+  {{ od_footer() }}
+</body>
+</html>

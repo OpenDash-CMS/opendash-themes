@@ -1,0 +1,72 @@
+{% set typologies = od_terms("project_type") %}
+{% if entries is defined and entries and (content_type is not defined or not content_type or content_type.key == "project") %}
+  {% set proj_list = entries %}
+{% else %}
+  {% set proj_list = od_query(type="project", sort="menu_order_asc", limit=12) %}
+{% endif %}
+
+<div class="kien-container">
+  <nav aria-label="Project Typologies" class="kien-filter-bar py-6 mb-12 border-b border-border">
+    <a href="/projects" class="kien-filter-link{% if term is not defined or not term %} is-active{% endif %}">All Typologies</a>
+    {% for t in typologies %}
+    <a href="{{ t.url }}" class="kien-filter-link{% if term is defined and term and term.id == t.id %} is-active{% endif %}">{{ t.name }}</a>
+    {% endfor %}
+  </nav>
+
+  {% if proj_list and proj_list | length > 0 %}
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-x-10 gap-y-16 pb-16">
+    {% for proj in proj_list %}
+    <article class="flex flex-col">
+      <a href="{{ proj.url }}" class="block overflow-hidden rounded-[var(--od-radius-card,4px)] border border-border bg-surface-alt aspect-[4/3] mb-5">
+        {% set proj_media = proj.cover_media or proj.cover_url %}
+        {% if proj_media %}
+        {{ od_image(proj_media, alt=proj.title, class="kien-cover-img transition-transform duration-700 hover:scale-[1.02]", picture_class="kien-picture", sizes="(max-width: 768px) 100vw, 50vw", loading=("eager" if loop.index0 < 2 else "lazy")) }}
+        {% endif %}
+      </a>
+      <div class="flex flex-wrap items-baseline justify-between gap-3">
+        <h2 class="kien-heading text-2xl md:text-3xl leading-snug">
+          <a href="{{ proj.url }}" class="no-underline hover:text-accent transition-colors">{{ proj.title }}</a>
+        </h2>
+        {% if proj.terms and proj.terms.project_type and proj.terms.project_type | length > 0 %}
+        <span class="kien-typology-tag">{{ proj.terms.project_type[0].name }}</span>
+        {% elif term is defined and term %}
+        <span class="kien-typology-tag">{{ term.name }}</span>
+        {% endif %}
+      </div>
+      {% if proj.fields and (proj.fields.location or proj.fields.year) %}
+      <p class="text-sm text-muted mt-1.5">
+        {{ proj.fields.location | default("") }}{% if proj.fields.location and proj.fields.year %} · {% endif %}{{ proj.fields.year | default("") }}
+      </p>
+      {% endif %}
+      {% if proj.excerpt %}
+      <p class="text-sm leading-relaxed text-muted mt-3 line-clamp-2">{{ proj.excerpt }}</p>
+      {% endif %}
+    </article>
+    {% endfor %}
+  </div>
+  {% else %}
+  <div class="border border-border bg-surface-card rounded-[var(--od-radius-card,4px)] p-12 text-center max-w-2xl mx-auto my-12">
+    <h2 class="kien-heading text-2xl mb-3">No projects archived yet</h2>
+    <p class="text-sm text-muted leading-relaxed mb-6">Architectural monographs added under Projects will appear in this index.</p>
+    <a href="/practice" class="inline-flex items-center justify-center min-h-[44px] px-6 border border-primary text-xs uppercase tracking-[0.16em] rounded-[var(--od-radius-button,4px)] no-underline hover:bg-primary hover:text-primary-text transition-colors">Inquire with Studio</a>
+  </div>
+  {% endif %}
+
+  {% if pagination is defined and pagination and pagination.total_pages > 1 %}
+  <nav aria-label="Projects Pagination" class="kien-pagination pt-8 pb-16 border-t border-border flex flex-wrap items-center gap-3">
+    {% if pagination.prev_url %}
+    <a href="{{ pagination.prev_url }}" class="px-4 py-2 border border-border rounded-[var(--od-radius-button,4px)] text-xs uppercase tracking-[0.14em] no-underline hover:border-primary">Previous</a>
+    {% endif %}
+    {% for p in pagination.pages %}
+      {% if p.is_current %}
+      <span aria-current="page" class="px-3.5 py-2 bg-primary text-primary-text rounded-[var(--od-radius-button,4px)] text-xs">{{ p.page }}</span>
+      {% else %}
+      <a href="{{ p.url }}" class="px-3.5 py-2 border border-border rounded-[var(--od-radius-button,4px)] text-xs no-underline hover:border-primary">{{ p.page }}</a>
+      {% endif %}
+    {% endfor %}
+    {% if pagination.next_url %}
+    <a href="{{ pagination.next_url }}" class="px-4 py-2 border border-border rounded-[var(--od-radius-button,4px)] text-xs uppercase tracking-[0.14em] no-underline hover:border-primary">Next</a>
+    {% endif %}
+  </nav>
+  {% endif %}
+</div>

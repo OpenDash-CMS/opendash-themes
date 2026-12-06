@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "blocks": [
+    {
+      "id": "pat-consult-sec",
+      "block_id": "core/section",
+      "meta": {
+        "class_name": "border border-border rounded-[var(--od-radius-card,4px)] my-12"
+      },
+      "props": {
+        "tag": "section",
+        "content_width": "narrow",
+        "surface": "alt",
+        "padding": { "top": 64, "right": 24, "bottom": 64, "left": 24 }
+      },
+      "children": [
+        {
+          "id": "pat-consult-h",
+          "block_id": "core/heading",
+          "props": {
+            "level": "h2",
+            "text": "Begin an Architectural Dialogue",
+            "align": "center"
+          }
+        },
+        {
+          "id": "pat-consult-p",
+          "block_id": "core/text",
+          "props": {
+            "content": "<p class=\"text-center text-muted max-w-xl mx-auto mt-4 mb-8 leading-relaxed\">We welcome early-stage inquiries for private residences, cultural pavilions, and adaptive hospitality projects.</p>"
+          }
+        },
+        {
+          "id": "pat-consult-btn",
+          "block_id": "core/button",
+          "props": {
+            "link_source": "custom",
+            "cta": {
+              "label": "Schedule a Studio Consultation",
+              "url": "/practice#contact"
+            },
+            "variant": "primary",
+            "align": "center"
+          }
+        }
+      ]
+    }
+  ]
+}

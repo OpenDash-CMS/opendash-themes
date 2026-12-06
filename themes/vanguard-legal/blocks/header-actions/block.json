@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "id": "vanguard-legal/header-actions",
+  "title": "Header Actions & CTA",
+  "category": "template",
+  "icon": "arrow-right",
+  "render": "render.html",
+  "allowed_contexts": ["part:header", "part", "template"],
+  "allowed_parents": ["core/column"],
+  "fields": [
+    {
+      "type": "boolean",
+      "key": "show_search",
+      "label": "Show Search Icon Link",
+      "default": true
+    },
+    {
+      "type": "text",
+      "key": "cta_label",
+      "label": "Button Label Fallback",
+      "max_chars": 48,
+      "default": "Confidential Inquiry"
+    }
+  ]
+}

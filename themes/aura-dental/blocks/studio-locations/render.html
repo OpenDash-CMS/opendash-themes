@@ -1,0 +1,67 @@
+<div class="grid grid-cols-1 {% if variant == 'full' %}lg:grid-cols-2 gap-8{% else %}sm:grid-cols-2 gap-4{% endif %}">
+  <article class="aura-card overflow-hidden flex flex-col">
+    {% if variant == "full" and studio_one_image %}
+    <div class="aspect-video w-full overflow-hidden bg-surface-container-low">
+      {{ od_image(studio_one_image, "(min-width: 1024px) 50vw, 100vw", "w-full h-full object-cover", "District 1 Studio interior", loading="eager") }}
+    </div>
+    {% endif %}
+    <div class="{% if variant == 'full' %}p-8{% else %}p-5{% endif %} flex-1 flex flex-col justify-between gap-4">
+      <div>
+        <div class="flex items-center justify-between gap-3 mb-3">
+          <div class="flex items-center gap-2 text-primary font-headline font-semibold {% if variant == 'full' %}text-2xl font-bold text-on-surface{% else %}text-base{% endif %}">
+            <span class="text-primary">{{ od_icon("map-pin", "w-5 h-5") }}</span>
+            <h3>District 1 Studio</h3>
+          </div>
+          {% if variant == "full" %}
+          <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-label font-medium bg-primary-fixed text-on-primary-fixed">Central</span>
+          {% endif %}
+        </div>
+        <div class="space-y-2 text-sm text-on-surface-variant">
+          <p class="font-medium text-on-surface">128 Nguyen Hue Boulevard, Suite 402</p>
+          <p>District 1, Ho Chi Minh City</p>
+          <p class="text-xs font-label text-on-surface-variant pt-1">Mon–Sat: 08:30–20:00 · Sun: 09:00–17:00</p>
+        </div>
+      </div>
+      {% if variant == "full" %}
+      <div class="pt-4 border-t border-surface-variant flex flex-wrap gap-2">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-container-low text-xs text-on-surface-variant">Validated underground parking</span>
+        <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-container-low text-xs text-on-surface-variant">Step-free elevator access</span>
+        <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-container-low text-xs text-on-surface-variant">Quiet sensory rooms</span>
+      </div>
+      {% endif %}
+    </div>
+  </article>
+
+  <article class="aura-card overflow-hidden flex flex-col">
+    {% if variant == "full" and studio_two_image %}
+    <div class="aspect-video w-full overflow-hidden bg-surface-container-low">
+      {{ od_image(studio_two_image, "(min-width: 1024px) 50vw, 100vw", "w-full h-full object-cover", "Thao Dien Studio interior", loading="eager") }}
+    </div>
+    {% endif %}
+    <div class="{% if variant == 'full' %}p-8{% else %}p-5{% endif %} flex-1 flex flex-col justify-between gap-4">
+      <div>
+        <div class="flex items-center justify-between gap-3 mb-3">
+          <div class="flex items-center gap-2 text-primary font-headline font-semibold {% if variant == 'full' %}text-2xl font-bold text-on-surface{% else %}text-base{% endif %}">
+            <span class="text-primary">{{ od_icon("map-pin", "w-5 h-5") }}</span>
+            <h3>Thao Dien Studio</h3>
+          </div>
+          {% if variant == "full" %}
+          <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-label font-medium bg-secondary-fixed text-on-secondary-fixed-variant">Garden View</span>
+          {% endif %}
+        </div>
+        <div class="space-y-2 text-sm text-on-surface-variant">
+          <p class="font-medium text-on-surface">42 Xuan Thuy Street, Villa B</p>
+          <p>Thao Dien, Thu Duc City</p>
+          <p class="text-xs font-label text-on-surface-variant pt-1">Mon–Sat: 08:30–20:00 · Sun: 09:00–17:00</p>
+        </div>
+      </div>
+      {% if variant == "full" %}
+      <div class="pt-4 border-t border-surface-variant flex flex-wrap gap-2">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-container-low text-xs text-on-surface-variant">Courtyard parking</span>
+        <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-container-low text-xs text-on-surface-variant">Ground-floor stroller access</span>
+        <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-container-low text-xs text-on-surface-variant">Private family suites</span>
+      </div>
+      {% endif %}
+    </div>
+  </article>
+</div>

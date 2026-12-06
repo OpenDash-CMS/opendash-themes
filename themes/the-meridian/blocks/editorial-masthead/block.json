@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "the-meridian/editorial-masthead",
+  "title": "Editorial Mission & Masthead Directory",
+  "category": "content",
+  "icon": "users",
+  "render": "render.html",
+  "allowed_contexts": ["*"],
+  "fields": [
+    {
+      "type": "boolean",
+      "key": "show_mission",
+      "label": "Show 2-Column Editorial Mission Charter",
+      "default": true
+    },
+    {
+      "type": "text",
+      "key": "mission_heading",
+      "label": "Mission Headline",
+      "max_chars": 180,
+      "default": "Independent reporting on design, systems, and the built world."
+    },
+    {
+      "type": "text",
+      "key": "bureaus",
+      "label": "Bureau Cities Strip",
+      "max_chars": 120,
+      "default": "NEW YORK · ZURICH · MONTREAL · LONDON"
+    }
+  ]
+}

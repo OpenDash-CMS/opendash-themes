@@ -1,0 +1,20 @@
+{% set _show_excerpt = show_excerpt if show_excerpt is defined else true %}
+<a href="{{ entry.url }}" class="group py-7 md:py-9 px-3 sm:px-5 grid grid-cols-1 md:grid-cols-12 gap-4 items-center no-underline border-b border-[#26292E] transition-colors hover:bg-[#141619]/60">
+  <div class="md:col-span-3 flex flex-wrap items-center gap-3">
+    <span class="font-mono text-xs uppercase tracking-[0.14em] text-[#FF4D1C]">
+      {% if entry.primary_category %}{{ entry.primary_category.name }}{% elif entry.all_terms and (entry.all_terms | length > 0) %}{{ entry.all_terms[0].name }}{% else %}Journal{% endif %}
+    </span>
+    <span class="font-mono text-xs text-[#9A968E]">{{ entry.reading_time_minutes | default(4) }} min</span>
+  </div>
+  <div class="md:col-span-7 min-w-0">
+    <h2 class="kuro-display text-xl sm:text-2xl text-[#F5F3EE] group-hover:text-[#FF4D1C] transition-colors mb-1">{{ entry.title }}</h2>
+    {% if _show_excerpt and entry.excerpt %}
+    <p class="text-sm text-[#9A968E] m-0 line-clamp-2">{{ entry.excerpt }}</p>
+    {% endif %}
+  </div>
+  <div class="md:col-span-2 flex md:justify-end">
+    <span class="inline-flex items-center justify-center min-h-11 min-w-11 px-4 rounded border border-[#26292E] font-mono text-xs uppercase tracking-[0.12em] text-[#F5F3EE] group-hover:border-[#FF4D1C] group-hover:text-[#FF4D1C]">
+      Read Essay
+    </span>
+  </div>
+</a>

@@ -1,0 +1,98 @@
+{% set _eyebrow = eyebrow if (eyebrow is defined and eyebrow) else "Perspectives & Field Notes" %}
+{% set _heading = heading if (heading is defined and heading) else "Journal & Essays" %}
+{% set _description = description if (description is defined and description) else "Critical writing on brand architecture, typography, kinetic systems, and web engineering from our studio partners." %}
+{% set categories = od_terms("category", hide_empty=true) %}
+{% set feed = od_query_page("post", per_page=6, sort="id_desc") %}
+
+<section class="py-16 md:py-24 bg-[#0B0C0E] border-b border-[#26292E]">
+  <div class="kuro-container">
+    <div class="max-w-4xl mb-12">
+      <p class="kuro-eyebrow mb-4">{{ _eyebrow }}</p>
+      <h1 class="kuro-display text-4xl sm:text-6xl text-[#F5F3EE] leading-[1.02] mb-6">{{ _heading }}</h1>
+      <p class="text-base md:text-lg text-[#9A968E] leading-relaxed max-w-2xl m-0">{{ _description }}</p>
+    </div>
+
+    <nav aria-label="Journal categories" class="kuro-filter-bar mb-14">
+      <a href="/journal" class="kuro-filter-pill is-active">All Essays</a>
+      {% if categories and (categories | length > 0) %}
+        {% for term in categories %}
+        <a href="{{ term.url }}" class="kuro-filter-pill">{{ term.name }}</a>
+        {% endfor %}
+      {% endif %}
+    </nav>
+
+    {% if feed.items and (feed.items | length > 0) %}
+      {% set lead_post = feed.items[0] %}
+      <article class="mb-16 rounded border border-[#26292E] bg-[#141619] overflow-hidden">
+        <a href="{{ lead_post.url }}" class="grid grid-cols-1 lg:grid-cols-12 no-underline group">
+          <div class="lg:col-span-6 aspect-[16/10] lg:aspect-auto lg:min-h-[380px] bg-[#0B0C0E] overflow-hidden">
+            {% if lead_post.featured_image %}
+              {{ od_image(lead_post.featured_image, class="w-full h-full object-cover kuro-img-editorial", loading="eager", sizes="(min-width: 1024px) 50vw, 100vw") }}
+            {% else %}
+              <div class="w-full h-full flex items-center justify-center p-10 bg-gradient-to-br from-[#141619] to-[#1B1E23]">
+                <span class="font-mono text-xs uppercase tracking-[0.2em] text-[#FF4D1C]">Featured Dispatch</span>
+              </div>
+            {% endif %}
+          </div>
+          <div class="lg:col-span-6 p-8 md:p-12 flex flex-col justify-between gap-8">
+            <div>
+              <div class="flex flex-wrap items-center gap-3 mb-5">
+                <span class="font-mono text-xs uppercase tracking-[0.16em] text-[#FF4D1C]">
+                  Featured — {% if lead_post.primary_category %}{{ lead_post.primary_category.name }}{% else %}Practice{% endif %}
+                </span>
+                <span class="font-mono text-xs text-[#9A968E]">{{ lead_post.reading_time_minutes | default(5) }} min read</span>
+              </div>
+              <h2 class="kuro-display text-2xl sm:text-4xl text-[#F5F3EE] group-hover:text-[#FF4D1C] transition-colors mb-4 leading-tight">{{ lead_post.title }}</h2>
+              {% if lead_post.excerpt %}
+              <p class="text-sm sm:text-base text-[#9A968E] leading-relaxed m-0">{{ lead_post.excerpt }}</p>
+              {% endif %}
+            </div>
+            <div class="flex items-center justify-between pt-4 border-t border-[#26292E]">
+              <span class="font-mono text-xs uppercase tracking-[0.14em] text-[#F5F3EE] group-hover:text-[#FF4D1C]">Read Featured Essay</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" class="text-[#FF4D1C]" aria-hidden="true">
+                <path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+          </div>
+        </a>
+      </article>
+
+      {% if feed.items | length > 1 %}
+      <div class="divide-y divide-[#26292E] border-t border-b border-[#26292E]">
+        {% for post in feed.items %}
+          {% if not loop.first %}
+          <a href="{{ post.url }}" class="group py-7 md:py-9 px-2 sm:px-4 grid grid-cols-1 md:grid-cols-12 gap-4 items-center no-underline transition-colors hover:bg-[#141619]/60 rounded">
+            <div class="md:col-span-3 flex flex-wrap items-center gap-3">
+              <span class="font-mono text-xs uppercase tracking-[0.14em] text-[#FF4D1C]">
+                {% if post.primary_category %}{{ post.primary_category.name }}{% elif post.all_terms and (post.all_terms | length > 0) %}{{ post.all_terms[0].name }}{% else %}Essay{% endif %}
+              </span>
+              <span class="font-mono text-xs text-[#9A968E]">{{ post.reading_time_minutes | default(4) }} min</span>
+            </div>
+            <div class="md:col-span-7 min-w-0">
+              <h3 class="kuro-display text-xl sm:text-2xl text-[#F5F3EE] group-hover:text-[#FF4D1C] transition-colors mb-1">{{ post.title }}</h3>
+              {% if post.excerpt %}
+              <p class="text-sm text-[#9A968E] m-0 line-clamp-2">{{ post.excerpt }}</p>
+              {% endif %}
+            </div>
+            <div class="md:col-span-2 flex md:justify-end">
+              <span class="inline-flex items-center justify-center min-h-11 min-w-11 px-4 rounded border border-[#26292E] font-mono text-xs uppercase tracking-[0.12em] text-[#F5F3EE] group-hover:border-[#FF4D1C] group-hover:text-[#FF4D1C]">
+                Read Essay
+              </span>
+            </div>
+          </a>
+          {% endif %}
+        {% endfor %}
+      </div>
+      {% endif %}
+
+      <div class="kuro-pagination">
+        <span class="font-mono text-xs uppercase tracking-[0.14em] text-[#9A968E]">Showing {{ feed.items | length }} of {{ feed.total }} essays</span>
+        <a href="/posts">Full Journal Archive</a>
+      </div>
+    {% else %}
+      <div class="rounded border border-[#26292E] bg-[#141619] p-10 text-[#9A968E]">
+        No essays have been published yet.
+      </div>
+    {% endif %}
+  </div>
+</section>

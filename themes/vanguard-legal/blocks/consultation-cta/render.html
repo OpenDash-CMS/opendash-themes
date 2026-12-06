@@ -1,0 +1,51 @@
+{% set desk_email = options.direct_desk_email | default("counsel@vanguardlegal.com", true) %}
+<section class="py-16 lg:py-20 bg-[#F9F8F5]" id="consultation">
+  <div class="vl-container">
+    <div class="bg-white border border-[#C5C6CE] rounded p-7 sm:p-10 lg:p-12">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+        <div class="lg:col-span-7 space-y-4">
+          {% if eyebrow %}
+            <p class="vl-eyebrow m-0">{{ eyebrow }}</p>
+          {% endif %}
+          <h2 class="text-2xl sm:text-3xl font-bold text-[#000616] m-0">
+            {{ heading | default("Initiate a Confidential Consultation", true) }}
+          </h2>
+          {% if summary %}
+            <p class="text-sm lg:text-base text-[#44474D] leading-relaxed max-w-2xl m-0">
+              {{ summary }}
+            </p>
+          {% endif %}
+          <div class="pt-4 grid grid-cols-1 sm:grid-cols-3 gap-6 border-t border-[#E3E2E0]">
+            <div>
+              <p class="text-xs font-semibold text-[#000616] m-0">Ho Chi Minh City</p>
+              <p class="text-xs text-[#44474D] mt-1 mb-0">District 1, Saigon Centre Tower 2</p>
+            </div>
+            <div>
+              <p class="text-xs font-semibold text-[#000616] m-0">Hanoi</p>
+              <p class="text-xs text-[#44474D] mt-1 mb-0">Hoan Kiem District, Pacific Place</p>
+            </div>
+            <div>
+              <p class="text-xs font-semibold text-[#000616] m-0">Singapore</p>
+              <p class="text-xs text-[#44474D] mt-1 mb-0">Marina Bay Financial Centre</p>
+            </div>
+          </div>
+        </div>
+        <div class="lg:col-span-5 flex flex-col sm:items-start lg:items-end justify-center gap-4">
+          <div class="lg:text-right">
+            <p class="text-xs text-[#44474D] m-0">{{ __("Direct Partner Desk", "vanguard-legal") }}</p>
+            <a class="inline-block font-[var(--vl-font-heading)] text-lg font-bold text-[#000616] hover:text-[#755A31] no-underline py-1" href="mailto:{{ desk_email }}">
+              {{ desk_email }}
+            </a>
+          </div>
+          <a class="vl-btn vl-btn-primary" href="{{ cta_url | default('/contact#confidential-inquiry', true) }}">
+            <span>{{ cta_label | default("Request a Consultation", true) }}</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14"/>
+              <path d="m12 5 7 7-7 7"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

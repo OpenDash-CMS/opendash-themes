@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "vanguard-legal/firm-perspective",
+  "title": "Firm Perspective Navy Band",
+  "category": "marketing",
+  "icon": "globe",
+  "render": "render.html",
+  "allowed_contexts": ["*", "!loop_item"],
+  "fields": [
+    {
+      "type": "select",
+      "key": "layout_variant",
+      "label": "Layout Variant",
+      "options": [
+        { "value": "split", "label": "Split Perspective (Home)" },
+        { "value": "desks", "label": "Cross-Border Desks (Practices)" }
+      ],
+      "default": "split"
+    },
+    {
+      "type": "text",
+      "key": "eyebrow",
+      "label": "Eyebrow",
+      "max_chars": 64,
+      "default": "FIRM PERSPECTIVE"
+    },
+    {
+      "type": "text",
+      "key": "heading",
+      "label": "Heading",
+      "max_chars": 160,
+      "default": "Senior partner-led counsel across key ASEAN corridors."
+    },
+    {
+      "type": "textarea",
+      "key": "summary",
+      "label": "Perspective Summary",
+      "max_chars": 500,
+      "default": "Every mandate at Vanguard Legal is directed by senior partners from initial structuring through execution. We combine local regulatory fluency in Vietnam with international transaction standards in Singapore, ensuring boards and general counsel receive decisive, commercially grounded advice."
+    }
+  ]
+}

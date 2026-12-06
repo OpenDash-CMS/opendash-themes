@@ -1,0 +1,36 @@
+<!doctype html>
+<html class="scroll-smooth" lang="{{ locale.language_tag }}" dir="{{ locale.direction }}" data-theme-locale="{{ locale.code }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  {{ od_head() }}
+</head>
+<body>
+  <a class="eh-skip" href="#main-content">{{ __("Skip to main content", "ember-hearth") }}</a>
+  {{ od_part("header") }}
+  <main id="main-content" class="eh-main eh-shell">
+    <!-- od:layout {"key":"main"} -->
+    <!-- od:core/section {"id":"eh-single-head","props":{"tag":"section","content_width":"narrow","padding":{"top":48,"right":24,"bottom":16,"left":24}}} -->
+    <!-- od:core/row {"id":"eh-single-head-row","props":{"columns":1,"gap":12}} -->
+    <!-- od:core/column {"id":"eh-single-head-col","props":{"span":12}} -->
+    <!-- od:core/breadcrumbs {"id":"eh-single-crumbs","props":{"separator":"chevron","hide_on_home":true}} /-->
+    <!-- od:core/entry-title {"id":"eh-single-title","props":{"tag":"h1","size":"4xl"}} /-->
+    <!-- od:core/entry-meta {"id":"eh-single-meta","props":{"items":["published_date","reading_time"]}} /-->
+    <!-- od:core/entry-featured-image {"id":"eh-single-cover","props":{"aspect_ratio":"16_9","radius":"lg","hide_if_empty":true}} /-->
+    <!-- /od:core/column -->
+    <!-- /od:core/row -->
+    <!-- /od:core/section -->
+    <!-- od:core/section {"id":"eh-single-body","props":{"tag":"section","content_width":"narrow","padding":{"top":16,"right":24,"bottom":80,"left":24}}} -->
+    <!-- od:core/row {"id":"eh-single-body-row","props":{"columns":1,"gap":24}} -->
+    <!-- od:core/column {"id":"eh-single-body-col","props":{"span":12}} -->
+    <!-- od:core/entry-content {"id":"eh-single-content","props":{"prose_style":"none"},"meta":{"class_name":"od-prose"}} /-->
+    <!-- od:core/entry-nav {"id":"eh-single-nav","props":{"style":"cards"}} /-->
+    <!-- /od:core/column -->
+    <!-- /od:core/row -->
+    <!-- /od:core/section -->
+    <!-- /od:layout -->
+  </main>
+  {{ od_part("footer") }}
+  {{ od_footer() }}
+</body>
+</html>

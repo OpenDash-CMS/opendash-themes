@@ -1,0 +1,155 @@
+{
+  "schema_version": 1,
+  "title": "Culinary Story Split Hero",
+  "category": "hero",
+  "description": "Two-column editorial hero with serif headline, dual CTA stack, and framed editorial showcase.",
+  "blocks": [
+    {
+      "id": "pat-hero-sec",
+      "block_id": "core/section",
+      "props": {
+        "tag": "section",
+        "content_width": "boxed",
+        "surface": "surface",
+        "spacing_y": "lg",
+        "padding": {
+          "desktop": { "top": 72, "right": 32, "bottom": 72, "left": 32 },
+          "mobile": { "top": 44, "right": 16, "bottom": 44, "left": 16 }
+        }
+      },
+      "children": [
+        {
+          "id": "pat-hero-row",
+          "block_id": "core/row",
+          "props": {
+            "layout_mode": "grid_12",
+            "gap": { "desktop": 48, "tablet": 32, "mobile": 24 },
+            "v_align": "center"
+          },
+          "children": [
+            {
+              "id": "pat-hero-copy",
+              "block_id": "core/column",
+              "props": { "span": { "desktop": 6, "tablet": 12, "mobile": 12 } },
+              "children": [
+                {
+                  "id": "pat-hero-eyebrow",
+                  "block_id": "core/text",
+                  "props": {
+                    "content": "<p class=\"eh-eyebrow\">SEASONAL WOOD-FIRED KITCHEN · OPEN DAILY</p>",
+                    "font_size": "sm"
+                  }
+                },
+                {
+                  "id": "pat-hero-h1",
+                  "block_id": "core/heading",
+                  "props": {
+                    "level": "h1",
+                    "text": "Slow embers, morning roasts, and honest local plates.",
+                    "size": "5xl",
+                    "weight": "semibold",
+                    "line_height": "tight"
+                  }
+                },
+                {
+                  "id": "pat-hero-lead",
+                  "block_id": "core/text",
+                  "props": {
+                    "content": "<p>From early morning single-origin pour-overs to evening dishes kissed by oak and tamarind wood, Ember &amp; Hearth gathers neighbors around a warm, unhurried table.</p>",
+                    "font_size": "lg",
+                    "tone": "muted"
+                  }
+                },
+                {
+                  "id": "pat-hero-ctas",
+                  "block_id": "core/stack",
+                  "props": {
+                    "direction": "row",
+                    "wrap": true,
+                    "gap": 16,
+                    "align": "center"
+                  },
+                  "children": [
+                    {
+                      "id": "pat-hero-btn-menu",
+                      "block_id": "core/button",
+                      "props": {
+                        "link_source": "custom",
+                        "cta": { "url": "/menu", "label": "Explore Menu", "new_tab": false, "nofollow": false },
+                        "variant": "primary",
+                        "size": "md",
+                        "radius": "lg"
+                      }
+                    },
+                    {
+                      "id": "pat-hero-btn-reserve",
+                      "block_id": "core/button",
+                      "props": {
+                        "link_source": "custom",
+                        "cta": { "url": "/reserve#reserve-form", "label": "Book a Table", "new_tab": false, "nofollow": false },
+                        "variant": "outline",
+                        "size": "md",
+                        "radius": "lg"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "pat-hero-media",
+              "block_id": "core/column",
+              "props": {
+                "span": { "desktop": 6, "tablet": 12, "mobile": 12 },
+                "surface": "bordered",
+                "radius": "lg"
+              },
+              "children": [
+                {
+                  "id": "pat-hero-card",
+                  "block_id": "core/card",
+                  "props": {
+                    "surface_style": "flat",
+                    "tone": "muted",
+                    "media_position": "none",
+                    "radius": "lg"
+                  },
+                  "children": [
+                    {
+                      "id": "pat-hero-card-eyebrow",
+                      "block_id": "core/badge",
+                      "props": {
+                        "text": "ROASTED DAILY · DA LAT HIGHLANDS",
+                        "variant": "eyebrow",
+                        "tone": "primary"
+                      }
+                    },
+                    {
+                      "id": "pat-hero-card-title",
+                      "block_id": "core/heading",
+                      "props": {
+                        "level": "h2",
+                        "text": "Morning Espresso Bar & Evening Wood Hearth",
+                        "size": "2xl",
+                        "weight": "semibold"
+                      }
+                    },
+                    {
+                      "id": "pat-hero-card-copy",
+                      "block_id": "core/text",
+                      "props": {
+                        "content": "<p>48-hour wild-yeast country sourdough, line-caught coastal fish, and small-lot single-origin Arabica roasted over cast iron.</p>",
+                        "font_size": "base",
+                        "tone": "muted"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

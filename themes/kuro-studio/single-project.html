@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="{{ locale | default('en') }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page_title | default((entry.title | default('Case Study')) ~ ' — Kuro Studio') }}</title>
+  {{ od_head() }}
+  {% include "partials/tailwind-theme.html" %}
+</head>
+<body class="bg-[#0B0C0E] text-[#F5F3EE] antialiased">
+  <a href="#main-content" class="kuro-skip">Skip to content</a>
+  {{ od_part("header") }}
+  <main id="main-content" class="bg-[#0B0C0E] text-[#F5F3EE]">
+    {% set f = entry.fields | default({}) %}
+    <article class="py-12 md:py-20 border-b border-[#26292E]">
+      <div class="kuro-container">
+        <div class="mb-8">
+          <!-- od:core/breadcrumbs {"id":"single-project-breadcrumbs"} /-->
+        </div>
+
+        <header class="max-w-5xl mb-12">
+          <p class="kuro-eyebrow mb-4">
+            {% if entry and entry.all_terms and (entry.all_terms | length > 0) %}{{ entry.all_terms[0].name }}{% else %}Case Study{% endif %}
+          </p>
+          <h1 class="kuro-display text-4xl sm:text-6xl lg:text-[4.5rem] text-[#F5F3EE] leading-[1.02] mb-6">
+            {{ entry.title | default('Project Case Study') }}
+          </h1>
+          {% if entry and entry.excerpt %}
+          <p class="text-lg md:text-2xl text-[#9A968E] leading-relaxed max-w-3xl m-0">
+            {{ entry.excerpt }}
+          </p>
+          {% endif %}
+        </header>
+
+        <dl class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 py-8 border-t border-b border-[#26292E] mb-12">
+          <div>
+            <dt class="font-mono text-xs uppercase tracking-[0.16em] text-[#9A968E] mb-1">Client</dt>
+            <dd class="text-base font-medium text-[#F5F3EE] m-0">{{ f.client | default('Commission Partner') }}</dd>
+          </div>
+          <div>
+            <dt class="font-mono text-xs uppercase tracking-[0.16em] text-[#9A968E] mb-1">Year</dt>
+            <dd class="text-base font-medium text-[#F5F3EE] m-0">{{ f.year | default('2025') }}</dd>
+          </div>
+          <div>
+            <dt class="font-mono text-xs uppercase tracking-[0.16em] text-[#9A968E] mb-1">Discipline</dt>
+            <dd class="text-base font-medium text-[#F5F3EE] m-0">
+              {% if entry and entry.all_terms and (entry.all_terms | length > 0) %}{{ entry.all_terms[0].name }}{% else %}Brand & Digital{% endif %}
+            </dd>
+          </div>
+          <div>
+            <dt class="font-mono text-xs uppercase tracking-[0.16em] text-[#9A968E] mb-1">Deliverables</dt>
+            <dd class="text-base font-medium text-[#F5F3EE] m-0">{{ f.services | default('Brand Architecture, Web Platform') }}</dd>
+          </div>
+        </dl>
+
+        {% if entry and entry.featured_image %}
+        <figure class="m-0 mb-16">
+          <div class="kuro-card-media aspect-[16/9] w-full">
+            {{ od_image(entry.featured_image, class="w-full h-full object-cover kuro-img-editorial", loading="eager", sizes="(min-width: 1280px) 1344px, 100vw") }}
+          </div>
+        </figure>
+        {% endif %}
+
+        {% if f.summary_quote %}
+        <blockquote class="max-w-4xl mx-auto my-14 border-l-2 border-[#FF4D1C] pl-6 md:pl-8">
+          <p class="kuro-display text-2xl sm:text-3xl text-[#F5F3EE] leading-snug m-0">
+            “{{ f.summary_quote }}”
+          </p>
+        </blockquote>
+        {% endif %}
+
+        <div class="kuro-container-narrow od-prose">
+          {{ od_content() }}
+        </div>
+
+        {% if f.gallery and (f.gallery | length > 0) %}
+        <section class="mt-16 pt-14 border-t border-[#26292E]" aria-label="Case study specimen gallery">
+          <p class="kuro-eyebrow mb-6">Visual Specimens</p>
+          <!-- od:core/entry-field {"id":"single-project-gallery","props":{"field_key":"gallery","label_mode":"hide","display_format":"auto","hide_if_empty":true}} /-->
+        </section>
+        {% endif %}
+
+        <!-- od:core/entry-nav {"id":"single-project-nav"} /-->
+      </div>
+    </article>
+
+    <!-- od:kuro-studio/project-cta-band {"id":"single-project-cta"} /-->
+  </main>
+  {{ od_part("footer") }}
+  {{ od_footer() }}
+</body>
+</html>

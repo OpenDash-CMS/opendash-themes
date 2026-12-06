@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="{{ locale.language_tag }}" dir="{{ locale.direction }}" data-aura-locale="{{ locale.code }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+{% include "partials/tailwind-theme.html" %}
+{{ od_head() }}
+</head>
+<body>
+{{ od_part("header") }}
+<main id="main-content" class="aura-main max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24">
+<!-- od:layout {"key":"main"} -->
+<!-- od:core/section {"id":"sec-404","props":{"tag":"section","content_width":"full","padding":{"top":0,"right":0,"bottom":0,"left":0}}} -->
+<!-- od:core/row {"id":"row-404","props":{"columns":1,"gap":20},"meta":{"class_name":"aura-card p-8 sm:p-12"}} -->
+<!-- od:core/column {"id":"col-404","props":{"span":12}} -->
+<!-- od:core/badge {"id":"el-404-badge","props":{"text":"404 · Page Not Found","variant":"subtle","tone":"warning","size":"sm"}} /-->
+<!-- od:core/heading {"id":"el-404-h1","props":{"level":"h1","text":"We could not find that page.","size":"4xl","weight":"bold"}} /-->
+<!-- od:core/text {"id":"el-404-p","props":{"content":"<p>The page or treatment guide you requested may have moved. Search our clinic below or return to one of our main pages.</p>","font_size":"lg","tone":"muted"}} /-->
+<!-- od:core/search-form {"id":"el-404-search","props":{"submit_label":"Search","show_type_filter":true,"placeholder":"Search treatments, doctors, or FAQ..."}} /-->
+<!-- od:core/stack {"id":"stack-404-links","props":{"direction":"row","wrap":true,"gap":12,"align":"center"},"meta":{"class_name":"pt-2"}} -->
+<!-- od:core/button {"id":"btn-404-home","props":{"cta":{"url":"/","label":"Back Home","new_tab":false,"nofollow":false},"variant":"primary","size":"md","radius":"lg"}} /-->
+<!-- od:core/button {"id":"btn-404-treat","props":{"cta":{"url":"/treatments","label":"Explore Treatments","new_tab":false,"nofollow":false},"variant":"outline","size":"md","radius":"lg"}} /-->
+<!-- od:core/button {"id":"btn-404-loc","props":{"cta":{"url":"/locations","label":"Our Studios","new_tab":false,"nofollow":false},"variant":"outline","size":"md","radius":"lg"}} /-->
+<!-- /od:core/stack -->
+<!-- /od:core/column -->
+<!-- /od:core/row -->
+<!-- /od:core/section -->
+<!-- /od:layout -->
+</main>
+{{ od_part("footer") }}
+{{ od_footer() }}
+</body>
+</html>

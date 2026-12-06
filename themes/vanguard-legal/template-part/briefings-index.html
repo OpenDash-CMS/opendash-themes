@@ -1,0 +1,186 @@
+{% set topics = od_terms("insight_topic", limit=12) %}
+{% set is_term_view = (term is defined and term) %}
+{% set desk_email = options.direct_desk_email | default("counsel@vanguardlegal.com", true) %}
+
+<section class="py-12 lg:py-16 bg-[#F9F8F5]">
+  <div class="vl-container">
+    <!-- Archive Header & Practice Filter Bar -->
+    <div class="mb-12">
+      <p class="vl-eyebrow mb-3 m-0">{{ __("LEGAL INSIGHTS & REGULATORY BRIEFINGS", "vanguard-legal") }}</p>
+      <h1 class="text-3xl sm:text-4xl lg:text-[40px] font-bold text-[#000616] leading-tight max-w-4xl m-0 mb-8">
+        {% if is_term_view %}
+          {{ term.name }} — {{ __("Legal Briefings", "vanguard-legal") }}
+        {% else %}
+          {{ __("Timely analysis on corporate law, cross-border investment, and governance.", "vanguard-legal") }}
+        {% endif %}
+      </h1>
+
+      {% if topics | length > 0 %}
+        <nav aria-label="{{ __('Filter briefings by topic', 'vanguard-legal') }}" class="flex flex-wrap items-center gap-2.5">
+          <a class="vl-filter-pill {% if not is_term_view %}is-active{% endif %}" href="/insights">
+            {{ __("All Briefings", "vanguard-legal") }}
+          </a>
+          {% for topic in topics %}
+            <a class="vl-filter-pill {% if is_term_view and term.slug == topic.slug %}is-active{% endif %}" href="{{ topic.url }}">
+              {{ topic.name }}
+            </a>
+          {% endfor %}
+        </nav>
+      {% endif %}
+    </div>
+
+    {% if not is_term_view %}
+      {% if options.featured_briefing is defined and options.featured_briefing and options.featured_briefing.url %}
+        {% set feat = options.featured_briefing %}
+      {% else %}
+        {% set feat_q = od_query(type="post", where={"featured_briefing": true}, sort="published_at_desc", limit=1) %}
+        {% set feat = (feat_q | first) if (feat_q | length > 0) else none %}
+      {% endif %}
+
+      {% if feat %}
+        {% set feat_topic = (feat.terms.insight_topic | first) if (feat.terms is defined and feat.terms.insight_topic) else none %}
+        <section class="mb-10" aria-label="{{ __('Featured Regulatory Briefing', 'vanguard-legal') }}">
+          <article class="bg-white border border-[#C5C6CE] border-t-4 border-t-[#9A7B4F] rounded p-7 sm:p-8 lg:p-10">
+            <div class="flex flex-wrap items-center gap-3 mb-4">
+              {% if feat_topic %}
+                <a class="vl-badge" href="{{ feat_topic.url }}">{{ feat_topic.name }}</a>
+              {% else %}
+                <span class="vl-badge">{{ __("FEATURED BRIEFING", "vanguard-legal") }}</span>
+              {% endif %}
+              <span class="text-xs font-medium text-[#44474D]">
+                {% if feat.published_at %}{{ feat.published_at | date_format("%B %Y") }}{% endif %}
+                {% if feat.fields.read_time %} &bull; {{ feat.fields.read_time }}{% elif feat.reading_time_minutes %} &bull; {{ feat.reading_time_minutes }} min read{% endif %}
+              </span>
+            </div>
+            <h2 class="text-2xl lg:text-3xl font-bold text-[#000616] leading-snug mb-4 max-w-4xl m-0">
+              <a class="no-underline text-inherit hover:text-[#755A31] transition-colors" href="{{ feat.url }}">{{ feat.title }}</a>
+            </h2>
+            {% set feat_summary = feat.fields.executive_summary if feat.fields.executive_summary else feat.excerpt %}
+            {% if feat_summary %}
+              <p class="text-base text-[#44474D] leading-relaxed max-w-3xl m-0 mb-6">{{ feat_summary }}</p>
+            {% endif %}
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-6 border-t border-[#E3E2E0]">
+              <div class="text-sm text-[#44474D]">
+                {% if feat.fields.author %}
+                  <span class="text-xs uppercase tracking-wider text-[#44474D] mr-2">{{ __("Authors", "vanguard-legal") }}</span>
+                  <span class="font-medium text-[#000616]">{{ feat.fields.author }}</span>
+                {% endif %}
+              </div>
+              <a class="vl-btn-link inline-flex items-center gap-1.5 text-sm font-semibold text-[#000616] hover:text-[#755A31] no-underline" href="{{ feat.url }}">
+                <span>{{ __("Read Briefing", "vanguard-legal") }}</span>
+                <span aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </article>
+        </section>
+      {% endif %}
+    {% endif %}
+
+    {% if entries is defined and entry is not defined %}
+      {% set list_items = entries %}
+      {% set list_pag = pagination if (pagination is defined and pagination) else none %}
+    {% else %}
+      {% set paged = od_query_page(type="post", page=1, per_page=6, sort="published_at_desc") %}
+      {% set list_items = paged.items %}
+      {% set list_pag = none %}
+    {% endif %}
+
+    {% if list_items | length > 0 %}
+      <section class="mb-12" aria-label="{{ __('Published Briefings Index', 'vanguard-legal') }}">
+        <div class="bg-white border border-[#C5C6CE] rounded divide-y divide-[#E3E2E0]">
+          {% for item in list_items %}
+            {% set item_topic = (item.terms.insight_topic | first) if (item.terms is defined and item.terms.insight_topic) else none %}
+            <article class="p-6 lg:p-8 flex flex-col lg:flex-row lg:items-center justify-between gap-6 hover:bg-[#FAF9F6] transition-colors">
+              <div class="flex-1 max-w-3xl min-w-0">
+                <div class="flex flex-wrap items-center gap-3 mb-2.5">
+                  {% if item.published_at %}
+                    <time class="text-xs font-medium text-[#44474D] w-24 shrink-0" datetime="{{ item.published_at }}">
+                      {{ item.published_at | date_format("%b %Y") }}
+                    </time>
+                  {% endif %}
+                  {% if item_topic %}
+                    <a class="vl-badge" href="{{ item_topic.url }}">{{ item_topic.name }}</a>
+                  {% endif %}
+                </div>
+                <h3 class="text-lg lg:text-xl font-bold text-[#000616] leading-snug m-0 mb-2">
+                  <a class="no-underline text-inherit hover:text-[#755A31] transition-colors" href="{{ item.url }}">
+                    {{ item.title }}
+                  </a>
+                </h3>
+                {% set item_summary = item.fields.executive_summary if item.fields.executive_summary else item.excerpt %}
+                {% if item_summary %}
+                  <p class="text-sm text-[#44474D] leading-relaxed m-0 mb-3">{{ item_summary }}</p>
+                {% endif %}
+                {% if item.fields.author %}
+                  <p class="text-xs text-[#44474D] m-0">
+                    {{ __("Author:", "vanguard-legal") }} <span class="font-medium text-[#000616]">{{ item.fields.author }}</span>
+                  </p>
+                {% endif %}
+              </div>
+              <div class="shrink-0">
+                <a class="vl-btn-link inline-flex items-center gap-1.5 text-sm font-semibold text-[#000616] hover:text-[#755A31] no-underline" href="{{ item.url }}">
+                  <span>{{ __("Read Briefing", "vanguard-legal") }}</span>
+                  <span aria-hidden="true">&rarr;</span>
+                </a>
+              </div>
+            </article>
+          {% endfor %}
+        </div>
+
+        {% if list_pag and list_pag.total_pages > 1 %}
+          <nav aria-label="{{ __('Briefings pagination', 'vanguard-legal') }}" class="vl-pagination mt-8 flex flex-wrap items-center justify-between gap-4">
+            <p class="text-xs text-[#44474D] m-0">
+              {{ __("Page", "vanguard-legal") }} <span class="font-medium text-[#000616]">{{ list_pag.page }}</span> {{ __("of", "vanguard-legal") }} <span class="font-medium text-[#000616]">{{ list_pag.total_pages }}</span>
+            </p>
+            <div class="flex flex-wrap items-center gap-2">
+              {% if list_pag.previous_url %}
+                <a class="border border-[#C5C6CE] bg-white text-[#000616] hover:border-[#9A7B4F]" href="{{ list_pag.previous_url }}">&larr; {{ __("Prev", "vanguard-legal") }}</a>
+              {% endif %}
+              {% for p in list_pag.pages %}
+                {% if p.is_ellipsis %}
+                  <span class="text-[#44474D]">&hellip;</span>
+                {% elif p.is_current %}
+                  <span aria-current="page" class="bg-[#0F1F38] text-white font-semibold">{{ p.number }}</span>
+                {% elif p.url %}
+                  <a class="border border-[#C5C6CE] bg-white text-[#44474D] hover:border-[#9A7B4F] hover:text-[#000616]" href="{{ p.url }}">{{ p.number }}</a>
+                {% endif %}
+              {% endfor %}
+              {% if list_pag.next_url %}
+                <a class="border border-[#C5C6CE] bg-white text-[#000616] hover:border-[#9A7B4F]" href="{{ list_pag.next_url }}">{{ __("Next", "vanguard-legal") }} &rarr;</a>
+              {% endif %}
+            </div>
+          </nav>
+        {% endif %}
+      </section>
+    {% else %}
+      <div class="vl-card p-8 mb-12">
+        <p class="text-sm text-[#44474D] m-0">{{ __("No briefings found under this topic yet.", "vanguard-legal") }}</p>
+      </div>
+    {% endif %}
+
+    <!-- Direct Partner Access Band -->
+    <section class="bg-white border border-[#C5C6CE] rounded p-7 sm:p-8 lg:p-10 flex flex-col lg:flex-row lg:items-center justify-between gap-8" id="consultation">
+      <div class="max-w-2xl">
+        <p class="vl-eyebrow mb-2 m-0">{{ __("DIRECT PARTNER ACCESS", "vanguard-legal") }}</p>
+        <h2 class="text-2xl font-bold text-[#000616] m-0 mb-3">
+          {{ __("Initiate a Confidential Consultation", "vanguard-legal") }}
+        </h2>
+        <p class="text-sm text-[#44474D] leading-relaxed m-0 mb-4">
+          {{ __("For urgent regulatory inquiries, cross-border transaction mandates, or bespoke compliance briefings, contact our regional partners directly at", "vanguard-legal") }}
+          <a class="font-medium text-[#000616] underline decoration-[#9A7B4F] underline-offset-4 hover:text-[#755A31]" href="mailto:{{ desk_email }}">{{ desk_email }}</a>.
+        </p>
+        <div class="flex flex-wrap gap-x-8 gap-y-2 text-xs text-[#44474D] pt-2">
+          <div><span class="font-semibold text-[#000616]">Singapore:</span> 10 Marina Boulevard, #34-02</div>
+          <div><span class="font-semibold text-[#000616]">Ho Chi Minh City:</span> 67 Le Loi, District 1</div>
+          <div><span class="font-semibold text-[#000616]">Hanoi:</span> 83B Ly Thuong Kiet, Hoan Kiem</div>
+        </div>
+      </div>
+      <div class="shrink-0">
+        <a class="vl-btn vl-btn-primary" href="/contact#confidential-inquiry">
+          <span>{{ __("Request a Consultation", "vanguard-legal") }}</span>
+          <span aria-hidden="true">&rarr;</span>
+        </a>
+      </div>
+    </section>
+  </div>
+</section>

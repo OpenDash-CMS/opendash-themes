@@ -1,0 +1,157 @@
+{
+  "schema_version": 1,
+  "title": "Venue & FAQ Split",
+  "category": "content",
+  "description": "Marina Art Hall venue details paired with practical FAQ accordion.",
+  "blocks": [
+    {
+      "id": "pat-venue-sec",
+      "block_id": "core/section",
+      "props": {
+        "tag": "section",
+        "content_width": "boxed",
+        "padding": { "top": 64, "right": 0, "bottom": 64, "left": 0 }
+      },
+      "meta": { "class_name": "shift-container" },
+      "children": [
+        {
+          "id": "pat-venue-row",
+          "block_id": "core/row",
+          "props": { "columns": 2, "gap": 32 },
+          "children": [
+            {
+              "id": "pat-venue-col-left",
+              "block_id": "core/column",
+              "props": { "span": 5 },
+              "children": [
+                {
+                  "id": "pat-venue-card",
+                  "block_id": "shift-summit/venue-card",
+                  "props": {
+                    "eyebrow": "THE VENUE",
+                    "venue_title": "MARINA ART HALL",
+                    "address": "18 Bayfront Way, Singapore 018956",
+                    "transit_title": "MRT ACCESS",
+                    "transit_detail": "Bayfront MRT Exit C (Circle & Downtown Lines), 3-minute walk",
+                    "secondary_title": "ACCESSIBILITY",
+                    "secondary_detail": "Step-free access across all levels, live human captioning, and quiet room on Level 2."
+                  }
+                }
+              ]
+            },
+            {
+              "id": "pat-venue-col-right",
+              "block_id": "core/column",
+              "props": { "span": 7 },
+              "children": [
+                {
+                  "id": "pat-faq-heading",
+                  "block_id": "core/heading",
+                  "props": {
+                    "level": "h2",
+                    "text": "FREQUENTLY ASKED QUESTIONS",
+                    "size": "3xl"
+                  }
+                },
+                {
+                  "id": "pat-faq-accordion",
+                  "block_id": "core/accordion",
+                  "props": {
+                    "allow_multiple": false
+                  },
+                  "children": [
+                    {
+                      "id": "pat-faq-1",
+                      "block_id": "core/accordion-item",
+                      "props": {
+                        "title": "What is included in a conference pass?",
+                        "open_by_default": true
+                      },
+                      "children": [
+                        {
+                          "id": "pat-faq-1-txt",
+                          "block_id": "core/text",
+                          "props": {
+                            "content": "<p>Every pass includes full two-day access to all three program tracks at Marina Art Hall, barista espresso bars, curated lunches, evening reception entry, and high-resolution video recordings within 48 hours.</p>"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "pat-faq-2",
+                      "block_id": "core/accordion-item",
+                      "props": {
+                        "title": "Are workshops booked separately?",
+                        "open_by_default": false
+                      },
+                      "children": [
+                        {
+                          "id": "pat-faq-2-txt",
+                          "block_id": "core/text",
+                          "props": {
+                            "content": "<p>Hands-on Studio Lab workshops on Day 01 and Day 02 are open to confirmed pass holders with prior seat selection via your confirmation notice.</p>"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "pat-faq-3",
+                      "block_id": "core/accordion-item",
+                      "props": {
+                        "title": "How are pass inquiries and team invoices processed?",
+                        "open_by_default": false
+                      },
+                      "children": [
+                        {
+                          "id": "pat-faq-3-txt",
+                          "block_id": "core/text",
+                          "props": {
+                            "content": "<p>Submit your seat request using the pass inquiry form on the registration page. Our operations desk confirms availability and handles corporate invoicing within two business days.</p>"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "pat-faq-4",
+                      "block_id": "core/accordion-item",
+                      "props": {
+                        "title": "Can I transfer my pass to a teammate?",
+                        "open_by_default": false
+                      },
+                      "children": [
+                        {
+                          "id": "pat-faq-4-txt",
+                          "block_id": "core/text",
+                          "props": {
+                            "content": "<p>Yes. Passes may be transferred to another attendee from your organization at no extra charge up to 72 hours before badge pickup opens on December 18.</p>"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "pat-faq-5",
+                      "block_id": "core/accordion-item",
+                      "props": {
+                        "title": "What accessibility services are available on site?",
+                        "open_by_default": false
+                      },
+                      "children": [
+                        {
+                          "id": "pat-faq-5-txt",
+                          "block_id": "core/text",
+                          "props": {
+                            "content": "<p>Marina Art Hall features step-free elevator access to every stage, live human captioning on the Main Auditorium and Harbor Hall B screens, and a low-stimulation quiet room on Level 2.</p>"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+<section class="py-16 lg:py-20 {% if variant == 'directory' %}border-t border-b border-[#C5C6CE] bg-[#F9F8F5]{% else %}bg-[#F9F8F5]{% endif %}" id="partners">
+  <div class="vl-container">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+      <div class="space-y-2.5">
+        {% if eyebrow %}
+          <p class="vl-eyebrow m-0">{{ eyebrow }}</p>
+        {% endif %}
+        <h2 class="text-2xl sm:text-3xl font-bold text-[#000616] tracking-tight m-0">
+          {{ heading | default("Managing Partners & Counsel", true) }}
+        </h2>
+      </div>
+      {% if subtitle %}
+        <p class="text-sm text-[#44474D] max-w-md m-0">{{ subtitle }}</p>
+      {% endif %}
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
+      {% set img_cls = "w-full h-full object-cover object-top block" if variant == "directory" else "w-full h-72 object-cover object-top block" %}
+      {% set frame_cls = "vl-partner-frame aspect-[4/3] w-full bg-[#EFEEEB] overflow-hidden border-b border-[#C5C6CE]" if variant == "directory" else "vl-partner-frame rounded overflow-hidden border border-[#C5C6CE] bg-white mb-4" %}
+
+      <!-- Partner 1 -->
+      <article class="{% if variant == 'directory' %}bg-white border border-[#C5C6CE] rounded overflow-hidden flex flex-col{% endif %}">
+        <div class="{{ frame_cls }}">
+          {% if partner_1_image %}
+            {{ od_image(partner_1_image, sizes="(max-width: 768px) 100vw, 320px", class=img_cls, picture_class="w-full h-full block", alt="Minh-Tri Nguyen, Managing Partner", loading="eager") }}
+          {% elif options.partner_1_portrait %}
+            {{ od_image(options.partner_1_portrait, sizes="(max-width: 768px) 100vw, 320px", class=img_cls, picture_class="w-full h-full block", alt="Minh-Tri Nguyen, Managing Partner", loading="eager") }}
+          {% else %}
+            <div class="w-full {% if variant == 'directory' %}h-full{% else %}h-72{% endif %} bg-[#EFEEEB] flex items-center justify-center font-[var(--vl-font-heading)] text-2xl font-bold text-[#0F1F38]">MTN</div>
+          {% endif %}
+        </div>
+        <div class="{% if variant == 'directory' %}p-5 flex-1 flex flex-col justify-between{% endif %}">
+          <div>
+            <h3 class="{% if variant == 'directory' %}text-base{% else %}text-lg{% endif %} font-bold text-[#000616] m-0">Minh-Tri Nguyen</h3>
+            <p class="text-xs font-semibold text-[#755A31] mt-1 mb-0">Managing Partner</p>
+            <p class="text-xs sm:text-sm text-[#44474D] mt-2.5 leading-relaxed mb-0">Mergers &amp; Acquisitions, Cross-Border FDI</p>
+          </div>
+          <p class="text-[11px] text-[#44474D] {% if variant == 'directory' %}mt-4 pt-3 border-t border-[#E3E2E0]{% else %}mt-2{% endif %} mb-0">Admitted: Vietnam, New York</p>
+        </div>
+      </article>
+
+      <!-- Partner 2 -->
+      <article class="{% if variant == 'directory' %}bg-white border border-[#C5C6CE] rounded overflow-hidden flex flex-col{% endif %}">
+        <div class="{{ frame_cls }}">
+          {% if partner_2_image %}
+            {{ od_image(partner_2_image, sizes="(max-width: 768px) 100vw, 320px", class=img_cls, picture_class="w-full h-full block", alt="Claire Tan, Senior Partner Singapore", loading="eager") }}
+          {% elif options.partner_2_portrait %}
+            {{ od_image(options.partner_2_portrait, sizes="(max-width: 768px) 100vw, 320px", class=img_cls, picture_class="w-full h-full block", alt="Claire Tan, Senior Partner Singapore", loading="eager") }}
+          {% else %}
+            <div class="w-full {% if variant == 'directory' %}h-full{% else %}h-72{% endif %} bg-[#EFEEEB] flex items-center justify-center font-[var(--vl-font-heading)] text-2xl font-bold text-[#0F1F38]">CT</div>
+          {% endif %}
+        </div>
+        <div class="{% if variant == 'directory' %}p-5 flex-1 flex flex-col justify-between{% endif %}">
+          <div>
+            <h3 class="{% if variant == 'directory' %}text-base{% else %}text-lg{% endif %} font-bold text-[#000616] m-0">Claire Tan</h3>
+            <p class="text-xs font-semibold text-[#755A31] mt-1 mb-0">Senior Partner, Singapore</p>
+            <p class="text-xs sm:text-sm text-[#44474D] mt-2.5 leading-relaxed mb-0">Technology, Data &amp; IP, Venture Structuring</p>
+          </div>
+          <p class="text-[11px] text-[#44474D] {% if variant == 'directory' %}mt-4 pt-3 border-t border-[#E3E2E0]{% else %}mt-2{% endif %} mb-0">Admitted: Singapore, England &amp; Wales</p>
+        </div>
+      </article>
+
+      <!-- Partner 3 -->
+      <article class="{% if variant == 'directory' %}bg-white border border-[#C5C6CE] rounded overflow-hidden flex flex-col{% endif %}">
+        <div class="{{ frame_cls }}">
+          {% if partner_3_image %}
+            {{ od_image(partner_3_image, sizes="(max-width: 768px) 100vw, 320px", class=img_cls, picture_class="w-full h-full block", alt="Henrik Lindqvist, Partner Dispute Resolution", loading="eager") }}
+          {% elif options.partner_3_portrait %}
+            {{ od_image(options.partner_3_portrait, sizes="(max-width: 768px) 100vw, 320px", class=img_cls, picture_class="w-full h-full block", alt="Henrik Lindqvist, Partner Dispute Resolution", loading="eager") }}
+          {% else %}
+            <div class="w-full {% if variant == 'directory' %}h-full{% else %}h-72{% endif %} bg-[#EFEEEB] flex items-center justify-center font-[var(--vl-font-heading)] text-2xl font-bold text-[#0F1F38]">HL</div>
+          {% endif %}
+        </div>
+        <div class="{% if variant == 'directory' %}p-5 flex-1 flex flex-col justify-between{% endif %}">
+          <div>
+            <h3 class="{% if variant == 'directory' %}text-base{% else %}text-lg{% endif %} font-bold text-[#000616] m-0">Henrik Lindqvist</h3>
+            <p class="text-xs font-semibold text-[#755A31] mt-1 mb-0">Partner, Dispute Resolution</p>
+            <p class="text-xs sm:text-sm text-[#44474D] mt-2.5 leading-relaxed mb-0">International Arbitration, Infrastructure</p>
+          </div>
+          <p class="text-[11px] text-[#44474D] {% if variant == 'directory' %}mt-4 pt-3 border-t border-[#E3E2E0]{% else %}mt-2{% endif %} mb-0">Admitted: Sweden, SIAC Fellow</p>
+        </div>
+      </article>
+
+      <!-- Partner 4 -->
+      <article class="{% if variant == 'directory' %}bg-white border border-[#C5C6CE] rounded overflow-hidden flex flex-col{% endif %}">
+        <div class="{{ frame_cls }}">
+          {% if partner_4_image %}
+            {{ od_image(partner_4_image, sizes="(max-width: 768px) 100vw, 320px", class=img_cls, picture_class="w-full h-full block", alt="Linh-Chi Pham, Partner Regulatory and Energy", loading="eager") }}
+          {% elif options.partner_4_portrait %}
+            {{ od_image(options.partner_4_portrait, sizes="(max-width: 768px) 100vw, 320px", class=img_cls, picture_class="w-full h-full block", alt="Linh-Chi Pham, Partner Regulatory and Energy", loading="eager") }}
+          {% else %}
+            <div class="w-full {% if variant == 'directory' %}h-full{% else %}h-72{% endif %} bg-[#EFEEEB] flex items-center justify-center font-[var(--vl-font-heading)] text-2xl font-bold text-[#0F1F38]">LCP</div>
+          {% endif %}
+        </div>
+        <div class="{% if variant == 'directory' %}p-5 flex-1 flex flex-col justify-between{% endif %}">
+          <div>
+            <h3 class="{% if variant == 'directory' %}text-base{% else %}text-lg{% endif %} font-bold text-[#000616] m-0">Linh-Chi Pham</h3>
+            <p class="text-xs font-semibold text-[#755A31] mt-1 mb-0">Partner, Regulatory &amp; Energy</p>
+            <p class="text-xs sm:text-sm text-[#44474D] mt-2.5 leading-relaxed mb-0">Energy Transition, Corporate Governance</p>
+          </div>
+          <p class="text-[11px] text-[#44474D] {% if variant == 'directory' %}mt-4 pt-3 border-t border-[#E3E2E0]{% else %}mt-2{% endif %} mb-0">Admitted: Vietnam</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>

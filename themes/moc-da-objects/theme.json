@@ -1,0 +1,353 @@
+{
+  "manifest_version": 1,
+  "theme_id": "moc-da-objects",
+  "name": "Moc & Da Objects",
+  "version": "1.0.0",
+  "default_locale": "en",
+  "text_domain": "moc-da-objects",
+  "description": "Rationalist Swiss grid meets Japandi artisanal solid wood and carved stone furniture showroom theme for OpenDash CMS.",
+  "author": {
+    "name": "Moc & Da Objects"
+  },
+  "license": "Open Source",
+  "tags": ["furniture", "showroom", "swiss-grid", "japandi", "catalogue"],
+  "screenshot": "assets/screenshot.webp",
+  "tailwind": "runtime",
+  "design_tokens": {
+    "colors": {
+      "primary": "#3B2F2F",
+      "primary_text": "#FFFFFF",
+      "secondary": "#B4532A",
+      "tertiary": "#7A7267",
+      "accent": "#B4532A",
+      "neutral": "#F8F7F4",
+      "surface": "#F8F7F4",
+      "surface_card": "#FFFFFF",
+      "surface_alt": "#EFEEEB",
+      "surface_low": "#F4F3F0",
+      "border": "#DCD8CF",
+      "outline": "#807474",
+      "text": "#1A1C1A",
+      "muted": "#4E4444",
+      "contrast": "#251A1A",
+      "contrast_text": "#FFFFFF"
+    },
+    "fonts": {
+      "heading": "\"IBM Plex Sans\", system-ui, sans-serif",
+      "body": "\"IBM Plex Serif\", Georgia, serif",
+      "mono": "\"JetBrains Mono\", monospace"
+    },
+    "radii": {
+      "card": "4px",
+      "button": "4px",
+      "pill": "4px"
+    },
+    "spacing": {
+      "container": "1440px"
+    },
+    "shadows": {
+      "card": "none"
+    }
+  },
+  "templates": [
+    { "kind": "index", "file": "index.html" },
+    { "kind": "page", "file": "page.html" },
+    { "kind": "single", "file": "single.html" },
+    { "kind": "single", "content_type": "furniture_object", "file": "single-furniture_object.html" },
+    { "kind": "archive", "file": "archive.html" },
+    { "kind": "archive", "content_type": "furniture_object", "file": "archive-furniture_object.html" },
+    { "kind": "taxonomy", "file": "taxonomy.html" },
+    { "kind": "taxonomy", "taxonomy": "object_category", "file": "taxonomy-object_category.html" },
+    { "kind": "taxonomy", "taxonomy": "material", "file": "taxonomy-material.html" },
+    { "kind": "search", "file": "search.html" },
+    { "kind": "not_found", "file": "404.html" }
+  ],
+  "parts": {
+    "header": "template-part/header.html",
+    "footer": "template-part/footer.html"
+  },
+  "part_formats": {
+    "header": "blocks",
+    "footer": "blocks"
+  },
+  "part_editor": {
+    "header": {
+      "label": "Header",
+      "group": "primary",
+      "data_context": "site",
+      "preview_target": "index"
+    },
+    "footer": {
+      "label": "Footer",
+      "group": "primary",
+      "data_context": "site",
+      "preview_target": "index"
+    }
+  },
+  "page_layouts": [
+    { "key": "default", "label": "Default", "file": "page-layouts/default.html" },
+    { "key": "full_width", "label": "Full Width", "file": "page-layouts/full-width.html" },
+    { "key": "landing", "label": "Landing", "file": "page-layouts/landing.html" }
+  ],
+  "patterns": [
+    {
+      "key": "home_landing",
+      "title": "Architectural Lookbook & Material Intro",
+      "category": "landing",
+      "description": "Swiss-grid lookbook hero split paired with material provenance and private showroom callout.",
+      "file": "patterns/home_landing.json"
+    },
+    {
+      "key": "material_anatomy",
+      "title": "Material Anatomy 3-Column Strip",
+      "category": "features",
+      "description": "Three-column bordered material provenance grid with density and VOC specifications.",
+      "file": "patterns/material_anatomy.json"
+    },
+    {
+      "key": "showroom_viewing",
+      "title": "Trade & Private Viewings Split",
+      "category": "cta",
+      "description": "Two-column showroom spotlight with trade action rows and appointment link.",
+      "file": "patterns/showroom_viewing.json"
+    },
+    {
+      "key": "catalogue_trade_callout",
+      "title": "Trade Specification Callout",
+      "category": "cta",
+      "description": "Architects and interior studios specification callout band.",
+      "file": "patterns/catalogue_trade_callout.json"
+    }
+  ],
+  "menus": [
+    "primary"
+  ],
+  "options": [
+    {
+      "key": "header_cta",
+      "label": "Header CTA Link",
+      "type": "link",
+      "public": true,
+      "default": {
+        "url": "/showroom#appointment-form",
+        "label": "Request Quote",
+        "new_tab": false,
+        "nofollow": false
+      }
+    },
+    {
+      "key": "footer_summary",
+      "label": "Footer Studio Summary",
+      "type": "textarea",
+      "public": true,
+      "translatable": true,
+      "max_chars": 280,
+      "default": "Artisanal solid wood and carved stone furniture workshop. Crafted to order in Ho Chi Minh City."
+    },
+    {
+      "key": "showroom_hours",
+      "label": "Showroom Hours & Address",
+      "type": "textarea",
+      "public": true,
+      "translatable": true,
+      "max_chars": 240,
+      "default": "TUE – SAT: 10:00 – 18:00 · SUN – MON: BY APPOINTMENT · 42 THAO DIEN, THU DUC"
+    },
+    {
+      "key": "studio_email",
+      "label": "Studio Contact Email",
+      "type": "text",
+      "public": true,
+      "max_chars": 120,
+      "default": "studio@mocdaobjects.com"
+    },
+    {
+      "key": "catalogue_subtitle",
+      "label": "Catalogue Header Note",
+      "type": "textarea",
+      "public": true,
+      "translatable": true,
+      "max_chars": 320,
+      "default": "Architectural furniture and sculptural vessels crafted in solid ash, smoked oak, honed basalt, and raw stoneware. All dimensions are specified in millimeters."
+    }
+  ],
+  "assets": [
+    "assets/fonts/FONT-LICENSES.txt",
+    "assets/fonts/ibm-plex-sans-latin-ext-italic-400-02.woff2",
+    "assets/fonts/ibm-plex-sans-latin-ext-normal-400-05.woff2",
+    "assets/fonts/ibm-plex-sans-latin-italic-400-03.woff2",
+    "assets/fonts/ibm-plex-sans-latin-normal-400-06.woff2",
+    "assets/fonts/ibm-plex-sans-vietnamese-italic-400-01.woff2",
+    "assets/fonts/ibm-plex-sans-vietnamese-normal-400-04.woff2",
+    "assets/fonts/ibm-plex-serif-latin-ext-italic-400-02.woff2",
+    "assets/fonts/ibm-plex-serif-latin-ext-normal-400-05.woff2",
+    "assets/fonts/ibm-plex-serif-latin-ext-normal-500-08.woff2",
+    "assets/fonts/ibm-plex-serif-latin-ext-normal-600-11.woff2",
+    "assets/fonts/ibm-plex-serif-latin-italic-400-03.woff2",
+    "assets/fonts/ibm-plex-serif-latin-normal-400-06.woff2",
+    "assets/fonts/ibm-plex-serif-latin-normal-500-09.woff2",
+    "assets/fonts/ibm-plex-serif-latin-normal-600-12.woff2",
+    "assets/fonts/ibm-plex-serif-vietnamese-italic-400-01.woff2",
+    "assets/fonts/ibm-plex-serif-vietnamese-normal-400-04.woff2",
+    "assets/fonts/ibm-plex-serif-vietnamese-normal-500-07.woff2",
+    "assets/fonts/ibm-plex-serif-vietnamese-normal-600-10.woff2",
+    "assets/fonts/jetbrains-mono-latin-ext-normal-400-02.woff2",
+    "assets/fonts/jetbrains-mono-latin-normal-400-03.woff2",
+    "assets/fonts/jetbrains-mono-vietnamese-normal-400-01.woff2",
+    "assets/screenshot.webp",
+    "assets/site.mjs",
+    "assets/style.css"
+  ],
+  "styles": [
+    {
+      "handle": "moc-da-style",
+      "src": "assets/style.css",
+      "conditions": ["all"]
+    }
+  ],
+  "scripts": [
+    {
+      "handle": "moc-da-site",
+      "src": "assets/site.mjs",
+      "location": "footer",
+      "strategy": "defer",
+      "module": true,
+      "conditions": ["all"]
+    }
+  ],
+  "declarations": {
+    "taxonomy_definitions": [
+      {
+        "key": "object_category",
+        "label": "Object Categories",
+        "hierarchical": true,
+        "public": true,
+        "rewrite_base": "object-category",
+        "settings": {
+          "singular_label": "Object Category",
+          "selection_mode": "single",
+          "picker_style": "select",
+          "show_in_menu": true,
+          "show_admin_column": true
+        }
+      },
+      {
+        "key": "material",
+        "label": "Materials",
+        "hierarchical": false,
+        "public": true,
+        "rewrite_base": "material",
+        "settings": {
+          "singular_label": "Material",
+          "selection_mode": "multiple",
+          "picker_style": "checklist",
+          "show_in_menu": true,
+          "show_admin_column": true
+        }
+      }
+    ],
+    "content_types": [
+      {
+        "key": "furniture_object",
+        "label": "Catalogue",
+        "singular_label": "Object",
+        "taxonomies": ["object_category", "material"],
+        "rewrite_base": "catalogue",
+        "settings": {
+          "public": true,
+          "has_archive": true,
+          "publication": "draft_publish",
+          "hierarchical": false,
+          "archive_per_page": 24,
+          "default_sort": "menu_order_asc",
+          "exclude_from_sitemap": false,
+          "menu_icon": "folder",
+          "menu_position": 22,
+          "show_in_menu": true,
+          "supports": ["editor", "featured_image", "builder", "excerpt", "menu_order"],
+          "list_columns": [
+            { "kind": "taxonomy", "key": "object_category", "label": "Category" },
+            { "kind": "taxonomy", "key": "material", "label": "Material" },
+            { "kind": "menu_order", "label": "Order" }
+          ]
+        }
+      }
+    ],
+    "field_groups": [
+      {
+        "local_key": "furniture_object_specs",
+        "title": "Object Specifications",
+        "default_region": "sidebar",
+        "location": [
+          [{ "param": "content_type", "op": "eq", "value": "furniture_object" }]
+        ],
+        "fields": [
+          {
+            "key": "sku",
+            "label": "SKU",
+            "type": "text",
+            "max_chars": 32,
+            "acl": { "min_view_role": "editor", "min_edit_role": "editor", "public_exposure": "public" }
+          },
+          {
+            "key": "dimensions",
+            "label": "Dimensions (mm)",
+            "type": "text",
+            "max_chars": 64,
+            "acl": { "min_view_role": "editor", "min_edit_role": "editor", "public_exposure": "public" }
+          },
+          {
+            "key": "finish",
+            "label": "Available Finishes",
+            "type": "text",
+            "max_chars": 160,
+            "acl": { "min_view_role": "editor", "min_edit_role": "editor", "public_exposure": "public" }
+          },
+          {
+            "key": "lead_time",
+            "label": "Lead Time",
+            "type": "text",
+            "max_chars": 64,
+            "acl": { "min_view_role": "editor", "min_edit_role": "editor", "public_exposure": "public" }
+          },
+          {
+            "key": "seat_height",
+            "label": "Detail Metric (Seat / Drop)",
+            "type": "text",
+            "max_chars": 64,
+            "acl": { "min_view_role": "editor", "min_edit_role": "editor", "public_exposure": "public" }
+          },
+          {
+            "key": "weight",
+            "label": "Weight",
+            "type": "text",
+            "max_chars": 48,
+            "acl": { "min_view_role": "editor", "min_edit_role": "editor", "public_exposure": "public" }
+          },
+          {
+            "key": "origin",
+            "label": "Origin / Workshop",
+            "type": "text",
+            "max_chars": 120,
+            "acl": { "min_view_role": "editor", "min_edit_role": "editor", "public_exposure": "public" }
+          },
+          {
+            "key": "edition_status",
+            "label": "Edition Status",
+            "type": "text",
+            "max_chars": 64,
+            "acl": { "min_view_role": "editor", "min_edit_role": "editor", "public_exposure": "public" }
+          },
+          {
+            "key": "gallery",
+            "label": "Specification Detail Gallery",
+            "type": "gallery",
+            "media_kind": "image",
+            "max_items": 12,
+            "acl": { "min_view_role": "editor", "min_edit_role": "editor", "public_exposure": "public" }
+          }
+        ]
+      }
+    ]
+  }
+}

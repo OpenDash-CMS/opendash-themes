@@ -1,0 +1,2 @@
+{% set line = override_text if override_text else (options.footer_copyright | default("© 2026 The Meridian. Independent Print & Digital Broadsheet.", true)) %}
+<p class="tm-mono text-xs text-[#434655] m-0">{{ line }}</p>

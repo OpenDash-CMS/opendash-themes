@@ -1,0 +1,22 @@
+{% set tone = entry.fields.accent_tone | default("teal", true) %}
+{% set icon_key = entry.fields.icon_name | default("tooth", true) %}
+<div class="aura-card p-6 h-full flex flex-col justify-between transition-shadow duration-200 hover:shadow-md">
+  <div>
+    <div class="flex items-center justify-between gap-3 mb-4">
+      <div class="w-11 h-11 rounded-xl flex items-center justify-center shrink-0 {% if tone == 'peach' %}bg-secondary-fixed text-on-secondary-fixed-variant{% else %}bg-primary-fixed/60 text-primary{% endif %}">
+        {% if icon_key == "scan" %}{{ od_icon("eye", "w-5 h-5") }}{% elif icon_key == "crown" %}{{ od_icon("shield", "w-5 h-5") }}{% elif icon_key == "aligners" %}{{ od_icon("sparkles", "w-5 h-5") }}{% elif icon_key == "sun" %}{{ od_icon("sun", "w-5 h-5") }}{% elif icon_key == "pediatric" %}{{ od_icon("heart", "w-5 h-5") }}{% elif icon_key == "emergency" %}{{ od_icon("alert-circle", "w-5 h-5") }}{% elif icon_key == "receipt" %}{{ od_icon("file-text", "w-5 h-5") }}{% else %}{{ od_icon("check-circle", "w-5 h-5") }}{% endif %}
+      </div>
+      {% if entry.fields.duration or entry.fields.fee_range %}
+      <span class="text-xs font-label font-medium px-3 py-1 rounded-full bg-surface-container text-on-surface-variant">{% if entry.fields.duration %}{{ entry.fields.duration }}{% endif %}{% if entry.fields.duration and entry.fields.fee_range %} · {% endif %}{% if entry.fields.fee_range %}{{ entry.fields.fee_range }}{% endif %}</span>
+      {% endif %}
+    </div>
+    <h3 class="font-headline text-lg font-semibold text-on-surface mb-2 leading-snug">{{ entry.title }}</h3>
+    {% if entry.excerpt %}<p class="text-sm text-on-surface-variant leading-relaxed mb-4">{{ entry.excerpt }}</p>{% endif %}
+  </div>
+  {% if entry.url %}
+  <a class="aura-card-link" href="{{ entry.url }}">
+    <span>{{ cta_label | default("Treatment Details", true) }}</span>
+    <span aria-hidden="true">→</span>
+  </a>
+  {% endif %}
+</div>

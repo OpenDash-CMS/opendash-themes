@@ -1,0 +1,7 @@
+EB Garamond
+License: SIL Open Font License, Version 1.1 (OFL-1.1)
+Self-hosted .woff2 subsets (latin, latin-ext, vietnamese) packaged locally.
+
+Work Sans
+License: SIL Open Font License, Version 1.1 (OFL-1.1)
+Self-hosted .woff2 subsets (latin, latin-ext, vietnamese) packaged locally.

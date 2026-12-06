@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "title": "Lightning Talk Open Call",
+  "category": "cta",
+  "description": "Community demo banner linking to registration and speaker inquiry.",
+  "blocks": [
+    {
+      "id": "pat-cta-sec",
+      "block_id": "core/section",
+      "props": {
+        "tag": "section",
+        "content_width": "boxed",
+        "padding": { "top": 48, "right": 0, "bottom": 64, "left": 0 }
+      },
+      "meta": { "class_name": "shift-container" },
+      "children": [
+        {
+          "id": "pat-cta-row",
+          "block_id": "core/row",
+          "props": { "columns": 2, "gap": 24 },
+          "children": [
+            {
+              "id": "pat-cta-col-copy",
+              "block_id": "core/column",
+              "props": { "span": 8 },
+              "children": [
+                {
+                  "id": "pat-cta-heading",
+                  "block_id": "core/heading",
+                  "props": {
+                    "level": "h2",
+                    "text": "SUBMIT A 5-MINUTE LIGHTNING TALK",
+                    "size": "3xl"
+                  }
+                },
+                {
+                  "id": "pat-cta-text",
+                  "block_id": "core/text",
+                  "props": {
+                    "content": "<p>Building a live browser compiler, tactile shader experiment, or design governance tool? Pitch a fast five-minute live demo for the Day 02 community block.</p>"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "pat-cta-col-btn",
+              "block_id": "core/column",
+              "props": { "span": 4 },
+              "children": [
+                {
+                  "id": "pat-cta-button",
+                  "block_id": "core/button",
+                  "props": {
+                    "cta": { "label": "Apply to Speak", "url": "/register#register-form", "new_tab": false, "nofollow": false },
+                    "variant": "primary",
+                    "size": "lg"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "id": "the-meridian/masthead-meta",
+  "title": "Masthead Issue Dateline",
+  "category": "template",
+  "icon": "calendar",
+  "render": "render.html",
+  "allowed_contexts": ["*"],
+  "fields": [
+    {
+      "type": "select",
+      "key": "dateline_source",
+      "label": "Dateline Source",
+      "options": [
+        { "value": "theme", "label": "Theme Option" },
+        { "value": "custom", "label": "Custom Dateline" }
+      ],
+      "default": "theme"
+    },
+    {
+      "type": "text",
+      "key": "custom_dateline",
+      "label": "Custom Dateline",
+      "max_chars": 64,
+      "default": "ISSUE 48 · WINTER 2026"
+    }
+  ]
+}

@@ -1,0 +1,406 @@
+{
+  "manifest_version": 1,
+  "theme_id": "aura-dental",
+  "name": "Aura Dental",
+  "version": "1.0.0",
+  "default_locale": "en",
+  "text_domain": "aura-dental",
+  "description": "Warm, calming pastel consumer healthcare theme for modern dental and preventive wellness clinics.",
+  "author": {
+    "name": "OpenDash Themes"
+  },
+  "license": "MIT",
+  "tags": [
+    "healthcare",
+    "dental",
+    "clinic",
+    "wellness",
+    "pastel"
+  ],
+  "screenshot": "assets/screenshot.webp",
+  "core_tailwind": false,
+  "tailwind": "runtime",
+  "recent_posts_limit": 6,
+  "templates": [
+    { "kind": "index", "file": "index.html" },
+    { "kind": "page", "file": "page.html" },
+    { "kind": "single", "file": "single.html" },
+    { "kind": "single", "content_type": "treatment", "file": "single-treatment.html" },
+    { "kind": "single", "content_type": "doctor", "file": "single-doctor.html" },
+    { "kind": "archive", "file": "archive.html" },
+    { "kind": "archive", "content_type": "treatment", "file": "archive-treatment.html" },
+    { "kind": "archive", "content_type": "doctor", "file": "archive-doctor.html" },
+    { "kind": "taxonomy", "file": "taxonomy.html" },
+    { "kind": "taxonomy", "taxonomy": "treatment_category", "file": "taxonomy-treatment_category.html" },
+    { "kind": "search", "file": "search.html" },
+    { "kind": "not_found", "file": "404.html" }
+  ],
+  "parts": {
+    "header": "template-part/header.html",
+    "footer": "template-part/footer.html"
+  },
+  "part_formats": {
+    "header": "blocks",
+    "footer": "blocks"
+  },
+  "part_editor": {
+    "header": {
+      "label": "Header",
+      "group": "primary",
+      "data_context": "site",
+      "preview_target": "index"
+    },
+    "footer": {
+      "label": "Footer",
+      "group": "primary",
+      "data_context": "site",
+      "preview_target": "index"
+    }
+  },
+  "page_layouts": [
+    { "key": "default", "label": "Default", "file": "page-layouts/default.html" },
+    { "key": "full_width", "label": "Full Width", "file": "page-layouts/full-width.html" },
+    { "key": "landing", "label": "Landing Full-Bleed", "file": "page-layouts/landing.html" }
+  ],
+  "patterns": [
+    {
+      "key": "home_hero",
+      "title": "Warm Daylight Hero & Care Principles",
+      "category": "hero",
+      "description": "Split dental studio hero with eyebrow badge, dual CTAs, reception image, and 4 care principles.",
+      "file": "patterns/home_hero.json"
+    },
+    {
+      "key": "clinic_locations_cta",
+      "title": "Studio Locations & Care CTA",
+      "category": "cta",
+      "description": "Two calm dental studio cards paired with a closing appointment banner.",
+      "file": "patterns/clinic_locations_cta.json"
+    },
+    {
+      "key": "first_visit_checklist",
+      "title": "First-Visit 3-Step Checklist",
+      "category": "content",
+      "description": "Reassuring 3-step checklist strip and calm visit callout.",
+      "file": "patterns/first_visit_checklist.json"
+    }
+  ],
+  "menus": [
+    "primary",
+    "footer"
+  ],
+  "design_tokens": {
+    "colors": {
+      "primary": "#0F766E",
+      "primary_hover": "#005C55",
+      "primary_text": "#FFFFFF",
+      "primary_soft": "#9CF2E8",
+      "primary_soft_ink": "#00504A",
+      "secondary": "#F59E6C",
+      "secondary_soft": "#FFDBCA",
+      "secondary_ink": "#73350B",
+      "tertiary": "#1E3A5F",
+      "tertiary_soft": "#D5E3FF",
+      "surface": "#FFFFFF",
+      "surface_alt": "#F4F9F7",
+      "surface_subtle": "#EAEFED",
+      "canvas": "#F4F9F7",
+      "ink": "#172B36",
+      "text": "#172B36",
+      "muted": "#3E4947",
+      "border": "#BDC9C6",
+      "border_subtle": "#DEE4E2",
+      "contrast": "#172B36",
+      "contrast_text": "#EDF2F0"
+    },
+    "fonts": {
+      "heading": "Lexend, system-ui, sans-serif",
+      "body": "Inter, system-ui, sans-serif",
+      "label": "Lexend, system-ui, sans-serif",
+      "mono": "ui-monospace, SFMono-Regular, Menlo, monospace"
+    },
+    "radii": {
+      "card": "12px",
+      "button": "12px",
+      "pill": "9999px",
+      "sm": "8px"
+    },
+    "spacing": {
+      "container": "1280px"
+    },
+    "shadows": {
+      "card": "0 1px 3px rgba(23, 43, 54, 0.06), 0 1px 2px rgba(23, 43, 54, 0.04)",
+      "card_hover": "0 8px 20px rgba(15, 118, 110, 0.08)"
+    }
+  },
+  "declarations": {
+    "taxonomy_definitions": [
+      {
+        "key": "treatment_category",
+        "label": "Treatment Categories",
+        "hierarchical": false,
+        "public": true,
+        "rewrite_base": "treatment-category",
+        "settings": {
+          "singular_label": "Treatment Category",
+          "selection_mode": "single",
+          "picker_style": "select",
+          "show_in_menu": true,
+          "show_admin_column": true
+        }
+      }
+    ],
+    "content_types": [
+      {
+        "key": "treatment",
+        "label": "Treatments",
+        "singular_label": "Treatment",
+        "taxonomies": ["treatment_category"],
+        "rewrite_base": "treatments",
+        "settings": {
+          "public": true,
+          "has_archive": true,
+          "publication": "draft_publish",
+          "hierarchical": false,
+          "archive_per_page": 12,
+          "default_sort": "menu_order_asc",
+          "exclude_from_sitemap": false,
+          "menu_icon": "sparkles",
+          "menu_position": 24,
+          "show_in_menu": true,
+          "supports": ["editor", "featured_image", "builder", "excerpt", "menu_order"],
+          "list_columns": [
+            { "kind": "taxonomy", "key": "treatment_category", "label": "Category" },
+            { "kind": "field", "key": "duration", "label": "Duration" },
+            { "kind": "field", "key": "fee_range", "label": "Fee" },
+            { "kind": "menu_order", "label": "Order" }
+          ]
+        }
+      },
+      {
+        "key": "doctor",
+        "label": "Doctors",
+        "singular_label": "Doctor",
+        "taxonomies": [],
+        "rewrite_base": "doctors",
+        "settings": {
+          "public": true,
+          "has_archive": true,
+          "publication": "draft_publish",
+          "hierarchical": false,
+          "archive_per_page": 12,
+          "default_sort": "menu_order_asc",
+          "exclude_from_sitemap": false,
+          "menu_icon": "users",
+          "menu_position": 25,
+          "show_in_menu": true,
+          "supports": ["editor", "featured_image", "excerpt", "menu_order"],
+          "list_columns": [
+            { "kind": "field", "key": "role_title", "label": "Role" },
+            { "kind": "field", "key": "languages_spoken", "label": "Languages" },
+            { "kind": "menu_order", "label": "Order" }
+          ]
+        }
+      }
+    ],
+    "field_groups": [
+      {
+        "local_key": "treatment_details",
+        "title": "Treatment Details",
+        "default_region": "main_bottom",
+        "location": [
+          [{ "param": "content_type", "op": "eq", "value": "treatment" }]
+        ],
+        "fields": [
+          {
+            "key": "duration",
+            "label": "Visit Duration",
+            "type": "text",
+            "max_chars": 48,
+            "acl": { "min_view_role": "editor", "min_edit_role": "editor", "public_exposure": "public" }
+          },
+          {
+            "key": "fee_range",
+            "label": "Estimated Fee",
+            "type": "text",
+            "max_chars": 48,
+            "acl": { "min_view_role": "editor", "min_edit_role": "editor", "public_exposure": "public" }
+          },
+          {
+            "key": "comfort_note",
+            "label": "Comfort Option",
+            "type": "text",
+            "max_chars": 64,
+            "acl": { "min_view_role": "editor", "min_edit_role": "editor", "public_exposure": "public" }
+          },
+          {
+            "key": "icon_name",
+            "label": "Card Icon Name",
+            "type": "text",
+            "max_chars": 32,
+            "default": "tooth",
+            "acl": { "min_view_role": "editor", "min_edit_role": "editor", "public_exposure": "public" }
+          },
+          {
+            "key": "accent_tone",
+            "label": "Accent Tone",
+            "type": "select",
+            "allow_null": true,
+            "options": [
+              { "value": "teal", "label": "Soft Teal" },
+              { "value": "peach", "label": "Warm Peach" }
+            ],
+            "default": "teal",
+            "acl": { "min_view_role": "editor", "min_edit_role": "editor", "public_exposure": "public" }
+          },
+          {
+            "key": "steps",
+            "label": "What to Expect Steps",
+            "type": "repeater",
+            "max_items": 8,
+            "item_label_field": "title",
+            "acl": { "min_view_role": "editor", "min_edit_role": "editor", "public_exposure": "public" },
+            "fields": [
+              { "key": "step_number", "label": "Step Number", "type": "text", "max_chars": 8 },
+              { "key": "title", "label": "Step Title", "type": "text", "max_chars": 80 },
+              { "key": "description", "label": "Step Description", "type": "textarea", "max_chars": 260 },
+              { "key": "icon", "label": "Icon Name", "type": "text", "max_chars": 32 }
+            ]
+          },
+          {
+            "key": "specialists",
+            "label": "Assigned Specialists",
+            "type": "entry_ref",
+            "target_types": ["doctor"],
+            "multiple": true,
+            "acl": { "min_view_role": "editor", "min_edit_role": "editor", "public_exposure": "public" }
+          }
+        ]
+      },
+      {
+        "local_key": "doctor_details",
+        "title": "Clinician Profile",
+        "default_region": "sidebar",
+        "location": [
+          [{ "param": "content_type", "op": "eq", "value": "doctor" }]
+        ],
+        "fields": [
+          {
+            "key": "role_title",
+            "label": "Clinical Role",
+            "type": "text",
+            "max_chars": 80,
+            "acl": { "min_view_role": "editor", "min_edit_role": "editor", "public_exposure": "public" }
+          },
+          {
+            "key": "languages_spoken",
+            "label": "Languages Spoken",
+            "type": "text",
+            "max_chars": 32,
+            "acl": { "min_view_role": "editor", "min_edit_role": "editor", "public_exposure": "public" }
+          },
+          {
+            "key": "specialty_badge",
+            "label": "Specialty Pill",
+            "type": "text",
+            "max_chars": 64,
+            "acl": { "min_view_role": "editor", "min_edit_role": "editor", "public_exposure": "public" }
+          },
+          {
+            "key": "accent_tone",
+            "label": "Accent Tone",
+            "type": "select",
+            "allow_null": true,
+            "options": [
+              { "value": "teal", "label": "Soft Teal" },
+              { "value": "peach", "label": "Warm Peach" }
+            ],
+            "default": "teal",
+            "acl": { "min_view_role": "editor", "min_edit_role": "editor", "public_exposure": "public" }
+          }
+        ]
+      }
+    ]
+  },
+  "options": [
+    {
+      "key": "clinic_phone",
+      "label": "Clinic Phone Number",
+      "type": "text",
+      "public": true,
+      "max_chars": 40,
+      "default": "(555) 234-5678"
+    },
+    {
+      "key": "book_cta_link",
+      "label": "Primary Booking Button",
+      "type": "link",
+      "public": true,
+      "default": {
+        "url": "/locations#appointment-form",
+        "label": "Book a Visit",
+        "new_tab": false,
+        "nofollow": false
+      }
+    },
+    {
+      "key": "clinic_hours",
+      "label": "Studio Hours Summary",
+      "type": "text",
+      "public": true,
+      "translatable": true,
+      "max_chars": 120,
+      "default": "Mon–Sat 08:30–20:00 · Sun 09:00–17:00"
+    },
+    {
+      "key": "hero_eyebrow",
+      "label": "Hero Eyebrow Badge",
+      "type": "text",
+      "public": true,
+      "translatable": true,
+      "max_chars": 80,
+      "default": "Preventive & Restorative Studio"
+    },
+    {
+      "key": "insurance_banner_text",
+      "label": "Insurance & Billing Note",
+      "type": "textarea",
+      "public": true,
+      "translatable": true,
+      "max_chars": 240,
+      "default": "Every visit includes an upfront written fee estimate and itemized CDT insurance receipt."
+    }
+  ],
+  "assets": [
+    "assets/fonts/FONT-LICENSES.txt",
+    "assets/fonts/inter-latin-ext-italic-400-02.woff2",
+    "assets/fonts/inter-latin-ext-normal-400-05.woff2",
+    "assets/fonts/inter-latin-italic-400-03.woff2",
+    "assets/fonts/inter-latin-normal-400-06.woff2",
+    "assets/fonts/inter-vietnamese-italic-400-01.woff2",
+    "assets/fonts/inter-vietnamese-normal-400-04.woff2",
+    "assets/fonts/lexend-latin-ext-normal-400-02.woff2",
+    "assets/fonts/lexend-latin-normal-400-03.woff2",
+    "assets/fonts/lexend-vietnamese-normal-400-01.woff2",
+    "assets/screenshot.webp",
+    "assets/site.mjs",
+    "assets/style.css"
+  ],
+  "styles": [
+    {
+      "handle": "aura-dental-style",
+      "src": "assets/style.css",
+      "conditions": ["all"]
+    }
+  ],
+  "scripts": [
+    {
+      "handle": "aura-dental-site",
+      "src": "assets/site.mjs",
+      "location": "footer",
+      "strategy": "defer",
+      "module": true,
+      "conditions": ["all"]
+    }
+  ]
+}

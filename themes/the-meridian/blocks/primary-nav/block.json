@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "the-meridian/primary-nav",
+  "title": "Broadsheet Section Navigation",
+  "category": "template",
+  "icon": "menu",
+  "render": "render.html",
+  "allowed_contexts": ["*"],
+  "fields": [
+    {
+      "type": "text",
+      "key": "menu_key",
+      "label": "Menu Key",
+      "default": "primary",
+      "max_chars": 64
+    }
+  ]
+}

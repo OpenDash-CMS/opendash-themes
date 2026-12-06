@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "id": "aura-dental/treatment-filter-bar",
+  "title": "Treatment Header & Category Filters",
+  "category": "content",
+  "icon": "tag",
+  "render": "render.html",
+  "allowed_contexts": ["*", "archive", "taxonomy", "template"],
+  "fields": [
+    {
+      "type": "text",
+      "key": "eyebrow",
+      "label": "Eyebrow Text",
+      "max_chars": 64,
+      "default": "Upfront Fee Transparency"
+    },
+    {
+      "type": "text",
+      "key": "heading",
+      "label": "Archive Heading",
+      "max_chars": 120,
+      "default": "Transparent, gentle dental treatments."
+    },
+    {
+      "type": "textarea",
+      "key": "subtitle",
+      "label": "Archive Subtitle",
+      "max_chars": 280,
+      "default": "Every visit begins with a calm conversation and a clear, written fee estimate before any care starts—so you always know what to expect with zero surprise bills."
+    }
+  ]
+}

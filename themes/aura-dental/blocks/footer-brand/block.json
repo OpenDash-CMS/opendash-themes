@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "aura-dental/footer-brand",
+  "title": "Aura Footer Brand",
+  "category": "template",
+  "icon": "sparkles",
+  "render": "render.html",
+  "allowed_contexts": ["part:footer", "part", "template"],
+  "allowed_parents": ["core/column"],
+  "fields": [
+    {
+      "type": "boolean",
+      "key": "show_hours",
+      "label": "Show Clinic Hours",
+      "default": true
+    }
+  ]
+}

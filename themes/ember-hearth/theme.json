@@ -1,0 +1,300 @@
+{
+  "manifest_version": 1,
+  "theme_id": "ember-hearth",
+  "name": "Ember & Hearth",
+  "version": "1.0.0",
+  "default_locale": "en",
+  "text_domain": "ember-hearth",
+  "description": "Warm vintage craft hospitality editorial theme for a wood-fired bistro, sourdough hearth, and single-origin coffee roastery.",
+  "author": "OpenDash Themes",
+  "license": "MIT",
+  "tags": ["bistro", "roastery", "restaurant", "hospitality", "editorial"],
+  "screenshot": "assets/screenshot.webp",
+  "tailwind": "runtime",
+  "recent_posts_limit": 6,
+  "design_tokens": {
+    "colors": {
+      "primary": "#9E3B24",
+      "primary_dark": "#7E240F",
+      "primary_text": "#FFFFFF",
+      "secondary": "#24382E",
+      "secondary_surface": "#374B40",
+      "tertiary": "#C48F45",
+      "accent": "#C48F45",
+      "surface": "#FAF4E8",
+      "surface_bright": "#FFF9ED",
+      "surface_alt": "#F3E9D6",
+      "surface_card": "#FFF9ED",
+      "surface_container": "#F3EDE1",
+      "surface_container_low": "#F9F3E7",
+      "surface_container_high": "#EDE8DC",
+      "text": "#231C18",
+      "ink": "#231C18",
+      "muted": "#57423D",
+      "border": "#DDC0B9",
+      "outline": "#8A726C",
+      "contrast": "#24382E",
+      "contrast_text": "#FAF4E8",
+      "secondary_fixed": "#D1E8D9",
+      "secondary_fixed_dim": "#B5CCBE",
+      "tertiary_fixed": "#FFDDB5",
+      "tertiary_fixed_dim": "#F7BC6D",
+      "on_tertiary_fixed_variant": "#643F00"
+    },
+    "fonts": {
+      "heading": "'Vollkorn', Georgia, serif",
+      "body": "'Be Vietnam Pro', system-ui, -apple-system, sans-serif",
+      "label": "'Be Vietnam Pro', system-ui, -apple-system, sans-serif",
+      "mono": "'Be Vietnam Pro', ui-monospace, monospace"
+    },
+    "radii": {
+      "card": "8px",
+      "button": "8px",
+      "lg": "8px",
+      "pill": "9999px"
+    },
+    "spacing": {
+      "container": "1280px",
+      "narrow": "896px",
+      "header_height": "80px"
+    },
+    "shadows": {
+      "card": "0 1px 3px rgba(35, 28, 24, 0.06)",
+      "elevated": "0 12px 32px rgba(35, 28, 24, 0.10)"
+    }
+  },
+  "templates": [
+    { "kind": "index", "file": "index.html" },
+    { "kind": "page", "file": "page.html" },
+    { "kind": "single", "file": "single.html" },
+    { "kind": "single", "content_type": "menu_item", "file": "single-menu_item.html" },
+    { "kind": "archive", "file": "archive.html" },
+    { "kind": "archive", "content_type": "menu_item", "file": "archive-menu_item.html" },
+    { "kind": "taxonomy", "file": "taxonomy.html" },
+    { "kind": "taxonomy", "taxonomy": "menu_section", "file": "taxonomy-menu_section.html" },
+    { "kind": "search", "file": "search.html" },
+    { "kind": "not_found", "file": "404.html" }
+  ],
+  "parts": {
+    "header": "template-part/header.html",
+    "footer": "template-part/footer.html"
+  },
+  "part_formats": {
+    "header": "blocks",
+    "footer": "blocks"
+  },
+  "part_editor": {
+    "header": {
+      "label": "Header",
+      "group": "primary",
+      "data_context": "site",
+      "preview_target": "index"
+    },
+    "footer": {
+      "label": "Footer",
+      "group": "primary",
+      "data_context": "site",
+      "preview_target": "index"
+    }
+  },
+  "page_layouts": [
+    { "key": "default", "label": "Default", "file": "page-layouts/default.html" },
+    { "key": "full_width", "label": "Full Width", "file": "page-layouts/full-width.html" },
+    { "key": "landing", "label": "Landing Full-Bleed", "file": "page-layouts/landing.html" }
+  ],
+  "patterns": [
+    {
+      "key": "craft_provenance_band",
+      "title": "Craft & Provenance Feature Band",
+      "category": "features",
+      "description": "Forest-green provenance storytelling section paired with two editorial craft cards.",
+      "file": "patterns/craft_provenance_band.json"
+    },
+    {
+      "key": "dining_rooms_grid",
+      "title": "Neighborhood Dining Rooms",
+      "category": "locations",
+      "description": "Two-column dining room cards with addresses, daily hours, transit notes, and reservation jump triggers.",
+      "file": "patterns/dining_rooms_grid.json"
+    },
+    {
+      "key": "home_hero",
+      "title": "Culinary Story Split Hero",
+      "category": "hero",
+      "description": "Two-column editorial hero with serif headline, dual CTA stack, and framed food photography.",
+      "file": "patterns/home_hero.json"
+    },
+    {
+      "key": "seasonal_menu_tabs",
+      "title": "Seasonal Menu Preview Tabs",
+      "category": "menu",
+      "description": "Tabbed printed-menu showcase featuring Wood-Fired Mains, Small Plates, Morning Roastery, and Natural Wine & Tea.",
+      "file": "patterns/seasonal_menu_tabs.json"
+    }
+  ],
+  "menus": [
+    "primary",
+    "footer"
+  ],
+  "options": [
+    {
+      "key": "header_cta_link",
+      "label": "Header Reservation CTA",
+      "type": "link",
+      "public": true,
+      "default": {
+        "url": "/reserve#reserve-form",
+        "label": "Reserve a Table",
+        "new_tab": false,
+        "nofollow": false
+      }
+    },
+    {
+      "key": "dining_hours",
+      "label": "Daily Dining Hours",
+      "type": "text",
+      "public": true,
+      "translatable": true,
+      "max_chars": 80,
+      "default": "Open Daily · 07:30 – 22:30"
+    },
+    {
+      "key": "footer_copyright",
+      "label": "Footer Attribution",
+      "type": "text",
+      "public": true,
+      "translatable": true,
+      "max_chars": 140,
+      "default": "© 2026 Ember & Hearth Bistro & Roastery. All rights reserved."
+    },
+    {
+      "key": "private_dining_email",
+      "label": "Private Dining Email",
+      "type": "text",
+      "public": true,
+      "max_chars": 120,
+      "default": "events@emberandhearth.vn"
+    }
+  ],
+  "declarations": {
+    "taxonomy_definitions": [
+      {
+        "key": "menu_section",
+        "label": "Menu Sections",
+        "hierarchical": false,
+        "public": true,
+        "rewrite_base": "menu-section",
+        "settings": {
+          "singular_label": "Menu Section",
+          "selection_mode": "single",
+          "picker_style": "select",
+          "show_in_menu": true,
+          "show_admin_column": true
+        }
+      }
+    ],
+    "content_types": [
+      {
+        "key": "menu_item",
+        "label": "Menu Items",
+        "singular_label": "Menu Item",
+        "taxonomies": ["menu_section"],
+        "rewrite_base": "dishes",
+        "settings": {
+          "public": true,
+          "has_archive": true,
+          "publication": "draft_publish",
+          "hierarchical": false,
+          "archive_per_page": 24,
+          "default_sort": "menu_order_asc",
+          "exclude_from_sitemap": false,
+          "menu_icon": "book-open",
+          "menu_position": 24,
+          "show_in_menu": true,
+          "supports": ["editor", "featured_image", "excerpt", "menu_order"],
+          "list_columns": [
+            { "kind": "taxonomy", "key": "menu_section", "label": "Section" },
+            { "kind": "menu_order", "label": "Order" }
+          ]
+        }
+      }
+    ],
+    "field_groups": [
+      {
+        "local_key": "menu_item_details",
+        "title": "Dish & Roast Metadata",
+        "default_region": "sidebar",
+        "location": [
+          [{ "param": "content_type", "op": "eq", "value": "menu_item" }]
+        ],
+        "fields": [
+          {
+            "key": "price",
+            "label": "Price",
+            "type": "text",
+            "max_chars": 24,
+            "acl": { "min_view_role": "editor", "min_edit_role": "editor", "public_exposure": "public" }
+          },
+          {
+            "key": "dietary",
+            "label": "Dietary Tags",
+            "type": "text",
+            "max_chars": 32,
+            "acl": { "min_view_role": "editor", "min_edit_role": "editor", "public_exposure": "public" }
+          },
+          {
+            "key": "origin",
+            "label": "Origin / Preparation",
+            "type": "text",
+            "max_chars": 120,
+            "acl": { "min_view_role": "editor", "min_edit_role": "editor", "public_exposure": "public" }
+          }
+        ]
+      }
+    ]
+  },
+  "assets": [
+    "assets/fonts/FONT-LICENSES.txt",
+    "assets/fonts/be-vietnam-pro-latin-ext-italic-400-02.woff2",
+    "assets/fonts/be-vietnam-pro-latin-ext-normal-400-05.woff2",
+    "assets/fonts/be-vietnam-pro-latin-ext-normal-500-08.woff2",
+    "assets/fonts/be-vietnam-pro-latin-ext-normal-600-11.woff2",
+    "assets/fonts/be-vietnam-pro-latin-ext-normal-700-14.woff2",
+    "assets/fonts/be-vietnam-pro-latin-italic-400-03.woff2",
+    "assets/fonts/be-vietnam-pro-latin-normal-400-06.woff2",
+    "assets/fonts/be-vietnam-pro-latin-normal-500-09.woff2",
+    "assets/fonts/be-vietnam-pro-latin-normal-600-12.woff2",
+    "assets/fonts/be-vietnam-pro-latin-normal-700-15.woff2",
+    "assets/fonts/be-vietnam-pro-vietnamese-italic-400-01.woff2",
+    "assets/fonts/be-vietnam-pro-vietnamese-normal-400-04.woff2",
+    "assets/fonts/be-vietnam-pro-vietnamese-normal-500-07.woff2",
+    "assets/fonts/be-vietnam-pro-vietnamese-normal-600-10.woff2",
+    "assets/fonts/be-vietnam-pro-vietnamese-normal-700-13.woff2",
+    "assets/fonts/vollkorn-latin-ext-italic-400-02.woff2",
+    "assets/fonts/vollkorn-latin-ext-normal-400-700-02.woff2",
+    "assets/fonts/vollkorn-latin-italic-400-03.woff2",
+    "assets/fonts/vollkorn-latin-normal-400-700-03.woff2",
+    "assets/fonts/vollkorn-vietnamese-italic-400-01.woff2",
+    "assets/fonts/vollkorn-vietnamese-normal-400-700-01.woff2",
+    "assets/screenshot.webp",
+    "assets/site.mjs",
+    "assets/style.css"
+  ],
+  "styles": [
+    {
+      "handle": "ember-hearth-style",
+      "src": "assets/style.css",
+      "conditions": ["all"]
+    }
+  ],
+  "scripts": [
+    {
+      "handle": "ember-hearth-site",
+      "src": "assets/site.mjs",
+      "location": "footer",
+      "strategy": "defer",
+      "module": true,
+      "conditions": ["all"]
+    }
+  ]
+}

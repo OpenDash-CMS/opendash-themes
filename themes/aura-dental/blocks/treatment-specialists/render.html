@@ -1,0 +1,45 @@
+{% set doctors = od_query(type="doctor", sort="id_asc", limit=2) %}
+{% if doctors | length > 0 %}
+<section aria-labelledby="specialists-heading" class="space-y-8">
+  <div class="space-y-2">
+    <h2 class="font-headline text-2xl sm:text-3xl font-bold text-on-surface tracking-tight" id="specialists-heading">{{ heading | default("Specialists Performing This Treatment", true) }}</h2>
+    {% if subtitle %}<p class="font-body text-on-surface-variant text-base">{{ subtitle }}</p>{% endif %}
+  </div>
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+    {% for doc in doctors %}
+    {% set tone = doc.fields.accent_tone | default("teal", true) %}
+    <article class="aura-card p-6 sm:p-8 flex flex-col sm:flex-row items-start sm:items-center gap-6">
+      {% if doc.cover_media %}
+      <div class="w-24 h-24 sm:w-28 sm:h-28 rounded-xl overflow-hidden shrink-0 bg-surface-container">
+        {{ od_image(doc.cover_media, "112px", "w-full h-full object-cover object-top", doc.title, loading="eager") }}
+      </div>
+      {% endif %}
+      <div class="flex-1 min-w-0 space-y-3">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h3 class="font-headline text-xl font-bold text-on-surface">{{ doc.title }}</h3>
+            {% if doc.fields.role_title %}<p class="font-body text-sm text-on-surface-variant">{{ doc.fields.role_title }}</p>{% endif %}
+          </div>
+          {% if doc.fields.languages_spoken %}
+          <span class="inline-flex items-center px-2.5 py-1 rounded-full bg-surface-container-low text-primary font-label text-xs font-semibold">{{ doc.fields.languages_spoken }}</span>
+          {% endif %}
+        </div>
+        {% if doc.fields.specialty_badge %}
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-medium {% if tone == 'peach' %}bg-secondary-fixed text-on-secondary-fixed-variant{% else %}bg-primary-fixed/60 text-on-primary-fixed-variant{% endif %}">{{ doc.fields.specialty_badge }}</span>
+        </div>
+        {% endif %}
+        {% if doc.url %}
+        <div>
+          <a class="aura-card-link" href="{{ doc.url }}">
+            <span>{{ __("View Profile", "aura-dental") }}</span>
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+        {% endif %}
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+{% endif %}

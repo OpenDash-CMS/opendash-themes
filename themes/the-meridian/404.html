@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="{{ locale.language_tag }}" dir="{{ locale.direction }}" data-theme-locale="{{ locale.code }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  {{ od_head() }}
+</head>
+<body class="bg-[#FBFBF9] text-[#111111] antialiased">
+  {{ od_part("header") }}
+  <main id="main-content" class="tm-container py-16">
+    <!-- od:layout {"key":"main"} -->
+    <!-- od:core/section {"id":"sec-404","props":{"tag":"section","content_width":"full","padding":{"top":24,"right":0,"bottom":48,"left":0}},"meta":{"class_name":"tm-404-sec","name":"Not Found"}} -->
+    <!-- od:core/row {"id":"row-404","props":{"columns":1,"gap":20}} -->
+    <!-- od:core/column {"id":"col-404","props":{"span":12}} -->
+    <!-- od:core/heading {"id":"blk-404-heading","props":{"level":"h1","text":"404 — Edition or page not found","size":"4xl","font_family":"heading","weight":"bold","tracking":"tight"}} /-->
+    <!-- od:core/text {"id":"blk-404-text","props":{"content":"<p>The dispatch, archive desk, or page you requested could not be found. Search our index below or return to the front page.</p>","font_size":"lg"}} /-->
+    <!-- od:core/search-form {"id":"blk-404-search","props":{"placeholder":"Search essays, authors, or topics...","submit_label":"Search","show_type_filter":false,"preserve_type_filter":false}} /-->
+    <!-- od:core/stack {"id":"blk-404-actions","props":{"direction":"row","gap":12,"align":"center"}} -->
+    <!-- od:core/button {"id":"blk-404-home","props":{"cta":{"url":"/","label":"Front Page","new_tab":false,"nofollow":false},"variant":"primary"}} /-->
+    <!-- od:core/button {"id":"blk-404-posts","props":{"cta":{"url":"/posts","label":"All Stories","new_tab":false,"nofollow":false},"variant":"outline"}} /-->
+    <!-- od:core/button {"id":"blk-404-about","props":{"cta":{"url":"/about","label":"About & Masthead","new_tab":false,"nofollow":false},"variant":"outline"}} /-->
+    <!-- /od:core/stack -->
+    <!-- /od:core/column -->
+    <!-- /od:core/row -->
+    <!-- /od:core/section -->
+    <!-- /od:layout -->
+  </main>
+  {{ od_part("footer") }}
+  {{ od_footer() }}
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="{{ locale.language_tag }}" dir="{{ locale.direction }}" data-theme-locale="{{ locale.code }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  {{ od_head() }}
+  {% include "partials/head-tailwind.html" %}
+</head>
+<body class="bg-surface text-on-surface font-body font-light antialiased">
+  {{ od_part("header") }}
+  <main id="main-content" class="smr-main smr-container py-16 md:py-24">
+    <header class="max-w-3xl mx-auto text-center mb-16">
+      <p class="smr-eyebrow">{% if term and term.taxonomy_label %}{{ term.taxonomy_label }}{% else %}COLLECTION{% endif %}</p>
+      <h1 class="font-headline text-4xl md:text-6xl text-primary font-normal tracking-wide mb-5">
+        {% if term %}{{ term.name }}{% else %}Archive{% endif %}
+      </h1>
+      {% if term and term.description %}
+      <p class="font-body text-base md:text-lg text-on-surface-variant leading-relaxed">{{ term.description }}</p>
+      {% endif %}
+    </header>
+
+    {% if entries %}
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-10 lg:gap-12">
+      {% for item in entries %}
+      <article class="smr-villa-card p-8 flex flex-col justify-between gap-6">
+        <div>
+          <h2 class="font-headline text-2xl md:text-3xl text-primary font-normal mb-3">
+            {% if item.url %}
+            <a class="hover:text-secondary transition-colors" href="{{ item.url }}">{{ item.title }}</a>
+            {% else %}
+            {{ item.title }}
+            {% endif %}
+          </h2>
+          {% if item.excerpt %}
+          <p class="text-sm md:text-base text-on-surface-variant leading-relaxed">{{ item.excerpt }}</p>
+          {% endif %}
+        </div>
+        {% if item.url %}
+        <a class="inline-flex items-center gap-2 text-sm font-medium text-primary hover:text-secondary transition-colors" href="{{ item.url }}">
+          <span>View Details</span>
+          <span aria-hidden="true">→</span>
+        </a>
+        {% endif %}
+      </article>
+      {% endfor %}
+    </div>
+    {% else %}
+    <div class="max-w-xl mx-auto text-center py-12 border border-outline-variant/40 rounded bg-surface-container-lowest px-8">
+      <p class="text-on-surface-variant mb-6">No entries are currently filed under this term.</p>
+      <a class="od-btn px-6 py-3 bg-primary-container text-on-primary text-xs uppercase tracking-widest" href="/">Return Home</a>
+    </div>
+    {% endif %}
+  </main>
+  {{ od_part("footer") }}
+  {{ od_footer() }}
+</body>
+</html>

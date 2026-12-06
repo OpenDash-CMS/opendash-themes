@@ -1,0 +1,22 @@
+{% set cats = od_terms("treatment_category", limit=12) %}
+{% set active_slug = term.slug if (term is defined and term and term.slug is defined) else "" %}
+<div class="max-w-3xl space-y-5">
+  <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-primary-fixed/50 text-on-primary-fixed-variant text-xs font-label font-medium">
+    {{ od_icon("check-circle", "w-4 h-4") }}
+    <span>{{ eyebrow | default("Upfront Fee Transparency", true) }}</span>
+  </div>
+  <h1 class="font-headline text-3xl sm:text-5xl font-bold tracking-tight text-on-surface leading-[1.15]">
+    {% if term is defined and term and term.name %}{{ term.name }} Treatments{% else %}{{ heading | default("Transparent, gentle dental treatments.", true) }}{% endif %}
+  </h1>
+  <p class="text-base sm:text-lg text-on-surface-variant leading-relaxed">
+    {% if term is defined and term and term.description %}{{ term.description }}{% else %}{{ subtitle | default("Every visit begins with a calm conversation and a clear, written fee estimate before any care starts.", true) }}{% endif %}
+  </p>
+  <nav aria-label="Treatment Categories" class="flex flex-wrap items-center gap-2.5 pt-2">
+    <a class="aura-pill-link px-5 py-2.5 rounded-full font-label text-sm font-medium transition-all duration-200 {% if not active_slug %}bg-primary-container text-on-primary shadow-sm{% else %}bg-surface-container-lowest text-on-surface-variant border border-outline-variant/60 hover:border-primary/40 hover:text-primary{% endif %}" href="/treatments"{% if not active_slug %} aria-current="page"{% endif %}>All Treatments</a>
+    {% for cat in cats %}
+    {% if cat.url %}
+    <a class="aura-pill-link px-5 py-2.5 rounded-full font-label text-sm font-medium transition-all duration-200 {% if active_slug == cat.slug %}bg-primary-container text-on-primary shadow-sm{% else %}bg-surface-container-lowest text-on-surface-variant border border-outline-variant/60 hover:border-primary/40 hover:text-primary{% endif %}" href="{{ cat.url }}"{% if active_slug == cat.slug %} aria-current="page"{% endif %}>{{ cat.name }}</a>
+    {% endif %}
+    {% endfor %}
+  </nav>
+</div>

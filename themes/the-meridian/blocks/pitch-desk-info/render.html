@@ -1,0 +1,52 @@
+<div class="flex flex-col justify-between gap-8 h-full">
+  <div class="space-y-6">
+    <div>
+      <span class="tm-mono text-xs tracking-wider text-[#B91C1C] font-semibold block mb-2">
+        {{ eyebrow | default("EDITORIAL DESK", true) }}
+      </span>
+      <h2 id="pitch-heading" class="tm-serif text-3xl md:text-4xl font-bold tracking-tight text-[#111111] leading-tight m-0">
+        {{ heading | default("Pitch a Story / Contact the Newsroom", true) }}
+      </h2>
+    </div>
+    <p class="text-base text-[#434655] leading-relaxed m-0">
+      {{ intro | default("We commission original reporting, critical essays, and technical dispatches from writers, designers, and researchers worldwide. Please review our desk formats before submitting.", true) }}
+    </p>
+    <div class="space-y-4 pt-4 border-t border-[#D6D5D0]">
+      <div>
+        <h3 class="tm-mono text-xs tracking-wider text-[#111111] font-semibold mb-1">
+          Essays 1,500–3,500 words
+        </h3>
+        <p class="text-sm text-[#434655] m-0">
+          Deeply reported narratives, architectural criticism, and historical investigations into systems that shape public life.
+        </p>
+      </div>
+      <div>
+        <h3 class="tm-mono text-xs tracking-wider text-[#111111] font-semibold mb-1">
+          Dispatches
+        </h3>
+        <p class="text-sm text-[#434655] m-0">
+          Focused 800–1,200 word field notes on municipal infrastructure, print culture, or emerging software tools.
+        </p>
+      </div>
+      <div>
+        <h3 class="tm-mono text-xs tracking-wider text-[#111111] font-semibold mb-1">
+          Corrections &amp; Letters
+        </h3>
+        <p class="text-sm text-[#434655] m-0">
+          Factual clarifications, archival addenda, and reader responses to published issues are reviewed daily.
+        </p>
+      </div>
+    </div>
+  </div>
+  {% set desk_email = options.newsroom_email | default("editorial@themeridian.press", true) %}
+  {% if desk_email %}
+  <div class="pt-6 border-t border-[#111111]">
+    <span class="tm-mono text-xs tracking-wider text-[#434655] block mb-1">
+      {{ __("DIRECT NEWSROOM DESK", "the-meridian") }}
+    </span>
+    <a class="tm-mono text-sm font-medium text-[#1D4ED8] hover:underline tm-tap-target" href="mailto:{{ desk_email }}">
+      {{ desk_email }}
+    </a>
+  </div>
+  {% endif %}
+</div>

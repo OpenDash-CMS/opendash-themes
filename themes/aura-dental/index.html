@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="{{ locale.language_tag }}" dir="{{ locale.direction }}" data-aura-locale="{{ locale.code }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+{% include "partials/tailwind-theme.html" %}
+{{ od_head() }}
+</head>
+<body>
+{{ od_part("header") }}
+<main id="main-content" class="aura-main">
+<!-- od:layout {"key":"main"} -->
+<!-- od:core/section {"id":"sec-idx-hero","props":{"tag":"section","content_width":"boxed","padding":{"desktop":{"top":56,"right":32,"bottom":40,"left":32},"mobile":{"top":36,"right":16,"bottom":28,"left":16}}},"meta":{"class_name":"aura-hero-section max-w-7xl mx-auto"}} -->
+<!-- od:core/row {"id":"row-idx-hero","props":{"columns":1,"gap":24}} -->
+<!-- od:core/column {"id":"col-idx-hero","props":{"span":12}} -->
+<!-- od:core/badge {"id":"el-idx-badge","props":{"text":"Preventive & Restorative Studio","variant":"subtle","tone":"warning","size":"sm"},"meta":{"class_name":"aura-hero-badge"}} /-->
+<!-- od:core/heading {"id":"el-idx-h1","props":{"level":"h1","text":"Gentle, transparent dental care designed to feel calm.","size":"4xl","weight":"bold"},"meta":{"class_name":"aura-hero-heading mt-4 max-w-3xl"}} /-->
+<!-- od:core/text {"id":"el-idx-lead","props":{"content":"<p>Unhurried appointments, clear upfront pricing, and quiet sunlit treatment rooms. We focus on preventive wellness so every visit feels predictable and comfortable.</p>","font_size":"lg","tone":"muted"},"meta":{"class_name":"max-w-2xl mt-4"}} /-->
+<!-- od:core/stack {"id":"stack-idx-ctas","props":{"direction":"row","wrap":true,"gap":12,"align":"center"},"meta":{"class_name":"pt-4"}} -->
+<!-- od:core/button {"id":"btn-idx-book","props":{"cta":{"url":"/locations#appointment-form","label":"Request an Appointment","new_tab":false,"nofollow":false},"variant":"primary","size":"lg","radius":"lg"}} /-->
+<!-- od:core/button {"id":"btn-idx-treat","props":{"cta":{"url":"/treatments","label":"Explore Treatments","new_tab":false,"nofollow":false},"variant":"outline","size":"lg","radius":"lg"}} /-->
+<!-- /od:core/stack -->
+<!-- /od:core/column -->
+<!-- /od:core/row -->
+<!-- /od:core/section -->
+
+<!-- od:core/section {"id":"sec-idx-principles","props":{"tag":"section","content_width":"boxed","padding":{"desktop":{"top":0,"right":32,"bottom":56,"left":32},"mobile":{"top":0,"right":16,"bottom":40,"left":16}}},"meta":{"class_name":"aura-principles max-w-7xl mx-auto"}} -->
+<!-- od:core/row {"id":"row-idx-principles","props":{"columns":1,"gap":16}} -->
+<!-- od:core/column {"id":"col-idx-principles","props":{"span":12}} -->
+<!-- od:core/feature-list {"id":"el-idx-principles","props":{"columns":{"desktop":4,"tablet":2,"mobile":1},"variant":"cards","icon_default":"check-circle","items":[{"icon":"file-text","title":"Upfront Fee Estimates","description":""},{"icon":"shield","title":"Digital Low-Dose Scans","description":""},{"icon":"clock","title":"Unrushed 45-Min Visits","description":""},{"icon":"calendar","title":"Evening & Weekend Hours","description":""}]}} /-->
+<!-- /od:core/column -->
+<!-- /od:core/row -->
+<!-- /od:core/section -->
+
+<!-- od:core/section {"id":"sec-idx-treatments","props":{"tag":"section","content_width":"boxed","surface":"alt","padding":{"desktop":{"top":56,"right":32,"bottom":56,"left":32},"mobile":{"top":40,"right":16,"bottom":40,"left":16}}},"meta":{"class_name":"aura-band-subtle"}} -->
+<!-- od:core/row {"id":"row-idx-treatments","props":{"columns":1,"gap":24},"meta":{"class_name":"max-w-7xl mx-auto"}} -->
+<!-- od:core/column {"id":"col-idx-treatments","props":{"span":12}} -->
+<!-- od:core/badge {"id":"el-idx-treat-eye","props":{"text":"CLINICAL SERVICES","variant":"eyebrow","tone":"primary","size":"sm"}} /-->
+<!-- od:core/heading {"id":"el-idx-treat-h2","props":{"level":"h2","text":"Signature Treatments","size":"3xl","weight":"bold"}} /-->
+<!-- od:core/text {"id":"el-idx-treat-sub","props":{"content":"<p>Thoughtful, evidence-based care delivered with gentle techniques and transparent pricing before any procedure begins.</p>","font_size":"base","tone":"muted"},"meta":{"class_name":"max-w-2xl"}} /-->
+<!-- od:core/list {"id":"list-idx-treatments","props":{"type_key":"treatment","sort":"id_asc","page_size":6,"layout":"grid","columns":{"desktop":3,"tablet":2,"mobile":1},"gap":{"desktop":24,"tablet":20,"mobile":16},"show_pagination":false}} -->
+<!-- od:core/loop-item {"id":"loop-idx-treatment","props":{"surface_style":"unstyled","padding":{"top":0,"right":0,"bottom":0,"left":0}}} -->
+<!-- od:aura-dental/treatment-card {"id":"card-idx-treatment"} /-->
+<!-- /od:core/loop-item -->
+<!-- /od:core/list -->
+<!-- /od:core/column -->
+<!-- /od:core/row -->
+<!-- /od:core/section -->
+
+<!-- od:core/section {"id":"sec-idx-doctors","props":{"tag":"section","content_width":"boxed","padding":{"desktop":{"top":56,"right":32,"bottom":56,"left":32},"mobile":{"top":40,"right":16,"bottom":40,"left":16}}},"meta":{"class_name":"max-w-7xl mx-auto"}} -->
+<!-- od:core/row {"id":"row-idx-doctors","props":{"columns":1,"gap":24}} -->
+<!-- od:core/column {"id":"col-idx-doctors","props":{"span":12}} -->
+<!-- od:core/badge {"id":"el-idx-doc-eye","props":{"text":"OUR DOCTORS","variant":"eyebrow","tone":"primary","size":"sm"}} /-->
+<!-- od:core/heading {"id":"el-idx-doc-h2","props":{"level":"h2","text":"Meet Your Clinical Team","size":"3xl","weight":"bold"}} /-->
+<!-- od:core/text {"id":"el-idx-doc-sub","props":{"content":"<p>Experienced clinicians who take the time to listen, explain every option clearly, and respect your pace.</p>","font_size":"base","tone":"muted"},"meta":{"class_name":"max-w-2xl"}} /-->
+<!-- od:core/list {"id":"list-idx-doctors","props":{"type_key":"doctor","sort":"id_asc","page_size":4,"layout":"grid","columns":{"desktop":4,"tablet":2,"mobile":1},"gap":{"desktop":24,"tablet":20,"mobile":16},"show_pagination":false}} -->
+<!-- od:core/loop-item {"id":"loop-idx-doctor","props":{"surface_style":"unstyled","padding":{"top":0,"right":0,"bottom":0,"left":0}}} -->
+<!-- od:aura-dental/doctor-card {"id":"card-idx-doctor"} /-->
+<!-- /od:core/loop-item -->
+<!-- /od:core/list -->
+<!-- /od:core/column -->
+<!-- /od:core/row -->
+<!-- /od:core/section -->
+
+<!-- od:core/section {"id":"sec-idx-faq-loc","props":{"tag":"section","content_width":"boxed","surface":"alt","padding":{"desktop":{"top":56,"right":32,"bottom":64,"left":32},"mobile":{"top":40,"right":16,"bottom":48,"left":16}}},"meta":{"class_name":"aura-band-subtle"}} -->
+<!-- od:core/row {"id":"row-idx-faq-loc","props":{"layout_mode":"grid_12","columns":2,"gap":{"desktop":32,"tablet":24,"mobile":24},"v_align":"start","stack_below":"lg"},"meta":{"class_name":"max-w-7xl mx-auto"}} -->
+<!-- od:core/column {"id":"col-idx-faq","props":{"span":{"desktop":6,"tablet":12,"mobile":12}}} -->
+<!-- od:core/badge {"id":"el-idx-faq-eye","props":{"text":"PATIENT FAQ","variant":"eyebrow","tone":"primary","size":"sm"}} /-->
+<!-- od:core/heading {"id":"el-idx-faq-h2","props":{"level":"h2","text":"Common Questions","size":"2xl","weight":"bold"},"meta":{"class_name":"mt-2"}} /-->
+<!-- od:core/text {"id":"el-idx-faq-sub","props":{"content":"<p>Clear answers about your first visit, insurance paperwork, and how we keep care predictable.</p>","font_size":"sm","tone":"muted"},"meta":{"class_name":"mt-2 mb-4"}} /-->
+<!-- od:core/accordion {"id":"acc-idx-faq","props":{"style":"separated","allow_multiple":false,"open_first":true}} -->
+<!-- od:core/accordion-item {"id":"acc-idx-q1","props":{"title":"What happens during my first 45-minute visit?","open_by_default":true}} -->
+<!-- od:core/text {"id":"acc-idx-a1","props":{"content":"<p>We begin with a relaxed conversation about your goals and sensitivities, followed by low-dose digital scans, a thorough exam, and a gentle warm-water cleaning with an itemized wellness plan.</p>","font_size":"sm"}} /-->
+<!-- /od:core/accordion-item -->
+<!-- od:core/accordion-item {"id":"acc-idx-q2","props":{"title":"Do you provide itemized receipts for dental insurance?","open_by_default":false}} -->
+<!-- od:core/text {"id":"acc-idx-a2","props":{"content":"<p>Yes. We submit claims electronically to most PPO plans on your behalf and provide coded itemized receipts for HSA/FSA or out-of-network reimbursement.</p>","font_size":"sm"}} /-->
+<!-- /od:core/accordion-item -->
+<!-- od:core/accordion-item {"id":"acc-idx-q3","props":{"title":"What sterilization and air quality standards do you follow?","open_by_default":false}} -->
+<!-- od:core/text {"id":"acc-idx-a3","props":{"content":"<p>Every treatment room uses medical-grade HEPA-13 air filtration, hospital-grade autoclave sterilization for all instruments, and single-use barriers between patients.</p>","font_size":"sm"}} /-->
+<!-- /od:core/accordion-item -->
+<!-- od:core/accordion-item {"id":"acc-idx-q4","props":{"title":"How does your transparent pricing work?","open_by_default":false}} -->
+<!-- od:core/text {"id":"acc-idx-a4","props":{"content":"<p>Before any treatment is scheduled, we share an exact written fee estimate—including estimated insurance coverage—so there are never surprise bills.</p>","font_size":"sm"}} /-->
+<!-- /od:core/accordion-item -->
+<!-- /od:core/accordion -->
+<!-- /od:core/column -->
+
+<!-- od:core/column {"id":"col-idx-loc","props":{"span":{"desktop":6,"tablet":12,"mobile":12}}} -->
+<!-- od:core/badge {"id":"el-idx-loc-eye","props":{"text":"TWO STUDIOS","variant":"eyebrow","tone":"primary","size":"sm"}} /-->
+<!-- od:core/heading {"id":"el-idx-loc-h2","props":{"level":"h2","text":"Visit Aura Dental","size":"2xl","weight":"bold"},"meta":{"class_name":"mt-2 mb-4"}} /-->
+<!-- od:aura-dental/studio-locations {"id":"el-idx-studios","props":{"variant":"compact"}} /-->
+<!-- od:core/card {"id":"card-idx-book","props":{"media_position":"none","surface_style":"elevated","tone":"default","radius":"xl","padding":{"top":24,"right":24,"bottom":24,"left":24}},"meta":{"class_name":"aura-card mt-4"}} -->
+<!-- od:core/heading {"id":"el-idx-book-h3","props":{"level":"h3","text":"Quick Appointment Request","size":"xl","weight":"bold"}} /-->
+<!-- od:core/text {"id":"el-idx-book-p","props":{"content":"<p>Share your preferred studio and we will confirm available times within 2 business hours.</p>","font_size":"sm","tone":"muted"}} /-->
+<!-- od:core/button {"id":"btn-idx-go-book","props":{"cta":{"url":"/locations#appointment-form","label":"Go to Appointment Form","new_tab":false,"nofollow":false},"variant":"primary","size":"md","radius":"lg","full_width":true}} /-->
+<!-- /od:core/card -->
+<!-- /od:core/column -->
+<!-- /od:core/row -->
+<!-- /od:core/section -->
+<!-- /od:layout -->
+</main>
+{{ od_part("footer") }}
+{{ od_footer() }}
+</body>
+</html>

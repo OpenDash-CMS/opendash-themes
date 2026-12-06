@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="{{ locale | default('en') }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page_title | default((entry.title | default('Essay')) ~ ' — Kuro Studio') }}</title>
+  {{ od_head() }}
+  {% include "partials/tailwind-theme.html" %}
+</head>
+<body class="bg-[#0B0C0E] text-[#F5F3EE] antialiased">
+  <a href="#main-content" class="kuro-skip">Skip to content</a>
+  {{ od_part("header") }}
+  <main id="main-content" class="bg-[#0B0C0E] text-[#F5F3EE]">
+    <article class="py-12 md:py-20 border-b border-[#26292E]">
+      <div class="kuro-container">
+        <div class="max-w-4xl mx-auto">
+          <div class="mb-8">
+            <!-- od:core/breadcrumbs {"id":"single-post-breadcrumbs"} /-->
+          </div>
+          <div class="flex flex-wrap items-center gap-4 mb-5">
+            <span class="kuro-eyebrow m-0">
+              {% if entry and entry.primary_category %}{{ entry.primary_category.name }}{% elif entry and entry.all_terms and (entry.all_terms | length > 0) %}{{ entry.all_terms[0].name }}{% else %}Journal{% endif %}
+            </span>
+            {% if entry and entry.reading_time_minutes %}
+            <span class="font-mono text-xs uppercase tracking-[0.14em] text-[#9A968E]">{{ entry.reading_time_minutes }} min read</span>
+            {% endif %}
+          </div>
+          <h1 class="kuro-display text-3xl sm:text-5xl lg:text-6xl text-[#F5F3EE] leading-[1.06] mb-6">
+            {{ entry.title | default('Studio Essay') }}
+          </h1>
+          {% if entry and entry.excerpt %}
+          <p class="text-lg md:text-xl text-[#9A968E] leading-relaxed mb-10">{{ entry.excerpt }}</p>
+          {% endif %}
+        </div>
+
+        {% if entry and entry.featured_image %}
+        <div class="max-w-5xl mx-auto mb-14">
+          <div class="kuro-card-media aspect-[16/9] w-full">
+            {{ od_image(entry.featured_image, class="w-full h-full object-cover kuro-img-editorial", loading="eager", sizes="(min-width: 1024px) 1024px, 100vw") }}
+          </div>
+        </div>
+        {% endif %}
+
+        <div class="kuro-container-narrow od-prose">
+          {{ od_content() }}
+        </div>
+
+        <div class="kuro-container-narrow">
+          <!-- od:core/entry-nav {"id":"single-post-nav"} /-->
+        </div>
+      </div>
+    </article>
+
+    <!-- od:kuro-studio/project-cta-band {"id":"single-post-cta"} /-->
+  </main>
+  {{ od_part("footer") }}
+  {{ od_footer() }}
+</body>
+</html>

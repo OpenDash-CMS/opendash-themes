@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "title": "Seasonal Menu Preview Tabs",
+  "category": "menu",
+  "description": "Tabbed printed-menu showcase featuring Wood-Fired Mains, Small Plates, Morning Roastery, and Natural Wine & Tea.",
+  "blocks": [
+    {
+      "id": "pat-menu-sec",
+      "block_id": "core/section",
+      "props": {
+        "tag": "section",
+        "content_width": "boxed",
+        "surface": "alt",
+        "border": "both",
+        "spacing_y": "lg",
+        "padding": {
+          "desktop": { "top": 80, "right": 32, "bottom": 80, "left": 32 },
+          "mobile": { "top": 56, "right": 16, "bottom": 56, "left": 16 }
+        }
+      },
+      "meta": { "class_name": "eh-menu-tabs" },
+      "children": [
+        {
+          "id": "pat-menu-row",
+          "block_id": "core/row",
+          "props": { "columns": 1, "gap": 24 },
+          "children": [
+            {
+              "id": "pat-menu-col",
+              "block_id": "core/column",
+              "props": { "span": 12, "text_align": "center" },
+              "children": [
+                {
+                  "id": "pat-menu-eyebrow",
+                  "block_id": "core/text",
+                  "props": {
+                    "content": "<p class=\"eh-eyebrow\">FROM THE HEARTH &amp; BAR</p>",
+                    "align": "center",
+                    "font_size": "sm"
+                  }
+                },
+                {
+                  "id": "pat-menu-heading",
+                  "block_id": "core/heading",
+                  "props": {
+                    "level": "h2",
+                    "text": "Seasonal Menu",
+                    "size": "4xl",
+                    "weight": "semibold",
+                    "align": "center"
+                  }
+                },
+                {
+                  "id": "pat-menu-tabs",
+                  "block_id": "core/tabs",
+                  "props": {
+                    "style": "pills",
+                    "default_tab": 1,
+                    "aria_label": "Seasonal Menu Categories"
+                  },
+                  "children": [
+                    {
+                      "id": "pat-tab-mains",
+                      "block_id": "core/tab-panel",
+                      "props": { "title": "Wood-Fired Mains" },
+                      "children": [
+                        {
+                          "id": "pat-spec-mains",
+                          "block_id": "ember-hearth/menu-spec-grid",
+                          "props": {
+                            "columns": "2",
+                            "items": [
+                              { "label": "Hearth-Roasted Half Chicken", "dietary": "GF", "detail": "Lemongrass jus, charred baby carrots, crispy shallots", "price": "$26" },
+                              { "label": "Wood-Fired Sea Bass", "dietary": "GF", "detail": "Fennel pollen, smoked tomato butter, grilled lime", "price": "$31" },
+                              { "label": "Dry-Aged Ribeye (300g)", "dietary": "GF", "detail": "Black peppercorn emulsion, roasted bone marrow, watercress", "price": "$34" },
+                              { "label": "Charred Maitake & Polenta", "dietary": "V · GF", "detail": "Heirloom corn grits, thyme oil, aged pecorino", "price": "$22" }
+                            ]
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "pat-tab-small",
+                      "block_id": "core/tab-panel",
+                      "props": { "title": "Small Plates" },
+                      "children": [
+                        {
+                          "id": "pat-spec-small",
+                          "block_id": "ember-hearth/menu-spec-grid",
+                          "props": {
+                            "columns": "2",
+                            "items": [
+                              { "label": "Country Sourdough & Cultured Butter", "dietary": "V", "detail": "48-hour fermented loaf, smoked sea salt", "price": "$14" },
+                              { "label": "Charred Octopus Skewer", "dietary": "GF", "detail": "Green chili oil, fingerling potato, preserved lemon", "price": "$19" }
+                            ]
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "pat-tab-roastery",
+                      "block_id": "core/tab-panel",
+                      "props": { "title": "Morning Roastery" },
+                      "children": [
+                        {
+                          "id": "pat-spec-roastery",
+                          "block_id": "ember-hearth/menu-spec-grid",
+                          "props": {
+                            "columns": "2",
+                            "items": [
+                              { "label": "Da Lat Highland Pour-Over", "dietary": "V · GF", "detail": "Washed Bourbon, notes of jasmine, bergamot, cane sugar", "price": "$7" },
+                              { "label": "Smoked Cinnamon Cortado", "dietary": "V · GF", "detail": "Double ristretto, steamed milk, torched cassia bark, raw honey", "price": "$6" }
+                            ]
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "pat-tab-wine",
+                      "block_id": "core/tab-panel",
+                      "props": { "title": "Natural Wine & Tea" },
+                      "children": [
+                        {
+                          "id": "pat-spec-wine",
+                          "block_id": "ember-hearth/menu-spec-grid",
+                          "props": {
+                            "columns": "2",
+                            "items": [
+                              { "label": "Loire Valley Skin-Contact Chenin", "dietary": "V · GF", "detail": "Unfiltered, dried apricot, chamomile, crisp mineral finish", "price": "$16" },
+                              { "label": "Smoked Oolong & Ginger Infusion", "dietary": "V · GF", "detail": "High-mountain roasted leaves, wildflower honey", "price": "$8" }
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

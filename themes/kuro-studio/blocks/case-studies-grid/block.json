@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "id": "kuro-studio/case-studies-grid",
+  "title": "Kuro Featured Case Studies",
+  "category": "marketing",
+  "render": "render.html",
+  "fields": [
+    {
+      "key": "eyebrow",
+      "type": "text",
+      "label": "Eyebrow",
+      "default": "Selected Work"
+    },
+    {
+      "key": "heading",
+      "type": "text",
+      "label": "Heading",
+      "default": "Featured Case Studies"
+    },
+    {
+      "key": "limit",
+      "type": "number",
+      "label": "Projects to Display",
+      "default": 4
+    },
+    {
+      "key": "cta_label",
+      "type": "text",
+      "label": "Archive Link Label",
+      "default": "View All Projects"
+    }
+  ]
+}

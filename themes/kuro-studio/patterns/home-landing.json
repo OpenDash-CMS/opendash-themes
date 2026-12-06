@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "blocks": [
+    {
+      "id": "pat-home-hero",
+      "block_id": "kuro-studio/hero-editorial",
+      "props": {
+        "eyebrow": "Independent Design & Engineering Practice — Est. 2018",
+        "heading": "We Architect Digital Craft at Scale.",
+        "lead": "Kuro Studio partners with ambitious founders and cultural institutions to engineer category-defining brands, flagship platforms, and enduring digital experiences.",
+        "cta_label": "Explore Case Studies",
+        "cta_url": "/work",
+        "secondary_label": "Initiate a Brief",
+        "secondary_url": "/practice#project-brief"
+      }
+    },
+    {
+      "id": "pat-home-capabilities",
+      "block_id": "kuro-studio/capabilities-strip",
+      "props": {}
+    },
+    {
+      "id": "pat-home-work",
+      "block_id": "kuro-studio/case-studies-grid",
+      "props": {
+        "limit": 4
+      }
+    },
+    {
+      "id": "pat-home-manifesto",
+      "block_id": "kuro-studio/manifesto-band",
+      "props": {}
+    },
+    {
+      "id": "pat-home-journal",
+      "block_id": "kuro-studio/journal-notes",
+      "props": {
+        "limit": 3
+      }
+    },
+    {
+      "id": "pat-home-cta",
+      "block_id": "kuro-studio/project-cta-band",
+      "props": {}
+    }
+  ]
+}

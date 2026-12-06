@@ -1,0 +1,113 @@
+{% set practices = od_query(type="practice_area", sort="field:practice_number:asc", limit=6) %}
+<section class="py-16 lg:py-20 {% if variant == 'detailed' %}bg-[#F9F8F5]{% else %}bg-[#F4F3F0]{% endif %}" id="practice-areas">
+  <div class="vl-container">
+    {% if show_header is not defined or show_header %}
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+        <div class="space-y-3 max-w-2xl">
+          {% if eyebrow %}
+            <p class="vl-eyebrow m-0">{{ eyebrow }}</p>
+          {% endif %}
+          <h2 class="text-2xl sm:text-3xl font-bold text-[#000616] tracking-tight m-0">
+            {{ heading | default("Structured legal capabilities for enterprise growth.", true) }}
+          </h2>
+        </div>
+        {% if subtitle %}
+          <p class="text-sm text-[#44474D] max-w-sm m-0">
+            {{ subtitle }}
+          </p>
+        {% endif %}
+      </div>
+    {% endif %}
+
+    {% if practices | length > 0 %}
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-7">
+        {% for item in practices %}
+          {% set num = item.fields.practice_number | default("0" ~ loop.index, true) %}
+          {% set lead_partner = item.fields.lead_partner | default("", true) %}
+          {% set caps_raw = item.fields.capabilities | default("", true) %}
+          {% set topic_slug = item.fields.topic_slug | default("", true) %}
+          {% set icon_key = item.fields.icon_name | default("briefcase", true) %}
+          <article class="vl-practice-card">
+            <div>
+              <div class="flex items-center justify-between mb-3.5">
+                <span class="text-xs font-semibold tracking-widest text-[#755A31]">{{ num }}</span>
+                {% if variant == "detailed" %}
+                  <span class="text-[#44474D]" aria-hidden="true">
+                    {% if icon_key == "globe" %}
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
+                    {% elif icon_key == "shield" %}
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"/><path d="m9 12 2 2 4-4"/></svg>
+                    {% elif icon_key == "scale" %}
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg>
+                    {% elif icon_key == "zap" %}
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+                    {% elif icon_key == "landmark" %}
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="3" x2="21" y1="22" y2="22"/><line x1="6" x2="6" y1="18" y2="11"/><line x1="10" x2="10" y1="18" y2="11"/><line x1="14" x2="14" y1="18" y2="11"/><line x1="18" x2="18" y1="18" y2="11"/><polygon points="12 2 20 7 4 7"/></svg>
+                    {% else %}
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="14" x="2" y="7" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+                    {% endif %}
+                  </span>
+                {% endif %}
+              </div>
+              <h3 class="text-lg sm:text-xl font-bold text-[#000616] leading-snug m-0 mb-3">
+                <a class="no-underline text-inherit hover:text-[#755A31] transition-colors" href="{{ item.url }}">
+                  {{ item.title }}
+                </a>
+              </h3>
+              {% if variant == "detailed" and caps_raw %}
+                <ul class="space-y-2.5 mb-7 text-sm text-[#44474D] list-none p-0 m-0">
+                  {% for line in caps_raw | split("\n") %}
+                    {% set clean_line = line | trim %}
+                    {% if clean_line %}
+                      <li class="flex items-start gap-2.5">
+                        <span class="w-1.5 h-1.5 rounded-full bg-[#9A7B4F] mt-2 shrink-0" aria-hidden="true"></span>
+                        <span>{{ clean_line }}</span>
+                      </li>
+                    {% endif %}
+                  {% endfor %}
+                </ul>
+              {% elif item.excerpt %}
+                <p class="text-sm text-[#44474D] leading-relaxed m-0 mb-5">
+                  {{ item.excerpt }}
+                </p>
+              {% endif %}
+            </div>
+
+            {% if variant == "detailed" %}
+              <div class="pt-5 border-t border-[#E3E2E0] flex flex-col gap-3">
+                {% if lead_partner %}
+                  <div class="flex items-center justify-between text-xs">
+                    <span class="text-[#44474D]">{{ __("Lead Partner", "vanguard-legal") }}</span>
+                    <span class="font-semibold text-[#000616]">{{ lead_partner }}</span>
+                  </div>
+                {% endif %}
+                {% set briefing_href = ("/topics/" ~ topic_slug) if topic_slug else item.url %}
+                <a class="vl-btn-link inline-flex items-center gap-1.5 text-sm font-medium text-[#755A31] hover:text-[#000616] no-underline" href="{{ briefing_href }}">
+                  <span>{{ __("Read Practice Briefings", "vanguard-legal") }}</span>
+                  <span aria-hidden="true">&rarr;</span>
+                </a>
+              </div>
+            {% else %}
+              <div class="pt-2">
+                <a class="vl-btn-link inline-flex items-center gap-1.5 text-sm font-medium text-[#000616] hover:text-[#755A31] no-underline" href="{{ item.url }}">
+                  <span>{{ __("Practice Overview", "vanguard-legal") }}</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M5 12h14"/>
+                    <path d="m12 5 7 7-7 7"/>
+                  </svg>
+                </a>
+              </div>
+            {% endif %}
+          </article>
+        {% endfor %}
+      </div>
+    {% else %}
+      <div class="vl-card p-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <p class="text-sm text-[#44474D] m-0">
+          {{ __("Practice areas will appear here once published in the CMS.", "vanguard-legal") }}
+        </p>
+        <a class="vl-btn vl-btn-outline" href="/practices">{{ __("View Practices Directory", "vanguard-legal") }}</a>
+      </div>
+    {% endif %}
+  </div>
+</section>

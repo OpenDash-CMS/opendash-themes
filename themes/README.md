@@ -1,12 +1,12 @@
 # Theme Package Layout (`themes/<slug>/`)
 
-Each theme directory inside `themes/` is a self-contained **OpenDash CMS Theme Format V1** package paired with its reproducible demo `SiteBlueprintV1` payload. See [../README.md](../README.md), [../AGENTS.md](../AGENTS.md), and [../docs/2026-12-06-ten-stitch-demo-themes.md](../docs/2026-12-06-ten-stitch-demo-themes.md).
+Each theme directory inside `themes/` is a pure **OpenDash CMS Theme Format V1** package paired with its reproducible demo `SiteBlueprintV1` payload in `../blueprints/<slug>/`. See [../README.md](../README.md), [../AGENTS.md](../AGENTS.md), [../blueprints/README.md](../blueprints/README.md), and [../docs/2026-12-06-ten-stitch-demo-themes.md](../docs/2026-12-06-ten-stitch-demo-themes.md).
 
 ## Standard Directory Structure
 
 ```text
 themes/<slug>/
-├── README.md                  # Theme overview, route coverage, token summary, QA evidence
+├── README.md                  # Theme overview, route coverage, token summary, QA evidence (ignored on pack)
 ├── theme.json                 # Format V1 manifest: design_tokens, menus, options, declarations, enqueue
 ├── index.html                 # Default / fallback home & loop template
 ├── page.html                  # Default page template
@@ -33,7 +33,7 @@ themes/<slug>/
 │   ├── *.mjs                  # Progressive-enhancement vanilla JS modules
 │   └── screenshot.webp        # Theme thumbnail preview for Admin Appearance screen
 ├── languages/                 # Optional .pot / .po / .mo localization catalogs
-├── functions.js               # Optional Boa script-mode hooks/filters (declared in theme.json)
-├── blueprint.json             # SiteBlueprintV1 demo pages, CPT entries, terms, menus, contact forms
-└── seed-media/                # Self-contained local image/media assets referenced by blueprint.json
+└── functions.js               # Optional Boa script-mode hooks/filters (declared in theme.json)
 ```
+
+Reproducible demo content (`blueprint.json` + `seed-media/`) lives separately at `blueprints/<slug>/` so `opendash check theme themes/<slug>` and `opendash pack theme themes/<slug> --out dist/<slug>.zip` stay strictly compliant with Format V1 directory allowlists.

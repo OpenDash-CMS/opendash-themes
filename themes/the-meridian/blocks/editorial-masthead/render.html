@@ -1,0 +1,156 @@
+<div class="space-y-14">
+  {% if show_mission %}
+  <section aria-labelledby="mission-heading">
+    <div class="tm-mono text-xs tracking-wider text-[#434655] mb-5">
+      <a class="hover:text-[#1D4ED8] transition-colors" href="{{ locale.home_url | default('/', true) }}">{{ __("HOME", "the-meridian") }}</a>
+      <span class="mx-2 text-[#747686]">/</span>
+      <span class="text-[#111111] font-medium">{{ __("ABOUT", "the-meridian") }}</span>
+    </div>
+    <h1 id="mission-heading" class="tm-serif text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight text-[#111111] leading-[1.08] max-w-5xl mb-10">
+      {{ mission_heading | default("Independent reporting on design, systems, and the built world.", true) }}
+    </h1>
+    <div class="grid grid-cols-1 md:grid-cols-2 border-y border-[#111111]">
+      <div class="py-8 md:pr-10 md:border-r md:border-[#111111] space-y-4">
+        <p class="tm-mono text-xs tracking-wider text-[#B91C1C] font-medium m-0">
+          01 · {{ __("EDITORIAL INDEPENDENCE", "the-meridian") }}
+        </p>
+        <p class="text-lg leading-relaxed text-[#111111] m-0">
+          The Meridian is an independent print and digital broadsheet dedicated to rigorous, long-form reporting on architecture, civic infrastructure, typography, and technological systems. We publish without corporate underwriters, venture backing, or algorithmic distribution.
+        </p>
+        <p class="text-base leading-relaxed text-[#434655] m-0">
+          Every essay, dispatch, and field report is commissioned directly by our editorial desk and edited for clarity, technical accuracy, and historical context. Our writers are practitioners, historians, and journalists who spend months inside the institutions and cities they cover.
+        </p>
+      </div>
+      <div class="py-8 md:pl-10 border-t md:border-t-0 border-[#111111] space-y-4">
+        <p class="tm-mono text-xs tracking-wider text-[#B91C1C] font-medium m-0">
+          02 · {{ __("OPEN WEB & PRINT PERMANENCE", "the-meridian") }}
+        </p>
+        <p class="text-lg leading-relaxed text-[#111111] m-0">
+          We believe serious criticism belongs on the open web—free of paywalls, pop-up modals, tracking pixels, and engagement-driven feeds. Every issue published online remains permanently accessible at a stable URL, designed with the typographic restraint of a classic broadsheet.
+        </p>
+        <p class="text-base leading-relaxed text-[#434655] m-0">
+          Alongside our quarterly digital editions, The Meridian is printed on archival newsprint in limited runs for libraries, studios, and readers who value physical permanence.
+        </p>
+      </div>
+    </div>
+  </section>
+  {% endif %}
+
+  <section aria-labelledby="masthead-heading">
+    <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-2 pb-4 border-b border-[#111111]">
+      <h2 id="masthead-heading" class="tm-serif text-2xl md:text-3xl font-bold tracking-tight text-[#111111] m-0">
+        {{ __("EDITORIAL MASTHEAD", "the-meridian") }}
+      </h2>
+      <span class="tm-mono text-xs tracking-wider text-[#434655]">
+        {{ bureaus | default("NEW YORK · ZURICH · MONTREAL · LONDON", true) }}
+      </span>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-3 border-b border-[#111111]">
+      <div class="py-8 md:pr-8 md:border-r border-[#111111]">
+        <h3 class="tm-mono text-xs tracking-wider text-[#1D4ED8] font-semibold pb-4 border-b border-[#D6D5D0] mb-6">
+          {{ __("Editorial Desk", "the-meridian") }}
+        </h3>
+        <ul class="space-y-6 list-none p-0 m-0">
+          <li class="flex justify-between items-baseline gap-4">
+            <div>
+              <p class="tm-serif text-lg font-semibold text-[#111111] m-0">Clara Vance</p>
+              <p class="text-sm text-[#434655] m-0">Editor-in-Chief</p>
+            </div>
+            <span class="tm-mono text-xs text-[#434655] shrink-0">New York</span>
+          </li>
+          <li class="flex justify-between items-baseline gap-4">
+            <div>
+              <p class="tm-serif text-lg font-semibold text-[#111111] m-0">Lukas Weber</p>
+              <p class="text-sm text-[#434655] m-0">Managing Editor</p>
+            </div>
+            <span class="tm-mono text-xs text-[#434655] shrink-0">Zurich</span>
+          </li>
+          <li class="flex justify-between items-baseline gap-4">
+            <div>
+              <p class="tm-serif text-lg font-semibold text-[#111111] m-0">Nadia Okafor</p>
+              <p class="text-sm text-[#434655] m-0">Senior Systems Editor</p>
+            </div>
+            <span class="tm-mono text-xs text-[#434655] shrink-0">London</span>
+          </li>
+          <li class="flex justify-between items-baseline gap-4">
+            <div>
+              <p class="tm-serif text-lg font-semibold text-[#111111] m-0">Julien Moreau</p>
+              <p class="text-sm text-[#434655] m-0">Cities &amp; Urbanism Editor</p>
+            </div>
+            <span class="tm-mono text-xs text-[#434655] shrink-0">Montreal</span>
+          </li>
+        </ul>
+      </div>
+      <div class="py-8 md:px-8 border-t md:border-t-0 md:border-r border-[#111111]">
+        <h3 class="tm-mono text-xs tracking-wider text-[#1D4ED8] font-semibold pb-4 border-b border-[#D6D5D0] mb-6">
+          {{ __("Contributing Editors", "the-meridian") }}
+        </h3>
+        <ul class="space-y-6 list-none p-0 m-0">
+          <li class="flex justify-between items-baseline gap-4">
+            <div>
+              <p class="tm-serif text-lg font-semibold text-[#111111] m-0">Hana Takahashi</p>
+              <p class="text-sm text-[#434655] m-0">Architecture</p>
+            </div>
+            <span class="tm-mono text-xs text-[#434655] shrink-0">Tokyo</span>
+          </li>
+          <li class="flex justify-between items-baseline gap-4">
+            <div>
+              <p class="tm-serif text-lg font-semibold text-[#111111] m-0">Martin Lindqvist</p>
+              <p class="text-sm text-[#434655] m-0">Typography &amp; Print</p>
+            </div>
+            <span class="tm-mono text-xs text-[#434655] shrink-0">Stockholm</span>
+          </li>
+          <li class="flex justify-between items-baseline gap-4">
+            <div>
+              <p class="tm-serif text-lg font-semibold text-[#111111] m-0">Elena Rostova</p>
+              <p class="text-sm text-[#434655] m-0">Civic Infrastructure</p>
+            </div>
+            <span class="tm-mono text-xs text-[#434655] shrink-0">Berlin</span>
+          </li>
+          <li class="flex justify-between items-baseline gap-4">
+            <div>
+              <p class="tm-serif text-lg font-semibold text-[#111111] m-0">Devon Mercer</p>
+              <p class="text-sm text-[#434655] m-0">Sound &amp; Culture</p>
+            </div>
+            <span class="tm-mono text-xs text-[#434655] shrink-0">Chicago</span>
+          </li>
+        </ul>
+      </div>
+      <div class="py-8 md:pl-8 border-t md:border-t-0 border-[#111111]">
+        <h3 class="tm-mono text-xs tracking-wider text-[#1D4ED8] font-semibold pb-4 border-b border-[#D6D5D0] mb-6">
+          {{ __("Design & Engineering", "the-meridian") }}
+        </h3>
+        <ul class="space-y-6 list-none p-0 m-0">
+          <li class="flex justify-between items-baseline gap-4">
+            <div>
+              <p class="tm-serif text-lg font-semibold text-[#111111] m-0">Soren Kjeldsen</p>
+              <p class="text-sm text-[#434655] m-0">Art Director</p>
+            </div>
+            <span class="tm-mono text-xs text-[#434655] shrink-0">Copenhagen</span>
+          </li>
+          <li class="flex justify-between items-baseline gap-4">
+            <div>
+              <p class="tm-serif text-lg font-semibold text-[#111111] m-0">Beatrice Rossi</p>
+              <p class="text-sm text-[#434655] m-0">Lead Typographer</p>
+            </div>
+            <span class="tm-mono text-xs text-[#434655] shrink-0">Milan</span>
+          </li>
+          <li class="flex justify-between items-baseline gap-4">
+            <div>
+              <p class="tm-serif text-lg font-semibold text-[#111111] m-0">Tariq Al-Mansoor</p>
+              <p class="text-sm text-[#434655] m-0">Systems &amp; Publishing Engineer</p>
+            </div>
+            <span class="tm-mono text-xs text-[#434655] shrink-0">London</span>
+          </li>
+          <li class="flex justify-between items-baseline gap-4">
+            <div>
+              <p class="tm-serif text-lg font-semibold text-[#111111] m-0">Maeve Gallagher</p>
+              <p class="text-sm text-[#434655] m-0">Archival Producer</p>
+            </div>
+            <span class="tm-mono text-xs text-[#434655] shrink-0">Dublin</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</div>

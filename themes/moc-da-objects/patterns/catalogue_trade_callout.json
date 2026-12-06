@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "title": "Trade Specification Callout",
+  "category": "cta",
+  "description": "Architects and interior studios specification callout band.",
+  "blocks": [
+    {
+      "id": "pat-trade-sec",
+      "block_id": "core/section",
+      "props": {
+        "tag": "section",
+        "content_width": "full",
+        "padding": { "top": 32, "right": 32, "bottom": 32, "left": 32 }
+      },
+      "meta": { "class_name": "border border-[#DCD8CF] bg-white" },
+      "children": [
+        {
+          "id": "pat-trade-row",
+          "block_id": "core/row",
+          "props": { "layout_mode": "grid_12", "gap": 24, "stack_below": "lg", "v_align": "center" },
+          "children": [
+            {
+              "id": "pat-trade-copy",
+              "block_id": "core/column",
+              "props": { "span": 8 },
+              "children": [
+                {
+                  "id": "pat-trade-text",
+                  "block_id": "core/text",
+                  "props": {
+                    "content": "<p class=\"font-label text-xs text-[#B4532A] tracking-widest mb-3\">TRADE &amp; PRIVATE VIEWINGS</p><h2 class=\"font-headline text-2xl font-semibold text-[#3B2F2F] mb-3\">Architectural Specification &amp; Bespoke Millimeter Adjustments</h2><p class=\"font-body text-sm text-[#4E4444] leading-relaxed max-w-2xl\">Architects, interior studios, and trade partners may request complete specification packets and material sample boxes, or commission custom millimeter dimensions across all archive objects.</p>",
+                    "font_size": "sm"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "pat-trade-actions",
+              "block_id": "core/column",
+              "props": { "span": 4 },
+              "children": [
+                {
+                  "id": "pat-trade-btn-1",
+                  "block_id": "core/button",
+                  "props": {
+                    "link_source": "custom",
+                    "cta": { "url": "/showroom#appointment-form", "label": "Request Trade Sample Box", "new_tab": false, "nofollow": false },
+                    "variant": "primary",
+                    "size": "md",
+                    "radius": "md",
+                    "full_width": true
+                  }
+                },
+                {
+                  "id": "pat-trade-btn-2",
+                  "block_id": "core/button",
+                  "props": {
+                    "link_source": "custom",
+                    "cta": { "url": "/catalogue", "label": "Browse Object Catalogue ->", "new_tab": false, "nofollow": false },
+                    "variant": "outline",
+                    "size": "md",
+                    "radius": "md",
+                    "full_width": true
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

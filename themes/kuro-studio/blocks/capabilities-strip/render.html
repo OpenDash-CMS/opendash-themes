@@ -1,0 +1,48 @@
+{% set _eyebrow = eyebrow if (eyebrow is defined and eyebrow) else "Core Disciplines" %}
+{% set _heading = heading if (heading is defined and heading) else "Disciplined Systems & Form." %}
+{% set _description = description if (description is defined and description) else "We work across four interconnected practices, unifying brand conviction with resilient engineering." %}
+{% set _default_rows = [
+  {"number": "01", "title": "Brand Systems & Identity", "description": "Visual architectures, bespoke typography, editorial guidelines, and tactile print-to-screen identity frameworks.", "url": "/work-category/branding"},
+  {"number": "02", "title": "Digital Product & Architecture", "description": "End-to-end UX topology, precision web applications, real-time interfaces, and resilient full-stack platforms.", "url": "/work-category/web-platform"},
+  {"number": "03", "title": "Editorial Web & Flagships", "description": "Art-directed narrative websites, archival catalogs, and kinetic brand flagships engineered for instant clarity.", "url": "/work-category/editorial"},
+  {"number": "04", "title": "Design Systems & Motion", "description": "Tokenized multi-platform component libraries, interactive motion grammars, and accessible governance.", "url": "/work-category/design-system"}
+] %}
+{% set _items = rows if (rows is defined and rows and (rows | length > 0)) else _default_rows %}
+
+<section id="capabilities" class="py-20 md:py-28 border-b border-[#26292E] bg-[#0B0C0E]">
+  <div class="kuro-container">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+      <div class="lg:col-span-5 kuro-sticky-aside">
+        <p class="kuro-eyebrow mb-4">{{ _eyebrow }}</p>
+        <h2 class="kuro-display text-3xl sm:text-4xl lg:text-5xl text-[#F5F3EE] leading-[1.06] mb-6">{{ _heading }}</h2>
+        <p class="text-base text-[#9A968E] leading-relaxed max-w-md mb-8">{{ _description }}</p>
+        <a href="/practice#project-brief" class="kuro-btn-ghost">
+          <span>Discuss Scope</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+      </div>
+
+      <div class="lg:col-span-7 flex flex-col divide-y divide-[#26292E] border-t border-b border-[#26292E]">
+        {% for row in _items %}
+        {% set row_url = row.url if (row.url is defined and row.url) else "/work" %}
+        <a href="{{ row_url }}" class="group py-8 md:py-10 flex flex-col sm:flex-row sm:items-start justify-between gap-4 no-underline transition-colors hover:bg-[#141619]/60 px-3 sm:px-5 rounded">
+          <div class="flex flex-col sm:flex-row sm:items-baseline gap-4 sm:gap-8 min-w-0">
+            <span class="font-mono text-sm font-medium text-[#FF4D1C] shrink-0">{{ row.number if (row.number is defined and row.number) else ("0" ~ loop.index) }}</span>
+            <div class="min-w-0">
+              <h3 class="kuro-display text-xl md:text-2xl text-[#F5F3EE] group-hover:text-[#FF4D1C] transition-colors mb-2">{{ row.title }}</h3>
+              <p class="text-sm md:text-base text-[#9A968E] leading-relaxed max-w-xl m-0">{{ row.description }}</p>
+            </div>
+          </div>
+          <span class="inline-flex items-center justify-center min-w-11 min-h-11 rounded border border-[#26292E] text-[#9A968E] group-hover:border-[#FF4D1C] group-hover:text-[#FF4D1C] transition-colors shrink-0 self-start">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M7 17 17 7M7 7h10v10" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+        </a>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+</section>

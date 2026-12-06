@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "the-meridian/footer-copyright",
+  "title": "Footer Copyright Line",
+  "category": "template",
+  "icon": "file-text",
+  "render": "render.html",
+  "allowed_contexts": ["*"],
+  "fields": [
+    {
+      "type": "text",
+      "key": "override_text",
+      "label": "Optional Copyright Override",
+      "max_chars": 140,
+      "default": ""
+    }
+  ]
+}

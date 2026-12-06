@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "shift-summit/session-list",
+  "title": "Conference Day Sessions",
+  "category": "content",
+  "icon": "calendar",
+  "render": "render.html",
+  "allowed_contexts": ["*", "!loop_item"],
+  "fields": [
+    {
+      "type": "select",
+      "key": "day_slug",
+      "label": "Conference Day Term",
+      "options": [
+        { "value": "day-1", "label": "Day 01 — Dec 18" },
+        { "value": "day-2", "label": "Day 02 — Dec 19" },
+        { "value": "workshops", "label": "Hands-On Workshops" }
+      ],
+      "default": "day-1"
+    },
+    {
+      "type": "number",
+      "key": "limit",
+      "label": "Maximum Sessions",
+      "min": 1,
+      "max": 48,
+      "step": 1,
+      "default": 12
+    },
+    {
+      "type": "boolean",
+      "key": "show_track_filter",
+      "label": "Show Track Filter Chips",
+      "default": false
+    },
+    {
+      "type": "boolean",
+      "key": "show_avatars",
+      "label": "Show Speaker Avatars",
+      "default": true
+    },
+    {
+      "type": "text",
+      "key": "empty_message",
+      "label": "Empty State Message",
+      "max_chars": 160,
+      "default": "Sessions for this conference day will be published soon."
+    }
+  ]
+}

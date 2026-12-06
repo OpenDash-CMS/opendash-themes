@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "ember-hearth/hearth-menu-directory",
+  "title": "Seasonal Hearth Menu Directory",
+  "category": "content",
+  "icon": "utensils",
+  "render": "render.html",
+  "allowed_contexts": ["*", "!loop_item"],
+  "fields": [
+    {
+      "type": "text",
+      "key": "eyebrow",
+      "label": "Eyebrow",
+      "max_chars": 80,
+      "default": "AUTUMN / WINTER HARVEST"
+    },
+    {
+      "type": "text",
+      "key": "title",
+      "label": "Menu Heading",
+      "max_chars": 120,
+      "default": "Seasonal Hearth Menu"
+    },
+    {
+      "type": "select",
+      "key": "heading_tag",
+      "label": "Heading Tag",
+      "options": [
+        { "value": "h1", "label": "H1 (Page Hero)" },
+        { "value": "h2", "label": "H2 (Section)" }
+      ],
+      "default": "h1"
+    },
+    {
+      "type": "textarea",
+      "key": "subtitle",
+      "label": "Subtitle",
+      "max_chars": 320,
+      "default": "Daily wood-fired sourdough baking, slow-roasted highland produce, and single-origin coffees roasted in-house over seasoned oak and fruitwood."
+    },
+    {
+      "type": "boolean",
+      "key": "show_legend",
+      "label": "Show Dietary Legend",
+      "default": true
+    },
+    {
+      "type": "boolean",
+      "key": "show_filter_tabs",
+      "label": "Show Category Filter Tabs",
+      "default": true
+    },
+    {
+      "type": "text",
+      "key": "all_label",
+      "label": "All Menus Tab Label",
+      "max_chars": 40,
+      "default": "All Menus"
+    }
+  ]
+}

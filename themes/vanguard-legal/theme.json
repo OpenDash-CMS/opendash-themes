@@ -1,0 +1,416 @@
+{
+  "manifest_version": 1,
+  "theme_id": "vanguard-legal",
+  "name": "Vanguard Legal",
+  "version": "1.0.0",
+  "default_locale": "en",
+  "text_domain": "vanguard-legal",
+  "description": "Editorial authority corporate law and cross-border strategic advisory theme for OpenDash CMS.",
+  "author": {
+    "name": "OpenDash Demo Showcase"
+  },
+  "license": "MIT",
+  "tags": ["corporate", "legal", "advisory", "editorial", "minimal"],
+  "screenshot": "assets/screenshot.webp",
+  "tailwind": "runtime",
+  "recent_posts_limit": 8,
+  "templates": [
+    { "kind": "index", "file": "index.html" },
+    { "kind": "page", "file": "page.html" },
+    { "kind": "single", "file": "single.html" },
+    { "kind": "archive", "file": "archive.html" },
+    { "kind": "taxonomy", "file": "taxonomy.html" },
+    { "kind": "search", "file": "search.html" },
+    { "kind": "not_found", "file": "404.html" },
+    { "kind": "single", "content_type": "practice_area", "file": "single-practice_area.html" },
+    { "kind": "archive", "content_type": "practice_area", "file": "archive-practice_area.html" },
+    { "kind": "single", "content_type": "post", "file": "single-post.html" },
+    { "kind": "archive", "content_type": "post", "file": "archive-post.html" },
+    { "kind": "taxonomy", "taxonomy": "insight_topic", "file": "taxonomy-insight_topic.html" }
+  ],
+  "parts": {
+    "header": "template-part/header.html",
+    "footer": "template-part/footer.html",
+    "briefings-index": "template-part/briefings-index.html",
+    "practices-archive": "template-part/practices-archive.html"
+  },
+  "part_formats": {
+    "header": "blocks",
+    "footer": "blocks"
+  },
+  "part_editor": {
+    "header": {
+      "label": "Header",
+      "group": "primary",
+      "data_context": "site",
+      "preview_target": "index"
+    },
+    "footer": {
+      "label": "Footer",
+      "group": "primary",
+      "data_context": "site",
+      "preview_target": "index"
+    },
+    "briefings-index": {
+      "label": "Legal Insights Index",
+      "group": "advanced",
+      "data_context": "site",
+      "preview_target": "archive:type:post"
+    },
+    "practices-archive": {
+      "label": "Practice Areas Archive",
+      "group": "advanced",
+      "data_context": "site",
+      "preview_target": "archive:type:practice_area"
+    }
+  },
+  "page_layouts": [
+    { "key": "default", "label": "Default", "file": "page-layouts/default.html" },
+    { "key": "full_width", "label": "Full Width", "file": "page-layouts/full-width.html" },
+    { "key": "landing", "label": "Landing Full-Bleed", "file": "page-layouts/landing.html" },
+    { "key": "insights", "label": "Legal Insights Archive", "file": "page-layouts/insights.html" }
+  ],
+  "patterns": [
+    {
+      "key": "home_editorial",
+      "title": "Editorial Corporate Home",
+      "category": "landing",
+      "description": "Split corporate counsel hero, practice matrix, deep navy firm perspective band, managing partners directory, briefings list, and confidential intake CTA.",
+      "file": "patterns/home-editorial.json"
+    },
+    {
+      "key": "practices_overview",
+      "title": "Practice Areas & Desks",
+      "category": "features",
+      "description": "Expanded 2x3 legal capabilities matrix paired with cross-border regional desks band.",
+      "file": "patterns/practices-overview.json"
+    },
+    {
+      "key": "consultation_band",
+      "title": "Confidential Consultation Band",
+      "category": "marketing",
+      "description": "Client intake summary, regional office overview, direct partner desk email, and inquiry CTA.",
+      "file": "patterns/consultation-band.json"
+    }
+  ],
+  "menus": [
+    "primary",
+    "footer"
+  ],
+  "design_tokens": {
+    "colors": {
+      "primary": "#0F1F38",
+      "primary-text": "#FFFFFF",
+      "primary-deep": "#000616",
+      "secondary": "#9A7B4F",
+      "secondary-ink": "#755A31",
+      "secondary-soft": "#E5C18F",
+      "tertiary": "#475569",
+      "surface": "#F9F8F5",
+      "surface-alt": "#F4F3F0",
+      "surface-card": "#FFFFFF",
+      "surface-container": "#EFEEEB",
+      "text": "#1A1C1A",
+      "ink": "#334155",
+      "muted": "#44474D",
+      "border": "#C5C6CE",
+      "border-subtle": "#E3E2E0",
+      "contrast": "#0F1F38",
+      "contrast-text": "#FFFFFF",
+      "navy-muted": "#B8C7E7",
+      "accent": "#9A7B4F"
+    },
+    "fonts": {
+      "heading": "Merriweather, Georgia, serif",
+      "body": "IBM Plex Sans, system-ui, -apple-system, sans-serif",
+      "label": "IBM Plex Sans, system-ui, -apple-system, sans-serif",
+      "mono": "ui-monospace, SFMono-Regular, Menlo, monospace"
+    },
+    "radii": {
+      "card": "4px",
+      "button": "4px",
+      "pill": "4px",
+      "lg": "4px",
+      "md": "4px"
+    },
+    "spacing": {
+      "container": "1280px",
+      "header-height": "76px"
+    },
+    "shadows": {
+      "card": "0 1px 2px rgba(15, 31, 56, 0.04)",
+      "panel": "0 4px 16px rgba(15, 31, 56, 0.06)"
+    }
+  },
+  "declarations": {
+    "taxonomy_definitions": [
+      {
+        "key": "insight_topic",
+        "label": "Insight Topics",
+        "hierarchical": false,
+        "public": true,
+        "rewrite_base": "topics",
+        "settings": {
+          "singular_label": "Insight Topic",
+          "selection_mode": "multiple",
+          "picker_style": "select",
+          "show_in_menu": true,
+          "show_admin_column": true
+        }
+      }
+    ],
+    "content_types": [
+      {
+        "key": "practice_area",
+        "label": "Practice Areas",
+        "singular_label": "Practice Area",
+        "description": "Core corporate legal capabilities and cross-border advisory practices.",
+        "taxonomies": ["insight_topic"],
+        "rewrite_base": "practices",
+        "settings": {
+          "public": true,
+          "has_archive": true,
+          "publication": "draft_publish",
+          "hierarchical": false,
+          "archive_per_page": 12,
+          "default_sort": "menu_order_asc",
+          "exclude_from_sitemap": false,
+          "menu_icon": "shield",
+          "menu_position": 24,
+          "show_in_menu": true,
+          "supports": ["editor", "featured_image", "builder", "excerpt", "menu_order"]
+        }
+      }
+    ],
+    "field_groups": [
+      {
+        "local_key": "practice_area_details",
+        "title": "Practice Area Metadata",
+        "default_region": "sidebar",
+        "location": [
+          [{ "param": "content_type", "op": "eq", "value": "practice_area" }]
+        ],
+        "fields": [
+          {
+            "key": "practice_number",
+            "label": "Practice Number",
+            "type": "text",
+            "max_chars": 12,
+            "acl": { "min_view_role": "editor", "min_edit_role": "editor", "public_exposure": "public" }
+          },
+          {
+            "key": "lead_partner",
+            "label": "Lead Partner",
+            "type": "text",
+            "max_chars": 120,
+            "acl": { "min_view_role": "editor", "min_edit_role": "editor", "public_exposure": "public" }
+          },
+          {
+            "key": "jurisdiction",
+            "label": "Jurisdiction Coverage",
+            "type": "text",
+            "max_chars": 160,
+            "acl": { "min_view_role": "editor", "min_edit_role": "editor", "public_exposure": "public" }
+          },
+          {
+            "key": "capabilities",
+            "label": "Core Capabilities (one per line)",
+            "type": "textarea",
+            "max_chars": 800,
+            "acl": { "min_view_role": "editor", "min_edit_role": "editor", "public_exposure": "public" }
+          },
+          {
+            "key": "topic_slug",
+            "label": "Related Insight Topic Slug",
+            "type": "text",
+            "max_chars": 64,
+            "acl": { "min_view_role": "editor", "min_edit_role": "editor", "public_exposure": "public" }
+          },
+          {
+            "key": "icon_name",
+            "label": "Practice Icon Key",
+            "type": "text",
+            "max_chars": 32,
+            "acl": { "min_view_role": "editor", "min_edit_role": "editor", "public_exposure": "public" }
+          }
+        ]
+      },
+      {
+        "local_key": "briefing_editorial_meta",
+        "title": "Legal Briefing Metadata",
+        "default_region": "sidebar",
+        "location": [
+          [{ "param": "content_type", "op": "eq", "value": "post" }]
+        ],
+        "fields": [
+          {
+            "key": "author",
+            "label": "Authoring Partners",
+            "type": "text",
+            "max_chars": 160,
+            "acl": { "min_view_role": "editor", "min_edit_role": "editor", "public_exposure": "public" }
+          },
+          {
+            "key": "jurisdiction",
+            "label": "Jurisdiction",
+            "type": "text",
+            "max_chars": 120,
+            "acl": { "min_view_role": "editor", "min_edit_role": "editor", "public_exposure": "public" }
+          },
+          {
+            "key": "executive_summary",
+            "label": "Executive Summary",
+            "type": "textarea",
+            "max_chars": 1600,
+            "acl": { "min_view_role": "editor", "min_edit_role": "editor", "public_exposure": "public" }
+          },
+          {
+            "key": "read_time",
+            "label": "Reading Time Label",
+            "type": "text",
+            "max_chars": 32,
+            "acl": { "min_view_role": "editor", "min_edit_role": "editor", "public_exposure": "public" }
+          },
+          {
+            "key": "related_practice_label",
+            "label": "Related Practice Label",
+            "type": "text",
+            "max_chars": 100,
+            "acl": { "min_view_role": "editor", "min_edit_role": "editor", "public_exposure": "public" }
+          },
+          {
+            "key": "related_practice_url",
+            "label": "Related Practice URL",
+            "type": "text",
+            "max_chars": 160,
+            "acl": { "min_view_role": "editor", "min_edit_role": "editor", "public_exposure": "public" }
+          },
+          {
+            "key": "featured_briefing",
+            "label": "Featured Briefing",
+            "type": "boolean",
+            "acl": { "min_view_role": "editor", "min_edit_role": "editor", "public_exposure": "public" }
+          }
+        ]
+      }
+    ]
+  },
+  "options": [
+    {
+      "key": "brand_tagline",
+      "label": "Header Descriptor",
+      "type": "text",
+      "public": true,
+      "translatable": true,
+      "max_chars": 48,
+      "default": "LEGAL & ADVISORY"
+    },
+    {
+      "key": "inquiry_cta",
+      "label": "Primary Inquiry CTA",
+      "type": "link",
+      "public": true,
+      "default": {
+        "url": "/contact#confidential-inquiry",
+        "label": "Confidential Inquiry",
+        "new_tab": false,
+        "nofollow": false
+      }
+    },
+    {
+      "key": "direct_desk_email",
+      "label": "Direct Partner Desk Email",
+      "type": "text",
+      "public": true,
+      "max_chars": 120,
+      "default": "counsel@vanguardlegal.com"
+    },
+    {
+      "key": "footer_copyright",
+      "label": "Footer Legal Notice",
+      "type": "text",
+      "public": true,
+      "translatable": true,
+      "max_chars": 160,
+      "default": "© 2025 Vanguard Legal LLP. Attorney Advertising."
+    },
+    {
+      "key": "hero_boardroom_image",
+      "label": "Hero Architectural Image",
+      "type": "media",
+      "media_kind": "image",
+      "public": true
+    },
+    {
+      "key": "partner_1_portrait",
+      "label": "Partner 1 Portrait (Minh-Tri Nguyen)",
+      "type": "media",
+      "media_kind": "image",
+      "public": true
+    },
+    {
+      "key": "partner_2_portrait",
+      "label": "Partner 2 Portrait (Claire Tan)",
+      "type": "media",
+      "media_kind": "image",
+      "public": true
+    },
+    {
+      "key": "partner_3_portrait",
+      "label": "Partner 3 Portrait (Henrik Lindqvist)",
+      "type": "media",
+      "media_kind": "image",
+      "public": true
+    },
+    {
+      "key": "partner_4_portrait",
+      "label": "Partner 4 Portrait (Linh-Chi Pham)",
+      "type": "media",
+      "media_kind": "image",
+      "public": true
+    },
+    {
+      "key": "featured_briefing",
+      "label": "Featured Legal Briefing",
+      "type": "entry_ref",
+      "public": true,
+      "target_types": ["post"],
+      "multiple": false
+    }
+  ],
+  "assets": [
+    "assets/fonts/FONT-LICENSES.txt",
+    "assets/fonts/ibm-plex-sans-latin-ext-italic-400-02.woff2",
+    "assets/fonts/ibm-plex-sans-latin-ext-normal-400-05.woff2",
+    "assets/fonts/ibm-plex-sans-latin-italic-400-03.woff2",
+    "assets/fonts/ibm-plex-sans-latin-normal-400-06.woff2",
+    "assets/fonts/ibm-plex-sans-vietnamese-italic-400-01.woff2",
+    "assets/fonts/ibm-plex-sans-vietnamese-normal-400-04.woff2",
+    "assets/fonts/merriweather-latin-ext-italic-400-02.woff2",
+    "assets/fonts/merriweather-latin-ext-normal-400-05.woff2",
+    "assets/fonts/merriweather-latin-italic-400-03.woff2",
+    "assets/fonts/merriweather-latin-normal-400-06.woff2",
+    "assets/fonts/merriweather-vietnamese-italic-400-01.woff2",
+    "assets/fonts/merriweather-vietnamese-normal-400-04.woff2",
+    "assets/screenshot.webp",
+    "assets/site.mjs",
+    "assets/style.css"
+  ],
+  "styles": [
+    {
+      "handle": "vanguard-legal-style",
+      "src": "assets/style.css",
+      "conditions": ["all"]
+    }
+  ],
+  "scripts": [
+    {
+      "handle": "vanguard-legal-site",
+      "src": "assets/site.mjs",
+      "location": "footer",
+      "strategy": "defer",
+      "module": true,
+      "conditions": ["all"]
+    }
+  ]
+}

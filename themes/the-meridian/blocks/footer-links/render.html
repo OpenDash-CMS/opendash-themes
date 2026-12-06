@@ -1,0 +1,28 @@
+{% set kind = section_kind | default("sections", true) %}
+{% set title = heading if heading else ("SECTIONS" if kind == "sections" else "PUBLICATION") %}
+<nav class="tm-footer-nav-col" aria-label="{{ title }}">
+  <h3 class="tm-mono text-xs tracking-widest text-[#FBFBF9] opacity-65 font-semibold mb-3 mt-0">{{ title }}</h3>
+  {% if kind == "sections" %}
+    {% set cats = od_terms("category", hide_empty=true, limit=8) %}
+    {% if (cats | length) > 0 %}
+    <ul class="tm-footer-links-list">
+      {% for cat in cats %}
+      <li><a class="tm-footer-link" href="{{ cat.url }}">{{ cat.name }}</a></li>
+      {% endfor %}
+    </ul>
+    {% else %}
+    <ul class="tm-footer-links-list">
+      <li><a class="tm-footer-link" href="/posts">{{ __("All Dispatches", "the-meridian") }}</a></li>
+      <li><a class="tm-footer-link" href="/?s=">{{ __("Search Archive", "the-meridian") }}</a></li>
+    </ul>
+    {% endif %}
+  {% else %}
+    <ul class="tm-footer-links-list">
+      <li><a class="tm-footer-link" href="/about">{{ __("About & Charter", "the-meridian") }}</a></li>
+      <li><a class="tm-footer-link" href="/about#masthead-heading">{{ __("Editorial Masthead", "the-meridian") }}</a></li>
+      <li><a class="tm-footer-link" href="/about#pitch-heading">{{ __("Pitch the Newsroom", "the-meridian") }}</a></li>
+      <li><a class="tm-footer-link" href="/posts">{{ __("All Dispatches", "the-meridian") }}</a></li>
+      <li><a class="tm-footer-link" href="/?s=">{{ __("Search Archive", "the-meridian") }}</a></li>
+    </ul>
+  {% endif %}
+</nav>

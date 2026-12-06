@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "id": "aura-dental/header-actions",
+  "title": "Aura Header Actions",
+  "category": "template",
+  "icon": "phone",
+  "render": "render.html",
+  "allowed_contexts": ["part:header", "part", "template"],
+  "allowed_parents": ["core/column"],
+  "fields": [
+    {
+      "type": "boolean",
+      "key": "show_phone",
+      "label": "Show Clinic Phone",
+      "default": true
+    },
+    {
+      "type": "text",
+      "key": "cta_label",
+      "label": "CTA Button Label",
+      "max_chars": 40,
+      "default": "Book a Visit"
+    }
+  ]
+}

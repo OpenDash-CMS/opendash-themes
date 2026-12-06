@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "id": "kuro-studio/hero-editorial",
+  "title": "Kuro Editorial Hero",
+  "category": "marketing",
+  "render": "render.html",
+  "fields": [
+    {
+      "key": "eyebrow",
+      "type": "text",
+      "label": "Eyebrow",
+      "default": "Independent Design & Engineering Practice — Est. 2018"
+    },
+    {
+      "key": "heading",
+      "type": "text",
+      "label": "Headline",
+      "default": "We Architect Digital Craft at Scale."
+    },
+    {
+      "key": "lead",
+      "type": "textarea",
+      "label": "Lead Paragraph",
+      "default": "Kuro Studio partners with ambitious founders and cultural institutions to engineer category-defining brands, flagship platforms, and enduring digital experiences."
+    },
+    {
+      "key": "cta_label",
+      "type": "text",
+      "label": "Primary CTA Label",
+      "default": "Explore Case Studies"
+    },
+    {
+      "key": "cta_url",
+      "type": "url",
+      "label": "Primary CTA URL",
+      "default": "/work"
+    },
+    {
+      "key": "secondary_label",
+      "type": "text",
+      "label": "Secondary Link Label",
+      "default": "Initiate a Brief"
+    },
+    {
+      "key": "secondary_url",
+      "type": "url",
+      "label": "Secondary Link URL",
+      "default": "/practice#project-brief"
+    },
+    {
+      "key": "image",
+      "type": "media",
+      "media_kind": "image",
+      "label": "Hero Showcase Image"
+    },
+    {
+      "key": "image_caption",
+      "type": "text",
+      "label": "Image Specimen Label",
+      "default": "Fig. 01 — Monolith Architecture / Tokyo Studio"
+    }
+  ]
+}

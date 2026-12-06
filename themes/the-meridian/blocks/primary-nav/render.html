@@ -1,0 +1,75 @@
+{% set m = od_menu(menu_key | default("primary", true)) %}
+{% set categories = od_terms("category", hide_empty=true, limit=6) %}
+
+<nav class="tm-primary-nav" aria-label="{{ __('Primary Masthead Navigation', 'the-meridian') }}">
+  <div class="tm-mobile-nav-trigger-wrap md:hidden">
+    <button
+      type="button"
+      class="tm-mobile-toggle"
+      aria-expanded="false"
+      aria-controls="tm-mobile-drawer"
+      data-menu-toggle
+      aria-label="{{ __('Open navigation menu', 'the-meridian') }}"
+    >
+      <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M4 6h16M4 12h16M4 18h16"/>
+      </svg>
+      <span>{{ __("Sections", "the-meridian") }}</span>
+    </button>
+  </div>
+
+  <ul class="tm-nav-list hidden md:flex">
+    {% if m and m.items and (m.items | length) > 0 %}
+      {% for item in m.items %}
+      <li>
+        <a class="tm-nav-link{% if item.is_active %} is-active{% endif %}" href="{{ item.url }}">{{ item.label }}</a>
+      </li>
+      {% endfor %}
+    {% else %}
+      <li>
+        <a class="tm-nav-link" href="/posts">{{ __("All Stories", "the-meridian") }}</a>
+      </li>
+      {% for cat in categories %}
+      <li>
+        <a class="tm-nav-link" href="{{ cat.url }}">{{ cat.name }}</a>
+      </li>
+      {% endfor %}
+      <li>
+        <a class="tm-nav-link" href="/about">{{ __("About", "the-meridian") }}</a>
+      </li>
+    {% endif %}
+  </ul>
+
+  <div class="tm-drawer-backdrop" data-menu-backdrop hidden></div>
+  <div
+    id="tm-mobile-drawer"
+    class="tm-mobile-drawer"
+    role="dialog"
+    aria-modal="true"
+    aria-label="{{ __('Primary Navigation', 'the-meridian') }}"
+    hidden
+  >
+    <div class="tm-drawer-head">
+      <span class="tm-mono text-xs uppercase tracking-widest text-[#434655] font-semibold">{{ __("Sections", "the-meridian") }}</span>
+      <button type="button" class="tm-drawer-close" data-drawer-close aria-label="{{ __('Close navigation menu', 'the-meridian') }}">
+        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 6 6 18M6 6l12 12"/>
+        </svg>
+      </button>
+    </div>
+    <ul class="tm-drawer-list">
+      {% if m and m.items and (m.items | length) > 0 %}
+        {% for item in m.items %}
+        <li><a class="tm-drawer-link{% if item.is_active %} is-active{% endif %}" href="{{ item.url }}">{{ item.label }}</a></li>
+        {% endfor %}
+      {% else %}
+        <li><a class="tm-drawer-link" href="/posts">{{ __("All Stories", "the-meridian") }}</a></li>
+        {% for cat in categories %}
+        <li><a class="tm-drawer-link" href="{{ cat.url }}">{{ cat.name }}</a></li>
+        {% endfor %}
+        <li><a class="tm-drawer-link" href="/about">{{ __("About & Masthead", "the-meridian") }}</a></li>
+      {% endif %}
+      <li><a class="tm-drawer-link" href="/?s=">{{ __("Search Archive", "the-meridian") }}</a></li>
+    </ul>
+  </div>
+</nav>

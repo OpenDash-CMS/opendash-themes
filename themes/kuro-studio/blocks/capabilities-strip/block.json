@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "id": "kuro-studio/capabilities-strip",
+  "title": "Kuro Capabilities Disciplines",
+  "category": "marketing",
+  "render": "render.html",
+  "fields": [
+    {
+      "key": "eyebrow",
+      "type": "text",
+      "label": "Eyebrow",
+      "default": "Core Disciplines"
+    },
+    {
+      "key": "heading",
+      "type": "text",
+      "label": "Section Title",
+      "default": "Disciplined Systems & Form."
+    },
+    {
+      "key": "description",
+      "type": "textarea",
+      "label": "Left Column Description",
+      "default": "We work across four interconnected practices, unifying brand conviction with resilient engineering."
+    },
+    {
+      "key": "rows",
+      "type": "repeater",
+      "label": "Capabilities List",
+      "fields": [
+        { "key": "number", "type": "text", "label": "Index" },
+        { "key": "title", "type": "text", "label": "Discipline Title" },
+        { "key": "description", "type": "textarea", "label": "Description" },
+        { "key": "url", "type": "url", "label": "Category Link" }
+      ]
+    }
+  ]
+}

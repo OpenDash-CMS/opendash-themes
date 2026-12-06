@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="{{ locale.language_tag }}" dir="{{ locale.direction }}" data-theme-locale="{{ locale.code }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  {{ od_head() }}
+  <style type="text/tailwindcss">
+    @theme {
+      --color-surface: var(--od-color-surface, #FAF8F4);
+      --color-surface-alt: var(--od-color-surface-alt, var(--od-color-surface_alt, #F5F2EC));
+      --color-surface-card: var(--od-color-surface-card, var(--od-color-surface_card, #FFFFFF));
+      --color-ink: var(--od-color-text, #2A2825);
+      --color-muted: var(--od-color-muted, #5C5750);
+      --color-primary: var(--od-color-primary, #2A2825);
+      --color-primary-text: var(--od-color-primary-text, var(--od-color-primary_text, #FAF8F4));
+      --color-secondary: var(--od-color-secondary, #8C7A6B);
+      --color-tertiary: var(--od-color-tertiary, #5E6459);
+      --color-accent: var(--od-color-accent, #6C5B4D);
+      --color-border: var(--od-color-border, #DFD9CE);
+      --font-heading: var(--od-font-heading, 'EB Garamond', Georgia, serif);
+      --font-body: var(--od-font-body, 'Work Sans', system-ui, sans-serif);
+    }
+  </style>
+</head>
+<body class="bg-surface text-ink font-body antialiased selection:bg-primary selection:text-primary-text">
+  <a href="#main-content" class="kien-skip-link">Skip to content</a>
+  {{ od_part("header") }}
+  <main id="main-content">
+    <!-- od:layout {"key":"main"} -->
+    <!-- od:core/entry-content {"id":"layout-full-content","props":{"prose_style":"none"}} /-->
+    <!-- /od:layout -->
+  </main>
+  {{ od_part("footer") }}
+  {{ od_footer() }}
+</body>
+</html>

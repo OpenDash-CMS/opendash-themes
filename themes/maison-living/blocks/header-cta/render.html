@@ -1,0 +1,4 @@
+{% set cta = options.header_cta if options is defined and options.header_cta is defined and options.header_cta else {} %}
+{% set cta_url = cta.url if cta.url else "/advisors#private-valuation" %}
+{% set cta_label = props.label_override or (cta.label if cta.label else __("Book a Private Viewing", "maison-living")) %}
+<a class="ml-header-cta-btn" href="{{ cta_url }}"{% if cta.new_tab %} target="_blank" rel="noopener noreferrer"{% endif %}>{{ cta_label }}</a>

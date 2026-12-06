@@ -1,0 +1,48 @@
+<aside class="tm-archive-rail" aria-label="{{ heading | default('From Across the Newsroom', true) }}">
+  {% set rail_posts = od_query(type="post", sort="published_at_desc", limit=4) %}
+  {% set categories = od_terms("category", hide_empty=true, limit=12) %}
+
+  <div class="tm-rail-box">
+    <h2 class="tm-rail-heading">{{ heading | default("From Across the Newsroom", true) }}</h2>
+    {% if (rail_posts | length) > 0 %}
+    <ul class="tm-rail-list">
+      {% for item in rail_posts %}
+      <li class="tm-rail-item">
+        {% if item.primary_category %}
+        <span class="tm-rail-kicker">{{ item.primary_category.name }}</span>
+        {% endif %}
+        <a class="tm-rail-link" href="{{ item.url }}">{{ item.title }}</a>
+        <div class="tm-rail-meta">
+          {% if item.reading_time_minutes %}<span>{{ item.reading_time_minutes }} min read</span>{% endif %}
+          {% if item.published_at %}<span>{{ item.published_at | date_format("%b %d, %Y") }}</span>{% endif %}
+        </div>
+      </li>
+      {% endfor %}
+    </ul>
+    {% else %}
+    <p class="tm-rail-empty">{{ __("Published dispatches will appear here once articles are seeded.", "the-meridian") }}</p>
+    {% endif %}
+  </div>
+
+  {% if (categories | length) > 0 %}
+  <div class="tm-rail-box">
+    <h2 class="tm-rail-heading">{{ __("Editorial Desks", "the-meridian") }}</h2>
+    <ul class="tm-rail-desks">
+      {% for term in categories %}
+      <li>
+        <a class="tm-rail-desk-link" href="{{ term.url }}">{{ term.name }}</a>
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+  {% endif %}
+
+  {% if show_pitch_box != false %}
+  <div class="tm-rail-box tm-rail-pitch">
+    <span class="tm-rail-kicker">{{ __("NEWSROOM DESK", "the-meridian") }}</span>
+    <h2 class="tm-rail-heading">{{ __("Pitch an Essay", "the-meridian") }}</h2>
+    <p class="tm-rail-copy">{{ __("Reporting on architecture, civic software, typography, or craft? Send a short synopsis to our editors.", "the-meridian") }}</p>
+    <a class="tm-btn-outline" href="/about#pitch-heading">{{ __("Submit a Pitch", "the-meridian") }}</a>
+  </div>
+  {% endif %}
+</aside>

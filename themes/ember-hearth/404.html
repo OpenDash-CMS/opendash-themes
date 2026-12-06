@@ -1,0 +1,33 @@
+<!doctype html>
+<html class="scroll-smooth" lang="{{ locale.language_tag }}" dir="{{ locale.direction }}" data-theme-locale="{{ locale.code }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  {{ od_head() }}
+</head>
+<body>
+  <a class="eh-skip" href="#main-content">{{ __("Skip to main content", "ember-hearth") }}</a>
+  {{ od_part("header") }}
+  <main id="main-content" class="eh-main eh-shell">
+    <!-- od:layout {"key":"main"} -->
+    <!-- od:core/section {"id":"eh-404-sec","props":{"tag":"section","content_width":"narrow","padding":{"top":72,"right":24,"bottom":96,"left":24}}} -->
+    <!-- od:core/row {"id":"eh-404-row","props":{"columns":1,"gap":20}} -->
+    <!-- od:core/column {"id":"eh-404-col","props":{"span":12}} -->
+    <!-- od:core/text {"id":"eh-404-eyebrow","props":{"content":"<p class=\"eh-eyebrow\">PAGE NOT FOUND</p>","font_size":"sm"}} /-->
+    <!-- od:core/heading {"id":"eh-404-title","props":{"level":"h1","text":"404 — This table or page has moved.","size":"4xl"}} /-->
+    <!-- od:core/text {"id":"eh-404-desc","props":{"content":"<p>The dish, roast, or page you requested could not be found. Search our kitchen &amp; roastery below or return to our seasonal menu.</p>","font_size":"lg","tone":"muted"}} /-->
+    <!-- od:core/search-form {"id":"eh-404-search","props":{"submit_label":"Search","show_type_filter":true,"placeholder":"Search seasonal plates, roasts, or pages..."}} /-->
+    <!-- od:core/stack {"id":"eh-404-actions","props":{"direction":"row","wrap":true,"gap":12,"align":"center"}} -->
+    <!-- od:core/button {"id":"eh-404-home","props":{"link_source":"custom","cta":{"url":"/","label":"Back Home","new_tab":false,"nofollow":false},"variant":"primary","size":"md","radius":"lg"}} /-->
+    <!-- od:core/button {"id":"eh-404-menu","props":{"link_source":"custom","cta":{"url":"/menu","label":"Seasonal Menu","new_tab":false,"nofollow":false},"variant":"outline","size":"md","radius":"lg"}} /-->
+    <!-- od:core/button {"id":"eh-404-reserve","props":{"link_source":"custom","cta":{"url":"/reserve","label":"Locations & Reservations","new_tab":false,"nofollow":false},"variant":"outline","size":"md","radius":"lg"}} /-->
+    <!-- /od:core/stack -->
+    <!-- /od:core/column -->
+    <!-- /od:core/row -->
+    <!-- /od:core/section -->
+    <!-- /od:layout -->
+  </main>
+  {{ od_part("footer") }}
+  {{ od_footer() }}
+</body>
+</html>

@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "kien-architects/materials-diptych",
+  "title": "Materiality & Tactile Diptych",
+  "category": "content",
+  "render": "render.html",
+  "supports_children": false,
+  "allowed_contexts": ["*", "!loop_item"],
+  "fields": [
+    {
+      "key": "eyebrow",
+      "label": "Eyebrow",
+      "type": "text",
+      "default": "Materiality & Tactility"
+    },
+    {
+      "key": "heading",
+      "label": "Heading",
+      "type": "text",
+      "default": "Crafted to weather with grace."
+    },
+    {
+      "key": "body",
+      "label": "Editorial Copy",
+      "type": "textarea",
+      "default": "Every commission begins in the quarry, kiln, and joinery bench. We pair hand-rammed laterite earth, split basalt, lime plaster, and salvaged timber for quiet acoustics and enduring patina."
+    },
+    {
+      "key": "cta_label",
+      "label": "Action Label",
+      "type": "text",
+      "default": "Explore Material Archive"
+    },
+    {
+      "key": "cta_url",
+      "label": "Action URL",
+      "type": "text",
+      "default": "/practice#materials"
+    },
+    {
+      "key": "material_one_image",
+      "label": "Left Material Study",
+      "type": "media",
+      "media_kind": "image"
+    },
+    {
+      "key": "material_one_caption",
+      "label": "Left Caption",
+      "type": "text",
+      "default": "Rammed Laterite & Lime Wash — Da Nang"
+    },
+    {
+      "key": "material_two_image",
+      "label": "Right Material Study",
+      "type": "media",
+      "media_kind": "image"
+    },
+    {
+      "key": "material_two_caption",
+      "label": "Right Caption",
+      "type": "text",
+      "default": "Hand-Split Basalt & Joinery — Ninh Binh"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{% set _eyebrow = eyebrow if (eyebrow is defined and eyebrow) else "Perspectives" %}
+{% set _heading = heading if (heading is defined and heading) else "Studio Journal" %}
+{% set _limit = limit if (limit is defined and limit) else 3 %}
+{% set posts = od_query("post", limit=_limit, sort="id_desc") %}
+
+<section class="py-20 md:py-28 border-b border-[#26292E] bg-[#0B0C0E]">
+  <div class="kuro-container">
+    <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-6 mb-12">
+      <div>
+        <p class="kuro-eyebrow mb-3">{{ _eyebrow }}</p>
+        <h2 class="kuro-display text-3xl sm:text-5xl text-[#F5F3EE] leading-tight m-0">{{ _heading }}</h2>
+      </div>
+      <a href="/journal" class="kuro-btn-ghost shrink-0">
+        <span>Read All Notes</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+    </div>
+
+    {% if posts and (posts | length > 0) %}
+    <div class="divide-y divide-[#26292E] border-t border-b border-[#26292E]">
+      {% for post in posts %}
+      <a href="{{ post.url }}" class="group py-7 md:py-9 px-2 sm:px-4 grid grid-cols-1 md:grid-cols-12 gap-4 items-center no-underline transition-colors hover:bg-[#141619]/60 rounded">
+        <div class="md:col-span-3 flex flex-wrap items-center gap-3">
+          <span class="font-mono text-xs uppercase tracking-[0.14em] text-[#FF4D1C]">
+            {% if post.primary_category %}{{ post.primary_category.name }}{% elif post.all_terms and (post.all_terms | length > 0) %}{{ post.all_terms[0].name }}{% else %}Essay{% endif %}
+          </span>
+          <span class="font-mono text-xs text-[#9A968E]">{{ post.reading_time_minutes | default(4) }} min read</span>
+        </div>
+        <div class="md:col-span-7 min-w-0">
+          <h3 class="kuro-display text-xl sm:text-2xl text-[#F5F3EE] group-hover:text-[#FF4D1C] transition-colors mb-1">{{ post.title }}</h3>
+          {% if post.excerpt %}
+          <p class="text-sm text-[#9A968E] m-0 line-clamp-1">{{ post.excerpt }}</p>
+          {% endif %}
+        </div>
+        <div class="md:col-span-2 flex md:justify-end">
+          <span class="inline-flex items-center justify-center min-h-11 min-w-11 px-4 rounded border border-[#26292E] font-mono text-xs uppercase tracking-[0.12em] text-[#F5F3EE] group-hover:border-[#FF4D1C] group-hover:text-[#FF4D1C] transition-colors">
+            Read
+          </span>
+        </div>
+      </a>
+      {% endfor %}
+    </div>
+    {% else %}
+    <div class="rounded border border-[#26292E] bg-[#141619] p-8 md:p-12 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+      <p class="text-sm text-[#9A968E] m-0">Studio essays and engineering notes will appear here as soon as posts are published.</p>
+      <a href="/posts" class="kuro-btn-ghost shrink-0">Visit Posts Archive</a>
+    </div>
+    {% endif %}
+  </div>
+</section>

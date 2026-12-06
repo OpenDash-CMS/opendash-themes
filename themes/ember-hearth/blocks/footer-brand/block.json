@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "ember-hearth/footer-brand",
+  "title": "Footer Brand & Hours",
+  "category": "template",
+  "icon": "sparkles",
+  "render": "render.html",
+  "allowed_contexts": ["template", "part"],
+  "fields": [
+    {
+      "type": "text",
+      "key": "brand_override",
+      "label": "Brand Override (Optional)",
+      "max_chars": 80,
+      "default": ""
+    }
+  ]
+}

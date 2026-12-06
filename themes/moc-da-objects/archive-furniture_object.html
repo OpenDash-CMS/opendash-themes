@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="{{ locale.language_tag }}" dir="{{ locale.direction }}" data-theme-locale="{{ locale.code }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  {{ od_head() }}
+  {% include "partials/head-assets.html" %}
+</head>
+<body class="bg-[#F8F7F4] text-[#1A1C1A] antialiased">
+  <a class="moc-skip-link" href="#main-content">{{ __("Skip to content", "moc-da-objects") }}</a>
+  {{ od_part("header") }}
+  <main id="main-content" class="moc-frame moc-container py-10 md:py-12">
+    {% set cat_terms = od_terms("object_category", limit=16) %}
+    {% set mat_terms = od_terms("material", limit=16) %}
+    {% set total_items = pagination.total_items | default(entries | length, true) %}
+
+    <section class="mb-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 pb-8 border-b border-[#DCD8CF]">
+        <div>
+          <p class="font-label text-xs text-[#4E4444] tracking-widest mb-3">ARCHIVE INDEX / {{ total_items }} OBJECTS</p>
+          <h1 class="font-headline text-3xl md:text-4xl font-semibold tracking-tight text-[#3B2F2F]">
+            OBJECT CATALOGUE — 2026
+          </h1>
+        </div>
+        <p class="font-body text-sm text-[#4E4444] max-w-md leading-relaxed">
+          {{ options.catalogue_subtitle | default("Architectural furniture and sculptural vessels crafted in solid ash, smoked oak, honed basalt, and raw stoneware. All dimensions are specified in millimeters.", true) }}
+        </p>
+      </div>
+
+      <!-- Swiss Taxonomy Filter Strip -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 border-b border-[#DCD8CF] bg-white">
+        <div class="lg:col-span-7 p-4 lg:border-r border-[#DCD8CF] flex flex-wrap items-center gap-2">
+          <span class="font-label text-[11px] text-[#4E4444] mr-2">CATEGORY:</span>
+          <a class="moc-filter-link inline-flex items-center font-headline text-xs font-medium px-3.5 py-2 rounded-[4px] bg-[#3B2F2F] text-white no-underline" href="/catalogue">All</a>
+          {% for t in cat_terms %}
+            <a class="moc-filter-link inline-flex items-center font-headline text-xs px-3.5 py-2 rounded-[4px] text-[#4E4444] hover:text-[#B4532A] hover:bg-[#F4F3F0] transition-colors no-underline" href="{{ t.url }}">{{ t.name }}</a>
+          {% endfor %}
+        </div>
+        <div class="lg:col-span-5 p-4 border-t lg:border-t-0 border-[#DCD8CF] flex flex-wrap items-center gap-2">
+          <span class="font-label text-[11px] text-[#4E4444] mr-2">MATERIAL:</span>
+          {% for m in mat_terms %}
+            <a class="moc-filter-link inline-flex items-center font-label text-[11px] px-3 py-2 rounded-[4px] border border-[#DCD8CF] text-[#4E4444] hover:border-[#B4532A] hover:text-[#B4532A] transition-colors no-underline" href="{{ m.url }}">{{ m.name }}</a>
+          {% endfor %}
+        </div>
+      </div>
+    </section>
+
+    <!-- 4-Column x N-Row Bordered Product Grid -->
+    <section aria-label="Object Catalogue Grid" class="mb-14 moc-catalogue-grid">
+      <!-- od:layout {"key":"main"} -->
+      <!-- od:core/section {"id":"sec-cat-grid","props":{"tag":"section","content_width":"full","padding":{"top":0,"right":0,"bottom":0,"left":0}}} -->
+      <!-- od:core/row {"id":"row-cat-grid","props":{"columns":1,"gap":0}} -->
+      <!-- od:core/column {"id":"col-cat-grid","props":{"span":12}} -->
+      <!-- od:core/archive-loop {"id":"loop-cat-objects","props":{"columns":{"desktop":4,"tablet":2,"mobile":1},"gap":0,"empty_message":"No catalogue objects published yet."}} -->
+      <!-- od:core/loop-item {"id":"item-cat-object","props":{"surface_style":"unstyled","padding":{"top":0,"right":0,"bottom":0,"left":0}}} -->
+      <!-- od:moc-da-objects/object-card {"id":"card-cat-object","props":{"heading_tag":"h2","cta_label":"View Spec & Inquire ->","show_swatches":true}} /-->
+      <!-- /od:core/loop-item -->
+      <!-- /od:core/archive-loop -->
+      <!-- od:core/archive-pagination {"id":"pag-cat-objects","props":{"style":"numbers","appearance":"outlined"}} /-->
+      <!-- /od:core/column -->
+      <!-- /od:core/row -->
+      <!-- /od:core/section -->
+      <!-- /od:layout -->
+    </section>
+
+    <!-- Trade Tear-Sheet Callout -->
+    <section class="border border-[#DCD8CF] bg-white p-6 md:p-12" id="trade-inquiry">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        <div class="lg:col-span-8">
+          <p class="font-label text-xs text-[#B4532A] tracking-widest mb-3">TRADE &amp; PRIVATE VIEWINGS</p>
+          <h2 class="font-headline text-2xl font-semibold text-[#3B2F2F] mb-3">
+            Architectural Specification &amp; Bespoke Millimeter Adjustments
+          </h2>
+          <p class="font-body text-sm text-[#4E4444] leading-relaxed max-w-2xl">
+            Architects, interior studios, and trade partners may request complete specification packets and material sample boxes, or commission custom millimeter dimensions across all archive objects.
+          </p>
+        </div>
+        <div class="lg:col-span-4 flex flex-col gap-3 lg:items-end">
+          <a class="moc-tap-target inline-flex items-center justify-center font-headline text-xs font-medium px-5 py-3 bg-[#3B2F2F] text-white rounded-[4px] hover:bg-[#B4532A] transition-colors w-full lg:w-64 no-underline" href="/showroom#appointment-form">
+            Request Trade Sample Box
+          </a>
+          <a class="moc-tap-target inline-flex items-center justify-center font-headline text-xs font-medium px-5 py-3 border border-[#DCD8CF] text-[#3B2F2F] rounded-[4px] hover:border-[#B4532A] hover:text-[#B4532A] transition-colors w-full lg:w-64 no-underline" href="/showroom#appointment-form">
+            Request Bespoke Inquiry ->
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+  {{ od_part("footer") }}
+  {{ od_footer() }}
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="{{ locale | default('en') }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page_title | default('Archive — Kuro Studio') }}</title>
+  {{ od_head() }}
+  {% include "partials/tailwind-theme.html" %}
+</head>
+<body class="bg-[#0B0C0E] text-[#F5F3EE] antialiased">
+  <a href="#main-content" class="kuro-skip">Skip to content</a>
+  {{ od_part("header") }}
+  <main id="main-content" class="bg-[#0B0C0E] text-[#F5F3EE]">
+    <section class="py-16 md:py-24 border-b border-[#26292E]">
+      <div class="kuro-container">
+        <div class="mb-8">
+          <!-- od:core/breadcrumbs {"id":"archive-breadcrumbs"} /-->
+        </div>
+        <div class="max-w-4xl mb-12">
+          <p class="kuro-eyebrow mb-4">Collection Index</p>
+          <h1 class="kuro-display text-4xl sm:text-6xl text-[#F5F3EE] leading-[1.02] mb-6">Studio Archive</h1>
+        </div>
+
+        <div class="kuro-journal-archive">
+          <!-- od:core/archive-loop {"id":"archive-loop"} -->
+          <!-- od:core/loop-item {"id":"archive-loop-item","props":{"surface_style":"unstyled","card_link_to_entry":false}} -->
+          <!-- od:kuro-studio/journal-row {"id":"archive-row","props":{"show_excerpt":true}} /-->
+          <!-- /od:core/loop-item -->
+          <!-- /od:core/archive-loop -->
+        </div>
+
+        <!-- od:core/archive-pagination {"id":"archive-pagination"} /-->
+      </div>
+    </section>
+  </main>
+  {{ od_part("footer") }}
+  {{ od_footer() }}
+</body>
+</html>

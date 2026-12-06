@@ -1,0 +1,2479 @@
+{
+  "blueprint_version": 1,
+  "site": {
+    "title": "SUONG MAI",
+    "tagline": "SANCTUARY RETREAT",
+    "timezone": "Asia/Ho_Chi_Minh"
+  },
+  "theme": {
+    "activate": "folder:suong-mai-retreat",
+    "options": {
+      "inquiry_cta": {
+        "url": "/experiences#stay-inquiry",
+        "label": "Inquire",
+        "new_tab": false,
+        "nofollow": false
+      },
+      "hero_eyebrow": "CENTRAL HIGHLANDS & BAY SANCTUARY",
+      "coordinates_label": "11°56'25\"N 108°26'19\"E · Central Highlands & Coastal Bay, Vietnam",
+      "reservation_email": "stay@suongmairetreat.vn",
+      "footer_summary": "Eighteen private residences where reclaimed cedar, hand-dressed granite, and highland mist converge in quiet luxury.",
+      "footer_attribution": "© 2026 Suong Mai Retreat. Powered by OpenDash CMS.",
+      "stay_inquiry_form_id": "$form:stay-inquiry"
+    }
+  },
+  "media": [
+    {
+      "key": "hero_cliffside",
+      "file": "seed-media/hero-cliffside.webp",
+      "title": "Suong Mai Cliffside Sanctuary at Dawn",
+      "alt": "Cliffside timber pool villa overlooking a misty turquoise bay and terraced pine ridges at dawn"
+    },
+    {
+      "key": "villa_pine_ridge",
+      "file": "seed-media/villa-pine-ridge.webp",
+      "title": "Pine Ridge Pool Villa Cantilevered Deck",
+      "alt": "Minimalist cedar and stone pool villa cantilevered over emerald mountain forest and morning mist"
+    },
+    {
+      "key": "villa_pine_ridge_archive",
+      "file": "seed-media/villa-pine-ridge-archive.webp",
+      "title": "Pine Ridge Pool Villa Terrace View",
+      "alt": "Reclaimed cedar veranda and granite plunge pool overlooking quiet highland pines"
+    },
+    {
+      "key": "pine_ridge_hero",
+      "file": "seed-media/pine-ridge-hero.webp",
+      "title": "Pine Ridge Pool Villa Architectural View",
+      "alt": "Elevated private pool villa framed by misty highland pine forest and weathered cedar eaves"
+    },
+    {
+      "key": "pine_ridge_bedroom",
+      "file": "seed-media/pine-ridge-bedroom.webp",
+      "title": "Pine Ridge Pool Villa Cedar Sanctuary Bedroom",
+      "alt": "Minimalist low-slung timber bed in a quiet cedar suite opening to misty coastal hills"
+    },
+    {
+      "key": "pine_ridge_twilight",
+      "file": "seed-media/pine-ridge-twilight.webp",
+      "title": "Pine Ridge Pool Villa Twilight Pool Deck",
+      "alt": "Warm interior lantern light glowing from a cedar villa deck beside a still plunge pool at dusk"
+    },
+    {
+      "key": "villa_mist_horizon",
+      "file": "seed-media/villa-mist-horizon.webp",
+      "title": "Mist Horizon Pavilion Cliff-Edge Glass Suite",
+      "alt": "Cantilevered glass sanctuary suite suspended above coastal pine slopes and soft horizon fog"
+    },
+    {
+      "key": "mist_horizon_bay",
+      "file": "seed-media/mist-horizon-bay.webp",
+      "title": "Mist Horizon Pavilion Morning Loggia",
+      "alt": "Quiet coastal terrace in warm natural linen and dark granite overlooking a calm misty bay"
+    },
+    {
+      "key": "villa_stone_garden",
+      "file": "seed-media/villa-stone-garden.webp",
+      "title": "Stone Garden Residence Moss & Granite Courtyard",
+      "alt": "Private enclosed garden villa with hand-dressed granite walls, ferns, and moss stepping stones"
+    },
+    {
+      "key": "stone_garden_courtyard",
+      "file": "seed-media/stone-garden-courtyard.webp",
+      "title": "Stone Garden Residence Inner Cedar Court",
+      "alt": "Serene bamboo and granite courtyard framed by deep charred cedar eaves in soft rainlight"
+    },
+    {
+      "key": "villa_cedar_cliff",
+      "file": "seed-media/villa-cedar-cliff.webp",
+      "title": "Cedar Cliff Two-Bedroom Villa Exterior",
+      "alt": "Expansive two-bedroom cliffside residence crafted in natural cedar above misty highland valleys"
+    },
+    {
+      "key": "ritual_bathhouse",
+      "file": "seed-media/ritual-bathhouse-portrait.webp",
+      "title": "Cedar Herbal Bathhouse Ritual",
+      "alt": "Steaming granite soaking pool inside a serene timber bathhouse scented with wild pine needles"
+    },
+    {
+      "key": "ritual_kitchen",
+      "file": "seed-media/ritual-kitchen-portrait.webp",
+      "title": "Highland Harvest Dining Table",
+      "alt": "Stoneware vessels and seasonal highland botanicals set on a warm timber dining table"
+    },
+    {
+      "key": "ritual_trails",
+      "file": "seed-media/ritual-trails-portrait.webp",
+      "title": "Misty Pine Ridge Trail",
+      "alt": "Quiet mossy granite path winding beneath ancient pines wrapped in morning mountain fog"
+    },
+    {
+      "key": "experiences_hero",
+      "file": "seed-media/experiences-hero-pool.webp",
+      "title": "Suong Mai Experiences Horizon Pool",
+      "alt": "Still dark-stone infinity pool overlooking layered misty mountain ridges at sunrise"
+    },
+    {
+      "key": "experiences_bathhouse",
+      "file": "seed-media/experiences-bathhouse.webp",
+      "title": "Cedar Herbal Bathhouse Soaking Sanctuary",
+      "alt": "Private cedar and stone bathhouse pavilion overlooking lush misty forest canopy"
+    },
+    {
+      "key": "experiences_kitchen",
+      "file": "seed-media/experiences-kitchen.webp",
+      "title": "Seasonal Highland Kitchen",
+      "alt": "Refined handmade ceramic plate of roasted highland produce served on aged cedar wood"
+    },
+    {
+      "key": "experiences_trails",
+      "file": "seed-media/experiences-trails.webp",
+      "title": "Guided Pine Ridge & Bay Walks",
+      "alt": "Quiet granite lookout along the coastal pine ridge above calm emerald waters"
+    },
+    {
+      "key": "experiences_ceramics",
+      "file": "seed-media/experiences-ceramics.webp",
+      "title": "Highland Clay & Ceramics Studio",
+      "alt": "Sunlit artisan workshop with hand-thrown matte stoneware vessels on raw timber shelves"
+    }
+  ],
+  "contact_forms": [
+    {
+      "slug": "stay-inquiry",
+      "title": "Stay Inquiry",
+      "status": "active",
+      "schema": {
+        "version": 1,
+        "reply_to_field": "email",
+        "fields": [
+          {
+            "key": "full_name",
+            "label": "Full Name",
+            "kind": "text",
+            "required": true,
+            "placeholder": "Elena Nguyen",
+            "col_span": 6
+          },
+          {
+            "key": "email",
+            "label": "Email Address",
+            "kind": "email",
+            "required": true,
+            "placeholder": "guest@example.com",
+            "col_span": 6
+          },
+          {
+            "key": "preferred_dates",
+            "label": "Preferred Stay Dates",
+            "kind": "text",
+            "required": false,
+            "placeholder": "Oct 14 – Oct 18, 2026",
+            "col_span": 6
+          },
+          {
+            "key": "guests",
+            "label": "Number of Guests",
+            "kind": "select",
+            "required": false,
+            "options": [
+              "1 Guest",
+              "2 Guests",
+              "3 Guests",
+              "4 Guests"
+            ],
+            "default_value": "2 Guests",
+            "col_span": 6
+          },
+          {
+            "key": "villa_preference",
+            "label": "Residence Preference",
+            "kind": "select",
+            "required": false,
+            "options": [
+              "Any Available Residence",
+              "Pine Ridge Pool Villa",
+              "Mist Horizon Pavilion",
+              "Stone Garden Residence",
+              "Cedar Cliff Two-Bedroom Villa"
+            ],
+            "default_value": "Pine Ridge Pool Villa",
+            "col_span": 12
+          },
+          {
+            "key": "exp_bathhouse",
+            "label": "Include Cedar Herbal Bathhouse Session",
+            "kind": "checkbox",
+            "required": false,
+            "col_span": 6
+          },
+          {
+            "key": "exp_kitchen",
+            "label": "Include Seasonal Highland Chef's Table",
+            "kind": "checkbox",
+            "required": false,
+            "col_span": 6
+          },
+          {
+            "key": "exp_trails",
+            "label": "Include Guided Pine Ridge Dawn Walk",
+            "kind": "checkbox",
+            "required": false,
+            "col_span": 6
+          },
+          {
+            "key": "exp_ceramics",
+            "label": "Include Highland Ceramics Studio Afternoon",
+            "kind": "checkbox",
+            "required": false,
+            "col_span": 6
+          },
+          {
+            "key": "notes",
+            "label": "Bespoke Requests & Arrival Notes",
+            "kind": "textarea",
+            "required": false,
+            "placeholder": "Chauffeur pickup, dietary preferences, or quiet stay requests...",
+            "col_span": 12
+          }
+        ]
+      }
+    }
+  ],
+  "terms": [
+    {
+      "taxonomy": "villa_tier",
+      "slug": "highland-pool-villas",
+      "name": "Highland Pool Villas"    },
+    {
+      "taxonomy": "villa_tier",
+      "slug": "bay-pavilions",
+      "name": "Bay Pavilions"    },
+    {
+      "taxonomy": "villa_tier",
+      "slug": "garden-residences",
+      "name": "Garden Residences"    },
+    {
+      "taxonomy": "category",
+      "slug": "seasonal-notes",
+      "name": "Seasonal Notes"    },
+    {
+      "taxonomy": "category",
+      "slug": "architecture",
+      "name": "Architecture & Craft"    }
+  ],
+  "entries": [
+    {
+      "content_type": "villa",
+      "slug": "pine-ridge-pool-villa",
+      "title": "Pine Ridge Pool Villa",
+      "status": "published",
+      "excerpt": "Elevated above misty granite ledges, the Pine Ridge Pool Villa frames sweeping canopy horizons beside a heated cedar-edged infinity plunge pool.",
+      "terms": [
+        {
+          "taxonomy": "villa_tier",
+          "slug": "highland-pool-villas"
+        }
+      ],
+      "fields": {
+        "featured_image": "$media:pine_ridge_hero",
+        "tagline_label": "HIGHLAND POOL VILLAS · RIDGE ELEVATION",
+        "area": "185 m² Interior & Deck",
+        "occupancy": "2 Adults",
+        "water_feature": "Heated Saltwater Plunge Pool",
+        "nightly_tariff": "From $740 / night",
+        "highlights": "185 sqm, Heated Plunge Pool, Private Pine Deck, Outdoor Granite Tub",
+        "gallery": [
+          "$media:pine_ridge_hero",
+          "$media:pine_ridge_bedroom",
+          "$media:pine_ridge_twilight",
+          "$media:villa_pine_ridge_archive"
+        ],
+        "amenities": [
+          {
+            "icon": "sun",
+            "title": "Heated Infinity Plunge",
+            "description": "Temperature-controlled mineral pool cantilevered above mature red pines."
+          },
+          {
+            "icon": "home",
+            "title": "Reclaimed Highland Cedar",
+            "description": "Hand-oiled timber paneling paired with acoustic wool wall felts."
+          },
+          {
+            "icon": "sparkles",
+            "title": "Carved Granite Soaking Tub",
+            "description": "Deep outdoor veranda stone bath supplied with wild herbal infusions."
+          },
+          {
+            "icon": "moon",
+            "title": "Acoustic Stillness",
+            "description": "Double-glazed cedar joinery engineered for deep uninterrupted rest."
+          },
+          {
+            "icon": "heart",
+            "title": "Dedicated Tea & Coffee Bar",
+            "description": "Single-origin Central Highlands pour-over and hand-thrown stoneware."
+          },
+          {
+            "icon": "shield",
+            "title": "Direct Butler Entry",
+            "description": "Discreet service pantry allowing quiet morning delivery without intrusion."
+          }
+        ]
+      },
+      "builder_blocks": [
+        {
+          "id": "pr-story-head",
+          "block_id": "core/heading",
+          "props": {
+            "level": "h2",
+            "text": "Architecture Built Around Quiet Light",
+            "size": "3xl",
+            "weight": "normal"
+          }
+        },
+        {
+          "id": "pr-story-p1",
+          "block_id": "core/text",
+          "props": {
+            "content": "<p>Set back into the upper pine contour where morning cloud banks drift cleanly across the veranda, the Pine Ridge Pool Villa balances substantial local granite masonry with warm, untreated cedar joinery.</p><p>Wide sliding timber screens dissolve the boundary between the sleeping sanctuary, hearth alcove, and private heated plunge terrace. Guests wake to filtered pine light, birdsong across the gorge, and steaming mountain air rising from the granite soaking basin.</p>"
+          }
+        },
+        {
+          "id": "pr-gallery-head",
+          "block_id": "core/heading",
+          "props": {
+            "level": "h3",
+            "text": "Interior & Deck Studies",
+            "size": "2xl",
+            "weight": "normal"
+          }
+        },
+        {
+          "id": "pr-inline-gallery",
+          "block_id": "core/gallery",
+          "props": {
+            "images": [
+              "$media:pine_ridge_bedroom",
+              "$media:pine_ridge_twilight",
+              "$media:villa_pine_ridge_archive"
+            ],
+            "columns": {
+              "desktop": 3,
+              "tablet": 2,
+              "mobile": 1
+            },
+            "gap": 16,
+            "lightbox": true
+          }
+        }
+      ]
+    },
+    {
+      "content_type": "villa",
+      "slug": "mist-horizon-pavilion",
+      "title": "Mist Horizon Pavilion",
+      "status": "published",
+      "excerpt": "A cantilevered glass and cedar cliff pavilion suspended directly above calm turquoise waters and shifting horizon mist.",
+      "terms": [
+        {
+          "taxonomy": "villa_tier",
+          "slug": "bay-pavilions"
+        }
+      ],
+      "fields": {
+        "featured_image": "$media:villa_mist_horizon",
+        "tagline_label": "BAY PAVILIONS · CLIFF EDGE",
+        "area": "145 m² Cliff Pavilion",
+        "occupancy": "2 Adults",
+        "water_feature": "Private Horizon Daybed Pool",
+        "nightly_tariff": "From $620 / night",
+        "highlights": "145 sqm, Cliff-Edge Glass, Bay Terrace, Morning Tea Loggia",
+        "gallery": [
+          "$media:villa_mist_horizon",
+          "$media:mist_horizon_bay",
+          "$media:pine_ridge_bedroom"
+        ],
+        "amenities": [
+          {
+            "icon": "sun",
+            "title": "270-Degree Coastal Glazing",
+            "description": "Low-iron frameless glass framing uninterrupted bay tides and sea mist."
+          },
+          {
+            "icon": "home",
+            "title": "Suspended Cedar Terrace",
+            "description": "Weathered timber sun deck shaded by operable cedar louvers."
+          },
+          {
+            "icon": "sparkles",
+            "title": "Rainwater Stone Shower",
+            "description": "Walk-in monolithic basalt shower opening onto private coastal ferns."
+          },
+          {
+            "icon": "moon",
+            "title": "Linen Canopy Drapery",
+            "description": "Organic unbleached Belgian linen tailored for coastal light softness."
+          }
+        ]
+      },
+      "builder_blocks": [
+        {
+          "id": "mh-head",
+          "block_id": "core/heading",
+          "props": {
+            "level": "h2",
+            "text": "Suspended Between Tide and Timber",
+            "size": "3xl",
+            "weight": "normal"
+          }
+        },
+        {
+          "id": "mh-text",
+          "block_id": "core/text",
+          "props": {
+            "content": "<p>Designed for travelers drawn to quiet waterlines, Mist Horizon Pavilion perches lightly on granite piers above the headland. Inside, cedar bookshelves, hand-troweled lime walls, and a sheltered loggia invite lingering afternoons with coastal tea and reading.</p>"
+          }
+        },
+        {
+          "id": "mh-gallery",
+          "block_id": "core/gallery",
+          "props": {
+            "images": [
+              "$media:villa_mist_horizon",
+              "$media:mist_horizon_bay"
+            ],
+            "columns": {
+              "desktop": 2,
+              "tablet": 2,
+              "mobile": 1
+            },
+            "gap": 16,
+            "lightbox": true
+          }
+        }
+      ]
+    },
+    {
+      "content_type": "villa",
+      "slug": "stone-garden-residence",
+      "title": "Stone Garden Residence",
+      "status": "published",
+      "excerpt": "An introspective courtyard sanctuary wrapped in hand-dressed granite walls, tree ferns, and sheltered mossy water basins.",
+      "terms": [
+        {
+          "taxonomy": "villa_tier",
+          "slug": "garden-residences"
+        }
+      ],
+      "fields": {
+        "featured_image": "$media:villa_stone_garden",
+        "tagline_label": "GARDEN RESIDENCES · INNER COURTYARD",
+        "area": "160 m² Courtyard Plan",
+        "occupancy": "2–3 Guests",
+        "water_feature": "Granite Rain Courtyard Basin",
+        "nightly_tariff": "From $580 / night",
+        "highlights": "160 sqm, Enclosed Moss Garden, Cedar Study, Granite Bath",
+        "gallery": [
+          "$media:villa_stone_garden",
+          "$media:stone_garden_courtyard",
+          "$media:pine_ridge_twilight"
+        ],
+        "amenities": [
+          {
+            "icon": "home",
+            "title": "Walled Moss Courtyard",
+            "description": "Sheltered inward-facing garden planted with native mountain ferns."
+          },
+          {
+            "icon": "sparkles",
+            "title": "Quiet Writing Study",
+            "description": "Custom cedar desk overlooking shallow reflective courtyard water."
+          },
+          {
+            "icon": "heart",
+            "title": "Herbal Bath Preparation",
+            "description": "Evening lemongrass, pomelo peel, and wild cedar oil bath draw."
+          },
+          {
+            "icon": "shield",
+            "title": "Total Garden Privacy",
+            "description": "Monolithic stone boundary walls designed for unhurried solitude."
+          }
+        ]
+      },
+      "builder_blocks": [
+        {
+          "id": "sg-head",
+          "block_id": "core/heading",
+          "props": {
+            "level": "h2",
+            "text": "Stillness Framed by Dressed Granite",
+            "size": "3xl",
+            "weight": "normal"
+          }
+        },
+        {
+          "id": "sg-text",
+          "block_id": "core/text",
+          "props": {
+            "content": "<p>Rather than looking outward across the cliffs, Stone Garden Residence turns inward around an atmospheric courtyard where mist collects over moss-covered granite and shallow water.</p>"
+          }
+        }
+      ]
+    },
+    {
+      "content_type": "villa",
+      "slug": "cedar-cliff-two-bedroom-villa",
+      "title": "Cedar Cliff Two-Bedroom Villa",
+      "status": "published",
+      "excerpt": "Our largest cantilevered estate combining two separated master cedar pavilions with a central dining loggia and 14-meter horizon pool.",
+      "terms": [
+        {
+          "taxonomy": "villa_tier",
+          "slug": "highland-pool-villas"
+        }
+      ],
+      "fields": {
+        "featured_image": "$media:villa_cedar_cliff",
+        "tagline_label": "HIGHLAND POOL VILLAS · TWO-BEDROOM ESTATE",
+        "area": "280 m² Two-Pavilion Estate",
+        "occupancy": "Up to 4 Adults",
+        "water_feature": "14m Dual-Horizon Heated Pool",
+        "nightly_tariff": "From $1,180 / night",
+        "highlights": "280 sqm, 2 Master Suites, 14m Horizon Pool, Private Dining Loggia",
+        "gallery": [
+          "$media:villa_cedar_cliff",
+          "$media:hero_cliffside",
+          "$media:pine_ridge_twilight"
+        ],
+        "amenities": [
+          {
+            "icon": "sun",
+            "title": "14-Meter Horizon Pool",
+            "description": "Long heated lap pool uniting both sleeping pavilions above the valley."
+          },
+          {
+            "icon": "home",
+            "title": "Two Private Master Wings",
+            "description": "Separated sleeping quarters each with dedicated bathhouse and terrace."
+          },
+          {
+            "icon": "heart",
+            "title": "Private Dining Loggia",
+            "description": "Covered timber pavilion ideal for seasonal chef-prepared dinners."
+          },
+          {
+            "icon": "shield",
+            "title": "Private Arrival Courtyard",
+            "description": "Dedicated electric buggy court tucked cleanly beneath ancient pines."
+          }
+        ]
+      },
+      "builder_blocks": [
+        {
+          "id": "cc-head",
+          "block_id": "core/heading",
+          "props": {
+            "level": "h2",
+            "text": "Generous Space for Shared Stillness",
+            "size": "3xl",
+            "weight": "normal"
+          }
+        },
+        {
+          "id": "cc-text",
+          "block_id": "core/text",
+          "props": {
+            "content": "<p>Built for two couples or small families seeking effortless separation and togetherness, the Cedar Cliff Two-Bedroom Villa spans two distinct timber pavilions connected by a sunlit granite bridge and central dining hearth.</p>"
+          }
+        }
+      ]
+    },
+    {
+      "content_type": "post",
+      "slug": "the-mist-season-october-to-december",
+      "title": "The Mist Season: October Through December on the Pine Ridge",
+      "status": "published",
+      "excerpt": "How cooler autumn currents draw low cloud through the cedar eaves and invite unhurried days in the herbal bathhouse.",
+      "terms": [
+        {
+          "taxonomy": "category",
+          "slug": "seasonal-notes"
+        }
+      ],
+      "fields": {
+        "featured_image": "$media:hero_cliffside"
+      },
+      "builder_blocks": [
+        {
+          "id": "post-mist-p1",
+          "block_id": "core/text",
+          "props": {
+            "content": "<p>By mid-October, morning temperatures along the upper ridge cool cleanly after dawn rain. Mist lingers beneath the pine canopy until ten o'clock, softening the coastal headland into layered bands of slate and silver.</p><p>In our seasonal kitchen, roasted autumn squash, mountain herbs, and wood-fired broths replace lighter coastal plates, while cedar bathhouse pools are drawn with freshly bruised wild pine needles and lemongrass.</p>"
+          }
+        }
+      ]
+    },
+    {
+      "content_type": "post",
+      "slug": "building-with-reclaimed-cedar-and-granite",
+      "title": "Material Craft: Reclaimed Highland Cedar and Hand-Dressed Granite",
+      "status": "published",
+      "excerpt": "Inside the regional stone yards and joinery ateliers that shaped Suong Mai's low-impact architectural language.",
+      "terms": [
+        {
+          "taxonomy": "category",
+          "slug": "architecture"
+        }
+      ],
+      "fields": {
+        "featured_image": "$media:stone_garden_courtyard"
+      },
+      "builder_blocks": [
+        {
+          "id": "post-arch-p1",
+          "block_id": "core/text",
+          "props": {
+            "content": "<p>Every residence at Suong Mai begins with granite quarried within forty kilometers of the headland and split along natural grain lines by hand chisels so exterior moss can settle naturally over time.</p><p>Interior beams, sliding screens, and deep eaves are crafted from salvaged regional cedar seasoned slowly without synthetic lacquer—allowing scent, grain, and silvered patina to deepen alongside the mountain climate.</p>"
+          }
+        }
+      ]
+    },
+    {
+      "content_type": "page",
+      "slug": "experiences",
+      "title": "Experiences & Stay Inquiry",
+      "status": "published",
+      "page_layout_key": "full_width",
+      "excerpt": "Unhurried sanctuary rituals across our cedar herbal bathhouse, seasonal highland kitchen, coastal pine trails, ceramics atelier, and concierge stay inquiry.",
+      "fields": {
+        "featured_image": "$media:experiences_hero"
+      },
+      "builder_blocks": [
+        {
+          "id": "exp-hero-sec",
+          "block_id": "core/section",
+          "props": {
+            "tag": "section",
+            "bleed": true,
+            "content_width": "boxed",
+            "surface": "contrast",
+            "text_scheme": "light",
+            "spacing_y": "xl",
+            "bg_image": "$media:experiences_hero",
+            "bg_overlay": "rgba(29, 49, 44, 0.48)",
+            "min_height": {
+              "desktop": 620,
+              "tablet": 520,
+              "mobile": 460
+            },
+            "padding": {
+              "top": 96,
+              "right": 24,
+              "bottom": 96,
+              "left": 24
+            }
+          },
+          "meta": {
+            "class_name": "smr-hero-band smr-bleed-hero"
+          },
+          "children": [
+            {
+              "id": "exp-hero-row",
+              "block_id": "core/row",
+              "props": {
+                "columns": 1,
+                "gap": 20
+              },
+              "children": [
+                {
+                  "id": "exp-hero-col",
+                  "block_id": "core/column",
+                  "props": {
+                    "span": 12,
+                    "text_align": "center",
+                    "v_align": "center"
+                  },
+                  "children": [
+                    {
+                      "id": "exp-hero-eyebrow",
+                      "block_id": "core/text",
+                      "props": {
+                        "content": "<p class=\"smr-eyebrow\" style=\"color:#E5C18A;\">SANCTUARY &amp; STAY</p>",
+                        "align": "center",
+                        "font_size": "sm"
+                      }
+                    },
+                    {
+                      "id": "exp-hero-h1",
+                      "block_id": "core/heading",
+                      "props": {
+                        "level": "h1",
+                        "text": "Slow Mornings, Salt Air & Craft",
+                        "size": {
+                          "desktop": "5xl",
+                          "mobile": "3xl"
+                        },
+                        "weight": "normal",
+                        "align": "center",
+                        "color": "#FFFFFF"
+                      }
+                    },
+                    {
+                      "id": "exp-hero-sub",
+                      "block_id": "core/text",
+                      "props": {
+                        "content": "<p style=\"color:rgba(255,255,255,0.88);\">Every day at Suong Mai unfolds around unhurried wellness rituals, regional cooking, and quiet coastal highland walks.</p>",
+                        "align": "center",
+                        "font_size": "lg",
+                        "max_width": "2xl"
+                      }
+                    },
+                    {
+                      "id": "exp-hero-cta-wrap",
+                      "block_id": "core/stack",
+                      "props": {
+                        "direction": "row",
+                        "justify": "center",
+                        "align": "center",
+                        "gap": 16
+                      },
+                      "meta": {
+                        "class_name": "smr-hero-cta"
+                      },
+                      "children": [
+                        {
+                          "id": "exp-hero-btn",
+                          "block_id": "core/button",
+                          "props": {
+                            "link_source": "custom",
+                            "cta": {
+                              "url": "#stay-inquiry",
+                              "label": "Plan Your Stay",
+                              "new_tab": false,
+                              "nofollow": false
+                            },
+                            "variant": "primary",
+                            "size": "md"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "exp-list-sec",
+          "block_id": "core/section",
+          "props": {
+            "tag": "section",
+            "content_width": "boxed",
+            "surface": "surface",
+            "spacing_y": "xl"
+          },
+          "children": [
+            {
+              "id": "exp-list-intro-row",
+              "block_id": "core/row",
+              "props": {
+                "columns": 1,
+                "gap": 12
+              },
+              "children": [
+                {
+                  "id": "exp-list-intro-col",
+                  "block_id": "core/column",
+                  "props": {
+                    "span": 12
+                  },
+                  "children": [
+                    {
+                      "id": "exp-list-eyebrow",
+                      "block_id": "core/text",
+                      "props": {
+                        "content": "<p class=\"smr-eyebrow\">CURATED SANCTUARY EXPERIENCES</p>"
+                      }
+                    },
+                    {
+                      "id": "exp-list-heading",
+                      "block_id": "core/heading",
+                      "props": {
+                        "level": "h2",
+                        "text": "Four Quiet Rhythms of the Ridge",
+                        "size": "4xl",
+                        "weight": "normal"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "exp-spacer-top",
+              "block_id": "core/spacer",
+              "props": {
+                "height": {
+                  "desktop": 40,
+                  "mobile": 24
+                }
+              }
+            },
+            {
+              "id": "exp-row-1",
+              "block_id": "core/row",
+              "props": {
+                "layout_mode": "grid_12",
+                "gap": {
+                  "desktop": 48,
+                  "tablet": 28,
+                  "mobile": 20
+                },
+                "v_align": "center"
+              },
+              "children": [
+                {
+                  "id": "exp-r1-img-col",
+                  "block_id": "core/column",
+                  "props": {
+                    "span": {
+                      "desktop": 6,
+                      "mobile": 12
+                    }
+                  },
+                  "children": [
+                    {
+                      "id": "exp-r1-img",
+                      "block_id": "core/image",
+                      "props": {
+                        "image": "$media:experiences_bathhouse",
+                        "alt": "Private cedar and stone bathhouse pavilion overlooking misty forest canopy",
+                        "aspect_ratio": "4_3",
+                        "radius": "sm"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "exp-r1-copy-col",
+                  "block_id": "core/column",
+                  "props": {
+                    "span": {
+                      "desktop": 6,
+                      "mobile": 12
+                    }
+                  },
+                  "children": [
+                    {
+                      "id": "exp-r1-num",
+                      "block_id": "core/text",
+                      "props": {
+                        "content": "<p class=\"smr-eyebrow\">01 · WELLNESS PAVILION</p>"
+                      }
+                    },
+                    {
+                      "id": "exp-r1-h3",
+                      "block_id": "core/heading",
+                      "props": {
+                        "level": "h3",
+                        "text": "Cedar Herbal Bathhouse",
+                        "size": "3xl",
+                        "weight": "normal"
+                      }
+                    },
+                    {
+                      "id": "exp-r1-p",
+                      "block_id": "core/text",
+                      "props": {
+                        "content": "<p>Unwind inside our quiet cedar soaking suites with warm spring-drawn stone baths infused daily with crushed wild pine needles, red mountain ginger, and fresh lemongrass. Cold mist plunges and quiet cedar loungers overlook the canopy below.</p><p class=\"text-sm text-secondary font-medium\">90-Minute Private Session · Daily 08:00 – 20:00</p><p class=\"mt-4\"><a href=\"#stay-inquiry\" data-smr-experience=\"exp_bathhouse\" class=\"smr-link-underline\">Add Bathhouse to Stay Inquiry &rarr;</a></p>",
+                        "tone": "muted"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "exp-spacer-1",
+              "block_id": "core/spacer",
+              "props": {
+                "height": {
+                  "desktop": 56,
+                  "mobile": 32
+                }
+              }
+            },
+            {
+              "id": "exp-row-2",
+              "block_id": "core/row",
+              "props": {
+                "layout_mode": "grid_12",
+                "gap": {
+                  "desktop": 48,
+                  "tablet": 28,
+                  "mobile": 20
+                },
+                "v_align": "center"
+              },
+              "children": [
+                {
+                  "id": "exp-r2-copy-col",
+                  "block_id": "core/column",
+                  "props": {
+                    "span": {
+                      "desktop": 6,
+                      "mobile": 12
+                    },
+                    "order": {
+                      "desktop": "default",
+                      "mobile": "last"
+                    }
+                  },
+                  "children": [
+                    {
+                      "id": "exp-r2-num",
+                      "block_id": "core/text",
+                      "props": {
+                        "content": "<p class=\"smr-eyebrow\">02 · HARVEST DINING</p>"
+                      }
+                    },
+                    {
+                      "id": "exp-r2-h3",
+                      "block_id": "core/heading",
+                      "props": {
+                        "level": "h3",
+                        "text": "Seasonal Highland Kitchen",
+                        "size": "3xl",
+                        "weight": "normal"
+                      }
+                    },
+                    {
+                      "id": "exp-r2-p",
+                      "block_id": "core/text",
+                      "props": {
+                        "content": "<p>Grown across small family gardens at twelve hundred meters elevation and delivered by early boat from neighboring coves, our nightly tasting menu celebrates open charcoal cooking, fermented highland broths, and wild herbs.</p><p class=\"text-sm text-secondary font-medium\">Multi-Course Evening Table · Chef's Counter or In-Villa</p><p class=\"mt-4\"><a href=\"#stay-inquiry\" data-smr-experience=\"exp_kitchen\" class=\"smr-link-underline\">Add Chef's Table to Stay Inquiry &rarr;</a></p>",
+                        "tone": "muted"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "exp-r2-img-col",
+                  "block_id": "core/column",
+                  "props": {
+                    "span": {
+                      "desktop": 6,
+                      "mobile": 12
+                    },
+                    "order": {
+                      "desktop": "default",
+                      "mobile": "first"
+                    }
+                  },
+                  "children": [
+                    {
+                      "id": "exp-r2-img",
+                      "block_id": "core/image",
+                      "props": {
+                        "image": "$media:experiences_kitchen",
+                        "alt": "Artisanal ceramic plate of roasted highland harvest dish on cedar table",
+                        "aspect_ratio": "4_3",
+                        "radius": "sm"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "exp-spacer-2",
+              "block_id": "core/spacer",
+              "props": {
+                "height": {
+                  "desktop": 56,
+                  "mobile": 32
+                }
+              }
+            },
+            {
+              "id": "exp-row-3",
+              "block_id": "core/row",
+              "props": {
+                "layout_mode": "grid_12",
+                "gap": {
+                  "desktop": 48,
+                  "tablet": 28,
+                  "mobile": 20
+                },
+                "v_align": "center"
+              },
+              "children": [
+                {
+                  "id": "exp-r3-img-col",
+                  "block_id": "core/column",
+                  "props": {
+                    "span": {
+                      "desktop": 6,
+                      "mobile": 12
+                    }
+                  },
+                  "children": [
+                    {
+                      "id": "exp-r3-img",
+                      "block_id": "core/image",
+                      "props": {
+                        "image": "$media:experiences_trails",
+                        "alt": "Granite headland trail overlooking calm emerald waters and pines",
+                        "aspect_ratio": "4_3",
+                        "radius": "sm"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "exp-r3-copy-col",
+                  "block_id": "core/column",
+                  "props": {
+                    "span": {
+                      "desktop": 6,
+                      "mobile": 12
+                    }
+                  },
+                  "children": [
+                    {
+                      "id": "exp-r3-num",
+                      "block_id": "core/text",
+                      "props": {
+                        "content": "<p class=\"smr-eyebrow\">03 · COASTAL FOREST TRAILS</p>"
+                      }
+                    },
+                    {
+                      "id": "exp-r3-h3",
+                      "block_id": "core/heading",
+                      "props": {
+                        "level": "h3",
+                        "text": "Guided Pine Ridge & Mist Walks",
+                        "size": "3xl",
+                        "weight": "normal"
+                      }
+                    },
+                    {
+                      "id": "exp-r3-p",
+                      "block_id": "core/text",
+                      "props": {
+                        "content": "<p>Step softly at daybreak with our resident naturalist along mossy granite switchbacks descending from pine stands toward sheltered coastal viewpoints, pausing with thermoses of roasted oolong tea.</p><p class=\"text-sm text-secondary font-medium\">2-Hour Gentle Dawn Walk · Complimentary for Residents</p><p class=\"mt-4\"><a href=\"#stay-inquiry\" data-smr-experience=\"exp_trails\" class=\"smr-link-underline\">Add Dawn Walk to Stay Inquiry &rarr;</a></p>",
+                        "tone": "muted"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "exp-spacer-3",
+              "block_id": "core/spacer",
+              "props": {
+                "height": {
+                  "desktop": 56,
+                  "mobile": 32
+                }
+              }
+            },
+            {
+              "id": "exp-row-4",
+              "block_id": "core/row",
+              "props": {
+                "layout_mode": "grid_12",
+                "gap": {
+                  "desktop": 48,
+                  "tablet": 28,
+                  "mobile": 20
+                },
+                "v_align": "center"
+              },
+              "children": [
+                {
+                  "id": "exp-r4-copy-col",
+                  "block_id": "core/column",
+                  "props": {
+                    "span": {
+                      "desktop": 6,
+                      "mobile": 12
+                    },
+                    "order": {
+                      "desktop": "default",
+                      "mobile": "last"
+                    }
+                  },
+                  "children": [
+                    {
+                      "id": "exp-r4-num",
+                      "block_id": "core/text",
+                      "props": {
+                        "content": "<p class=\"smr-eyebrow\">04 · ATELIER PRACTICE</p>"
+                      }
+                    },
+                    {
+                      "id": "exp-r4-h3",
+                      "block_id": "core/heading",
+                      "props": {
+                        "level": "h3",
+                        "text": "Highland Clay & Ceramics Studio",
+                        "size": "3xl",
+                        "weight": "normal"
+                      }
+                    },
+                    {
+                      "id": "exp-r4-p",
+                      "block_id": "core/text",
+                      "props": {
+                        "content": "<p>Spend a quiet afternoon working unhurriedly on the wheel with mineral-rich highland stoneware clay alongside our resident ceramicist. Finished glazed tea bowls are fired and shipped safely home after your stay.</p><p class=\"text-sm text-secondary font-medium\">Private Studio Afternoon · Firing &amp; Worldwide Shipping Included</p><p class=\"mt-4\"><a href=\"#stay-inquiry\" data-smr-experience=\"exp_ceramics\" class=\"smr-link-underline\">Add Ceramics Studio to Stay Inquiry &rarr;</a></p>",
+                        "tone": "muted"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "exp-r4-img-col",
+                  "block_id": "core/column",
+                  "props": {
+                    "span": {
+                      "desktop": 6,
+                      "mobile": 12
+                    },
+                    "order": {
+                      "desktop": "default",
+                      "mobile": "first"
+                    }
+                  },
+                  "children": [
+                    {
+                      "id": "exp-r4-img",
+                      "block_id": "core/image",
+                      "props": {
+                        "image": "$media:experiences_ceramics",
+                        "alt": "Sunlit ceramic studio with raw stoneware pottery on cedar shelving",
+                        "aspect_ratio": "4_3",
+                        "radius": "sm"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "exp-inquiry-sec",
+          "block_id": "core/section",
+          "props": {
+            "tag": "section",
+            "content_width": "boxed",
+            "surface": "alt",
+            "spacing_y": "xl"
+          },
+          "meta": {
+            "class_name": "smr-experiences-inquiry-band"
+          },
+          "children": [
+            {
+              "id": "exp-inq-anchor",
+              "block_id": "core/html",
+              "props": {
+                "html": "<div id=\"stay-inquiry\"></div>"
+              }
+            },
+            {
+              "id": "exp-inq-row",
+              "block_id": "core/row",
+              "props": {
+                "layout_mode": "grid_12",
+                "gap": {
+                  "desktop": 40,
+                  "tablet": 28,
+                  "mobile": 24
+                },
+                "v_align": "start"
+              },
+              "children": [
+                {
+                  "id": "exp-inq-info-col",
+                  "block_id": "core/column",
+                  "props": {
+                    "span": {
+                      "desktop": 5,
+                      "mobile": 12
+                    }
+                  },
+                  "children": [
+                    {
+                      "id": "exp-inq-eyebrow",
+                      "block_id": "core/text",
+                      "props": {
+                        "content": "<p class=\"smr-eyebrow\">ARRIVAL &amp; CONCIERGE</p>"
+                      }
+                    },
+                    {
+                      "id": "exp-inq-h2",
+                      "block_id": "core/heading",
+                      "props": {
+                        "level": "h2",
+                        "text": "Seamless Arrival From Coast or Highlands",
+                        "size": "3xl",
+                        "weight": "normal"
+                      }
+                    },
+                    {
+                      "id": "exp-inq-details",
+                      "block_id": "core/text",
+                      "props": {
+                        "content": "<p>Our private reservations desk arranges direct chauffeur transfers from Lien Khuong Airport (45 minutes) or coastal speedboat arrivals directly to the Suong Mai pier.</p><div class=\"border-t border-outline-variant/50 pt-5 mt-6 space-y-3 text-sm\"><p><strong class=\"text-on-surface font-medium\">Coordinates:</strong> 11°56'25\"N 108°26'19\"E</p><p><strong class=\"text-on-surface font-medium\">Reservations Desk:</strong> <a href=\"mailto:stay@suongmairetreat.vn\" class=\"text-secondary underline underline-offset-4\">stay@suongmairetreat.vn</a></p><p><strong class=\"text-on-surface font-medium\">Check-In / Check-Out:</strong> 15:00 Arrival · 12:00 Unhurried Departure</p></div>",
+                        "tone": "muted"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "exp-inq-form-col",
+                  "block_id": "core/column",
+                  "props": {
+                    "span": {
+                      "desktop": 7,
+                      "mobile": 12
+                    },
+                    "surface": "flat",
+                    "padding": {
+                      "top": 32,
+                      "right": 32,
+                      "bottom": 32,
+                      "left": 32
+                    }
+                  },
+                  "meta": {
+                    "class_name": "smr-inquiry-card"
+                  },
+                  "children": [
+                    {
+                      "id": "exp-form-eyebrow",
+                      "block_id": "core/text",
+                      "props": {
+                        "content": "<p class=\"smr-eyebrow\">DIRECT STAY INQUIRY</p>"
+                      }
+                    },
+                    {
+                      "id": "exp-form-h3",
+                      "block_id": "core/heading",
+                      "props": {
+                        "level": "h3",
+                        "text": "Request Availability & Bespoke Experiences",
+                        "size": "2xl",
+                        "weight": "normal"
+                      }
+                    },
+                    {
+                      "id": "exp-form-lead",
+                      "block_id": "core/text",
+                      "props": {
+                        "content": "<p>Select your preferred residence and seasonal experiences. No upfront payment is requested; our concierge confirms exact availability within 24 hours.</p>",
+                        "font_size": "sm",
+                        "tone": "muted"
+                      }
+                    },
+                    {
+                      "id": "exp-contact-form",
+                      "block_id": "core/contact-form",
+                      "props": {
+                        "form_id": "$form:stay-inquiry",
+                        "submit_label": "Send Stay Inquiry",
+                        "style": "default"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "content_type": "page",
+      "slug": "home",
+      "title": "Suong Mai Retreat — Quiet Luxury Hospitality",
+      "status": "published",
+      "page_layout_key": "landing",
+      "excerpt": "An intimate eighteen-residence architectural retreat nestled between misty coastal waters and highland pine ridges.",
+      "fields": {
+        "featured_image": "$media:hero_cliffside"
+      },
+      "builder_blocks": [
+        {
+          "id": "home-hero-sec",
+          "block_id": "core/section",
+          "props": {
+            "tag": "section",
+            "bleed": true,
+            "content_width": "boxed",
+            "surface": "contrast",
+            "text_scheme": "light",
+            "spacing_y": "xl",
+            "bg_image": "$media:hero_cliffside",
+            "bg_overlay": "rgba(29, 49, 44, 0.44)",
+            "min_height": {
+              "desktop": 740,
+              "tablet": 600,
+              "mobile": 520
+            },
+            "padding": {
+              "top": 108,
+              "right": 24,
+              "bottom": 108,
+              "left": 24
+            }
+          },
+          "meta": {
+            "class_name": "smr-hero-band smr-bleed-hero"
+          },
+          "children": [
+            {
+              "id": "home-hero-row",
+              "block_id": "core/row",
+              "props": {
+                "columns": 1,
+                "gap": 24
+              },
+              "children": [
+                {
+                  "id": "home-hero-col",
+                  "block_id": "core/column",
+                  "props": {
+                    "span": 12,
+                    "text_align": "center",
+                    "v_align": "center"
+                  },
+                  "children": [
+                    {
+                      "id": "home-hero-eyebrow",
+                      "block_id": "core/text",
+                      "props": {
+                        "content": "<p class=\"smr-eyebrow\" style=\"color:#E5C18A;\">CENTRAL HIGHLANDS &amp; BAY SANCTUARY</p>",
+                        "align": "center",
+                        "font_size": "sm"
+                      }
+                    },
+                    {
+                      "id": "home-hero-h1",
+                      "block_id": "core/heading",
+                      "props": {
+                        "level": "h1",
+                        "text": "Quiet Horizons & Deep Pine Solitude",
+                        "size": {
+                          "desktop": "display",
+                          "mobile": "3xl"
+                        },
+                        "weight": "normal",
+                        "align": "center",
+                        "color": "#FFFFFF"
+                      }
+                    },
+                    {
+                      "id": "home-hero-sub",
+                      "block_id": "core/text",
+                      "props": {
+                        "content": "<p style=\"color:rgba(255,255,255,0.9);\">An intimate architectural retreat nestled between misty coastal waters and highland cedar forests.</p>",
+                        "align": "center",
+                        "font_size": "lg",
+                        "max_width": "2xl"
+                      }
+                    },
+                    {
+                      "id": "home-hero-btns",
+                      "block_id": "core/stack",
+                      "props": {
+                        "direction": "row",
+                        "wrap": true,
+                        "justify": "center",
+                        "align": "center",
+                        "gap": 16
+                      },
+                      "meta": {
+                        "class_name": "smr-hero-cta"
+                      },
+                      "children": [
+                        {
+                          "id": "home-hero-btn-villas",
+                          "block_id": "core/button",
+                          "props": {
+                            "link_source": "custom",
+                            "cta": {
+                              "url": "/villas",
+                              "label": "Explore Villas",
+                              "new_tab": false,
+                              "nofollow": false
+                            },
+                            "variant": "primary",
+                            "size": "md"
+                          }
+                        },
+                        {
+                          "id": "home-hero-btn-inq",
+                          "block_id": "core/button",
+                          "props": {
+                            "link_source": "custom",
+                            "cta": {
+                              "url": "/experiences#stay-inquiry",
+                              "label": "Stay Inquiry",
+                              "new_tab": false,
+                              "nofollow": false
+                            },
+                            "variant": "outline",
+                            "size": "md"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "home-intro-sec",
+          "block_id": "core/section",
+          "props": {
+            "tag": "section",
+            "content_width": "narrow",
+            "surface": "surface",
+            "spacing_y": "xl"
+          },
+          "children": [
+            {
+              "id": "home-intro-row",
+              "block_id": "core/row",
+              "props": {
+                "columns": 1,
+                "gap": 16
+              },
+              "children": [
+                {
+                  "id": "home-intro-col",
+                  "block_id": "core/column",
+                  "props": {
+                    "span": 12,
+                    "text_align": "center"
+                  },
+                  "children": [
+                    {
+                      "id": "home-intro-eyebrow",
+                      "block_id": "core/text",
+                      "props": {
+                        "content": "<p class=\"smr-eyebrow\">THE SANCTUARY</p>",
+                        "align": "center"
+                      }
+                    },
+                    {
+                      "id": "home-intro-h2",
+                      "block_id": "core/heading",
+                      "props": {
+                        "level": "h2",
+                        "text": "Eighteen private residences shaped by cedar, granite, and mountain air.",
+                        "size": "4xl",
+                        "weight": "normal",
+                        "align": "center"
+                      }
+                    },
+                    {
+                      "id": "home-intro-lead",
+                      "block_id": "core/text",
+                      "props": {
+                        "content": "<p>Perched between ancient pine ridges and a quiet coastal bay, Suong Mai Retreat is designed for unhurried living. Each residence is crafted from reclaimed local cedar and hand-dressed granite, opening onto private terraces and heated plunge pools where mist, tides, and stillness set the pace of your stay.</p>",
+                        "align": "center",
+                        "font_size": "lg",
+                        "tone": "muted",
+                        "max_width": "2xl"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "home-villas-sec",
+          "block_id": "core/section",
+          "props": {
+            "tag": "section",
+            "content_width": "boxed",
+            "surface": "alt",
+            "spacing_y": "xl"
+          },
+          "children": [
+            {
+              "id": "home-villas-head-row",
+              "block_id": "core/row",
+              "props": {
+                "layout_mode": "grid_12",
+                "gap": 24,
+                "v_align": "end"
+              },
+              "children": [
+                {
+                  "id": "home-villas-head-l",
+                  "block_id": "core/column",
+                  "props": {
+                    "span": {
+                      "desktop": 8,
+                      "mobile": 12
+                    }
+                  },
+                  "children": [
+                    {
+                      "id": "home-villas-eyebrow",
+                      "block_id": "core/text",
+                      "props": {
+                        "content": "<p class=\"smr-eyebrow\">ARCHITECTURAL RESIDENCES</p>"
+                      }
+                    },
+                    {
+                      "id": "home-villas-h2",
+                      "block_id": "core/heading",
+                      "props": {
+                        "level": "h2",
+                        "text": "Private Villas & Suites",
+                        "size": "4xl",
+                        "weight": "normal"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "home-villas-head-r",
+                  "block_id": "core/column",
+                  "props": {
+                    "span": {
+                      "desktop": 4,
+                      "mobile": 12
+                    },
+                    "text_align": {
+                      "desktop": "end",
+                      "mobile": "start"
+                    }
+                  },
+                  "children": [
+                    {
+                      "id": "home-villas-all-btn",
+                      "block_id": "core/button",
+                      "props": {
+                        "link_source": "custom",
+                        "cta": {
+                          "url": "/villas",
+                          "label": "View All Villas",
+                          "new_tab": false,
+                          "nofollow": false
+                        },
+                        "variant": "outline",
+                        "size": "sm"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "home-v-sp-1",
+              "block_id": "core/spacer",
+              "props": {
+                "height": {
+                  "desktop": 44,
+                  "mobile": 24
+                }
+              }
+            },
+            {
+              "id": "home-villa-row-1",
+              "block_id": "core/row",
+              "props": {
+                "layout_mode": "grid_12",
+                "gap": {
+                  "desktop": 48,
+                  "tablet": 28,
+                  "mobile": 20
+                },
+                "v_align": "center"
+              },
+              "children": [
+                {
+                  "id": "hv1-img-col",
+                  "block_id": "core/column",
+                  "props": {
+                    "span": {
+                      "desktop": 7,
+                      "mobile": 12
+                    }
+                  },
+                  "children": [
+                    {
+                      "id": "hv1-img",
+                      "block_id": "core/image",
+                      "props": {
+                        "image": "$media:villa_pine_ridge",
+                        "alt": "Pine Ridge Pool Villa cantilevered cedar deck over emerald mountain forest",
+                        "aspect_ratio": "4_3",
+                        "radius": "sm"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "hv1-copy-col",
+                  "block_id": "core/column",
+                  "props": {
+                    "span": {
+                      "desktop": 5,
+                      "mobile": 12
+                    }
+                  },
+                  "children": [
+                    {
+                      "id": "hv1-eyebrow",
+                      "block_id": "core/text",
+                      "props": {
+                        "content": "<p class=\"smr-eyebrow\">01 · HIGHLAND POOL VILLAS</p>"
+                      }
+                    },
+                    {
+                      "id": "hv1-h3",
+                      "block_id": "core/heading",
+                      "props": {
+                        "level": "h3",
+                        "text": "Pine Ridge Pool Villa",
+                        "size": "3xl",
+                        "weight": "normal"
+                      }
+                    },
+                    {
+                      "id": "hv1-copy",
+                      "block_id": "core/text",
+                      "props": {
+                        "content": "<p>Elevated above granite ledges with a heated mineral plunge pool, outdoor soaking bath, and deep cedar veranda surrounded by mountain pine canopy.</p><p class=\"text-xs tracking-wide uppercase text-secondary font-medium\">185 m² · 2 Adults · From $740 / night</p>",
+                        "tone": "muted"
+                      }
+                    },
+                    {
+                      "id": "hv1-btn",
+                      "block_id": "core/button",
+                      "props": {
+                        "link_source": "custom",
+                        "cta": {
+                          "url": "/villas/pine-ridge-pool-villa",
+                          "label": "Explore Pine Ridge Villa",
+                          "new_tab": false,
+                          "nofollow": false
+                        },
+                        "variant": "primary",
+                        "size": "sm"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "home-v-sp-2",
+              "block_id": "core/spacer",
+              "props": {
+                "height": {
+                  "desktop": 56,
+                  "mobile": 32
+                }
+              }
+            },
+            {
+              "id": "home-villa-row-2",
+              "block_id": "core/row",
+              "props": {
+                "layout_mode": "grid_12",
+                "gap": {
+                  "desktop": 48,
+                  "tablet": 28,
+                  "mobile": 20
+                },
+                "v_align": "center"
+              },
+              "children": [
+                {
+                  "id": "hv2-copy-col",
+                  "block_id": "core/column",
+                  "props": {
+                    "span": {
+                      "desktop": 5,
+                      "mobile": 12
+                    },
+                    "order": {
+                      "desktop": "default",
+                      "mobile": "last"
+                    }
+                  },
+                  "children": [
+                    {
+                      "id": "hv2-eyebrow",
+                      "block_id": "core/text",
+                      "props": {
+                        "content": "<p class=\"smr-eyebrow\">02 · BAY PAVILIONS</p>"
+                      }
+                    },
+                    {
+                      "id": "hv2-h3",
+                      "block_id": "core/heading",
+                      "props": {
+                        "level": "h3",
+                        "text": "Mist Horizon Pavilion",
+                        "size": "3xl",
+                        "weight": "normal"
+                      }
+                    },
+                    {
+                      "id": "hv2-copy",
+                      "block_id": "core/text",
+                      "props": {
+                        "content": "<p>Frameless coastal glazing poised above quiet bay tides and shifting morning cloud, paired with a sheltered cedar reading loggia.</p><p class=\"text-xs tracking-wide uppercase text-secondary font-medium\">145 m² · 2 Adults · From $620 / night</p>",
+                        "tone": "muted"
+                      }
+                    },
+                    {
+                      "id": "hv2-btn",
+                      "block_id": "core/button",
+                      "props": {
+                        "link_source": "custom",
+                        "cta": {
+                          "url": "/villas/mist-horizon-pavilion",
+                          "label": "Explore Mist Horizon",
+                          "new_tab": false,
+                          "nofollow": false
+                        },
+                        "variant": "outline",
+                        "size": "sm"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "hv2-img-col",
+                  "block_id": "core/column",
+                  "props": {
+                    "span": {
+                      "desktop": 7,
+                      "mobile": 12
+                    },
+                    "order": {
+                      "desktop": "default",
+                      "mobile": "first"
+                    }
+                  },
+                  "children": [
+                    {
+                      "id": "hv2-img",
+                      "block_id": "core/image",
+                      "props": {
+                        "image": "$media:villa_mist_horizon",
+                        "alt": "Mist Horizon Pavilion glass sanctuary suspended above the bay",
+                        "aspect_ratio": "4_3",
+                        "radius": "sm"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "home-v-sp-3",
+              "block_id": "core/spacer",
+              "props": {
+                "height": {
+                  "desktop": 56,
+                  "mobile": 32
+                }
+              }
+            },
+            {
+              "id": "home-villa-row-3",
+              "block_id": "core/row",
+              "props": {
+                "layout_mode": "grid_12",
+                "gap": {
+                  "desktop": 48,
+                  "tablet": 28,
+                  "mobile": 20
+                },
+                "v_align": "center"
+              },
+              "children": [
+                {
+                  "id": "hv3-img-col",
+                  "block_id": "core/column",
+                    "props": {
+                    "span": {
+                      "desktop": 7,
+                      "mobile": 12
+                    }
+                  },
+                  "children": [
+                    {
+                      "id": "hv3-img",
+                      "block_id": "core/image",
+                      "props": {
+                        "image": "$media:villa_stone_garden",
+                        "alt": "Stone Garden Residence granite walls and quiet fern courtyard",
+                        "aspect_ratio": "4_3",
+                        "radius": "sm"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "hv3-copy-col",
+                  "block_id": "core/column",
+                  "props": {
+                    "span": {
+                      "desktop": 5,
+                      "mobile": 12
+                    }
+                  },
+                  "children": [
+                    {
+                      "id": "hv3-eyebrow",
+                      "block_id": "core/text",
+                      "props": {
+                        "content": "<p class=\"smr-eyebrow\">03 · GARDEN RESIDENCES</p>"
+                      }
+                    },
+                    {
+                      "id": "hv3-h3",
+                      "block_id": "core/heading",
+                      "props": {
+                        "level": "h3",
+                        "text": "Stone Garden Residence",
+                        "size": "3xl",
+                        "weight": "normal"
+                      }
+                    },
+                    {
+                      "id": "hv3-copy",
+                      "block_id": "core/text",
+                      "props": {
+                        "content": "<p>An introspective walled sanctuary embracing moss-dressed granite courtyards, a quiet cedar writing study, and warm herbal soaking rituals.</p><p class=\"text-xs tracking-wide uppercase text-secondary font-medium\">160 m² · 2–3 Guests · From $580 / night</p>",
+                        "tone": "muted"
+                      }
+                    },
+                    {
+                      "id": "hv3-btn",
+                      "block_id": "core/button",
+                      "props": {
+                        "link_source": "custom",
+                        "cta": {
+                          "url": "/villas/stone-garden-residence",
+                          "label": "Explore Stone Garden",
+                          "new_tab": false,
+                          "nofollow": false
+                        },
+                        "variant": "outline",
+                        "size": "sm"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "home-rituals-sec",
+          "block_id": "core/section",
+          "props": {
+            "tag": "section",
+            "bleed": true,
+            "content_width": "boxed",
+            "surface": "contrast",
+            "text_scheme": "light",
+            "spacing_y": "xl",
+            "padding": {
+              "top": 88,
+              "right": 24,
+              "bottom": 88,
+              "left": 24
+            }
+          },
+          "meta": {
+            "class_name": "smr-rituals-band"
+          },
+          "children": [
+            {
+              "id": "home-rituals-head",
+              "block_id": "core/row",
+              "props": {
+                "layout_mode": "grid_12",
+                "gap": 24,
+                "v_align": "end"
+              },
+              "children": [
+                {
+                  "id": "hr-head-l",
+                  "block_id": "core/column",
+                  "props": {
+                    "span": {
+                      "desktop": 8,
+                      "mobile": 12
+                    }
+                  },
+                  "children": [
+                    {
+                      "id": "hr-eyebrow",
+                      "block_id": "core/text",
+                      "props": {
+                        "content": "<p class=\"smr-eyebrow\" style=\"color:#E5C18A;\">CURATED RITUALS</p>"
+                      }
+                    },
+                    {
+                      "id": "hr-h2",
+                      "block_id": "core/heading",
+                      "props": {
+                        "level": "h2",
+                        "text": "Rooted in Highland Craft & Stillness",
+                        "size": "4xl",
+                        "weight": "normal",
+                        "color": "#FFFFFF"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "hr-head-r",
+                  "block_id": "core/column",
+                  "props": {
+                    "span": {
+                      "desktop": 4,
+                      "mobile": 12
+                    },
+                    "text_align": {
+                      "desktop": "end",
+                      "mobile": "start"
+                    }
+                  },
+                  "children": [
+                    {
+                      "id": "hr-all-btn",
+                      "block_id": "core/button",
+                      "props": {
+                        "link_source": "custom",
+                        "cta": {
+                          "url": "/experiences",
+                          "label": "Explore All Experiences",
+                          "new_tab": false,
+                          "nofollow": false
+                        },
+                        "variant": "contrast",
+                        "size": "sm"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "hr-sp",
+              "block_id": "core/spacer",
+              "props": {
+                "height": {
+                  "desktop": 40,
+                  "mobile": 24
+                }
+              }
+            },
+            {
+              "id": "home-rituals-grid",
+              "block_id": "core/row",
+              "props": {
+                "layout_mode": "equal",
+                "columns": {
+                  "desktop": 3,
+                  "tablet": 2,
+                  "mobile": 1
+                },
+                "gap": {
+                  "desktop": 28,
+                  "tablet": 20,
+                  "mobile": 24
+                }
+              },
+              "children": [
+                {
+                  "id": "hr-col-1",
+                  "block_id": "core/column",
+                  "props": {
+                    "span": 4
+                  },
+                  "children": [
+                    {
+                      "id": "hr-img-1",
+                      "block_id": "core/image",
+                      "props": {
+                        "image": "$media:ritual_bathhouse",
+                        "alt": "Cedar herbal bathhouse stone pool steaming among forest pines",
+                        "aspect_ratio": "3_4",
+                        "radius": "sm"
+                      }
+                    },
+                    {
+                      "id": "hr-t-1",
+                      "block_id": "core/heading",
+                      "props": {
+                        "level": "h3",
+                        "text": "Cedar Bathhouse",
+                        "size": "xl",
+                        "weight": "normal",
+                        "color": "#FFFFFF"
+                      }
+                    },
+                    {
+                      "id": "hr-d-1",
+                      "block_id": "core/text",
+                      "props": {
+                        "content": "<p>Spring-heated granite pools infused with wild pine needles, mountain ginger, and calming cedar steam.</p>"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "hr-col-2",
+                  "block_id": "core/column",
+                  "props": {
+                    "span": 4
+                  },
+                  "children": [
+                    {
+                      "id": "hr-img-2",
+                      "block_id": "core/image",
+                      "props": {
+                        "image": "$media:ritual_kitchen",
+                        "alt": "Seasonal highland botanicals and stoneware dining table",
+                        "aspect_ratio": "3_4",
+                        "radius": "sm"
+                      }
+                    },
+                    {
+                      "id": "hr-t-2",
+                      "block_id": "core/heading",
+                      "props": {
+                        "level": "h3",
+                        "text": "Seasonal Kitchen",
+                        "size": "xl",
+                        "weight": "normal",
+                        "color": "#FFFFFF"
+                      }
+                    },
+                    {
+                      "id": "hr-d-2",
+                      "block_id": "core/text",
+                      "props": {
+                        "content": "<p>Charcoal hearth dining shaped around daily highland produce, coastal catch, and fermented wild broths.</p>"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "hr-col-3",
+                  "block_id": "core/column",
+                  "props": {
+                    "span": 4
+                  },
+                  "children": [
+                    {
+                      "id": "hr-img-3",
+                      "block_id": "core/image",
+                      "props": {
+                        "image": "$media:ritual_trails",
+                        "alt": "Mossy stone trail winding through misty highland pines",
+                        "aspect_ratio": "3_4",
+                        "radius": "sm"
+                      }
+                    },
+                    {
+                      "id": "hr-t-3",
+                      "block_id": "core/heading",
+                      "props": {
+                        "level": "h3",
+                        "text": "Pine Ridge Walks",
+                        "size": "xl",
+                        "weight": "normal",
+                        "color": "#FFFFFF"
+                      }
+                    },
+                    {
+                      "id": "hr-d-3",
+                      "block_id": "core/text",
+                      "props": {
+                        "content": "<p>Unhurried dawn paths along sheltered granite switchbacks descending toward misty coastal overlooks.</p>"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "home-notes-sec",
+          "block_id": "core/section",
+          "props": {
+            "tag": "section",
+            "content_width": "boxed",
+            "surface": "alt",
+            "spacing_y": "xl"
+          },
+          "meta": {
+            "class_name": "smr-notes-slider"
+          },
+          "children": [
+            {
+              "id": "home-notes-row",
+              "block_id": "core/row",
+              "props": {
+                "columns": 1,
+                "gap": 24
+              },
+              "children": [
+                {
+                  "id": "home-notes-col",
+                  "block_id": "core/column",
+                  "props": {
+                    "span": 12,
+                    "text_align": "center"
+                  },
+                  "children": [
+                    {
+                      "id": "home-notes-eyebrow",
+                      "block_id": "core/text",
+                      "props": {
+                        "content": "<p class=\"smr-eyebrow\">SANCTUARY FIELD NOTES</p>",
+                        "align": "center"
+                      }
+                    },
+                    {
+                      "id": "home-notes-slider",
+                      "block_id": "core/slider",
+                      "props": {
+                        "slides_per_view": {
+                          "desktop": "1",
+                          "tablet": "1",
+                          "mobile": "1"
+                        },
+                        "gap": 24,
+                        "show_arrows": true,
+                        "show_dots": true,
+                        "loop": true,
+                        "autoplay_seconds": 0,
+                        "aria_label": "Sanctuary architectural and seasonal field notes"
+                      },
+                      "children": [
+                        {
+                          "id": "hn-slide-1",
+                          "block_id": "core/slide",
+                          "props": {
+                            "padding": {
+                              "top": 12,
+                              "right": 16,
+                              "bottom": 12,
+                              "left": 16
+                            }
+                          },
+                          "children": [
+                            {
+                              "id": "hn-quote-1",
+                              "block_id": "core/text",
+                              "props": {
+                                "content": "<blockquote class=\"smr-notes-quote\">“Where highland mist lingers above cedar eaves and granite terraces, time slows to the rhythm of dawn and tide.”</blockquote><p class=\"text-sm text-on-surface-variant text-center\">Architectural Note · Central Highlands Sanctuary</p>",
+                                "align": "center"
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "hn-slide-2",
+                          "block_id": "core/slide",
+                          "props": {
+                            "padding": {
+                              "top": 12,
+                              "right": 16,
+                              "bottom": 12,
+                              "left": 16
+                            }
+                          },
+                          "children": [
+                            {
+                              "id": "hn-quote-2",
+                              "block_id": "core/text",
+                              "props": {
+                                "content": "<blockquote class=\"smr-notes-quote\">“Hand-dressed local granite, reclaimed highland cedar, and wild botanicals shape rooms that listen quietly to the forest.”</blockquote><p class=\"text-sm text-on-surface-variant text-center\">Material Craft · Suong Mai Design Practice</p>",
+                                "align": "center"
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "hn-slide-3",
+                          "block_id": "core/slide",
+                          "props": {
+                            "padding": {
+                              "top": 12,
+                              "right": 16,
+                              "bottom": 12,
+                              "left": 16
+                            }
+                          },
+                          "children": [
+                            {
+                              "id": "hn-quote-3",
+                              "block_id": "core/text",
+                              "props": {
+                                "content": "<blockquote class=\"smr-notes-quote\">“From October mist along the pine ridge to clear coastal mornings, every season brings a distinct stillness.”</blockquote><p class=\"text-sm text-on-surface-variant text-center\">Seasonal Calendar · Autumn &amp; Highland Mist</p>",
+                                "align": "center"
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "home-journal-sec",
+          "block_id": "core/section",
+          "props": {
+            "tag": "section",
+            "content_width": "boxed",
+            "surface": "surface",
+            "spacing_y": "xl"
+          },
+          "children": [
+            {
+              "id": "home-j-head-row",
+              "block_id": "core/row",
+              "props": {
+                "columns": 1,
+                "gap": 12
+              },
+              "children": [
+                {
+                  "id": "home-j-head-col",
+                  "block_id": "core/column",
+                  "props": {
+                    "span": 12
+                  },
+                  "children": [
+                    {
+                      "id": "home-j-eyebrow",
+                      "block_id": "core/text",
+                      "props": {
+                        "content": "<p class=\"smr-eyebrow\">SEASONAL JOURNAL</p>"
+                      }
+                    },
+                    {
+                      "id": "home-j-h2",
+                      "block_id": "core/heading",
+                      "props": {
+                        "level": "h2",
+                        "text": "Dispatches From the Ridge & Bay",
+                        "size": "3xl",
+                        "weight": "normal"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "home-j-sp",
+              "block_id": "core/spacer",
+              "props": {
+                "height": {
+                  "desktop": 28,
+                  "mobile": 20
+                }
+              }
+            },
+            {
+              "id": "home-j-list",
+              "block_id": "core/list",
+              "props": {
+                "query_mode": "dynamic",
+                "type_key": "post",
+                "sort": "published_at_desc",
+                "page_size": 2,
+                "layout": "grid",
+                "columns": {
+                  "desktop": 2,
+                  "tablet": 2,
+                  "mobile": 1
+                },
+                "gap": {
+                  "desktop": 28,
+                  "tablet": 20,
+                  "mobile": 20
+                }
+              },
+              "children": [
+                {
+                  "id": "home-j-loop-item",
+                  "block_id": "core/loop-item",
+                  "props": {
+                    "layout": "vertical",
+                    "surface_style": "bordered",
+                    "card_link_to_entry": true
+                  },
+                  "children": [
+                    {
+                      "id": "home-j-img",
+                      "block_id": "core/entry-featured-image",
+                      "props": {
+                        "aspect_ratio": "16_9"
+                      }
+                    },
+                    {
+                      "id": "home-j-title",
+                      "block_id": "core/entry-title",
+                      "props": {
+                        "tag": "h3",
+                        "size": {
+                          "desktop": "xl"
+                        },
+                        "link_to_entry": true,
+                        "max_lines": "2"
+                      }
+                    },
+                    {
+                      "id": "home-j-excerpt",
+                      "block_id": "core/entry-excerpt",
+                      "props": {
+                        "max_lines": "3"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "home-inq-sec",
+          "block_id": "core/section",
+          "props": {
+            "tag": "section",
+            "content_width": "narrow",
+            "surface": "alt",
+            "spacing_y": "xl"
+          },
+          "children": [
+            {
+              "id": "home-inq-row",
+              "block_id": "core/row",
+              "props": {
+                "columns": 1,
+                "gap": 16
+              },
+              "children": [
+                {
+                  "id": "home-inq-col",
+                  "block_id": "core/column",
+                  "props": {
+                    "span": 12,
+                    "surface": "flat",
+                    "padding": {
+                      "top": 36,
+                      "right": 36,
+                      "bottom": 36,
+                      "left": 36
+                    }
+                  },
+                  "meta": {
+                    "class_name": "smr-inquiry-card"
+                  },
+                  "children": [
+                    {
+                      "id": "home-inq-eyebrow",
+                      "block_id": "core/text",
+                      "props": {
+                        "content": "<p class=\"smr-eyebrow\">CONCIERGE RESERVATIONS</p>"
+                      }
+                    },
+                    {
+                      "id": "home-inq-h2",
+                      "block_id": "core/heading",
+                      "props": {
+                        "level": "h2",
+                        "text": "Plan Your Quiet Stay",
+                        "size": "3xl",
+                        "weight": "normal"
+                      }
+                    },
+                    {
+                      "id": "home-inq-lead",
+                      "block_id": "core/text",
+                      "props": {
+                        "content": "<p>Share preferred dates and villa preferences below. Our dedicated reservations team responds privately within 24 hours.</p>",
+                        "font_size": "sm",
+                        "tone": "muted"
+                      }
+                    },
+                    {
+                      "id": "home-inq-form",
+                      "block_id": "core/contact-form",
+                      "props": {
+                        "form_id": "$form:stay-inquiry",
+                        "submit_label": "Send Stay Inquiry",
+                        "style": "default"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "menus": [
+    {
+      "key": "primary",
+      "title": "Primary Navigation",
+      "slot": "primary",
+      "items": [
+        {
+          "label": "Villas",
+          "url": "/villas"
+        },
+        {
+          "label": "Experiences",
+          "url": "/experiences"
+        },
+        {
+          "label": "Search",
+          "url": "/?s="
+        }
+      ]
+    }
+  ],
+  "reading": {
+    "home_page_slug": "home"
+  }
+}

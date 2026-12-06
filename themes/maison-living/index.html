@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="{{ locale.language_tag }}" dir="{{ locale.direction }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {{ od_head() }}
+</head>
+<body>
+  <a class="ml-skip" href="#main-content">{{ __("Skip to content", "maison-living") }}</a>
+  {{ od_part("header") }}
+  <main id="main-content" class="ml-main">
+    <!-- od:layout {"key":"main"} -->
+    <!-- od:core/section {"id":"index-sec-hero","props":{"tag":"section","content_width":"full","padding":{"top":0,"right":0,"bottom":0,"left":0}}} -->
+    <!-- od:core/row {"id":"index-row-hero","props":{"columns":1,"gap":0}} -->
+    <!-- od:core/column {"id":"index-col-hero","props":{"span":12}} -->
+    <!-- od:core/template-part {"id":"index-part-hero","props":{"part_key":"home-featured-residence"}} /-->
+    <!-- /od:core/column -->
+    <!-- /od:core/row -->
+    <!-- /od:core/section -->
+
+    <!-- od:core/section {"id":"index-sec-portfolio","props":{"tag":"section","content_width":"full","padding":{"top":0,"right":0,"bottom":0,"left":0}}} -->
+    <!-- od:core/row {"id":"index-row-portfolio","props":{"columns":1,"gap":0}} -->
+    <!-- od:core/column {"id":"index-col-portfolio","props":{"span":12}} -->
+    <!-- od:core/template-part {"id":"index-part-portfolio","props":{"part_key":"home-portfolio-grid"}} /-->
+    <!-- /od:core/column -->
+    <!-- /od:core/row -->
+    <!-- /od:core/section -->
+
+    <!-- od:core/section {"id":"index-sec-journal","props":{"tag":"section","content_width":"full","padding":{"top":0,"right":0,"bottom":0,"left":0}}} -->
+    <!-- od:core/row {"id":"index-row-journal","props":{"columns":1,"gap":0}} -->
+    <!-- od:core/column {"id":"index-col-journal","props":{"span":12}} -->
+    <!-- od:core/template-part {"id":"index-part-journal","props":{"part_key":"home-journal-band"}} /-->
+    <!-- /od:core/column -->
+    <!-- /od:core/row -->
+    <!-- /od:core/section -->
+
+    <!-- od:core/section {"id":"index-sec-advisors","props":{"tag":"section","content_width":"full","padding":{"top":0,"right":0,"bottom":0,"left":0}}} -->
+    <!-- od:core/row {"id":"index-row-advisors","props":{"columns":1,"gap":0}} -->
+    <!-- od:core/column {"id":"index-col-advisors","props":{"span":12}} -->
+    <!-- od:core/template-part {"id":"index-part-advisors","props":{"part_key":"home-advisors-band"}} /-->
+    <!-- /od:core/column -->
+    <!-- /od:core/row -->
+    <!-- /od:core/section -->
+
+    <!-- od:core/section {"id":"index-sec-cta","props":{"tag":"section","content_width":"wide","surface":"brand","spacing_y":"xl"}} -->
+    <!-- od:core/row {"id":"index-row-cta","props":{"layout_mode":"grid_12","gap":{"desktop":32,"tablet":24,"mobile":16},"v_align":"center"}} -->
+    <!-- od:core/column {"id":"index-col-cta-copy","props":{"span":{"desktop":8,"tablet":7,"mobile":12}}} -->
+    <!-- od:core/heading {"id":"index-cta-title","props":{"level":"h2","text":"Private Viewings & Architectural Valuation","size":"3xl","font_family":"heading"}} /-->
+    <!-- od:core/text {"id":"index-cta-copy","props":{"content":"Connect directly with Maison Living partners to schedule a discreet architectural walkthrough or commission a bespoke market valuation."}} /-->
+    <!-- /od:core/column -->
+    <!-- od:core/column {"id":"index-col-cta-actions","props":{"span":{"desktop":4,"tablet":5,"mobile":12}}} -->
+    <!-- od:core/button {"id":"index-cta-primary","props":{"link_source":"custom","cta":{"url":"/advisors#private-valuation","label":"Schedule Private Viewing","new_tab":false,"nofollow":false},"variant":"secondary","size":"lg"}} /-->
+    <!-- /od:core/column -->
+    <!-- /od:core/row -->
+    <!-- /od:core/section -->
+    <!-- /od:layout -->
+  </main>
+  {{ od_part("footer") }}
+  {{ od_footer() }}
+</body>
+</html>

@@ -1,0 +1,7 @@
+Vollkorn
+License: SIL Open Font License, Version 1.1 (OFL-1.1)
+Self-hosted .woff2 subsets (latin, latin-ext, vietnamese; normal 400-700 & italic 400) packaged locally.
+
+Be Vietnam Pro
+License: SIL Open Font License, Version 1.1 (OFL-1.1)
+Self-hosted .woff2 subsets (latin, latin-ext, vietnamese; normal 400-700 & italic 400) packaged locally.

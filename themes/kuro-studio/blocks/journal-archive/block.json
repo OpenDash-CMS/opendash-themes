@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "id": "kuro-studio/journal-archive",
+  "title": "Kuro Journal Archive View",
+  "category": "content",
+  "render": "render.html",
+  "fields": [
+    {
+      "key": "eyebrow",
+      "type": "text",
+      "label": "Eyebrow",
+      "default": "Perspectives & Field Notes"
+    },
+    {
+      "key": "heading",
+      "type": "text",
+      "label": "Heading",
+      "default": "Journal & Essays"
+    },
+    {
+      "key": "description",
+      "type": "textarea",
+      "label": "Lead Description",
+      "default": "Critical writing on brand architecture, typography, kinetic systems, and web engineering from our studio partners."
+    }
+  ]
+}

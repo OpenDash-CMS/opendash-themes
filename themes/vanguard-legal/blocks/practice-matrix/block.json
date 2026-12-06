@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "vanguard-legal/practice-matrix",
+  "title": "Practice Areas Matrix",
+  "category": "content",
+  "icon": "briefcase",
+  "render": "render.html",
+  "allowed_contexts": ["*", "!loop_item"],
+  "fields": [
+    {
+      "type": "select",
+      "key": "variant",
+      "label": "Display Density",
+      "options": [
+        { "value": "compact", "label": "Home 3x2 Overview" },
+        { "value": "detailed", "label": "Detailed Capabilities Matrix" }
+      ],
+      "default": "compact"
+    },
+    {
+      "type": "text",
+      "key": "eyebrow",
+      "label": "Eyebrow",
+      "max_chars": 64,
+      "default": "PRACTICE AREAS"
+    },
+    {
+      "type": "text",
+      "key": "heading",
+      "label": "Section Heading",
+      "max_chars": 160,
+      "default": "Structured legal capabilities for enterprise growth."
+    },
+    {
+      "type": "textarea",
+      "key": "subtitle",
+      "label": "Section Subtitle",
+      "max_chars": 300,
+      "default": "Partner-led teams delivering commercial precision across transactional, regulatory, and contentious mandates."
+    },
+    {
+      "type": "boolean",
+      "key": "show_header",
+      "label": "Show Section Heading",
+      "default": true
+    }
+  ]
+}

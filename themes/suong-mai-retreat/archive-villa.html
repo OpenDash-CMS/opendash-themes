@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="{{ locale.language_tag }}" dir="{{ locale.direction }}" data-theme-locale="{{ locale.code }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  {{ od_head() }}
+  {% include "partials/head-tailwind.html" %}
+</head>
+<body class="bg-surface text-on-surface font-body font-light antialiased">
+  {{ od_part("header") }}
+  <main id="main-content" class="smr-main">
+    <section class="bg-surface pt-16 pb-14 md:pt-24 md:pb-20 px-6 md:px-12">
+      <div class="max-w-4xl mx-auto text-center">
+        <p class="smr-eyebrow">PRIVATE RESIDENCES</p>
+        <h1 class="font-headline text-4xl md:text-6xl text-primary tracking-wide font-normal mb-6">Villas &amp; Suites</h1>
+        <p class="font-body font-light text-base md:text-lg text-on-surface-variant leading-relaxed max-w-2xl mx-auto">
+          Eighteen private residences crafted from reclaimed cedar and hand-dressed granite, nestled along the misty ridgeline where pine forest meets the bay.
+        </p>
+
+        {% set tiers = od_terms("villa_tier", limit=12) %}
+        {% if tiers %}
+        <nav aria-label="Villa Tiers" class="smr-tier-nav">
+          <a href="/villas" aria-current="page" class="smr-tier-link">All Sanctuaries</a>
+          {% for tier in tiers %}
+          <a href="{{ tier.url }}" class="smr-tier-link">{{ tier.name }}</a>
+          {% endfor %}
+        </nav>
+        {% endif %}
+      </div>
+    </section>
+
+    <section class="pb-24 md:pb-32 px-6 md:px-12">
+      {% if entries %}
+      <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-10 lg:gap-14">
+        {% for villa in entries %}
+        <article class="smr-villa-card group flex flex-col">
+          <div class="aspect-[4/3] w-full overflow-hidden bg-surface-container">
+            {% if villa.cover_media is defined and villa.cover_media %}
+              {{ od_image(villa.cover_media, alt=villa.title, class="w-full h-full object-cover", loading="eager") }}
+            {% elif villa.cover_url %}
+              <img src="{{ villa.cover_url }}" alt="{{ villa.title }}" class="w-full h-full object-cover" loading="eager">
+            {% endif %}
+          </div>
+          <div class="p-8 md:p-10 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex flex-col gap-2 mb-4">
+                <h2 class="font-headline text-2xl md:text-3xl text-primary tracking-wide font-normal">
+                  {% if villa.url %}
+                  <a class="hover:text-secondary transition-colors" href="{{ villa.url }}">{{ villa.title }}</a>
+                  {% else %}
+                  {{ villa.title }}
+                  {% endif %}
+                </h2>
+                <p class="font-body text-xs tracking-wider text-secondary">
+                  {{ villa.fields.area | default("", true) }}{% if villa.fields.occupancy %} · {{ villa.fields.occupancy }}{% endif %}{% if villa.fields.nightly_tariff %} · {{ villa.fields.nightly_tariff }}{% endif %}
+                </p>
+              </div>
+              {% if villa.excerpt %}
+              <p class="font-body font-light text-sm md:text-base text-on-surface-variant leading-relaxed mb-6">
+                {{ villa.excerpt }}
+              </p>
+              {% endif %}
+              {% if villa.fields.highlights %}
+              <div class="flex flex-wrap gap-2 mb-8">
+                {% for tag in villa.fields.highlights | split(",") %}
+                  {% set clean_tag = tag | trim %}
+                  {% if clean_tag %}
+                  <span class="smr-pill">{{ clean_tag }}</span>
+                  {% endif %}
+                {% endfor %}
+              </div>
+              {% endif %}
+            </div>
+            {% if villa.url %}
+            <div>
+              <a class="inline-flex items-center gap-2 font-body text-sm font-medium text-primary hover:text-secondary transition-colors min-h-11" href="{{ villa.url }}">
+                <span>Explore Suite</span>
+                <span aria-hidden="true">→</span>
+              </a>
+            </div>
+            {% endif %}
+          </div>
+        </article>
+        {% endfor %}
+      </div>
+      {% else %}
+      <div class="max-w-xl mx-auto text-center py-12 border border-outline-variant/40 rounded bg-surface-container-lowest px-8">
+        <p class="text-on-surface-variant mb-6">Private residences are currently being prepared for arrival.</p>
+        <a class="od-btn px-6 py-3 bg-primary-container text-on-primary text-xs uppercase tracking-widest" href="/experiences">Explore Experiences</a>
+      </div>
+      {% endif %}
+
+      {% if pagination and pagination.total_pages > 1 %}
+      <nav class="od-archive-pagination flex flex-wrap justify-center gap-2 mt-16" aria-label="Pagination">
+        {% if pagination.previous_url %}
+        <a class="px-4 py-2 border border-outline-variant rounded text-sm hover:border-primary" href="{{ pagination.previous_url }}">Previous</a>
+        {% endif %}
+        {% for link in pagination.pages %}
+          {% if link.is_current %}
+          <span aria-current="page" class="px-4 py-2 bg-primary-container text-on-primary rounded text-sm">{{ link.number }}</span>
+          {% elif link.url %}
+          <a class="px-4 py-2 border border-outline-variant rounded text-sm hover:border-primary" href="{{ link.url }}">{{ link.number }}</a>
+          {% endif %}
+        {% endfor %}
+        {% if pagination.next_url %}
+        <a class="px-4 py-2 border border-outline-variant rounded text-sm hover:border-primary" href="{{ pagination.next_url }}">Next</a>
+        {% endif %}
+      </nav>
+      {% endif %}
+    </section>
+
+    {{ od_part("stay-inclusions") }}
+  </main>
+  {{ od_part("footer") }}
+  {{ od_footer() }}
+</body>
+</html>

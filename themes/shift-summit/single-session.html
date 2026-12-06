@@ -1,0 +1,117 @@
+<!doctype html>
+<html class="dark" lang="{{ locale.language_tag }}" dir="{{ locale.direction }}" data-theme-locale="{{ locale.code }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  {{ od_head() }}
+  {{ od_part("head-theme") }}
+</head>
+<body class="bg-[var(--od-token-color-surface)] text-[var(--od-token-color-text)] font-body antialiased">
+  <a class="shift-skip-link" href="#main-content">{{ __("Skip to main content", "shift-summit") }}</a>
+  {{ od_part("header") }}
+  <main id="main-content" class="py-12 md:py-16">
+    <div class="shift-container space-y-10">
+      <nav aria-label="Breadcrumb" class="od-breadcrumbs">
+        <a href="/">{{ __("Home", "shift-summit") }}</a>
+        <span>/</span>
+        <a href="/schedule">{{ __("Schedule", "shift-summit") }}</a>
+        <span>/</span>
+        <span class="text-[var(--od-token-color-text)]">{{ entry.title }}</span>
+      </nav>
+
+      {% set sf = entry.fields if entry.fields is defined else {} %}
+      {% set stime = sf.time if sf.time is defined and sf.time else "09:30" %}
+      {% set sstage = sf.stage if sf.stage is defined and sf.stage else "MAIN HALL" %}
+      {% set takeaways_raw = sf.takeaways if sf.takeaways is defined and sf.takeaways else "" %}
+      {% set spk_entry = none %}
+      {% if sf.speaker is defined and sf.speaker and sf.speaker.slug is defined %}
+        {% set spk_entry = od_entry("speaker", sf.speaker.slug) %}
+      {% elif sf.speaker_slug is defined and sf.speaker_slug %}
+        {% set spk_entry = od_entry("speaker", sf.speaker_slug) %}
+      {% endif %}
+
+      <div class="bg-[var(--od-token-color-surface-alt)] border border-[var(--od-token-color-border)] border-l-4 border-l-[var(--od-token-color-primary)] rounded-xl p-6 md:p-10 space-y-8">
+        <div class="flex flex-wrap items-center justify-between gap-4">
+          <div class="flex flex-wrap items-center gap-3">
+            <span class="px-3 py-1 rounded bg-[var(--od-token-color-primary)] text-[var(--od-token-color-primary-text)] font-label text-xs font-bold tracking-wider">{{ sstage }}</span>
+            <span class="font-label text-xs text-[var(--od-token-color-muted)]">{{ stime }} SGT</span>
+            {% if entry.terms is defined and entry.terms.day is defined %}
+              {% for dy in entry.terms.day %}
+                <a href="{{ dy.url }}" class="font-label text-xs text-[var(--od-token-color-text)] border border-[var(--od-token-color-border)] px-2.5 py-1 rounded hover:border-[var(--od-token-color-primary)]">{{ dy.name }}</a>
+              {% endfor %}
+            {% endif %}
+          </div>
+          {% if entry.terms is defined and entry.terms.track is defined %}
+            <div class="flex flex-wrap gap-2">
+              {% for trk in entry.terms.track %}
+                <a href="{{ trk.url }}" class="shift-track-pill shift-track-{{ trk.slug }}">{{ trk.name }}</a>
+              {% endfor %}
+            </div>
+          {% endif %}
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
+          <div class="lg:col-span-8 space-y-6">
+            <h1 class="text-4xl md:text-6xl font-headline font-black uppercase tracking-tight text-[var(--od-token-color-text)] leading-[0.94] m-0">{{ stime }} · {{ entry.title }}</h1>
+            <div class="od-entry-content text-base md:text-lg leading-relaxed">
+              {{ od_content() }}
+            </div>
+
+            {% if takeaways_raw %}
+              <div class="bg-[var(--od-token-color-surface)] border border-[var(--od-token-color-border)] rounded-lg p-6 space-y-4">
+                <h2 class="font-label text-xs font-bold uppercase tracking-widest text-[var(--od-token-color-primary)] m-0">{{ __("KEY TAKEAWAYS", "shift-summit") }}</h2>
+                <ul class="space-y-3 text-sm md:text-base text-[var(--od-token-color-text)] list-none p-0 m-0">
+                  {% for line in takeaways_raw | split("\n") %}
+                    {% set cleaned_line = line | trim %}
+                    {% if cleaned_line %}
+                      <li class="flex items-start gap-3">
+                        <span class="text-[var(--od-token-color-primary)] shrink-0 mt-0.5">{{ od_icon("check-circle", "w-5 h-5") }}</span>
+                        <span>{{ cleaned_line }}</span>
+                      </li>
+                    {% endif %}
+                  {% endfor %}
+                </ul>
+              </div>
+            {% endif %}
+
+            <div class="flex flex-wrap items-center gap-3 pt-2">
+              <a href="/register#register-form" class="shift-btn shift-btn-primary">{{ __("Reserve Pass", "shift-summit") }}</a>
+              <a href="/schedule" class="shift-btn shift-btn-outline">{{ __("← Back to Schedule", "shift-summit") }}</a>
+            </div>
+          </div>
+
+          <div class="lg:col-span-4 bg-[var(--od-token-color-surface)] border border-[var(--od-token-color-border)] rounded-xl p-6 space-y-5">
+            {% if spk_entry %}
+              <div class="flex items-center gap-4">
+                {% if spk_entry.cover_media %}
+                  {{ od_image(spk_entry.cover_media, "64px", "w-16 h-16 rounded-full object-cover object-top border-2 border-od-primary shrink-0", spk_entry.title, "eager") }}
+                {% endif %}
+                <div class="min-w-0">
+                  <p class="font-headline text-2xl font-bold uppercase tracking-tight text-[var(--od-token-color-text)] m-0">
+                    <a href="{{ spk_entry.url }}" class="hover:text-[var(--od-token-color-primary)]">{{ spk_entry.title }}</a>
+                  </p>
+                  {% if spk_entry.fields is defined and spk_entry.fields.role is defined %}
+                    <p class="font-label text-xs text-[var(--od-token-color-primary)] m-0 mt-1">{{ spk_entry.fields.role }}</p>
+                  {% endif %}
+                </div>
+              </div>
+              {% if spk_entry.excerpt %}
+                <p class="text-sm text-[var(--od-token-color-muted)] leading-relaxed m-0">{{ spk_entry.excerpt }}</p>
+              {% endif %}
+              <div class="pt-3 border-t border-[var(--od-token-color-border)] flex flex-wrap items-center justify-between gap-2 font-label text-xs text-[var(--od-token-color-muted)]">
+                <span>{{ spk_entry.fields.city | default("SINGAPORE", true) }}</span>
+                <a href="{{ spk_entry.url }}" class="text-[var(--od-token-color-primary)] hover:underline">{{ __("Speaker Bio →", "shift-summit") }}</a>
+              </div>
+            {% else %}
+              <p class="font-headline text-xl font-bold uppercase text-[var(--od-token-color-text)] m-0">{{ __("SHIFT '26 Faculty", "shift-summit") }}</p>
+              <p class="text-sm text-[var(--od-token-color-muted)] m-0">{{ __("Presented live at Marina Art Hall, Singapore.", "shift-summit") }}</p>
+            {% endif %}
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+  {{ od_part("footer") }}
+  {{ od_footer() }}
+</body>
+</html>

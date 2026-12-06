@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "title": "Architectural Lookbook & Material Intro",
+  "category": "landing",
+  "description": "Swiss-grid lookbook hero split paired with material provenance and trade callout.",
+  "blocks": [
+    {
+      "id": "pat-hero-sec",
+      "block_id": "core/section",
+      "props": {
+        "tag": "section",
+        "content_width": "full",
+        "padding": { "top": 0, "right": 0, "bottom": 0, "left": 0 }
+      },
+      "meta": { "class_name": "border-b border-[#DCD8CF]" },
+      "children": [
+        {
+          "id": "pat-hero-row",
+          "block_id": "core/row",
+          "props": { "layout_mode": "grid_12", "gap": 0, "stack_below": "lg", "v_align": "stretch" },
+          "children": [
+            {
+              "id": "pat-hero-media-col",
+              "block_id": "core/column",
+              "props": {
+                "span": 8,
+                "padding": { "top": 40, "right": 32, "bottom": 40, "left": 32 }
+              },
+              "meta": { "class_name": "bg-[#F4F3F0] border-b lg:border-b-0 lg:border-r border-[#DCD8CF] justify-end" },
+              "children": [
+                {
+                  "id": "pat-hero-fig",
+                  "block_id": "core/badge",
+                  "props": {
+                    "text": "FIG. 01 — ASH DINING TABLE & BASALT BENCH",
+                    "variant": "outline",
+                    "tone": "neutral",
+                    "size": "sm"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "pat-hero-copy-col",
+              "block_id": "core/column",
+              "props": {
+                "span": 4,
+                "padding": { "top": 40, "right": 32, "bottom": 40, "left": 32 }
+              },
+              "meta": { "class_name": "bg-white justify-between gap-8" },
+              "children": [
+                {
+                  "id": "pat-hero-badge",
+                  "block_id": "core/badge",
+                  "props": {
+                    "text": "COLLECTION 04 · 2026",
+                    "variant": "outline",
+                    "tone": "primary",
+                    "size": "sm"
+                  }
+                },
+                {
+                  "id": "pat-hero-h1",
+                  "block_id": "core/heading",
+                  "props": {
+                    "level": "h2",
+                    "text": "Honest joinery in solid ash, smoked oak, and volcanic basalt.",
+                    "size": "3xl",
+                    "weight": "semibold"
+                  }
+                },
+                {
+                  "id": "pat-hero-lead",
+                  "block_id": "core/text",
+                  "props": {
+                    "content": "<p class=\"font-body text-base leading-relaxed text-[#4E4444]\">Each object in Collection 04 is milled from sustainably felled timber and quarried stone, celebrating mortise-and-tenon permanence without concealed hardware or synthetic lacquer.</p>",
+                    "font_size": "base"
+                  }
+                },
+                {
+                  "id": "pat-hero-cta",
+                  "block_id": "core/button",
+                  "props": {
+                    "link_source": "custom",
+                    "cta": { "url": "/catalogue", "label": "Browse Full Catalogue ->", "new_tab": false, "nofollow": false },
+                    "variant": "primary",
+                    "size": "md",
+                    "radius": "md",
+                    "full_width": true
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1742 @@
+{
+  "blueprint_version": 1,
+  "site": {
+    "title": "SHIFT Summit 2026",
+    "tagline": "Design & AI Conference — Singapore",
+    "timezone": "Asia/Singapore"
+  },
+  "theme": {
+    "activate": "folder:shift-summit",
+    "options": {
+      "header_badge": "DEC 18–19 · SINGAPORE",
+      "cta_link": {
+        "url": "/register",
+        "label": "Reserve Seat",
+        "new_tab": false,
+        "nofollow": false
+      },
+      "event_dates": "DECEMBER 18–19, 2026",
+      "venue_name": "MARINA ART HALL",
+      "venue_address": "18 Bayfront Way, Singapore 018956",
+      "venue_transit": "Bayfront MRT Exit C (Circle & Downtown Lines), 3-minute walk.",
+      "footer_copyright": "© 2026 SHIFT Summit Singapore.",
+      "show_countdown": true
+    }
+  },
+  "media": [
+    {
+      "key": "venue-marina-night",
+      "file": "seed-media/img-18.webp",
+      "title": "Marina Art Hall Waterfront Night",
+      "alt": "Waterfront pavilion architecture illuminated in deep violet and magenta light at night beside Singapore Marina Bay."
+    },
+    {
+      "key": "venue-marina-lotus",
+      "file": "seed-media/img-31.webp",
+      "title": "Marina Art Hall Dusk Exterior",
+      "alt": "Geometric cantilevered waterfront museum and conference hall reflected across a wet plaza at twilight in Singapore."
+    },
+    {
+      "key": "spk-mei-ling-tan",
+      "file": "seed-media/img-30.webp",
+      "title": "Mei-Ling Tan Portrait",
+      "alt": "Studio portrait of Mei-Ling Tan wearing round eyeglasses and dark minimal knitwear against a charcoal backdrop."
+    },
+    {
+      "key": "spk-henrik-lindqvist",
+      "file": "seed-media/img-20.webp",
+      "title": "Henrik Lindqvist Portrait",
+      "alt": "High-contrast monochrome editorial portrait of Henrik Lindqvist in a tailored dark jacket."
+    },
+    {
+      "key": "spk-priya-nair",
+      "file": "seed-media/img-12.webp",
+      "title": "Priya Nair Portrait",
+      "alt": "Editorial studio portrait of Priya Nair seated in a dark blazer against a softly lit engineering stage."
+    },
+    {
+      "key": "spk-devon-brooks",
+      "file": "seed-media/img-22.webp",
+      "title": "Devon Brooks Portrait",
+      "alt": "Dark studio portrait of Devon Brooks in a black mock-neck sweater with crisp rim lighting."
+    },
+    {
+      "key": "spk-kenji-sato",
+      "file": "seed-media/img-23.webp",
+      "title": "Kenji Sato Portrait",
+      "alt": "Portrait of Kenji Sato in a dark structured jacket with subtle violet rim illumination."
+    },
+    {
+      "key": "spk-sofia-alvarez",
+      "file": "seed-media/img-24.webp",
+      "title": "Sofia Alvarez Portrait",
+      "alt": "Editorial portrait of Sofia Alvarez in a black blazer accented by a crisp acid lime edge highlight."
+    },
+    {
+      "key": "spk-lukas-weber",
+      "file": "seed-media/img-08.webp",
+      "title": "Lukas Weber Portrait",
+      "alt": "Studio portrait of Lukas Weber in a black knit sweater against a dark technical backdrop."
+    },
+    {
+      "key": "spk-hana-lim",
+      "file": "seed-media/img-26.webp",
+      "title": "Hana Lim Portrait",
+      "alt": "Monochrome portrait of Hana Lim seated against a matte dark studio background."
+    },
+    {
+      "key": "spk-marcus-vance",
+      "file": "seed-media/img-04.webp",
+      "title": "Marcus Vance Portrait",
+      "alt": "Editorial portrait of Marcus Vance wearing glasses at a minimalist dark conference desk."
+    },
+    {
+      "key": "spk-elena-rostova",
+      "file": "seed-media/img-28.webp",
+      "title": "Elena Rostova Portrait",
+      "alt": "Dramatic studio portrait of Elena Rostova seated in tailored dark suiting."
+    },
+    {
+      "key": "spk-tariq-al-mansoor",
+      "file": "seed-media/img-02.webp",
+      "title": "Tariq Al-Mansoor Portrait",
+      "alt": "Studio portrait of Tariq Al-Mansoor in dark knitwear under indigo and violet lighting."
+    },
+    {
+      "key": "spk-chloe-chen",
+      "file": "seed-media/img-07.webp",
+      "title": "Chloe Chen Portrait",
+      "alt": "Portrait of Chloe Chen in a black structured blazer against a dark studio stage backdrop."
+    }
+  ],
+  "contact_forms": [
+    {
+      "slug": "quick-pass-inquiry",
+      "title": "Quick Pass Inquiry",
+      "status": "active",
+      "schema": {
+        "version": 1,
+        "reply_to_field": "work_email",
+        "fields": [
+          {
+            "key": "work_email",
+            "label": "Work Email",
+            "kind": "email",
+            "required": true,
+            "placeholder": "name@organization.com",
+            "col_span": 12
+          }
+        ]
+      }
+    },
+    {
+      "slug": "pass-inquiry",
+      "title": "Conference Pass Inquiry",
+      "status": "active",
+      "schema": {
+        "version": 1,
+        "reply_to_field": "work_email",
+        "fields": [
+          {
+            "key": "full_name",
+            "label": "Full Name",
+            "kind": "text",
+            "required": true,
+            "placeholder": "Your full name",
+            "col_span": 6
+          },
+          {
+            "key": "work_email",
+            "label": "Work Email",
+            "kind": "email",
+            "required": true,
+            "placeholder": "you@company.com",
+            "col_span": 6
+          },
+          {
+            "key": "organization",
+            "label": "Organization / Studio",
+            "kind": "text",
+            "required": false,
+            "placeholder": "Company or independent practice",
+            "col_span": 4
+          },
+          {
+            "key": "pass_tier",
+            "label": "Pass Tier",
+            "kind": "select",
+            "required": true,
+            "options": [
+              "Individual $490",
+              "Team 3+ $390",
+              "Student & Independent Stipend $120"
+            ],
+            "default_value": "Individual $490",
+            "col_span": 4
+          },
+          {
+            "key": "quantity",
+            "label": "Seats Needed",
+            "kind": "select",
+            "required": true,
+            "options": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6"
+            ],
+            "default_value": "1",
+            "col_span": 4
+          },
+          {
+            "key": "dietary_notes",
+            "label": "Accessibility, Dietary & Invoice Notes",
+            "kind": "textarea",
+            "required": false,
+            "placeholder": "Let us know about captioning seating, dietary requirements, corporate billing details, or a 5-minute lightning talk pitch.",
+            "col_span": 12
+          }
+        ]
+      }
+    }
+  ],
+  "terms": [
+    {
+      "taxonomy": "track",
+      "slug": "interface-craft",
+      "name": "01 Interface Craft"
+    },
+    {
+      "taxonomy": "track",
+      "slug": "resilient-systems",
+      "name": "02 Resilient Systems"
+    },
+    {
+      "taxonomy": "track",
+      "slug": "human-centered-ai",
+      "name": "03 Human-Centered AI"
+    },
+    {
+      "taxonomy": "day",
+      "slug": "day-1",
+      "name": "Day 01 — Dec 18"
+    },
+    {
+      "taxonomy": "day",
+      "slug": "day-2",
+      "name": "Day 02 — Dec 19"
+    },
+    {
+      "taxonomy": "day",
+      "slug": "workshops",
+      "name": "Hands-On Workshops"
+    }
+  ],
+  "entries": [
+    {
+      "content_type": "speaker",
+      "slug": "mei-ling-tan",
+      "title": "Mei-Ling Tan",
+      "status": "published",
+      "excerpt": "VP of Typography & Variable Layout Engines at Vercel, researching kinetic editorial grids and optical sizing on high-DPI displays.",
+      "terms": [{ "taxonomy": "track", "slug": "interface-craft" }],
+      "fields": {
+        "featured_image": "$media:spk-mei-ling-tan",
+        "role": "VP of Typography, Vercel",
+        "company": "Vercel",
+        "talk_title": "Opening Keynote: Typography Beyond the Viewport",
+        "city": "SINGAPORE",
+        "handle": "@meilingtan",
+        "featured": true,
+        "body": "<p>Mei-Ling Tan leads typography tooling and layout architecture at Vercel. Over the past decade she has authored optical-sizing pipelines, variable font subsetters, and multilingual grid primitives used across high-traffic publishing platforms in Southeast Asia and Europe.</p><p>At SHIFT Summit 2026, Mei-Ling opens Day 01 with a live dissection of variable axis interpolation under strict frame budgets, showing how Swiss structural grids translate cleanly across 320px viewports and ultrawide studio monitors without runtime CSS bloat.</p>"
+      }
+    },
+    {
+      "content_type": "speaker",
+      "slug": "henrik-lindqvist",
+      "title": "Henrik Lindqvist",
+      "status": "published",
+      "excerpt": "Staff Frontend Architect at Linear building typed design token compilers, APCA contrast gates, and local-first styling systems.",
+      "terms": [{ "taxonomy": "track", "slug": "resilient-systems" }],
+      "fields": {
+        "featured_image": "$media:spk-henrik-lindqvist",
+        "role": "Staff Frontend Architect, Linear",
+        "company": "Linear",
+        "talk_title": "Design Tokens as Living Compilers",
+        "city": "STOCKHOLM, SE",
+        "handle": "@henriklindqvist",
+        "featured": true,
+        "body": "<p>Henrik Lindqvist architects frontend design systems and sync-engine UI primitives at Linear in Stockholm. His recent work replaces flat JSON token spreadsheets with typed intermediate representations that compile cleanly into CSS custom properties, native modifiers, and GPU uniform buffers.</p><p>During his Day 01 keynote spotlight, Henrik walks through deterministic build-time contrast auditing with APCA and live theme switching without full-document style invalidation.</p>"
+      }
+    },
+    {
+      "content_type": "speaker",
+      "slug": "priya-nair",
+      "title": "Priya Nair",
+      "status": "published",
+      "excerpt": "Principal AI UX Engineer at Anthropic focused on legible agent state, verifiable citations, and restrained interface chrome.",
+      "terms": [{ "taxonomy": "track", "slug": "human-centered-ai" }],
+      "fields": {
+        "featured_image": "$media:spk-priya-nair",
+        "role": "Principal AI UX Engineer, Anthropic",
+        "company": "Anthropic",
+        "talk_title": "AI Interfaces Without Hallucinated Chrome",
+        "city": "SINGAPORE",
+        "handle": "@priyanair",
+        "featured": true,
+        "body": "<p>Priya Nair designs human-in-the-loop tooling and deterministic review workflows for complex model outputs. She advocates stripping gratuitous sparkle buttons in favor of direct-manipulation diffs, source pointers, and reversible state transitions.</p><p>Her Day 01 Studio Lab session examines real failure modes from multi-step assistant interfaces and lays out concrete UX invariants teams can enforce in code review.</p>"
+      }
+    },
+    {
+      "content_type": "speaker",
+      "slug": "devon-brooks",
+      "title": "Devon Brooks",
+      "status": "published",
+      "excerpt": "Lead Systems Designer at Figma focusing on collaborative canvas state, CRDT conflict visuals, and accessible keyboard navigation.",
+      "terms": [{ "taxonomy": "track", "slug": "resilient-systems" }],
+      "fields": {
+        "featured_image": "$media:spk-devon-brooks",
+        "role": "Lead Systems Designer, Figma",
+        "company": "Figma",
+        "talk_title": "Local-First Sync & Zero-Jank Canvas State",
+        "city": "SAN FRANCISCO, US",
+        "handle": "@devonbrooks",
+        "featured": true,
+        "body": "<p>Devon Brooks bridges systems design and multiplayer state synchronization. He helps maintain high-throughput component libraries and spatial keyboard focus maps that remain legible even under spotty conference Wi-Fi.</p><p>At SHIFT 2026, Devon demonstrates optimistic state reconciliation patterns that give users honest visual feedback during offline edits and reconnect merges.</p>"
+      }
+    },
+    {
+      "content_type": "speaker",
+      "slug": "kenji-sato",
+      "title": "Kenji Sato",
+      "status": "published",
+      "excerpt": "Director of Interaction Craft in Tokyo exploring GPU compositor motion, spring physics, and typographic choreography.",
+      "terms": [{ "taxonomy": "track", "slug": "interface-craft" }],
+      "fields": {
+        "featured_image": "$media:spk-kenji-sato",
+        "role": "Director of Interaction Craft, Takt",
+        "company": "Takt Studio",
+        "talk_title": "Kinetic Swiss Grids at 120fps",
+        "city": "TOKYO, JP",
+        "handle": "@kenjisato",
+        "featured": true,
+        "body": "<p>Kenji Sato directs digital product craft in Tokyo, pairing strict Josef Muller-Brockmann grid discipline with hardware-accelerated CSS and View Transitions API choreography.</p><p>His closing Day 01 session unpacks reduced-motion fallbacks, interruptible scroll timelines, and tactile focus transitions that feel razor sharp at 120Hz.</p>"
+      }
+    },
+    {
+      "content_type": "speaker",
+      "slug": "sofia-alvarez",
+      "title": "Sofia Alvarez",
+      "status": "published",
+      "excerpt": "Accessibility Lead at OpenCraft Systems specializing in perceptual color algebra, high-contrast dark UIs, and assistive semantics.",
+      "terms": [{ "taxonomy": "track", "slug": "resilient-systems" }],
+      "fields": {
+        "featured_image": "$media:spk-sofia-alvarez",
+        "role": "Accessibility Lead, OpenCraft",
+        "company": "OpenCraft",
+        "talk_title": "APCA Contrast & Accessible Color Algebra",
+        "city": "BARCELONA, ES",
+        "handle": "@sofiaalvarez",
+        "featured": true,
+        "body": "<p>Sofia Alvarez leads accessibility engineering and color token governance at OpenCraft. She builds open-source validators that prevent low-contrast accent regressions before a theme PR ever merges.</p><p>Her Day 02 keynote demonstrates how dark-first neon palettes like acid lime and hot magenta can preserve Swiss contrast clarity for every reader.</p>"
+      }
+    },
+    {
+      "content_type": "speaker",
+      "slug": "lukas-weber",
+      "title": "Lukas Weber",
+      "status": "published",
+      "excerpt": "Staff Runtime Architect in Zurich designing sandboxed tool orchestration, typed schema contracts, and latency budgets.",
+      "terms": [{ "taxonomy": "track", "slug": "human-centered-ai" }],
+      "fields": {
+        "featured_image": "$media:spk-lukas-weber",
+        "role": "Staff Runtime Architect, Helvetia AI",
+        "company": "Helvetia AI",
+        "talk_title": "Deterministic Agent Workflows in Production",
+        "city": "ZURICH, CH",
+        "handle": "@lukasweber",
+        "featured": true,
+        "body": "<p>Lukas Weber builds bounded execution runtimes for tool-using AI systems in Zurich. His architecture work prioritizes replayability, strict capability scopes, and transparent cancellation controls in user-facing interfaces.</p>"
+      }
+    },
+    {
+      "content_type": "speaker",
+      "slug": "hana-lim",
+      "title": "Hana Lim",
+      "status": "published",
+      "excerpt": "Creative Technologist & Product Designer in Seoul focusing on progressive web components and tactile sensory cues.",
+      "terms": [{ "taxonomy": "track", "slug": "interface-craft" }],
+      "fields": {
+        "featured_image": "$media:spk-hana-lim",
+        "role": "Principal Product Designer, Naver Labs",
+        "company": "Naver Labs",
+        "talk_title": "Spatial Audio & Tactile Web Components",
+        "city": "SEOUL, KR",
+        "handle": "@hanalim",
+        "featured": true,
+        "body": "<p>Hana Lim designs multimodal interfaces in Seoul where subtle visual rhythm, haptics, and semantic Web Components work together without heavy JavaScript frameworks.</p>"
+      }
+    },
+    {
+      "content_type": "speaker",
+      "slug": "marcus-vance",
+      "title": "Marcus Vance",
+      "status": "published",
+      "excerpt": "Applied AI Systems Lead researching latency perception, streaming skeleton UX, and quantitative interface evaluation.",
+      "terms": [{ "taxonomy": "track", "slug": "human-centered-ai" }],
+      "fields": {
+        "featured_image": "$media:spk-marcus-vance",
+        "role": "Applied AI Lead, Raycast",
+        "company": "Raycast",
+        "talk_title": "Evaluating Multimodal Copilots Under Real Latency",
+        "city": "LONDON, UK",
+        "handle": "@marcusvance",
+        "featured": false,
+        "body": "<p>Marcus Vance leads evaluation pipelines for command-palette AI assistants in London, measuring how sub-second visual acknowledgement shapes perceived responsiveness.</p>"
+      }
+    },
+    {
+      "content_type": "speaker",
+      "slug": "elena-rostova",
+      "title": "Elena Rostova",
+      "status": "published",
+      "excerpt": "Research Director at Polyglot UI exploring cross-cultural design systems, automated telemetry, and ethical copilot guardrails.",
+      "terms": [{ "taxonomy": "track", "slug": "human-centered-ai" }],
+      "fields": {
+        "featured_image": "$media:spk-elena-rostova",
+        "role": "Research Director, Polyglot UI",
+        "company": "Polyglot UI",
+        "talk_title": "Closing Panel: The Next Five Years of Craft & Intelligence",
+        "city": "BERLIN, DE",
+        "handle": "@elenarostova",
+        "featured": false,
+        "body": "<p>Elena Rostova directs design research at Polyglot UI in Berlin, coordinating multinational teams working at the intersection of editorial systems and verifiable machine intelligence.</p>"
+      }
+    },
+    {
+      "content_type": "speaker",
+      "slug": "tariq-al-mansoor",
+      "title": "Tariq Al-Mansoor",
+      "status": "published",
+      "excerpt": "Design Systems Tooling Engineer writing zero-dependency CSS variable compilers and RTL-ready grid abstractions.",
+      "terms": [{ "taxonomy": "track", "slug": "resilient-systems" }],
+      "fields": {
+        "featured_image": "$media:spk-tariq-al-mansoor",
+        "role": "Design Systems Engineer, Crescent Labs",
+        "company": "Crescent Labs",
+        "talk_title": "Workshop: Compiling CSS Custom Properties from ASTs",
+        "city": "DUBAI, AE",
+        "handle": "@tariqmansoor",
+        "featured": false,
+        "body": "<p>Tariq Al-Mansoor specializes in bidirectional RTL/LTR token compilation and resilient theme format compilers for multi-brand CMS architectures.</p>"
+      }
+    },
+    {
+      "content_type": "speaker",
+      "slug": "chloe-chen",
+      "title": "Chloe Chen",
+      "status": "published",
+      "excerpt": "Staff UI Engineer in Singapore building deterministic streaming component renderers and schema-first content workflows.",
+      "terms": [{ "taxonomy": "track", "slug": "human-centered-ai" }],
+      "fields": {
+        "featured_image": "$media:spk-chloe-chen",
+        "role": "Staff UI Engineer, GovTech Design",
+        "company": "GovTech Design",
+        "talk_title": "Workshop: Streaming Generative UI State Machines",
+        "city": "SINGAPORE",
+        "handle": "@chloechen",
+        "featured": false,
+        "body": "<p>Chloe Chen builds resilient civic interfaces in Singapore, focusing on schema-validated streaming blocks, strict CSP compliance, and progressive enhancement.</p>"
+      }
+    },
+    {
+      "content_type": "session",
+      "slug": "opening-keynote-typography",
+      "title": "Opening Keynote: Typography Beyond the Viewport",
+      "status": "published",
+      "excerpt": "A structural look at variable font interpolation, optical grids, and sub-second stylesheet delivery across dark editorial layouts.",
+      "terms": [
+        { "taxonomy": "day", "slug": "day-1" },
+        { "taxonomy": "track", "slug": "interface-craft" }
+      ],
+      "fields": {
+        "time": "09:00",
+        "stage": "MAIN AUDITORIUM",
+        "speaker_slug": "mei-ling-tan",
+        "spotlight": false,
+        "takeaways": "Map variable font axes cleanly to fluid viewport clamp scales.\nKeep WOFF2 subsets self-hosted and zero-blocking for immediate first paint.\nAlign display condensation with mono micro-metadata for instant hierarchy.",
+        "body": "<p>High-contrast typographic authority starts long before a user scrolls. Mei-Ling Tan opens SHIFT Summit 2026 by breaking down how Swiss poster proportions adapt across 320px narrow viewports and 1440px theater canvases without cumulative layout shift.</p>"
+      }
+    },
+    {
+      "content_type": "session",
+      "slug": "design-tokens-living-compilers",
+      "title": "Design Tokens as Living Compilers",
+      "status": "published",
+      "excerpt": "Treating design tokens as typed, reactive ASTs compiling directly into CSS custom properties, native modifiers, and build-time contrast gates.",
+      "terms": [
+        { "taxonomy": "day", "slug": "day-1" },
+        { "taxonomy": "track", "slug": "resilient-systems" }
+      ],
+      "fields": {
+        "time": "10:45",
+        "stage": "MAIN AUDITORIUM",
+        "speaker_slug": "henrik-lindqvist",
+        "spotlight": true,
+        "takeaways": "Architecting multi-platform token pipelines using typed ASTs instead of fragile regex scripts.\nEnforcing WCAG APCA perceptual contrast automatically at build time across dark and light modes.\nShipping live theme mutations to production in under 40ms without full-page style recalculation.",
+        "body": "<p>Static JSON token files are yesterday's abstraction. In this keynote, Henrik Lindqvist examines how modern design systems treat design tokens as typed, reactive abstract syntax trees compiling cleanly into CSS custom properties, SwiftUI modifiers, and shader uniforms.</p><p>Attendees will walk through real AST transforms, strict token aliasing rules, and continuous contrast validation inside CI pipelines.</p>"
+      }
+    },
+    {
+      "content_type": "session",
+      "slug": "ai-interfaces-without-hallucinated-chrome",
+      "title": "AI Interfaces Without Hallucinated Chrome",
+      "status": "published",
+      "excerpt": "Designing legible assistant states, inline citations, and deterministic review workflows without gimmicky chrome.",
+      "terms": [
+        { "taxonomy": "day", "slug": "day-1" },
+        { "taxonomy": "track", "slug": "human-centered-ai" }
+      ],
+      "fields": {
+        "time": "13:30",
+        "stage": "STUDIO LAB C",
+        "speaker_slug": "priya-nair",
+        "spotlight": false,
+        "takeaways": "Show grounded state transitions instead of fake confidence percentages.\nMake every automated action inspectable and one-click reversible.\nUse structured diffs where users expect editorial control.",
+        "body": "<p>Too many AI products bury clarity under glowing gradients and opaque spinners. Priya Nair breaks down battle-tested patterns for verifiable outputs, bounded tool execution indicators, and accessible keyboard inspection flows.</p>"
+      }
+    },
+    {
+      "content_type": "session",
+      "slug": "local-first-sync-canvas-state",
+      "title": "Local-First Sync & Zero-Jank Canvas State",
+      "status": "published",
+      "excerpt": "Multiplayer CRDT visual feedback, optimistic UI invariants, and resilient keyboard navigation across heavy workspaces.",
+      "terms": [
+        { "taxonomy": "day", "slug": "day-1" },
+        { "taxonomy": "track", "slug": "resilient-systems" }
+      ],
+      "fields": {
+        "time": "15:00",
+        "stage": "HARBOR HALL B",
+        "speaker_slug": "devon-brooks",
+        "spotlight": false,
+        "takeaways": "Surface offline edits honestly without blocking user momentum.\nResolve concurrent tree mutations cleanly in predictable order.\nPreserve screen-reader focus stability during remote updates.",
+        "body": "<p>When multiple designers and engineers mutate shared documents simultaneously, naive state updates cause jarring visual jumps. Devon Brooks demonstrates resilient sync primitives built for calm collaborative software.</p>"
+      }
+    },
+    {
+      "content_type": "session",
+      "slug": "kinetic-swiss-grids-120fps",
+      "title": "Kinetic Swiss Grids at 120fps",
+      "status": "published",
+      "excerpt": "Hardware-accelerated view transitions, structural grid rhythm, and disciplined prefers-reduced-motion degradation.",
+      "terms": [
+        { "taxonomy": "day", "slug": "day-1" },
+        { "taxonomy": "track", "slug": "interface-craft" }
+      ],
+      "fields": {
+        "time": "16:30",
+        "stage": "MAIN AUDITORIUM",
+        "speaker_slug": "kenji-sato",
+        "spotlight": false,
+        "takeaways": "Restrict motion transforms to compositor-friendly properties.\nMirror architectural grid lines in directional transition timing.\nSupport instant reduced-motion parity by default.",
+        "body": "<p>Kenji Sato concludes Day 01 on the Main Auditorium stage by combining classic Swiss modular layout grids with modern compositor-driven choreography that stays razor smooth across desktop and mobile.</p>"
+      }
+    },
+    {
+      "content_type": "session",
+      "slug": "apca-contrast-color-algebra",
+      "title": "APCA Contrast & Accessible Color Algebra",
+      "status": "published",
+      "excerpt": "Building dark-first neon conference and product palettes that pass strict perceptual contrast checks automatically.",
+      "terms": [
+        { "taxonomy": "day", "slug": "day-2" },
+        { "taxonomy": "track", "slug": "resilient-systems" }
+      ],
+      "fields": {
+        "time": "09:30",
+        "stage": "MAIN AUDITORIUM",
+        "speaker_slug": "sofia-alvarez",
+        "spotlight": false,
+        "takeaways": "Pair dark indigo canvases with luminance-checked acid lime and magenta.\nAvoid transparent text washes on elevated card surfaces.\nEnforce minimum 44x44px hit regions across touch and keyboard controls.",
+        "body": "<p>High-voltage accent colors do not have to compromise readability. Sofia Alvarez walks through exact luminance ratios, OKLCH lightness anchors, and automated Playwright accessibility verification.</p>"
+      }
+    },
+    {
+      "content_type": "session",
+      "slug": "deterministic-agent-workflows",
+      "title": "Deterministic Agent Workflows in Production",
+      "status": "published",
+      "excerpt": "Typed tool schemas, sandbox boundaries, and explicit cancellation checkpoints for multi-step developer agents.",
+      "terms": [
+        { "taxonomy": "day", "slug": "day-2" },
+        { "taxonomy": "track", "slug": "human-centered-ai" }
+      ],
+      "fields": {
+        "time": "11:00",
+        "stage": "STUDIO LAB C",
+        "speaker_slug": "lukas-weber",
+        "spotlight": false,
+        "takeaways": "Constrict agent tool inputs with strict schema validation.\nDesign explicit human checkpoints before irreversible operations.\nCapture deterministic execution traces for debugging UI runs.",
+        "body": "<p>Lukas Weber shares lessons from building production agent platforms in Zurich, demonstrating why constrained capability contracts improve both runtime reliability and user trust.</p>"
+      }
+    },
+    {
+      "content_type": "session",
+      "slug": "spatial-audio-tactile-components",
+      "title": "Spatial Audio & Tactile Web Components",
+      "status": "published",
+      "excerpt": "Zero-framework custom elements paired with restrained micro-feedback and accessible ARIA focus management.",
+      "terms": [
+        { "taxonomy": "day", "slug": "day-2" },
+        { "taxonomy": "track", "slug": "interface-craft" }
+      ],
+      "fields": {
+        "time": "13:45",
+        "stage": "HARBOR HALL B",
+        "speaker_slug": "hana-lim",
+        "spotlight": false,
+        "takeaways": "Ship progressive ES module behaviors without monolithic bundles.\nRespect OS quiet and reduced-motion preferences everywhere.\nReturn focus accurately after closing drawers and modals.",
+        "body": "<p>Hana Lim showcases how portable web platform primitives deliver rich tactile interfaces with a tiny runtime footprint and clean keyboard ergonomics.</p>"
+      }
+    },
+    {
+      "content_type": "session",
+      "slug": "evaluating-multimodal-copilots",
+      "title": "Evaluating Multimodal Copilots Under Real Latency",
+      "status": "published",
+      "excerpt": "Measuring perceived speed, streaming progressive feedback, and failure recovery in daily productivity tools.",
+      "terms": [
+        { "taxonomy": "day", "slug": "day-2" },
+        { "taxonomy": "track", "slug": "human-centered-ai" }
+      ],
+      "fields": {
+        "time": "15:15",
+        "stage": "STUDIO LAB C",
+        "speaker_slug": "marcus-vance",
+        "spotlight": false,
+        "takeaways": "Acknowledge user intent visually within 100ms.\nSeparate structural UI scaffolding from streamed model tokens.\nGive users instant keyboard shortcuts to dismiss or refine output.",
+        "body": "<p>Marcus Vance draws from command-palette telemetry to show how layout predictability shapes how fast an AI copilot actually feels to power users.</p>"
+      }
+    },
+    {
+      "content_type": "session",
+      "slug": "closing-panel-craft-intelligence",
+      "title": "Closing Panel: Craft & Intelligence in 2027",
+      "status": "published",
+      "excerpt": "Faculty roundtable synthesizing takeaways from both conference days on standards, craft, and resilient interfaces.",
+      "terms": [
+        { "taxonomy": "day", "slug": "day-2" },
+        { "taxonomy": "track", "slug": "human-centered-ai" }
+      ],
+      "fields": {
+        "time": "16:45",
+        "stage": "MAIN AUDITORIUM",
+        "speaker_slug": "elena-rostova",
+        "spotlight": false,
+        "takeaways": "Unify designers and systems engineers around shared token contracts.\nDemand honest metrics and measurable accessibility across tooling.\nLeave space for human editorial judgment inside automated flows.",
+        "body": "<p>Moderated by Elena Rostova, our closing Main Auditorium conversation brings together track leads to reflect on the open standards and pragmatic craft lessons shaping product teams next year.</p>"
+      }
+    },
+    {
+      "content_type": "session",
+      "slug": "workshop-compiling-css-tokens-asts",
+      "title": "Workshop: Compiling CSS Custom Properties from ASTs",
+      "status": "published",
+      "excerpt": "Hands-on 90-minute lab translating design token graphs into singular CSS variables with automatic contrast validation.",
+      "terms": [
+        { "taxonomy": "day", "slug": "workshops" },
+        { "taxonomy": "track", "slug": "resilient-systems" }
+      ],
+      "fields": {
+        "time": "09:00",
+        "stage": "STUDIO LAB C",
+        "speaker_slug": "tariq-al-mansoor",
+        "spotlight": false,
+        "takeaways": "Author singular semantic color and font tokens cleanly.\nVerify bidirectional RTL and dark-mode variable overrides.\nAutomate contrast checks inside pre-commit scripts.",
+        "body": "<p>Bring your laptop for an interactive implementation lab with Tariq Al-Mansoor, compiling clean token manifests into runtime CSS custom properties with zero external CDN overhead.</p>"
+      }
+    },
+    {
+      "content_type": "session",
+      "slug": "workshop-streaming-generative-ui",
+      "title": "Workshop: Streaming Generative UI State Machines",
+      "status": "published",
+      "excerpt": "Hands-on session implementing schema-validated block trees, accessible fallbacks, and live error states.",
+      "terms": [
+        { "taxonomy": "day", "slug": "workshops" },
+        { "taxonomy": "track", "slug": "human-centered-ai" }
+      ],
+      "fields": {
+        "time": "13:30",
+        "stage": "HARBOR HALL B",
+        "speaker_slug": "chloe-chen",
+        "spotlight": false,
+        "takeaways": "Validate dynamic component trees against strict JSON schemas.\nRender meaningful fallbacks before streaming completes.\nEnforce strict CSP and zero inline script assumptions.",
+        "body": "<p>Chloe Chen guides engineers through implementing predictable state machines that stream validated UI blocks safely into server-rendered templates.</p>"
+      }
+    },
+    {
+      "content_type": "page",
+      "slug": "home",
+      "title": "SHIFT Summit 2026 — Design & AI Conference",
+      "excerpt": "Building the next decade of interfaces. Two days of keynotes, design systems architecture, and applied AI engineering at Marina Art Hall, Singapore.",
+      "page_layout_key": "landing",
+      "status": "published",
+      "builder_blocks": [
+        {
+          "id": "home-hero-sec",
+          "block_id": "core/section",
+          "props": {
+            "tag": "section",
+            "content_width": "full",
+            "padding": { "top": 0, "right": 0, "bottom": 0, "left": 0 }
+          },
+          "children": [
+            {
+              "id": "home-hero-row",
+              "block_id": "core/row",
+              "props": { "columns": 1, "gap": 0 },
+              "children": [
+                {
+                  "id": "home-hero-col",
+                  "block_id": "core/column",
+                  "props": { "span": 12 },
+                  "children": [
+                    {
+                      "id": "home-hero-poster",
+                      "block_id": "shift-summit/hero-poster",
+                      "props": {
+                        "eyebrow_primary": "OPENDASH CMS DEMO SUMMIT",
+                        "eyebrow_secondary": "SINGAPORE EDITION",
+                        "headline": "BUILDING THE NEXT DECADE OF INTERFACES",
+                        "lead": "Two days of deep technical craft, resilient design systems, and applied AI engineering with principal designers, frontend architects, and AI builders in Singapore.",
+                        "primary_cta": {
+                          "url": "/register",
+                          "label": "Request Conference Pass",
+                          "new_tab": false,
+                          "nofollow": false
+                        },
+                        "secondary_cta": {
+                          "url": "/schedule",
+                          "label": "View 2-Day Schedule",
+                          "new_tab": false,
+                          "nofollow": false
+                        },
+                        "meta_format": "2 DAYS · 3 TRACKS",
+                        "meta_venue": "MARINA ART HALL, SINGAPORE",
+                        "meta_dates": "DECEMBER 18–19, 2026"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "home-cd-sec",
+          "block_id": "core/section",
+          "props": {
+            "tag": "section",
+            "content_width": "boxed",
+            "padding": { "top": 28, "right": 0, "bottom": 28, "left": 0 }
+          },
+          "meta": { "class_name": "shift-container" },
+          "children": [
+            {
+              "id": "home-cd-row",
+              "block_id": "core/row",
+              "props": { "columns": 1, "gap": 16 },
+              "children": [
+                {
+                  "id": "home-cd-col",
+                  "block_id": "core/column",
+                  "props": { "span": 12 },
+                  "children": [
+                    {
+                      "id": "home-cd-clock",
+                      "block_id": "core/countdown",
+                      "props": {
+                        "target_datetime": "2026-12-18T09:00:00+08:00",
+                        "label": "OPENING KEYNOTE · DEC 18, 2026 · SINGAPORE (SGT)"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "home-tracks-sec",
+          "block_id": "core/section",
+          "props": {
+            "tag": "section",
+            "content_width": "full",
+            "padding": { "top": 0, "right": 0, "bottom": 0, "left": 0 }
+          },
+          "children": [
+            {
+              "id": "home-tracks-row",
+              "block_id": "core/row",
+              "props": { "columns": 1, "gap": 0 },
+              "children": [
+                {
+                  "id": "home-tracks-col",
+                  "block_id": "core/column",
+                  "props": { "span": 12 },
+                  "children": [
+                    {
+                      "id": "home-tracks-grid",
+                      "block_id": "shift-summit/track-grid",
+                      "props": {
+                        "eyebrow": "CONFERENCE ARCHITECTURE",
+                        "heading": "THREE PROGRAM TRACKS",
+                        "subtitle": "Curated single-room deep dives and hands-on workshops structured across three core disciplines."
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "home-spk-sec",
+          "block_id": "core/section",
+          "props": {
+            "tag": "section",
+            "content_width": "boxed",
+            "padding": { "top": 64, "right": 0, "bottom": 48, "left": 0 }
+          },
+          "meta": { "class_name": "shift-container" },
+          "children": [
+            {
+              "id": "home-spk-head-row",
+              "block_id": "core/row",
+              "props": { "columns": 2, "stack_below": "md", "gap": 16, "v_align": "end" },
+              "children": [
+                {
+                  "id": "home-spk-head-col",
+                  "block_id": "core/column",
+                  "props": { "span": 8 },
+                  "children": [
+                    {
+                      "id": "home-spk-title",
+                      "block_id": "core/heading",
+                      "props": {
+                        "level": "h2",
+                        "text": "FEATURED SPEAKERS",
+                        "size": "4xl"
+                      }
+                    },
+                    {
+                      "id": "home-spk-sub",
+                      "block_id": "core/text",
+                      "props": {
+                        "content": "<p>Principal designers, frontend systems architects, and AI engineers speaking at Marina Art Hall.</p>"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "home-spk-btn-col",
+                  "block_id": "core/column",
+                  "props": { "span": 4 },
+                  "children": [
+                    {
+                      "id": "home-spk-btn",
+                      "block_id": "core/button",
+                      "props": {
+                        "cta": {
+                          "url": "/speakers",
+                          "label": "View All Speakers",
+                          "new_tab": false,
+                          "nofollow": false
+                        },
+                        "variant": "outline",
+                        "size": "md"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "home-spk-grid-row",
+              "block_id": "core/row",
+              "props": { "columns": 1, "gap": 24 },
+              "children": [
+                {
+                  "id": "home-spk-grid-col",
+                  "block_id": "core/column",
+                  "props": { "span": 12 },
+                  "children": [
+                    {
+                      "id": "home-spk-list",
+                      "block_id": "core/list",
+                      "props": {
+                        "type_key": "speaker",
+                        "sort": "menu_order_asc",
+                        "page_size": 8,
+                        "layout": "grid",
+                        "columns": { "desktop": 4, "tablet": 2, "mobile": 1 },
+                        "gap": { "desktop": 24, "tablet": 20, "mobile": 16 },
+                        "show_pagination": false
+                      },
+                      "children": [
+                        {
+                          "id": "home-spk-item",
+                          "block_id": "core/loop-item",
+                          "props": {
+                            "surface_style": "bordered",
+                            "padding": { "top": 0, "right": 0, "bottom": 18, "left": 0 },
+                            "card_link_to_entry": true
+                          },
+                          "children": [
+                            {
+                              "id": "home-spk-img",
+                              "block_id": "core/entry-featured-image",
+                              "props": { "aspect_ratio": "1_1", "hide_if_empty": true }
+                            },
+                            {
+                              "id": "home-spk-trk",
+                              "block_id": "core/entry-terms",
+                              "props": { "taxonomy_key": "track", "style": "pill", "max_items": 1 }
+                            },
+                            {
+                              "id": "home-spk-name",
+                              "block_id": "core/entry-title",
+                              "props": { "tag": "h3", "size": "xl", "link_to_entry": true }
+                            },
+                            {
+                              "id": "home-spk-role",
+                              "block_id": "core/entry-field",
+                              "props": { "field_key": "role", "label_mode": "hide", "hide_if_empty": true }
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "home-sched-sec",
+          "block_id": "core/section",
+          "props": {
+            "tag": "section",
+            "content_width": "boxed",
+            "padding": { "top": 48, "right": 0, "bottom": 64, "left": 0 }
+          },
+          "meta": { "class_name": "shift-container" },
+          "children": [
+            {
+              "id": "home-sched-row",
+              "block_id": "core/row",
+              "props": { "columns": 1, "gap": 24 },
+              "children": [
+                {
+                  "id": "home-sched-col",
+                  "block_id": "core/column",
+                  "props": { "span": 12 },
+                  "children": [
+                    {
+                      "id": "home-sched-heading",
+                      "block_id": "core/heading",
+                      "props": {
+                        "level": "h2",
+                        "text": "2-DAY PROGRAM PREVIEW",
+                        "size": "4xl"
+                      }
+                    },
+                    {
+                      "id": "home-sched-tabs",
+                      "block_id": "core/tabs",
+                      "props": { "default_tab": 0 },
+                      "children": [
+                        {
+                          "id": "home-tab-day1",
+                          "block_id": "core/tab-panel",
+                          "props": { "title": "Day 01 — Dec 18" },
+                          "children": [
+                            {
+                              "id": "home-list-day1",
+                              "block_id": "shift-summit/session-list",
+                              "props": {
+                                "day_slug": "day-1",
+                                "limit": 5,
+                                "show_track_filter": false,
+                                "show_avatars": true
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "home-tab-day2",
+                          "block_id": "core/tab-panel",
+                          "props": { "title": "Day 02 — Dec 19" },
+                          "children": [
+                            {
+                              "id": "home-list-day2",
+                              "block_id": "shift-summit/session-list",
+                              "props": {
+                                "day_slug": "day-2",
+                                "limit": 5,
+                                "show_track_filter": false,
+                                "show_avatars": true
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "home-tab-ws",
+                          "block_id": "core/tab-panel",
+                          "props": { "title": "Hands-On Workshops" },
+                          "children": [
+                            {
+                              "id": "home-list-ws",
+                              "block_id": "shift-summit/session-list",
+                              "props": {
+                                "day_slug": "workshops",
+                                "limit": 4,
+                                "show_track_filter": false,
+                                "show_avatars": true
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "home-sched-cta",
+                      "block_id": "core/button",
+                      "props": {
+                        "cta": {
+                          "url": "/schedule",
+                          "label": "Full Filterable Schedule & Keynotes",
+                          "new_tab": false,
+                          "nofollow": false
+                        },
+                        "variant": "outline",
+                        "size": "md"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "home-venue-sec",
+          "block_id": "core/section",
+          "props": {
+            "tag": "section",
+            "content_width": "boxed",
+            "padding": { "top": 48, "right": 0, "bottom": 64, "left": 0 }
+          },
+          "meta": { "class_name": "shift-container" },
+          "children": [
+            {
+              "id": "home-venue-row",
+              "block_id": "core/row",
+              "props": { "columns": 2, "stack_below": "md", "gap": 32 },
+              "children": [
+                {
+                  "id": "home-venue-col-l",
+                  "block_id": "core/column",
+                  "props": { "span": 5 },
+                  "children": [
+                    {
+                      "id": "home-venue-card",
+                      "block_id": "shift-summit/venue-card",
+                      "props": {
+                        "eyebrow": "THE VENUE",
+                        "venue_title": "MARINA ART HALL",
+                        "address": "18 Bayfront Way, Singapore 018956",
+                        "transit_title": "MRT ACCESS",
+                        "transit_detail": "Bayfront MRT Exit C (Circle & Downtown Lines), 3-minute walk",
+                        "secondary_title": "ACCESSIBILITY",
+                        "secondary_detail": "Step-free access across all levels, live human captioning, and quiet room on Level 2.",
+                        "photo": "$media:venue-marina-night"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "home-venue-col-r",
+                  "block_id": "core/column",
+                  "props": { "span": 7 },
+                  "children": [
+                    {
+                      "id": "home-faq-head",
+                      "block_id": "core/heading",
+                      "props": { "level": "h2", "text": "PRACTICAL INFO & FAQ", "size": "3xl" }
+                    },
+                    {
+                      "id": "home-faq-acc",
+                      "block_id": "core/accordion",
+                      "props": { "allow_multiple": false },
+                      "children": [
+                        {
+                          "id": "home-faq-1",
+                          "block_id": "core/accordion-item",
+                          "props": { "title": "What is included in a conference pass?", "open_by_default": true },
+                          "children": [
+                            {
+                              "id": "home-faq-1-t",
+                              "block_id": "core/text",
+                              "props": { "content": "<p>Every pass covers full two-day admission to all three tracks at Marina Art Hall, espresso bar service, catered lunches, opening reception, and talk recordings within 48 hours.</p>" }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "home-faq-2",
+                          "block_id": "core/accordion-item",
+                          "props": { "title": "Are hands-on workshops booked separately?", "open_by_default": false },
+                          "children": [
+                            {
+                              "id": "home-faq-2-t",
+                              "block_id": "core/text",
+                              "props": { "content": "<p>Hands-on Studio Lab workshops on Day 01 and Day 02 are open to registered attendees with advance seat confirmation prior to December 18.</p>" }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "home-faq-3",
+                          "block_id": "core/accordion-item",
+                          "props": { "title": "Can I transfer my pass to a teammate?", "open_by_default": false },
+                          "children": [
+                            {
+                              "id": "home-faq-3-t",
+                              "block_id": "core/text",
+                              "props": { "content": "<p>Yes. Badge transfers within the same organization are free up to 72 hours before badge pickup opens.</p>" }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "home-faq-4",
+                          "block_id": "core/accordion-item",
+                          "props": { "title": "Do you support corporate invoicing and stipends?", "open_by_default": false },
+                          "children": [
+                            {
+                              "id": "home-faq-4-t",
+                              "block_id": "core/text",
+                              "props": { "content": "<p>Team 3+ requests receive consolidated company invoicing, and subsidized $120 seats are allocated for students, educators, and independent builders.</p>" }
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "home-cta-sec",
+          "block_id": "core/section",
+          "props": {
+            "tag": "section",
+            "content_width": "boxed",
+            "padding": { "top": 40, "right": 0, "bottom": 72, "left": 0 }
+          },
+          "meta": { "class_name": "shift-container", "html_id": "register-form" },
+          "children": [
+            {
+              "id": "home-cta-row",
+              "block_id": "core/row",
+              "props": { "columns": 2, "stack_below": "md", "gap": 32, "v_align": "center" },
+              "children": [
+                {
+                  "id": "home-cta-col-l",
+                  "block_id": "core/column",
+                  "props": { "span": 6 },
+                  "children": [
+                    {
+                      "id": "home-cta-head",
+                      "block_id": "core/heading",
+                      "props": { "level": "h2", "text": "RESERVE YOUR SEAT", "size": "4xl" }
+                    },
+                    {
+                      "id": "home-cta-txt",
+                      "block_id": "core/text",
+                      "props": { "content": "<p>Leave your work email for pass availability and schedule notices, or proceed to full pass tier selection and team invoice inquiry.</p>" }
+                    },
+                    {
+                      "id": "home-cta-btn",
+                      "block_id": "core/button",
+                      "props": {
+                        "cta": {
+                          "url": "/register",
+                          "label": "Compare Pass Tiers & Register",
+                          "new_tab": false,
+                          "nofollow": false
+                        },
+                        "variant": "outline",
+                        "size": "md"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "home-cta-col-r",
+                  "block_id": "core/column",
+                  "props": { "span": 6 },
+                  "children": [
+                    {
+                      "id": "home-quick-form",
+                      "block_id": "core/contact-form",
+                      "props": {
+                        "form_id": "$form:quick-pass-inquiry",
+                        "submit_label": "Request Pass Details"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "content_type": "page",
+      "slug": "schedule",
+      "title": "2-Day Conference Schedule",
+      "excerpt": "Explore Day 01, Day 02, and Hands-On Workshops in Singapore Time (SGT) with live track filtering and keynote spotlight takeaways.",
+      "page_layout_key": "full_width",
+      "status": "published",
+      "builder_blocks": [
+        {
+          "id": "sched-head-sec",
+          "block_id": "core/section",
+          "props": {
+            "tag": "section",
+            "content_width": "boxed",
+            "padding": { "top": 56, "right": 0, "bottom": 24, "left": 0 }
+          },
+          "meta": { "class_name": "shift-container" },
+          "children": [
+            {
+              "id": "sched-head-row",
+              "block_id": "core/row",
+              "props": { "columns": 1, "gap": 16 },
+              "children": [
+                {
+                  "id": "sched-head-col",
+                  "block_id": "core/column",
+                  "props": { "span": 12 },
+                  "children": [
+                    {
+                      "id": "sched-h1",
+                      "block_id": "core/heading",
+                      "props": { "level": "h1", "text": "2-DAY CONFERENCE SCHEDULE", "size": "5xl" }
+                    },
+                    {
+                      "id": "sched-intro",
+                      "block_id": "core/text",
+                      "props": { "content": "<p>December 18–19, 2026 at Marina Art Hall, Singapore. All session times displayed in SGT (UTC+8). Filter sessions below by conference day or program track.</p>" }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sched-tabs-sec",
+          "block_id": "core/section",
+          "props": {
+            "tag": "section",
+            "content_width": "boxed",
+            "padding": { "top": 12, "right": 0, "bottom": 48, "left": 0 }
+          },
+          "meta": { "class_name": "shift-container" },
+          "children": [
+            {
+              "id": "sched-tabs-row",
+              "block_id": "core/row",
+              "props": { "columns": 1, "gap": 24 },
+              "children": [
+                {
+                  "id": "sched-tabs-col",
+                  "block_id": "core/column",
+                  "props": { "span": 12 },
+                  "children": [
+                    {
+                      "id": "sched-tabs",
+                      "block_id": "core/tabs",
+                      "props": { "default_tab": 0 },
+                      "children": [
+                        {
+                          "id": "sched-tab-day1",
+                          "block_id": "core/tab-panel",
+                          "props": { "title": "Day 01 — Dec 18" },
+                          "children": [
+                            {
+                              "id": "sched-list-day1",
+                              "block_id": "shift-summit/session-list",
+                              "props": {
+                                "day_slug": "day-1",
+                                "limit": 24,
+                                "show_track_filter": true,
+                                "show_avatars": true
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "sched-tab-day2",
+                          "block_id": "core/tab-panel",
+                          "props": { "title": "Day 02 — Dec 19" },
+                          "children": [
+                            {
+                              "id": "sched-list-day2",
+                              "block_id": "shift-summit/session-list",
+                              "props": {
+                                "day_slug": "day-2",
+                                "limit": 24,
+                                "show_track_filter": true,
+                                "show_avatars": true
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "sched-tab-ws",
+                          "block_id": "core/tab-panel",
+                          "props": { "title": "Hands-On Workshops" },
+                          "children": [
+                            {
+                              "id": "sched-list-ws",
+                              "block_id": "shift-summit/session-list",
+                              "props": {
+                                "day_slug": "workshops",
+                                "limit": 24,
+                                "show_track_filter": true,
+                                "show_avatars": true
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sched-spot-sec",
+          "block_id": "core/section",
+          "props": {
+            "tag": "section",
+            "content_width": "boxed",
+            "padding": { "top": 12, "right": 0, "bottom": 72, "left": 0 }
+          },
+          "meta": { "class_name": "shift-container" },
+          "children": [
+            {
+              "id": "sched-spot-row",
+              "block_id": "core/row",
+              "props": { "columns": 1, "gap": 24 },
+              "children": [
+                {
+                  "id": "sched-spot-col",
+                  "block_id": "core/column",
+                  "props": { "span": 12 },
+                  "children": [
+                    {
+                      "id": "sched-spot-card",
+                      "block_id": "shift-summit/schedule-spotlight",
+                      "props": {
+                        "badge": "KEYNOTE SPOTLIGHT · MAIN HALL",
+                        "time_label": "10:45 – 11:35 SGT · DAY 01",
+                        "track_label": "Resilient Systems",
+                        "title": "10:45 · Design Tokens as Living Compilers",
+                        "speaker_slug": "henrik-lindqvist"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "content_type": "page",
+      "slug": "register",
+      "title": "Venue, FAQ & Pass Inquiry",
+      "excerpt": "Compare Individual, Team (3+), and Student Stipend passes, review Marina Art Hall transit & FAQ, and submit a conference pass inquiry.",
+      "page_layout_key": "full_width",
+      "status": "published",
+      "builder_blocks": [
+        {
+          "id": "reg-head-sec",
+          "block_id": "core/section",
+          "props": {
+            "tag": "section",
+            "content_width": "boxed",
+            "padding": { "top": 56, "right": 0, "bottom": 24, "left": 0 }
+          },
+          "meta": { "class_name": "shift-container" },
+          "children": [
+            {
+              "id": "reg-head-row",
+              "block_id": "core/row",
+              "props": { "columns": 1, "gap": 16 },
+              "children": [
+                {
+                  "id": "reg-head-col",
+                  "block_id": "core/column",
+                  "props": { "span": 12 },
+                  "children": [
+                    {
+                      "id": "reg-h1",
+                      "block_id": "core/heading",
+                      "props": { "level": "h1", "text": "PASS INQUIRY & VENUE", "size": "5xl" }
+                    },
+                    {
+                      "id": "reg-intro",
+                      "block_id": "core/text",
+                      "props": { "content": "<p>Choose a pass tier below to prefill your seat inquiry, or inspect Marina Art Hall access, accessibility services, and team invoicing FAQ.</p>" }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "reg-tiers-sec",
+          "block_id": "core/section",
+          "props": {
+            "tag": "section",
+            "content_width": "boxed",
+            "padding": { "top": 12, "right": 0, "bottom": 56, "left": 0 }
+          },
+          "meta": { "class_name": "shift-container" },
+          "children": [
+            {
+              "id": "reg-tiers-row",
+              "block_id": "core/row",
+              "props": { "columns": 3, "stack_below": "md", "gap": 24 },
+              "children": [
+                {
+                  "id": "reg-tier-1-col",
+                  "block_id": "core/column",
+                  "props": { "span": 4 },
+                  "children": [
+                    {
+                      "id": "reg-tier-1",
+                      "block_id": "core/pricing-card",
+                      "props": {
+                        "name": "Individual Pass",
+                        "price": "$490",
+                        "period": "USD · 2 DAYS",
+                        "description": "Full two-day admission to all keynotes, track talks, barista coffee, lunches, and talk recordings.",
+                        "badge": "INDIVIDUAL",
+                        "featured": false,
+                        "tone": "muted",
+                        "features": [
+                          { "text": "All 3 tracks across Dec 18–19", "included": true },
+                          { "text": "Opening night reception entry", "included": true },
+                          { "text": "High-resolution video archive", "included": true },
+                          { "text": "Consolidated multi-seat billing", "included": false }
+                        ],
+                        "cta": {
+                          "url": "#register-form",
+                          "label": "Select Individual $490",
+                          "new_tab": false,
+                          "nofollow": false
+                        },
+                        "cta_variant": "outline"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "reg-tier-2-col",
+                  "block_id": "core/column",
+                  "props": { "span": 4 },
+                  "children": [
+                    {
+                      "id": "reg-tier-2",
+                      "block_id": "core/pricing-card",
+                      "props": {
+                        "name": "Team (3+ Passes)",
+                        "price": "$390",
+                        "period": "USD / PASS",
+                        "description": "Built for design systems and AI engineering groups attending together on a single company invoice.",
+                        "badge": "TEAM RATE",
+                        "featured": true,
+                        "tone": "contrast",
+                        "features": [
+                          { "text": "3+ full two-day conference passes", "included": true },
+                          { "text": "Consolidated corporate invoicing", "included": true },
+                          { "text": "Priority workshop lab seating", "included": true },
+                          { "text": "Free badge reassignment up to 72h prior", "included": true }
+                        ],
+                        "cta": {
+                          "url": "#register-form",
+                          "label": "Select Team (3+) $390",
+                          "new_tab": false,
+                          "nofollow": false
+                        },
+                        "cta_variant": "primary"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "reg-tier-3-col",
+                  "block_id": "core/column",
+                  "props": { "span": 4 },
+                  "children": [
+                    {
+                      "id": "reg-tier-3",
+                      "block_id": "core/pricing-card",
+                      "props": {
+                        "name": "Student Stipend",
+                        "price": "$120",
+                        "period": "USD · VERIFIED",
+                        "description": "Subsidized two-day seats allocated for students, educators, and independent builders.",
+                        "badge": "STIPEND",
+                        "featured": false,
+                        "tone": "muted",
+                        "features": [
+                          { "text": "All 3 tracks across Dec 18–19", "included": true },
+                          { "text": "Mentorship & portfolio office hours", "included": true },
+                          { "text": "High-resolution video archive", "included": true },
+                          { "text": "Requires valid institutional or OSS proof", "included": true }
+                        ],
+                        "cta": {
+                          "url": "#register-form",
+                          "label": "Apply for Stipend $120",
+                          "new_tab": false,
+                          "nofollow": false
+                        },
+                        "cta_variant": "outline"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "reg-form-sec",
+          "block_id": "core/section",
+          "props": {
+            "tag": "section",
+            "content_width": "boxed",
+            "padding": { "top": 24, "right": 0, "bottom": 64, "left": 0 }
+          },
+          "meta": { "class_name": "shift-container", "html_id": "register-form" },
+          "children": [
+            {
+              "id": "reg-form-row",
+              "block_id": "core/row",
+              "props": { "columns": 2, "stack_below": "md", "gap": 32 },
+              "children": [
+                {
+                  "id": "reg-form-col-l",
+                  "block_id": "core/column",
+                  "props": { "span": 5 },
+                  "children": [
+                    {
+                      "id": "reg-form-h2",
+                      "block_id": "core/heading",
+                      "props": { "level": "h2", "text": "REQUEST YOUR PASSES", "size": "3xl" }
+                    },
+                    {
+                      "id": "reg-form-p",
+                      "block_id": "core/text",
+                      "props": { "content": "<p>SHIFT Summit processes seat reservations directly through our Singapore conference operations desk rather than an unverified cart flow. Submit your preferred pass tier and team count to receive availability confirmation and invoicing instructions within two business days.</p>" }
+                    }
+                  ]
+                },
+                {
+                  "id": "reg-form-col-r",
+                  "block_id": "core/column",
+                  "props": { "span": 7 },
+                  "children": [
+                    {
+                      "id": "reg-pass-form",
+                      "block_id": "core/contact-form",
+                      "props": {
+                        "form_id": "$form:pass-inquiry",
+                        "submit_label": "Submit Pass Inquiry"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "reg-venue-sec",
+          "block_id": "core/section",
+          "props": {
+            "tag": "section",
+            "content_width": "boxed",
+            "padding": { "top": 24, "right": 0, "bottom": 72, "left": 0 }
+          },
+          "meta": { "class_name": "shift-container", "html_id": "venue-faq" },
+          "children": [
+            {
+              "id": "reg-venue-row",
+              "block_id": "core/row",
+              "props": { "columns": 2, "stack_below": "md", "gap": 32 },
+              "children": [
+                {
+                  "id": "reg-venue-col-l",
+                  "block_id": "core/column",
+                  "props": { "span": 5 },
+                  "children": [
+                    {
+                      "id": "reg-venue-card",
+                      "block_id": "shift-summit/venue-card",
+                      "props": {
+                        "eyebrow": "SINGAPORE VENUE",
+                        "venue_title": "MARINA ART HALL",
+                        "address": "18 Bayfront Way, Singapore 018956",
+                        "transit_title": "MRT ACCESS",
+                        "transit_detail": "Bayfront MRT Exit C (Circle & Downtown Lines), 3-minute walk",
+                        "secondary_title": "ACCESSIBILITY",
+                        "secondary_detail": "Step-free access across all levels, live human captioning, and quiet room on Level 2.",
+                        "photo": "$media:venue-marina-lotus"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "reg-venue-col-r",
+                  "block_id": "core/column",
+                  "props": { "span": 7 },
+                  "children": [
+                    {
+                      "id": "reg-faq-h2",
+                      "block_id": "core/heading",
+                      "props": { "level": "h2", "text": "VENUE & PASS FAQ", "size": "3xl" }
+                    },
+                    {
+                      "id": "reg-faq-acc",
+                      "block_id": "core/accordion",
+                      "props": { "allow_multiple": false },
+                      "children": [
+                        {
+                          "id": "reg-faq-1",
+                          "block_id": "core/accordion-item",
+                          "props": { "title": "What is included with every SHIFT Summit pass?", "open_by_default": true },
+                          "children": [
+                            {
+                              "id": "reg-faq-1-t",
+                              "block_id": "core/text",
+                              "props": { "content": "<p>Full two-day access to Main Auditorium, Harbor Hall B, and Studio Lab C sessions, specialty espresso bars, catered lunches, opening reception, and talk recordings within 48 hours.</p>" }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "reg-faq-2",
+                          "block_id": "core/accordion-item",
+                          "props": { "title": "How do Team (3+) bookings and invoicing work?", "open_by_default": false },
+                          "children": [
+                            {
+                              "id": "reg-faq-2-t",
+                              "block_id": "core/text",
+                              "props": { "content": "<p>Select Team 3+ $390 and your seat count in the inquiry form above. Our operations team issues a single consolidated PDF invoice payable by wire transfer or corporate card.</p>" }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "reg-faq-3",
+                          "block_id": "core/accordion-item",
+                          "props": { "title": "Who qualifies for the Student & Independent Stipend?", "open_by_default": false },
+                          "children": [
+                            {
+                              "id": "reg-faq-3-t",
+                              "block_id": "core/text",
+                              "props": { "content": "<p>Full-time university students, educators, and solo open-source contributors qualify for subsidized $120 seats while allocations remain open.</p>" }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "reg-faq-4",
+                          "block_id": "core/accordion-item",
+                          "props": { "title": "Can I pitch a 5-minute lightning talk?", "open_by_default": false },
+                          "children": [
+                            {
+                              "id": "reg-faq-4-t",
+                              "block_id": "core/text",
+                              "props": { "content": "<p>Yes! Include your 5-minute live demo title and topic in the Notes field when submitting your inquiry and our program desk will follow up directly.</p>" }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "reg-faq-5",
+                          "block_id": "core/accordion-item",
+                          "props": { "title": "What accessibility accommodations are provided?", "open_by_default": false },
+                          "children": [
+                            {
+                              "id": "reg-faq-5-t",
+                              "block_id": "core/text",
+                              "props": { "content": "<p>Marina Art Hall provides step-free access to every stage and dining terrace, live human captioning on large screens, reserved front seating, and a quiet room on Level 2.</p>" }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "reg-faq-6",
+                          "block_id": "core/accordion-item",
+                          "props": { "title": "How do I reach Marina Art Hall by MRT?", "open_by_default": false },
+                          "children": [
+                            {
+                              "id": "reg-faq-6-t",
+                              "block_id": "core/text",
+                              "props": { "content": "<p>Take the Circle Line or Downtown Line to Bayfront MRT and follow Exit C toward Bayfront Way for a covered three-minute walk to badge pickup.</p>" }
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "menus": [
+    {
+      "key": "primary",
+      "title": "Primary Navigation",
+      "slot": "primary",
+      "items": [
+        { "label": "Speakers", "url": "/speakers" },
+        { "label": "Schedule", "url": "/schedule" },
+        { "label": "Tracks", "url": "/tracks/interface-craft" },
+        { "label": "Venue & FAQ", "url": "/register#venue-faq" }
+      ]
+    }
+  ],
+  "reading": {
+    "home_page_slug": "home"
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "schema_version": 1,
+  "title": "Pass Tiers Pricing Grid",
+  "category": "pricing",
+  "description": "Three pass tier columns for individual, team 3+, and student stipend seats.",
+  "blocks": [
+    {
+      "id": "pat-tiers-sec",
+      "block_id": "core/section",
+      "props": {
+        "tag": "section",
+        "content_width": "boxed",
+        "padding": { "top": 56, "right": 0, "bottom": 56, "left": 0 }
+      },
+      "meta": { "class_name": "shift-container" },
+      "children": [
+        {
+          "id": "pat-tiers-head-row",
+          "block_id": "core/row",
+          "props": { "columns": 1, "gap": 12 },
+          "children": [
+            {
+              "id": "pat-tiers-head-col",
+              "block_id": "core/column",
+              "props": { "span": 12 },
+              "children": [
+                {
+                  "id": "pat-tiers-heading",
+                  "block_id": "core/heading",
+                  "props": {
+                    "level": "h2",
+                    "text": "SUMMIT PASS TIERS",
+                    "size": "4xl"
+                  }
+                },
+                {
+                  "id": "pat-tiers-intro",
+                  "block_id": "core/text",
+                  "props": {
+                    "content": "<p>Select your preferred tier below and submit a pass reservation inquiry. Confirmed invoices are issued directly by our Singapore conference desk.</p>"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pat-tiers-grid-row",
+          "block_id": "core/row",
+          "props": { "columns": 3, "gap": 24 },
+          "children": [
+            {
+              "id": "pat-tier-col-1",
+              "block_id": "core/column",
+              "props": { "span": 4 },
+              "meta": { "class_name": "od-pricing-card" },
+              "children": [
+                {
+                  "id": "pat-tier-1-title",
+                  "block_id": "core/heading",
+                  "props": { "level": "h3", "text": "INDIVIDUAL — $490", "size": "xl" }
+                },
+                {
+                  "id": "pat-tier-1-body",
+                  "block_id": "core/text",
+                  "props": {
+                    "content": "<p>Full 2-day entry to all 3 conference tracks, keynotes, barista coffee &amp; lunch catering, reception, and 48-hour talk recordings.</p>"
+                  }
+                },
+                {
+                  "id": "pat-tier-1-cta",
+                  "block_id": "core/button",
+                  "props": {
+                    "cta": { "label": "Request Individual Pass", "url": "/register#register-form", "new_tab": false, "nofollow": false },
+                    "variant": "outline",
+                    "size": "md"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "pat-tier-col-2",
+              "block_id": "core/column",
+              "props": { "span": 4 },
+              "meta": { "class_name": "od-pricing-card od-pricing-featured" },
+              "children": [
+                {
+                  "id": "pat-tier-2-title",
+                  "block_id": "core/heading",
+                  "props": { "level": "h3", "text": "TEAM (3+) — $390 / PASS", "size": "xl" }
+                },
+                {
+                  "id": "pat-tier-2-body",
+                  "block_id": "core/text",
+                  "props": {
+                    "content": "<p>Built for product design, systems, and AI engineering teams attending together on one consolidated corporate invoice with free badge transfers.</p>"
+                  }
+                },
+                {
+                  "id": "pat-tier-2-cta",
+                  "block_id": "core/button",
+                  "props": {
+                    "cta": { "label": "Request Team Passes", "url": "/register#register-form", "new_tab": false, "nofollow": false },
+                    "variant": "primary",
+                    "size": "md"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "pat-tier-col-3",
+              "block_id": "core/column",
+              "props": { "span": 4 },
+              "meta": { "class_name": "od-pricing-card" },
+              "children": [
+                {
+                  "id": "pat-tier-3-title",
+                  "block_id": "core/heading",
+                  "props": { "level": "h3", "text": "STUDENT STIPEND — $120", "size": "xl" }
+                },
+                {
+                  "id": "pat-tier-3-body",
+                  "block_id": "core/text",
+                  "props": {
+                    "content": "<p>Subsidized two-day seats allocated for students, educators, and independent builders with portfolio &amp; mentoring access.</p>"
+                  }
+                },
+                {
+                  "id": "pat-tier-3-cta",
+                  "block_id": "core/button",
+                  "props": {
+                    "cta": { "label": "Apply for Stipend Pass", "url": "/register#register-form", "new_tab": false, "nofollow": false },
+                    "variant": "outline",
+                    "size": "md"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

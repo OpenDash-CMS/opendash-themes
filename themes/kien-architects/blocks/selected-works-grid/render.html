@@ -1,0 +1,85 @@
+{% set sec_eyebrow = eyebrow | default("Selected Works", true) %}
+{% set sec_heading = heading | default("Architectural Monographs", true) %}
+{% set all_label = view_all_label | default("View All Projects", true) %}
+{% set all_url = view_all_url | default("/projects", true) %}
+{% set should_skip = skip_first is not defined or skip_first %}
+
+{% set raw_projects = od_query(type="project", sort="menu_order_asc", limit=6) %}
+{% set grid_projects = [] %}
+{% if raw_projects and raw_projects | length > 0 %}
+  {% if should_skip and raw_projects | length > 1 %}
+    {% set grid_projects = raw_projects[1:6] %}
+  {% else %}
+    {% set grid_projects = raw_projects[0:5] %}
+  {% endif %}
+{% endif %}
+
+<section class="py-16 md:py-24 bg-surface border-t border-border">
+  <div class="kien-container">
+    <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-8 mb-12 border-b border-border">
+      <div>
+        {% if sec_eyebrow %}
+        <p class="kien-eyebrow mb-2">{{ sec_eyebrow }}</p>
+        {% endif %}
+        <h2 class="kien-heading text-3xl md:text-4xl">{{ sec_heading }}</h2>
+      </div>
+      {% if all_label and all_url %}
+      <a href="{{ all_url }}" class="inline-flex items-center min-h-[44px] text-xs uppercase tracking-[0.16em] text-ink border-b border-primary pb-1 hover:text-accent hover:border-accent transition-colors no-underline self-start sm:self-auto">
+        {{ all_label }}
+      </a>
+      {% endif %}
+    </div>
+
+    {% if grid_projects and grid_projects | length > 0 %}
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-x-8 gap-y-14 items-start">
+        {% for item in grid_projects %}
+          {% set idx = loop.index0 %}
+          {% if idx == 0 %}
+            {% set col_cls = "lg:col-span-8" %}
+            {% set ratio_cls = "aspect-[16/10]" %}
+            {% set sizes_attr = "(max-width: 1024px) 100vw, 66vw" %}
+          {% elif idx == 1 %}
+            {% set col_cls = "lg:col-span-4" %}
+            {% set ratio_cls = "aspect-[4/5]" %}
+            {% set sizes_attr = "(max-width: 1024px) 100vw, 33vw" %}
+          {% elif idx == 2 %}
+            {% set col_cls = "lg:col-span-4" %}
+            {% set ratio_cls = "aspect-[4/5]" %}
+            {% set sizes_attr = "(max-width: 1024px) 100vw, 33vw" %}
+          {% elif idx == 3 %}
+            {% set col_cls = "lg:col-span-8" %}
+            {% set ratio_cls = "aspect-[16/10]" %}
+            {% set sizes_attr = "(max-width: 1024px) 100vw, 66vw" %}
+          {% else %}
+            {% set col_cls = "lg:col-span-8 lg:col-start-3" %}
+            {% set ratio_cls = "aspect-[16/9]" %}
+            {% set sizes_attr = "(max-width: 1024px) 100vw, 66vw" %}
+          {% endif %}
+          <article class="{{ col_cls }} flex flex-col">
+            <a href="{{ item.url }}" class="block overflow-hidden rounded-[var(--od-radius-card,4px)] bg-surface-alt border border-border {{ ratio_cls }} mb-4">
+              {% set card_media = item.cover_media or item.cover_url %}
+              {% if card_media %}
+              {{ od_image(card_media, alt=item.title, class="kien-cover-img transition-transform duration-700 hover:scale-[1.02]", picture_class="kien-picture", sizes=sizes_attr, loading="eager") }}
+              {% endif %}
+            </a>
+            <div class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
+              <h3 class="kien-heading text-2xl md:text-[1.75rem] leading-snug">
+                <a href="{{ item.url }}" class="no-underline hover:text-accent transition-colors">{{ item.title }}</a>
+              </h3>
+              {% if item.terms and item.terms.project_type and item.terms.project_type | length > 0 %}
+              <span class="kien-typology-tag">{{ item.terms.project_type[0].name }}</span>
+              {% endif %}
+            </div>
+            <p class="text-sm text-muted mt-1">
+              {% if item.fields and item.fields.location %}{{ item.fields.location }}{% endif %}{% if item.fields and item.fields.location and item.fields.year %} · {% endif %}{% if item.fields and item.fields.year %}{{ item.fields.year }}{% endif %}
+            </p>
+          </article>
+        {% endfor %}
+      </div>
+    {% else %}
+      <div class="border border-border bg-surface-card rounded-[var(--od-radius-card,4px)] p-10 text-center max-w-2xl mx-auto">
+        <p class="text-sm text-muted leading-relaxed">Projects added to the studio archive will populate this asymmetrical monograph grid automatically.</p>
+      </div>
+    {% endif %}
+  </div>
+</section>

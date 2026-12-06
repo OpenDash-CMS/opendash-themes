@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "id": "ember-hearth/dining-room-card",
+  "title": "Dining Room Location Card",
+  "category": "content",
+  "icon": "map-pin",
+  "render": "render.html",
+  "allowed_contexts": ["*", "!loop_item"],
+  "fields": [
+    {
+      "type": "text",
+      "key": "badge",
+      "label": "Atmosphere Badge",
+      "max_chars": 40,
+      "default": "HERITAGE COURTYARD"
+    },
+    {
+      "type": "media",
+      "key": "image",
+      "label": "Location Photograph",
+      "media_kind": "image"
+    },
+    {
+      "type": "text",
+      "key": "title",
+      "label": "Dining Room Name",
+      "required": true,
+      "max_chars": 80,
+      "default": "District 1 Courtyard"
+    },
+    {
+      "type": "textarea",
+      "key": "summary",
+      "label": "Description",
+      "max_chars": 320,
+      "default": "Tucked behind a quiet heritage alleyway, our original dining room centers around an open-air brick courtyard and our cast-iron roasting hearth."
+    },
+    {
+      "type": "text",
+      "key": "address",
+      "label": "Street Address",
+      "max_chars": 120,
+      "default": "42 Ly Tu Trong, Ben Nghe Ward, District 1"
+    },
+    {
+      "type": "text",
+      "key": "city",
+      "label": "City",
+      "max_chars": 80,
+      "default": "Ho Chi Minh City"
+    },
+    {
+      "type": "text",
+      "key": "morning_hours",
+      "label": "Morning Hours",
+      "max_chars": 80,
+      "default": "07:30–14:30"
+    },
+    {
+      "type": "text",
+      "key": "dinner_hours",
+      "label": "Dinner Hours",
+      "max_chars": 80,
+      "default": "17:30–22:30"
+    },
+    {
+      "type": "text",
+      "key": "phone",
+      "label": "Telephone",
+      "max_chars": 40,
+      "default": "+84 28 3822 4910"
+    },
+    {
+      "type": "textarea",
+      "key": "parking_note",
+      "label": "Transit & Parking",
+      "max_chars": 240,
+      "default": "Motorbike valet at the alley entrance. Car drop-off on Ly Tu Trong; underground parking available 150m away."
+    },
+    {
+      "type": "text",
+      "key": "capacity",
+      "label": "Seating Capacity",
+      "max_chars": 80,
+      "default": "48 Seats · Courtyard & Hearth Bar"
+    },
+    {
+      "type": "text",
+      "key": "room_value",
+      "label": "Reservation Form Option Match",
+      "max_chars": 80,
+      "default": "District 1 Courtyard"
+    },
+    {
+      "type": "text",
+      "key": "cta_label",
+      "label": "Action Button Label",
+      "max_chars": 48,
+      "default": "Request a Table"
+    }
+  ]
+}

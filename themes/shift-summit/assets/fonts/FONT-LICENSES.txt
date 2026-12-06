@@ -1,0 +1,14 @@
+Barlow Condensed, Be Vietnam Pro, and Space Mono
+License: SIL Open Font License, Version 1.1 (OFL-1.1)
+
+1. Barlow Condensed
+   License: SIL Open Font License, Version 1.1 (OFL-1.1)
+   Self-hosted .woff2 subsets (vietnamese, latin-ext, latin; weights 500, 600, 700, 800) packaged locally.
+
+2. Be Vietnam Pro
+   License: SIL Open Font License, Version 1.1 (OFL-1.1)
+   Self-hosted .woff2 subsets (vietnamese, latin-ext, latin; weights 400, 400-italic, 500, 600, 700) packaged locally.
+
+3. Space Mono
+   License: SIL Open Font License, Version 1.1 (OFL-1.1)
+   Self-hosted .woff2 subsets (vietnamese, latin-ext, latin; weights 400, 700) packaged locally.

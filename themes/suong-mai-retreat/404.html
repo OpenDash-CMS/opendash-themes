@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="{{ locale.language_tag }}" dir="{{ locale.direction }}" data-theme-locale="{{ locale.code }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  {{ od_head() }}
+  {% include "partials/head-tailwind.html" %}
+</head>
+<body class="bg-surface text-on-surface font-body font-light antialiased">
+  {{ od_part("header") }}
+  <main id="main-content" class="smr-main smr-container py-16 md:py-24">
+    <!-- od:layout {"key":"main"} -->
+    <!-- od:core/section {"id":"section-404","props":{"tag":"section","content_width":"narrow","padding":{"top":0,"right":0,"bottom":0,"left":0}}} -->
+    <!-- od:core/row {"id":"row-404","props":{"columns":1,"gap":20}} -->
+    <!-- od:core/column {"id":"column-404","props":{"span":12,"text_align":"center"}} -->
+    <!-- od:core/text {"id":"eyebrow-404","props":{"content":"<p class=\"smr-eyebrow\">SANCTUARY PATH NOT FOUND</p>","align":"center","font_size":"sm"}} /-->
+    <!-- od:core/heading {"id":"heading-404","props":{"level":"h1","text":"404 — Beyond the pine trail","size":"4xl","weight":"normal","align":"center"}} /-->
+    <!-- od:core/text {"id":"text-404","props":{"content":"<p>The page or villa residence you requested could not be found. Search the sanctuary or return to our residences and rituals.</p>","font_size":"lg","tone":"muted","align":"center"}} /-->
+    <!-- od:core/search-form {"id":"search-404","props":{"submit_label":"Search","show_type_filter":false,"placeholder":"Search villas, experiences, or notes..."}} /-->
+    <!-- od:core/stack {"id":"stack-404-links","props":{"direction":"row","gap":12,"justify":"center","align":"center"}} -->
+    <!-- od:core/button {"id":"btn-404-home","props":{"cta":{"url":"/","label":"Return Home","new_tab":false,"nofollow":false},"variant":"primary"}} /-->
+    <!-- od:core/button {"id":"btn-404-villas","props":{"cta":{"url":"/villas","label":"Villas & Suites","new_tab":false,"nofollow":false},"variant":"outline"}} /-->
+    <!-- od:core/button {"id":"btn-404-experiences","props":{"cta":{"url":"/experiences","label":"Experiences","new_tab":false,"nofollow":false},"variant":"outline"}} /-->
+    <!-- /od:core/stack -->
+    <!-- /od:core/column -->
+    <!-- /od:core/row -->
+    <!-- /od:core/section -->
+    <!-- /od:layout -->
+  </main>
+  {{ od_part("footer") }}
+  {{ od_footer() }}
+</body>
+</html>

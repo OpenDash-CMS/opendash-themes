@@ -1,0 +1,18 @@
+<search class="od-search-box">
+  <form method="get" action="{{ locale.search_url | default('/', true) }}" class="od-search-form" role="search">
+    <input
+      type="search"
+      name="s"
+      value="{{ search.query | default('', true) }}"
+      placeholder="{{ placeholder | default('Search articles...', true) }}"
+      aria-label="{{ __('Search articles', 'the-meridian') }}"
+      maxlength="200"
+      autocorrect="off"
+      autocapitalize="none"
+      spellcheck="false"
+    />
+    <button type="submit" aria-label="{{ __('Submit search', 'the-meridian') }}">
+      {{ submit_label | default("Go", true) }}
+    </button>
+  </form>
+</search>

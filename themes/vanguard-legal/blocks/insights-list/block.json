@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "id": "vanguard-legal/insights-list",
+  "title": "Legal Insights Editorial List",
+  "category": "content",
+  "icon": "file-text",
+  "render": "render.html",
+  "allowed_contexts": ["*", "!loop_item"],
+  "fields": [
+    {
+      "type": "text",
+      "key": "eyebrow",
+      "label": "Eyebrow",
+      "max_chars": 64,
+      "default": "PUBLICATIONS"
+    },
+    {
+      "type": "text",
+      "key": "heading",
+      "label": "Section Heading",
+      "max_chars": 160,
+      "default": "Legal Insights & Regulatory Briefings"
+    },
+    {
+      "type": "number",
+      "key": "limit",
+      "label": "Briefings Count",
+      "min": 1,
+      "max": 6,
+      "default": 3
+    }
+  ]
+}

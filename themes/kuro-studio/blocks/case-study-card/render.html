@@ -1,0 +1,26 @@
+{% set _show_excerpt = show_excerpt if show_excerpt is defined else true %}
+<article class="kuro-project-card min-w-0">
+  <a href="{{ entry.url }}" class="block no-underline group focus:outline-none">
+    <div class="kuro-card-media aspect-[4/3] w-full mb-5">
+      {% if entry.featured_image %}
+        {{ od_image(entry.featured_image, class="w-full h-full object-cover kuro-img-editorial", loading="eager", sizes="(min-width: 768px) 46vw, 100vw") }}
+      {% else %}
+        <div class="w-full h-full flex items-center justify-center bg-[#141619] p-8">
+          <span class="font-mono text-xs uppercase tracking-[0.18em] text-[#9A968E]">Project Case Study</span>
+        </div>
+      {% endif %}
+    </div>
+    <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+      <span class="font-mono text-xs uppercase tracking-[0.16em] text-[#FF4D1C]">
+        {% if entry.all_terms and (entry.all_terms | length > 0) %}{{ entry.all_terms[0].name }}{% else %}Case Study{% endif %}
+      </span>
+      {% if entry.fields and entry.fields.year %}
+      <span class="font-mono text-xs uppercase tracking-[0.14em] text-[#9A968E]">{{ entry.fields.year }}</span>
+      {% endif %}
+    </div>
+    <h2 class="kuro-display text-2xl sm:text-3xl text-[#F5F3EE] group-hover:text-[#FF4D1C] transition-colors mb-2">{{ entry.title }}</h2>
+    {% if _show_excerpt and entry.excerpt %}
+    <p class="text-sm sm:text-base text-[#9A968E] leading-relaxed m-0">{{ entry.excerpt }}</p>
+    {% endif %}
+  </a>
+</article>

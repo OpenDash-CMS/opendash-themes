@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "id": "vanguard-legal/editorial-hero",
+  "title": "Editorial Corporate Hero",
+  "category": "marketing",
+  "icon": "layout",
+  "render": "render.html",
+  "allowed_contexts": ["*", "!loop_item"],
+  "fields": [
+    {
+      "type": "text",
+      "key": "eyebrow",
+      "label": "Eyebrow",
+      "max_chars": 80,
+      "default": "CROSS-BORDER CORPORATE COUNSEL"
+    },
+    {
+      "type": "text",
+      "key": "headline",
+      "label": "Headline",
+      "max_chars": 200,
+      "default": "Clear counsel for complex transactions and regional expansion."
+    },
+    {
+      "type": "textarea",
+      "key": "lead",
+      "label": "Lead Summary",
+      "max_chars": 500,
+      "default": "Vanguard Legal is an independent corporate law and strategic advisory firm guiding technology enterprises, industrial groups, and institutional investors across Southeast Asia."
+    },
+    {
+      "type": "link",
+      "key": "primary_cta",
+      "label": "Primary Button",
+      "default": {
+        "url": "/practices",
+        "label": "Explore Practice Areas",
+        "new_tab": false,
+        "nofollow": false
+      }
+    },
+    {
+      "type": "link",
+      "key": "secondary_cta",
+      "label": "Secondary Button",
+      "default": {
+        "url": "/contact",
+        "label": "Our Regional Footprint",
+        "new_tab": false,
+        "nofollow": false
+      }
+    },
+    {
+      "type": "media",
+      "key": "hero_image",
+      "label": "Hero Architectural Photograph",
+      "media_kind": "image"
+    },
+    {
+      "type": "text",
+      "key": "hero_image_alt",
+      "label": "Hero Image Alt Text",
+      "max_chars": 200,
+      "default": "Modern glass-and-stone corporate law boardroom and library in soft natural daylight"
+    }
+  ]
+}
