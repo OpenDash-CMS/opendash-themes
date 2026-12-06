@@ -1,0 +1,38 @@
+# Build and packaging outputs
+/dist/
+
+# Temporary workspace, Stitch raw exports, and QA outputs
+/tmp/
+/.tmp/
+/runtime/
+/screenshots/
+/qa-artifacts/
+/.stitch-cache/
+
+# Local SQLite databases and logs
+*.sqlite
+*.sqlite-*
+*.db
+*.log
+
+# Python and Node caches
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+node_modules/
+
+# Secrets and local environment files
+.env
+.env.*
+!.env.example
+*.local
+*.pem
+*.key
+
+# OS and IDE files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
