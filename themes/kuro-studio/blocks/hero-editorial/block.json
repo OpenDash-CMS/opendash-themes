@@ -45,7 +45,7 @@
       "key": "secondary_url",
       "type": "url",
       "label": "Secondary Link URL",
-      "default": "/practice#project-brief"
+      "default": "/studio#project-brief"
     },
     {
       "key": "image",

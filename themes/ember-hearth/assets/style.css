@@ -894,6 +894,42 @@ dialog[data-od-menu-drawer="1"] ul a:hover {
   color: var(--eh-primary-text);
 }
 
+.od-archive-filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 1.5rem;
+}
+
+.od-archive-filters .od-filter-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  min-width: 44px;
+  padding: 8px 18px;
+  border-radius: var(--eh-radius);
+  border: 1px solid var(--eh-border);
+  background-color: var(--eh-surface-container);
+  color: var(--eh-muted);
+  font-size: 0.875rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: all 0.18s ease;
+}
+
+.od-archive-filters .od-filter-pill:hover {
+  color: var(--eh-primary);
+  border-color: var(--eh-primary);
+}
+
+.od-archive-filters .od-filter-pill[aria-current="page"] {
+  background-color: var(--eh-primary);
+  border-color: var(--eh-primary);
+  color: var(--eh-primary-text);
+}
+
 .eh-menu-section {
   border: 1px solid var(--eh-border);
   border-radius: var(--eh-radius);

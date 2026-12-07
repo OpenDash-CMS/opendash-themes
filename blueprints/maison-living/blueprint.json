@@ -3,7 +3,9 @@
   "site": {
     "title": "Maison Living",
     "tagline": "Architectural Homes & Curated Living",
-    "timezone": "Asia/Ho_Chi_Minh"
+    "timezone": "Asia/Ho_Chi_Minh",
+    "content_language": "en",
+    "cms_locale": "en"
   },
   "theme": {
     "activate": "folder:maison-living",
@@ -1241,7 +1243,8 @@
                       "block_id": "core/contact-form",
                       "props": {
                         "form_id": "$form:private-valuation",
-                        "submit_label": "Request Private Valuation"
+                        "submit_label": "Request Private Valuation",
+                        "select_placeholder": "Select preferred option"
                       }
                     }
                   ]

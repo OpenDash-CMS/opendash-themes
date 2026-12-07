@@ -3,7 +3,9 @@
   "site": {
     "title": "Vanguard Legal",
     "tagline": "Cross-Border Corporate Counsel & Strategic Advisory",
-    "timezone": "Asia/Ho_Chi_Minh"
+    "timezone": "Asia/Ho_Chi_Minh",
+    "content_language": "en",
+    "cms_locale": "en"
   },
   "theme": {
     "activate": "folder:vanguard-legal",
@@ -763,7 +765,8 @@
                       "block_id": "core/contact-form",
                       "props": {
                         "form_id": "$form:confidential-inquiry",
-                        "submit_label": "Submit Confidential Inquiry"
+                        "submit_label": "Submit Confidential Inquiry",
+                        "select_placeholder": "Select jurisdiction or practice"
                       }
                     }
                   ]

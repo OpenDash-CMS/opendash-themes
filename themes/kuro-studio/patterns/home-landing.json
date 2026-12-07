@@ -11,7 +11,7 @@
         "cta_label": "Explore Case Studies",
         "cta_url": "/work",
         "secondary_label": "Initiate a Brief",
-        "secondary_url": "/practice#project-brief"
+        "secondary_url": "/studio#project-brief"
       }
     },
     {
@@ -80,7 +80,7 @@
                       "block_id": "core/button",
                       "props": {
                         "link_source": "custom",
-                        "cta": { "url": "/practice", "label": "Explore Our Studio", "new_tab": false, "nofollow": false },
+                        "cta": { "url": "/studio", "label": "Explore Our Studio", "new_tab": false, "nofollow": false },
                         "variant": "outline",
                         "size": "md"
                       },
@@ -143,7 +143,7 @@
                   "block_id": "core/button",
                   "props": {
                     "link_source": "custom",
-                    "cta": { "url": "/practice#project-brief", "label": "Initiate a Project Brief", "new_tab": false, "nofollow": false },
+                    "cta": { "url": "/studio#project-brief", "label": "Initiate a Project Brief", "new_tab": false, "nofollow": false },
                     "icon": "arrow-right",
                     "icon_pos": "right",
                     "variant": "primary",

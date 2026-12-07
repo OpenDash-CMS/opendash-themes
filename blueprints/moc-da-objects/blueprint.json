@@ -3,7 +3,9 @@
   "site": {
     "title": "MOC & DA",
     "tagline": "Artisanal Solid Wood & Carved Stone Furniture",
-    "timezone": "Asia/Ho_Chi_Minh"
+    "timezone": "Asia/Ho_Chi_Minh",
+    "content_language": "en",
+    "cms_locale": "en"
   },
   "theme": {
     "activate": "folder:moc-da-objects",
@@ -1355,6 +1357,7 @@
                       "props": {
                         "form_id": "$form:showroom-appointment",
                         "submit_label": "Request Appointment",
+                        "select_placeholder": "Select client type",
                         "style": "default"
                       }
                     }

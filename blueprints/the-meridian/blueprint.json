@@ -3,7 +3,9 @@
   "site": {
     "title": "The Meridian",
     "tagline": "Independent Print & Digital Broadsheet covering Design, Cities, Systems, and Culture.",
-    "timezone": "UTC"
+    "timezone": "UTC",
+    "content_language": "en",
+    "cms_locale": "en"
   },
   "theme": {
     "activate": "folder:the-meridian",
@@ -993,6 +995,7 @@
                       "props": {
                         "form_id": "$form:pitch-newsroom",
                         "submit_label": "Submit Pitch",
+                        "select_placeholder": "Select editorial desk",
                         "style": "default"
                       }
                     }

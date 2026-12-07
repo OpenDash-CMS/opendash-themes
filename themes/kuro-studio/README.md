@@ -20,9 +20,9 @@ Dark neo-editorial creative and digital agency showcase theme (`kuro-studio`) wi
 
 ## Companion Blueprint Seed (`blueprints/kuro-studio/`)
 
-Sample media (`seed-media/img-01.webp`..`img-18.webp`), `project-brief` native `core/contact-form`, `work_category` & `category` terms, `home`/`practice`/`journal` pages, `8` project case studies, `8` journal essays, and `primary` navigation live separately in `blueprints/kuro-studio/blueprint.json`.
+Sample media (`seed-media/img-01.webp`..`img-18.webp`), `project-brief` native `core/contact-form`, `work_category` & `category` terms, `home`/`studio`/`journal` pages, `8` project case studies, `8` journal essays, and `primary` navigation live separately in `blueprints/kuro-studio/blueprint.json`.
 
-> Note: `/studio` is a reserved system prefix in OpenDash (`RESERVED_SYSTEM_ROOTS`), so the Practice & Project Brief page uses `/practice` (`#capabilities` and `#project-brief`).
+> Note: OpenDash serves the public `/studio` route natively (`#capabilities` and `#project-brief`) alongside `/admin/#/studio/...`, while archive filters on `/work` and `/posts` use `core/archive-loop` `show_taxonomy_filter`.
 
 ## Local Verification Summary
 

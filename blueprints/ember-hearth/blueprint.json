@@ -3,7 +3,9 @@
   "site": {
     "title": "Ember & Hearth",
     "tagline": "Bistro & Roastery",
-    "timezone": "Asia/Ho_Chi_Minh"
+    "timezone": "Asia/Ho_Chi_Minh",
+    "content_language": "en",
+    "cms_locale": "en"
   },
   "theme": {
     "activate": "folder:ember-hearth",
@@ -1057,6 +1059,7 @@
                       "props": {
                         "form_id": "$form:table-reservation",
                         "submit_label": "Request Table",
+                        "select_placeholder": "Select room, time, or party size",
                         "style": "default"
                       }
                     }
@@ -1802,6 +1805,7 @@
                       "props": {
                         "form_id": "$form:table-reservation",
                         "submit_label": "Submit Reservation Request",
+                        "select_placeholder": "Select room, time, or party size",
                         "style": "default"
                       }
                     },
