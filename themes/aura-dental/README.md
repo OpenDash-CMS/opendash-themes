@@ -21,7 +21,7 @@ Warm, daylight-minimalist Dental & Wellness Clinic showcase theme built for **Op
 - **Templates & Page Layouts:**
   - Root templates: `index.html`, `page.html`, `single.html`, `single-treatment.html`, `single-doctor.html`, `archive.html`, `archive-treatment.html`, `archive-doctor.html`, `taxonomy.html`, `taxonomy-treatment_category.html`, `search.html`, `404.html`.
   - Page layouts: `page-layouts/default.html`, `page-layouts/full-width.html`, `page-layouts/landing.html`.
-- **Custom Blocks (`blocks/`):** `header-brand`, `header-actions`, `footer-brand`, `treatment-card`, `doctor-card`, `treatment-hero`, `treatment-steps`, `treatment-specialists`, `treatment-filter-bar`, `insurance-banner`, `studio-locations`, `faq-sidebar`.
+- **Custom Blocks (`blocks/`):** `header-brand`, `header-actions`, `footer-brand`, `treatment-card`, `doctor-card`, `treatment-hero`, `treatment-steps`, `treatment-specialists`, `insurance-banner`, `studio-locations`, `faq-sidebar` (treatments & category filtering now uses built-in `core/archive-loop` `show_taxonomy_filter`).
 - **Patterns (`patterns/`):** `home_hero`, `clinic_locations_cta`, `first_visit_checklist`.
 
 ## Demo Blueprint (`blueprints/aura-dental/`)

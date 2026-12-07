@@ -3,7 +3,9 @@
   "site": {
     "title": "Kien Architects",
     "tagline": "Architecture shaped by daylight, local stone, and quiet proportion.",
-    "timezone": "Asia/Ho_Chi_Minh"
+    "timezone": "Asia/Ho_Chi_Minh",
+    "content_language": "en",
+    "cms_locale": "en"
   },
   "theme": {
     "activate": "folder:kien-architects",
@@ -1194,7 +1196,8 @@
               "block_id": "core/contact-form",
               "props": {
                 "form_id": "$form:commission-inquiry",
-                "submit_label": "Send Studio Inquiry"
+                "submit_label": "Send Studio Inquiry",
+                "select_placeholder": "Select commission typology"
               }
             }
           ]

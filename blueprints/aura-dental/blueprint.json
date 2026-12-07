@@ -3,7 +3,9 @@
   "site": {
     "title": "Aura Dental",
     "tagline": "Gentle, Transparent Preventive Dental Studio",
-    "timezone": "UTC"
+    "timezone": "UTC",
+    "content_language": "en",
+    "cms_locale": "en"
   },
   "theme": {
     "activate": "folder:aura-dental",
@@ -952,7 +954,7 @@
                       "children": [
                         { "id": "home-book-h3", "block_id": "core/heading", "props": { "level": "h3", "text": "Quick Appointment Request", "size": "xl", "weight": "bold" } },
                         { "id": "home-book-sub", "block_id": "core/text", "props": { "content": "<p>Share your preferred studio and we will confirm available times within 2 business hours.</p>", "font_size": "sm", "tone": "muted" } },
-                        { "id": "home-book-form", "block_id": "core/contact-form", "props": { "form_id": "$form:appointment-request", "submit_label": "Request Visit", "style": "compact" } }
+                        { "id": "home-book-form", "block_id": "core/contact-form", "props": { "form_id": "$form:appointment-request", "submit_label": "Request Visit", "select_placeholder": "Select clinic, treatment, or time", "style": "compact" } }
                       ]
                     }
                   ]
@@ -1084,7 +1086,7 @@
                       "children": [
                         { "id": "loc-form-h2", "block_id": "core/heading", "props": { "level": "h2", "text": "Request an Appointment", "size": "3xl", "weight": "bold" } },
                         { "id": "loc-form-sub", "block_id": "core/text", "props": { "content": "<p>Share your preferred studio and time window. Our care coordinator will confirm your visit within 2 business hours.</p>", "font_size": "base", "tone": "muted" } },
-                        { "id": "loc-form-el", "block_id": "core/contact-form", "props": { "form_id": "$form:appointment-request", "submit_label": "Send Appointment Request", "style": "default" } }
+                        { "id": "loc-form-el", "block_id": "core/contact-form", "props": { "form_id": "$form:appointment-request", "submit_label": "Send Appointment Request", "select_placeholder": "Select clinic, treatment, or time", "style": "default" } }
                       ]
                     }
                   ]

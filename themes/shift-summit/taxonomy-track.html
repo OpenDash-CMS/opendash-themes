@@ -31,15 +31,6 @@
         {% else %}
           <p class="font-body text-base md:text-lg text-[var(--od-token-color-muted)] max-w-2xl leading-relaxed m-0">{{ __("Browse speakers and conference sessions scheduled in this SHIFT Summit program track.", "shift-summit") }}</p>
         {% endif %}
-
-        {% set track_terms = od_terms("track", limit=12) %}
-        {% set current_slug = term.slug if term is defined and term.slug is defined else "" %}
-        <div class="flex flex-wrap items-center gap-3 pt-2" role="navigation" aria-label="{{ __('Switch program track', 'shift-summit') }}">
-          <a href="/speakers" class="shift-chip">{{ __("ALL SPEAKERS", "shift-summit") }}</a>
-          {% for trk in track_terms %}
-            <a href="{{ trk.url }}" class="shift-chip{% if current_slug == trk.slug %} is-active{% endif %}"{% if current_slug == trk.slug %} aria-current="page"{% endif %}>{{ trk.name }}</a>
-          {% endfor %}
-        </div>
       </div>
     </section>
 
@@ -48,7 +39,7 @@
       <!-- od:core/section {"id":"section-track-loop","props":{"tag":"section","content_width":"full","padding":{"top":0,"right":0,"bottom":0,"left":0}}} -->
       <!-- od:core/row {"id":"row-track-loop","props":{"columns":1,"gap":24}} -->
       <!-- od:core/column {"id":"column-track-loop","props":{"span":12}} -->
-      <!-- od:core/archive-loop {"id":"loop-track-entries","props":{"columns":{"desktop":3,"tablet":2,"mobile":1},"gap":{"desktop":24,"tablet":20,"mobile":16},"empty_message":"No speakers or sessions assigned to this track yet."}} -->
+      <!-- od:core/archive-loop {"id":"loop-track-entries","props":{"columns":{"desktop":3,"tablet":2,"mobile":1},"gap":{"desktop":24,"tablet":20,"mobile":16},"empty_message":"No speakers or sessions assigned to this track yet.","show_taxonomy_filter":true,"filter_taxonomy":"track","filter_all_label":"ALL SPEAKERS","filter_all_url":"/speakers","filter_hide_empty":true}} -->
       <!-- od:core/loop-item {"id":"item-track-entry","props":{"surface_style":"bordered","padding":{"top":0,"right":0,"bottom":20,"left":0},"card_link_to_entry":true}} -->
       <!-- od:core/entry-featured-image {"id":"card-trk-img","props":{"aspect_ratio":"4_3","hide_if_empty":true}} /-->
       <!-- od:core/entry-terms {"id":"card-trk-badges","props":{"taxonomy_key":"track","style":"pill","max_items":1}} /-->

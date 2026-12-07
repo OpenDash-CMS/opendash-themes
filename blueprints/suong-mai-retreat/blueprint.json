@@ -3,7 +3,9 @@
   "site": {
     "title": "SUONG MAI",
     "tagline": "SANCTUARY RETREAT",
-    "timezone": "Asia/Ho_Chi_Minh"
+    "timezone": "Asia/Ho_Chi_Minh",
+    "content_language": "en",
+    "cms_locale": "en"
   },
   "theme": {
     "activate": "folder:suong-mai-retreat",
@@ -1289,6 +1291,7 @@
                       "props": {
                         "form_id": "$form:stay-inquiry",
                         "submit_label": "Send Stay Inquiry",
+                        "select_placeholder": "Select guests or residence",
                         "style": "default"
                       }
                     }
@@ -2440,6 +2443,7 @@
                       "props": {
                         "form_id": "$form:stay-inquiry",
                         "submit_label": "Send Stay Inquiry",
+                        "select_placeholder": "Select guests or residence",
                         "style": "default"
                       }
                     }

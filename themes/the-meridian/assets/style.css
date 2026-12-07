@@ -1296,6 +1296,44 @@ img {
   background: var(--tm-ink);
   color: var(--tm-surface);
 }
+
+.od-archive-filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 1.5rem;
+}
+
+.od-archive-filters .od-filter-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  min-width: 44px;
+  padding: 8px 14px;
+  border: 1px solid var(--tm-rule);
+  border-radius: 2px;
+  background: var(--tm-surface);
+  color: var(--tm-ink);
+  font-family: var(--tm-font-mono);
+  font-size: 12px;
+  text-decoration: none;
+  transition: background-color 150ms ease, color 150ms ease, border-color 150ms ease;
+}
+
+.od-archive-filters .od-filter-pill:hover {
+  border-color: var(--tm-ink);
+  background: var(--tm-ink);
+  color: var(--tm-surface);
+}
+
+.od-archive-filters .od-filter-pill[aria-current="page"] {
+  border-color: var(--tm-ink);
+  background: var(--tm-ink);
+  color: var(--tm-surface);
+  font-weight: 700;
+}
 @media (max-width: 768px) {
   .tm-pitch-form-wrap {
     padding: 20px;

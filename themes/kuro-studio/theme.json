@@ -130,7 +130,7 @@
       "key": "header_cta_url",
       "type": "url",
       "label": "Header CTA URL",
-      "default": "/practice#project-brief"
+      "default": "/studio#project-brief"
     },
     {
       "key": "studio_email",

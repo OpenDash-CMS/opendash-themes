@@ -11,40 +11,32 @@
   <a href="#main-content" class="kuro-skip">Skip to content</a>
   {{ od_part("header") }}
   <main id="main-content" class="bg-[#0B0C0E] text-[#F5F3EE]">
-    <section class="py-16 md:py-24 border-b border-[#26292E]">
+    <section class="pt-16 md:pt-24 pb-10">
       <div class="kuro-container">
-        <div class="mb-8">
-          <!-- od:core/breadcrumbs {"id":"posts-archive-breadcrumbs"} /-->
-        </div>
-        <div class="max-w-4xl mb-12">
+        <div class="max-w-4xl">
           <p class="kuro-eyebrow mb-4">Studio Journal</p>
           <h1 class="kuro-display text-4xl sm:text-6xl text-[#F5F3EE] leading-[1.02] mb-6">Essays & Notes</h1>
           <p class="text-base md:text-lg text-[#9A968E] leading-relaxed max-w-2xl m-0">
             Long-form essays on design architecture, typography, engineering craft, and digital systems.
           </p>
         </div>
-
-        {% set cats = od_terms("category", hide_empty=true) %}
-        <nav aria-label="Filter journal essays by category" class="kuro-filter-bar mb-12">
-          <a href="/posts" class="kuro-filter-pill is-active">All Essays</a>
-          {% if cats and (cats | length > 0) %}
-            {% for cat in cats %}
-            <a href="{{ cat.url }}" class="kuro-filter-pill">{{ cat.name }}</a>
-            {% endfor %}
-          {% endif %}
-        </nav>
-
-        <div class="kuro-journal-archive">
-          <!-- od:core/archive-loop {"id":"posts-archive-loop"} -->
-          <!-- od:core/loop-item {"id":"posts-archive-loop-item","props":{"surface_style":"unstyled","card_link_to_entry":false}} -->
-          <!-- od:kuro-studio/journal-row {"id":"posts-archive-row","props":{"show_excerpt":true}} /-->
-          <!-- /od:core/loop-item -->
-          <!-- /od:core/archive-loop -->
-        </div>
-
-        <!-- od:core/archive-pagination {"id":"posts-archive-pagination"} /-->
       </div>
     </section>
+
+    <!-- od:layout {"key":"main"} -->
+    <!-- od:core/section {"id":"posts-archive-body","props":{"tag":"section","content_width":"full","padding":{"top":0,"right":0,"bottom":0,"left":0}},"meta":{"class_name":"pb-16 md:pb-24 border-b border-[#26292E]"}} -->
+    <!-- od:core/row {"id":"posts-archive-body-row","props":{"columns":1,"gap":24},"meta":{"class_name":"kuro-container"}} -->
+    <!-- od:core/column {"id":"posts-archive-body-col","props":{"span":12},"meta":{"class_name":"kuro-journal-archive"}} -->
+    <!-- od:core/breadcrumbs {"id":"posts-archive-breadcrumbs"} /-->
+    <!-- od:core/archive-loop {"id":"posts-archive-loop","props":{"show_taxonomy_filter":true,"filter_taxonomy":"category","filter_all_label":"All Essays","filter_all_url":"/posts","filter_hide_empty":true}} -->
+    <!-- od:core/loop-item {"id":"posts-archive-loop-item","props":{"surface_style":"unstyled","card_link_to_entry":false}} -->
+    <!-- od:kuro-studio/journal-row {"id":"posts-archive-row","props":{"show_excerpt":true}} /-->
+    <!-- /od:core/loop-item -->
+    <!-- /od:core/archive-loop -->
+    <!-- od:core/archive-pagination {"id":"posts-archive-pagination"} /-->
+    <!-- /od:core/column -->
+    <!-- /od:core/row -->
+    <!-- /od:core/section -->
 
     <!-- od:core/section {"id":"posts-archive-cta","props":{"tag":"section","content_width":"full","padding":{"top":0,"right":0,"bottom":0,"left":0}},"meta":{"class_name":"kuro-core-band kuro-band-cta"}} -->
     <!-- od:core/row {"id":"posts-archive-cta-row","props":{"layout_mode":"grid_12","stack_below":"lg","v_align":"end","h_align":"between","gap":40},"meta":{"class_name":"kuro-container"}} -->
@@ -52,10 +44,11 @@
     <!-- od:core/text {"id":"posts-archive-cta-copy","props":{"content":"<div class=\"max-w-3xl\"><p class=\"kuro-eyebrow\">New Commissions</p><h2 class=\"kuro-display text-3xl sm:text-5xl lg:text-6xl text-[#F5F3EE] leading-[1.04]\">Have a bold vision? Let's build something enduring.</h2><p class=\"text-base md:text-lg text-[#9A968E] leading-relaxed max-w-xl m-0\">Currently scheduling brand architecture and flagship product commissions.</p></div>","font_size":"base"}} /-->
     <!-- /od:core/column -->
     <!-- od:core/column {"id":"posts-archive-cta-right","props":{"span":{"desktop":4,"tablet":12,"mobile":12}},"meta":{"class_name":"lg:items-end"}} -->
-    <!-- od:core/button {"id":"posts-archive-cta-btn","props":{"link_source":"custom","cta":{"url":"/practice#project-brief","label":"Initiate a Project Brief","new_tab":false,"nofollow":false},"icon":"arrow-right","icon_pos":"right","variant":"primary","size":"md"},"meta":{"class_name":"kuro-cta-primary-btn"}} /-->
+    <!-- od:core/button {"id":"posts-archive-cta-btn","props":{"link_source":"custom","cta":{"url":"/studio#project-brief","label":"Initiate a Project Brief","new_tab":false,"nofollow":false},"icon":"arrow-right","icon_pos":"right","variant":"primary","size":"md"},"meta":{"class_name":"kuro-cta-primary-btn"}} /-->
     <!-- /od:core/column -->
     <!-- /od:core/row -->
     <!-- /od:core/section -->
+    <!-- /od:layout -->
   </main>
   {{ od_part("footer") }}
   {{ od_footer() }}

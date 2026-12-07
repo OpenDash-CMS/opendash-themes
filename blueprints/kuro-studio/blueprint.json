@@ -3,7 +3,9 @@
   "site": {
     "title": "Kuro Studio",
     "tagline": "Architecture for digital products and cultural institutions.",
-    "timezone": "UTC"
+    "timezone": "UTC",
+    "content_language": "en",
+    "cms_locale": "en"
   },
   "theme": {
     "activate": "folder:kuro-studio",
@@ -11,7 +13,7 @@
       "brand_mark": "KURO.",
       "studio_tagline": "Architecture for digital products and cultural institutions.",
       "header_cta_label": "Start a Project",
-      "header_cta_url": "/practice#project-brief",
+      "header_cta_url": "/studio#project-brief",
       "studio_email": "hello@kurostudio.example",
       "studio_locations": "Tokyo • Zurich • New York"
     }
@@ -257,7 +259,7 @@
             "cta_label": "Explore Case Studies",
             "cta_url": "/work",
             "secondary_label": "Initiate a Brief",
-            "secondary_url": "/practice#project-brief",
+            "secondary_url": "/studio#project-brief",
             "image": "$media:img-01",
             "image_caption": "Fig. 01 — Monolith Flagship Installation / Tokyo Studio"
           }
@@ -328,7 +330,7 @@
                           "block_id": "core/button",
                           "props": {
                             "link_source": "custom",
-                            "cta": { "url": "/practice", "label": "Explore Our Studio", "new_tab": false, "nofollow": false },
+                            "cta": { "url": "/studio", "label": "Explore Our Studio", "new_tab": false, "nofollow": false },
                             "variant": "outline",
                             "size": "md"
                           },
@@ -391,7 +393,7 @@
                       "block_id": "core/button",
                       "props": {
                         "link_source": "custom",
-                        "cta": { "url": "/practice#project-brief", "label": "Initiate a Project Brief", "new_tab": false, "nofollow": false },
+                        "cta": { "url": "/studio#project-brief", "label": "Initiate a Project Brief", "new_tab": false, "nofollow": false },
                         "icon": "arrow-right",
                         "icon_pos": "right",
                         "variant": "primary",
@@ -409,8 +411,8 @@
     },
     {
       "content_type": "page",
-      "slug": "practice",
-      "title": "Practice & Project Brief",
+      "slug": "studio",
+      "title": "Studio & Project Brief",
       "status": "published",
       "excerpt": "Practice leadership, core capabilities, and commission brief intake across Tokyo, Zurich, and New York.",
       "page_layout_key": "full_width",
@@ -533,7 +535,8 @@
                       "block_id": "core/contact-form",
                       "props": {
                         "form_id": "$form:project-brief",
-                        "submit_label": "Submit Project Brief"
+                        "submit_label": "Submit Project Brief",
+                        "select_placeholder": "Select discipline or timeline"
                       }
                     }
                   ]
@@ -599,7 +602,7 @@
                       "block_id": "core/button",
                       "props": {
                         "link_source": "custom",
-                        "cta": { "url": "/practice#project-brief", "label": "Initiate a Project Brief", "new_tab": false, "nofollow": false },
+                        "cta": { "url": "/studio#project-brief", "label": "Initiate a Project Brief", "new_tab": false, "nofollow": false },
                         "icon": "arrow-right",
                         "icon_pos": "right",
                         "variant": "primary",
@@ -885,8 +888,8 @@
       "slot": "primary",
       "items": [
         { "label": "Work", "url": "/work" },
-        { "label": "Capabilities", "url": "/practice#capabilities" },
-        { "label": "Studio", "url": "/practice" },
+        { "label": "Capabilities", "url": "/studio#capabilities" },
+        { "label": "Studio", "url": "/studio" },
         { "label": "Journal", "url": "/journal" }
       ]
     }

@@ -14,22 +14,25 @@
     <section class="py-16 md:py-24 border-b border-[#26292E]">
       <div class="kuro-container">
         <div class="max-w-4xl">
-          <div class="mb-8">
-            <!-- od:core/breadcrumbs {"id":"search-breadcrumbs"} /-->
-          </div>
           <p class="kuro-eyebrow mb-4">Index Lookup</p>
           <h1 class="kuro-display text-4xl sm:text-6xl text-[#F5F3EE] leading-[1.04] mb-8">Search Archive</h1>
 
-          <div class="mb-10">
-            <!-- od:core/search-form {"id":"search-page-form","props":{"show_type_filter":true,"preserve_type_filter":true,"placeholder":"Search case studies, journal essays, or pages...","submit_label":"Search"}} /-->
-          </div>
-
+          <!-- od:layout {"key":"main"} -->
+          <!-- od:core/section {"id":"search-body-sec","props":{"tag":"section","content_width":"full","padding":{"top":0,"right":0,"bottom":0,"left":0}}} -->
+          <!-- od:core/row {"id":"search-body-row","props":{"columns":1,"gap":24}} -->
+          <!-- od:core/column {"id":"search-body-col","props":{"span":12}} -->
+          <!-- od:core/breadcrumbs {"id":"search-breadcrumbs"} /-->
+          <!-- od:core/search-form {"id":"search-page-form","props":{"show_type_filter":true,"preserve_type_filter":true,"placeholder":"Search case studies, journal essays, or pages...","submit_label":"Search"}} /-->
           <!-- od:core/search-results {"id":"search-page-results","props":{"show_facets":true,"show_excerpt":true,"pagination_style":"numbers","empty_message":"No case studies, essays, or pages matched your search query."}} /-->
+          <!-- /od:core/column -->
+          <!-- /od:core/row -->
+          <!-- /od:core/section -->
+          <!-- /od:layout -->
 
           <div class="mt-14 pt-8 border-t border-[#26292E] flex flex-wrap gap-4">
             <a href="/work" class="kuro-btn-ghost">Browse Case Studies</a>
             <a href="/journal" class="kuro-btn-ghost">Read Journal</a>
-            <a href="/practice" class="kuro-btn-ghost">Studio & Brief</a>
+            <a href="/studio" class="kuro-btn-ghost">Studio & Brief</a>
           </div>
         </div>
       </div>

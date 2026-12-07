@@ -13,7 +13,9 @@
 <!-- od:core/section {"id":"sec-trtax-head","props":{"tag":"section","content_width":"full","padding":{"top":0,"right":0,"bottom":0,"left":0}}} -->
 <!-- od:core/row {"id":"row-trtax-head","props":{"columns":1,"gap":0}} -->
 <!-- od:core/column {"id":"col-trtax-head","props":{"span":12}} -->
-<!-- od:aura-dental/treatment-filter-bar {"id":"el-trtax-filter-bar"} /-->
+<!-- od:core/badge {"id":"el-trtax-eyebrow","props":{"text":"Upfront Fee Transparency","variant":"subtle","tone":"primary","size":"sm"}} /-->
+<!-- od:core/archive-title {"id":"el-trtax-heading","props":{"tag":"h1","size":"4xl","show_prefix":false},"meta":{"class_name":"mt-4 max-w-3xl"}} /-->
+<!-- od:core/archive-description {"id":"el-trtax-desc","props":{"font_size":"lg","hide_if_empty":true},"meta":{"class_name":"mt-3 max-w-3xl"}} /-->
 <!-- /od:core/column -->
 <!-- /od:core/row -->
 <!-- /od:core/section -->
@@ -21,7 +23,7 @@
 <!-- od:core/section {"id":"sec-trtax-grid","props":{"tag":"section","content_width":"full","padding":{"top":0,"right":0,"bottom":0,"left":0}}} -->
 <!-- od:core/row {"id":"row-trtax-grid","props":{"columns":1,"gap":24}} -->
 <!-- od:core/column {"id":"col-trtax-grid","props":{"span":12}} -->
-<!-- od:core/archive-loop {"id":"loop-trtax","props":{"columns":{"desktop":4,"tablet":2,"mobile":1},"gap":{"desktop":24,"tablet":20,"mobile":16},"empty_message":"No treatments found in this category."}} -->
+<!-- od:core/archive-loop {"id":"loop-trtax","props":{"columns":{"desktop":4,"tablet":2,"mobile":1},"gap":{"desktop":24,"tablet":20,"mobile":16},"empty_message":"No treatments found in this category.","show_taxonomy_filter":true,"filter_taxonomy":"treatment_category","filter_all_label":"All Treatments","filter_all_url":"/treatments","filter_hide_empty":true}} -->
 <!-- od:core/loop-item {"id":"item-trtax","props":{"surface_style":"unstyled","padding":{"top":0,"right":0,"bottom":0,"left":0}}} -->
 <!-- od:aura-dental/treatment-card {"id":"card-trtax","props":{"cta_label":"View Treatment"}} /-->
 <!-- /od:core/loop-item -->

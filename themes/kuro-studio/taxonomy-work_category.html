@@ -11,40 +11,32 @@
   <a href="#main-content" class="kuro-skip">Skip to content</a>
   {{ od_part("header") }}
   <main id="main-content" class="bg-[#0B0C0E] text-[#F5F3EE]">
-    <section class="py-16 md:py-24 border-b border-[#26292E]">
+    <section class="pt-16 md:pt-24 pb-10">
       <div class="kuro-container">
-        <div class="mb-8">
-          <!-- od:core/breadcrumbs {"id":"work-tax-breadcrumbs"} /-->
-        </div>
-        <div class="max-w-4xl mb-12">
+        <div class="max-w-4xl">
           <p class="kuro-eyebrow mb-4">Work Discipline</p>
           <h1 class="kuro-display text-4xl sm:text-6xl text-[#F5F3EE] leading-[1.02] mb-6">{{ term.name | default('Selected Work') }}</h1>
           {% if term and term.description %}
           <p class="text-base md:text-lg text-[#9A968E] leading-relaxed max-w-2xl m-0">{{ term.description }}</p>
           {% endif %}
         </div>
-
-        {% set cats = od_terms("work_category", hide_empty=true) %}
-        <nav aria-label="Filter projects by discipline" class="kuro-filter-bar mb-14 md:mb-20">
-          <a href="/work" class="kuro-filter-pill">All Work</a>
-          {% if cats and (cats | length > 0) %}
-            {% for cat in cats %}
-            <a href="{{ cat.url }}" class="kuro-filter-pill{% if term and term.slug == cat.slug %} is-active{% endif %}">{{ cat.name }}</a>
-            {% endfor %}
-          {% endif %}
-        </nav>
-
-        <div class="kuro-work-archive">
-          <!-- od:core/archive-loop {"id":"work-tax-loop"} -->
-          <!-- od:core/loop-item {"id":"work-tax-loop-item","props":{"surface_style":"unstyled","card_link_to_entry":false}} -->
-          <!-- od:kuro-studio/case-study-card {"id":"work-tax-card","props":{"show_excerpt":true}} /-->
-          <!-- /od:core/loop-item -->
-          <!-- /od:core/archive-loop -->
-        </div>
-
-        <!-- od:core/archive-pagination {"id":"work-tax-pagination"} /-->
       </div>
     </section>
+
+    <!-- od:layout {"key":"main"} -->
+    <!-- od:core/section {"id":"work-tax-body","props":{"tag":"section","content_width":"full","padding":{"top":0,"right":0,"bottom":0,"left":0}},"meta":{"class_name":"pb-16 md:pb-24 border-b border-[#26292E]"}} -->
+    <!-- od:core/row {"id":"work-tax-body-row","props":{"columns":1,"gap":24},"meta":{"class_name":"kuro-container"}} -->
+    <!-- od:core/column {"id":"work-tax-body-col","props":{"span":12},"meta":{"class_name":"kuro-work-archive"}} -->
+    <!-- od:core/breadcrumbs {"id":"work-tax-breadcrumbs"} /-->
+    <!-- od:core/archive-loop {"id":"work-tax-loop","props":{"show_taxonomy_filter":true,"filter_taxonomy":"work_category","filter_all_label":"All Work","filter_all_url":"/work","filter_hide_empty":true}} -->
+    <!-- od:core/loop-item {"id":"work-tax-loop-item","props":{"surface_style":"unstyled","card_link_to_entry":false}} -->
+    <!-- od:kuro-studio/case-study-card {"id":"work-tax-card","props":{"show_excerpt":true}} /-->
+    <!-- /od:core/loop-item -->
+    <!-- /od:core/archive-loop -->
+    <!-- od:core/archive-pagination {"id":"work-tax-pagination"} /-->
+    <!-- /od:core/column -->
+    <!-- /od:core/row -->
+    <!-- /od:core/section -->
 
     <!-- od:core/section {"id":"work-tax-cta","props":{"tag":"section","content_width":"full","padding":{"top":0,"right":0,"bottom":0,"left":0}},"meta":{"class_name":"kuro-core-band kuro-band-cta"}} -->
     <!-- od:core/row {"id":"work-tax-cta-row","props":{"layout_mode":"grid_12","stack_below":"lg","v_align":"end","h_align":"between","gap":40},"meta":{"class_name":"kuro-container"}} -->
@@ -52,10 +44,11 @@
     <!-- od:core/text {"id":"work-tax-cta-copy","props":{"content":"<div class=\"max-w-3xl\"><p class=\"kuro-eyebrow\">New Commissions</p><h2 class=\"kuro-display text-3xl sm:text-5xl lg:text-6xl text-[#F5F3EE] leading-[1.04]\">Have a bold vision? Let's build something enduring.</h2><p class=\"text-base md:text-lg text-[#9A968E] leading-relaxed max-w-xl m-0\">Currently scheduling brand architecture and flagship product commissions.</p></div>","font_size":"base"}} /-->
     <!-- /od:core/column -->
     <!-- od:core/column {"id":"work-tax-cta-right","props":{"span":{"desktop":4,"tablet":12,"mobile":12}},"meta":{"class_name":"lg:items-end"}} -->
-    <!-- od:core/button {"id":"work-tax-cta-btn","props":{"link_source":"custom","cta":{"url":"/practice#project-brief","label":"Initiate a Project Brief","new_tab":false,"nofollow":false},"icon":"arrow-right","icon_pos":"right","variant":"primary","size":"md"},"meta":{"class_name":"kuro-cta-primary-btn"}} /-->
+    <!-- od:core/button {"id":"work-tax-cta-btn","props":{"link_source":"custom","cta":{"url":"/studio#project-brief","label":"Initiate a Project Brief","new_tab":false,"nofollow":false},"icon":"arrow-right","icon_pos":"right","variant":"primary","size":"md"},"meta":{"class_name":"kuro-cta-primary-btn"}} /-->
     <!-- /od:core/column -->
     <!-- /od:core/row -->
     <!-- /od:core/section -->
+    <!-- /od:layout -->
   </main>
   {{ od_part("footer") }}
   {{ od_footer() }}

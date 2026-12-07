@@ -655,6 +655,44 @@ dialog[data-od-menu-drawer="1"] ul a[aria-current="page"] {
   color: #ffffff;
 }
 
+.od-archive-filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 1.75rem;
+}
+
+.od-archive-filters .od-filter-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  min-width: 44px;
+  padding: 10px 20px;
+  border-radius: 9999px;
+  border: 1px solid var(--aura-border-subtle);
+  background-color: var(--aura-surface);
+  color: var(--aura-muted);
+  font-family: var(--od-font-label, 'Lexend', sans-serif);
+  font-size: 0.875rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.od-archive-filters .od-filter-pill:hover {
+  border-color: var(--aura-primary);
+  color: var(--aura-primary);
+}
+
+.od-archive-filters .od-filter-pill[aria-current="page"] {
+  background-color: var(--aura-primary);
+  border-color: var(--aura-primary);
+  color: #ffffff;
+  box-shadow: 0 1px 2px rgba(15, 118, 110, 0.16);
+}
+
 /* Interactive Buttons, Chips & Tap Targets (>= 44x44px) */
 .aura-btn-primary,
 .aura-btn-secondary,

@@ -58,7 +58,7 @@
                   "block_id": "core/button",
                   "props": {
                     "link_source": "custom",
-                    "cta": { "url": "/practice#project-brief", "label": "Initiate a Project Brief", "new_tab": false, "nofollow": false },
+                    "cta": { "url": "/studio#project-brief", "label": "Initiate a Project Brief", "new_tab": false, "nofollow": false },
                     "icon": "arrow-right",
                     "icon_pos": "right",
                     "variant": "primary",

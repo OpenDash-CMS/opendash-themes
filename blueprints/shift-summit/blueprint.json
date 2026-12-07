@@ -3,7 +3,9 @@
   "site": {
     "title": "SHIFT Summit 2026",
     "tagline": "Design & AI Conference — Singapore",
-    "timezone": "Asia/Singapore"
+    "timezone": "Asia/Singapore",
+    "content_language": "en",
+    "cms_locale": "en"
   },
   "theme": {
     "activate": "folder:shift-summit",
@@ -762,7 +764,11 @@
                       "block_id": "core/countdown",
                       "props": {
                         "target_datetime": "2026-12-18T09:00:00+08:00",
-                        "label": "OPENING KEYNOTE · DEC 18, 2026 · SINGAPORE (SGT)"
+                        "label": "OPENING KEYNOTE · DEC 18, 2026 · SINGAPORE (SGT)",
+                        "days_label": "DAYS",
+                        "hours_label": "HRS",
+                        "minutes_label": "MIN",
+                        "seconds_label": "SEC"
                       }
                     }
                   ]
@@ -1198,7 +1204,8 @@
                       "block_id": "core/contact-form",
                       "props": {
                         "form_id": "$form:quick-pass-inquiry",
-                        "submit_label": "Request Pass Details"
+                        "submit_label": "Request Pass Details",
+                        "select_placeholder": "Select pass option"
                       }
                     }
                   ]
@@ -1580,7 +1587,8 @@
                       "block_id": "core/contact-form",
                       "props": {
                         "form_id": "$form:pass-inquiry",
-                        "submit_label": "Submit Pass Inquiry"
+                        "submit_label": "Submit Pass Inquiry",
+                        "select_placeholder": "Select pass option"
                       }
                     }
                   ]

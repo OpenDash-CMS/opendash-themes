@@ -596,6 +596,45 @@ dialog[data-od-menu-drawer="1"] a:hover {
   font-weight: 700;
 }
 
+.od-archive-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.625rem;
+  align-items: center;
+  margin-bottom: 3rem;
+}
+
+.od-archive-filters .od-filter-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  min-width: 44px;
+  padding: 0.5rem 1.125rem;
+  border-radius: var(--kuro-radius);
+  border: 1px solid var(--kuro-border);
+  background-color: transparent;
+  color: var(--kuro-muted);
+  font-family: var(--kuro-font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: border-color 0.2s ease, color 0.2s ease, background-color 0.2s ease;
+}
+
+.od-archive-filters .od-filter-pill:hover {
+  border-color: var(--kuro-ink);
+  color: var(--kuro-ink);
+}
+
+.od-archive-filters .od-filter-pill[aria-current="page"] {
+  background-color: var(--kuro-accent);
+  border-color: var(--kuro-accent);
+  color: #0B0C0E;
+  font-weight: 700;
+}
+
 /* Sticky Capabilities Left Column */
 @media (min-width: 1024px) {
   .kuro-sticky-aside {
