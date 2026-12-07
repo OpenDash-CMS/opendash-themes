@@ -1,13 +1,13 @@
 # OpenDash Themes
 
-Official collection of **10 showcase and demo themes** (`Theme Format V1` + `SiteBlueprintV1`) built for [OpenDash CMS](https://github.com/thientran2359/opendash-cms) from 10 distinct Google Stitch projects (`46` full-length Desktop screens).
+Official collection of **10 showcase and demo themes** (`Theme Format V1` + `SiteBlueprintV1`) built for [OpenDash CMS](https://github.com/OpenDash-CMS/opendash-cms) from 10 distinct Google Stitch projects (`46` full-length Desktop screens).
 
 - **Authoring Guide & Rules:** [AGENTS.md](AGENTS.md)
 - **Theme Package Layout:** [themes/README.md](themes/README.md)
 - **Demo Blueprints Layout:** [blueprints/README.md](blueprints/README.md)
 - **Full 10-Theme & 46-Screen Stitch Catalog:** [docs/2026-12-06-ten-stitch-demo-themes.md](docs/2026-12-06-ten-stitch-demo-themes.md)
 - **CMS Feedback & Theme Dev Retrospective:** [docs/2026-12-06-cms-feedback-and-theme-dev-retrospective.md](docs/2026-12-06-cms-feedback-and-theme-dev-retrospective.md)
-- **Upstream CMS Research Record:** [docs/research/2026-12-06-ten-stitch-demo-themes.md](https://github.com/thientran2359/opendash-cms/blob/main/docs/research/2026-12-06-ten-stitch-demo-themes.md)
+- **Upstream CMS Research Record:** [docs/research/2026-12-06-ten-stitch-demo-themes.md](https://github.com/OpenDash-CMS/opendash-cms/blob/main/docs/research/2026-12-06-ten-stitch-demo-themes.md)
 
 ## Showcase Themes Catalog (10 Themes · 46 Screens)
 
@@ -43,7 +43,7 @@ opendash-themes/
 
 ## Quickstart (Local Authoring, Preview & Packaging)
 
-Each pure theme lives under `themes/<slug>/` with its matching demo seed dataset under `blueprints/<slug>/`, and runs against the single-binary `opendash` CLI from [OpenDash CMS](https://github.com/thientran2359/opendash-cms):
+Each pure theme lives under `themes/<slug>/` with its matching demo seed dataset under `blueprints/<slug>/`, and runs against the single-binary `opendash` CLI from [OpenDash CMS](https://github.com/OpenDash-CMS/opendash-cms):
 
 ```bash
 # 1. Validate Theme Format V1 manifest, templates, blocks, and security gates
@@ -62,7 +62,7 @@ opendash check theme dist/<slug>.zip
 
 ## Installing & Updating opendash-theme-kit (Antigravity Skills)
 
-When opening `opendash-themes` in Antigravity outside the core `opendash-cms` checkout, install [`opendash-theme-kit`](https://github.com/thientran2359/opendash-cms/tree/main/cms/packages/opendash-theme-kit) into your global Antigravity plugins folder so all four authoring and QA skills (`opendash-stitch-to-theme`, `opendash-theme-authoring`, `opendash-theme-qa`, `opendash-plugin-authoring`) are available automatically.
+When opening `opendash-themes` in Antigravity outside the core `opendash-cms` checkout, install [`opendash-theme-kit`](https://github.com/OpenDash-CMS/opendash-cms/tree/main/cms/packages/opendash-theme-kit) into your global Antigravity plugins folder so all four authoring and QA skills (`opendash-stitch-to-theme`, `opendash-theme-authoring`, `opendash-theme-qa`, `opendash-plugin-authoring`) are available automatically.
 
 Run the export command from the `opendash-cms` repository root (after merging skill updates, or from a skill feature worktree when testing changes early):
 
