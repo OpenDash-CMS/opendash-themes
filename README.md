@@ -3,6 +3,7 @@
 Official collection of **10 showcase and demo themes** (`Theme Format V1` + `SiteBlueprintV1`) built for [OpenDash CMS](https://github.com/OpenDash-CMS/opendash-cms) from 10 distinct Google Stitch projects (`46` full-length Desktop screens).
 
 - **Authoring Guide & Rules:** [AGENTS.md](AGENTS.md)
+- **EGM Design Specifications:** [docs/designs/SITEMAP.md](docs/designs/SITEMAP.md)
 - **Theme Package Layout:** [themes/README.md](themes/README.md)
 - **Demo Blueprints Layout:** [blueprints/README.md](blueprints/README.md)
 - **Full 10-Theme & 46-Screen Stitch Catalog:** [docs/2026-12-06-ten-stitch-demo-themes.md](docs/2026-12-06-ten-stitch-demo-themes.md)
@@ -28,10 +29,14 @@ Official collection of **10 showcase and demo themes** (`Theme Format V1` + `Sit
 
 ```text
 opendash-themes/
+├── .agents/
+│   └── skills/opendash-themes-elephant/       # EGM context loader skill
 ├── README.md                                  # Theme catalog and CLI quickstart
-├── AGENTS.md                                  # Authoring, QA, and hygiene rules
+├── AGENTS.md                                  # EGM workflow, authoring, QA, and hygiene rules
 ├── docs/
+│   ├── designs/                               # EGM design specs & SITEMAP.md
 │   └── 2026-12-06-ten-stitch-demo-themes.md   # 10-project, 46-screen Stitch manifest & V1 mapping
+├── scripts/check-plans.py                     # Markdown links & EGM spec gate validator
 ├── themes/
 │   ├── README.md                              # Per-theme Theme Format V1 structure
 │   └── <slug>/                                # Pure Theme Format V1 package (check & pack ready)
