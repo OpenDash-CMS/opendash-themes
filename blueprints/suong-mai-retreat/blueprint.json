@@ -2172,9 +2172,9 @@
                       "block_id": "core/slider",
                       "props": {
                         "slides_per_view": {
-                          "desktop": "1",
-                          "tablet": "1",
-                          "mobile": "1"
+                          "desktop": 1,
+                          "tablet": 1,
+                          "mobile": 1
                         },
                         "gap": 24,
                         "show_arrows": true,
@@ -2321,7 +2321,7 @@
                 "query_mode": "dynamic",
                 "type_key": "post",
                 "sort": "published_at_desc",
-                "page_size": 2,
+                "limit": 2,
                 "layout": "grid",
                 "columns": {
                   "desktop": 2,
@@ -2340,7 +2340,7 @@
                   "block_id": "core/loop-item",
                   "props": {
                     "layout": "vertical",
-                    "surface_style": "bordered",
+                    "surface": "bordered",
                     "card_link_to_entry": true
                   },
                   "children": [

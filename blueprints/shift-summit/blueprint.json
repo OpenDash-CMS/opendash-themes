@@ -888,19 +888,32 @@
                       "props": {
                         "type_key": "speaker",
                         "sort": "menu_order_asc",
-                        "page_size": 8,
+                        "limit": 8,
                         "layout": "grid",
-                        "columns": { "desktop": 4, "tablet": 2, "mobile": 1 },
-                        "gap": { "desktop": 24, "tablet": 20, "mobile": 16 },
-                        "show_pagination": false
+                        "columns": {
+                          "desktop": 4,
+                          "tablet": 2,
+                          "mobile": 1
+                        },
+                        "gap": {
+                          "desktop": 24,
+                          "tablet": 20,
+                          "mobile": 16
+                        },
+                        "pagination_mode": "none"
                       },
                       "children": [
                         {
                           "id": "home-spk-item",
                           "block_id": "core/loop-item",
                           "props": {
-                            "surface_style": "bordered",
-                            "padding": { "top": 0, "right": 0, "bottom": 18, "left": 0 },
+                            "surface": "bordered",
+                            "padding": {
+                              "top": 0,
+                              "right": 0,
+                              "bottom": 18,
+                              "left": 0
+                            },
                             "card_link_to_entry": true
                           },
                           "children": [

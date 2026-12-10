@@ -40,7 +40,11 @@
                   "id": "pat-notes-slider",
                   "block_id": "core/slider",
                   "props": {
-                    "slides_per_view": { "desktop": "1", "tablet": "1", "mobile": "1" },
+                    "slides_per_view": {
+                      "desktop": 1,
+                      "tablet": 1,
+                      "mobile": 1
+                    },
                     "gap": 24,
                     "show_arrows": true,
                     "show_dots": true,

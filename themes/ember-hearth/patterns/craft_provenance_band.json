@@ -86,7 +86,7 @@
                           "id": "pat-craft-card-1-box",
                           "block_id": "core/card",
                           "props": {
-                            "surface_style": "bordered",
+                            "surface": "bordered",
                             "tone": "contrast",
                             "radius": "lg"
                           },
@@ -123,7 +123,7 @@
                           "id": "pat-craft-card-2-box",
                           "block_id": "core/card",
                           "props": {
-                            "surface_style": "bordered",
+                            "surface": "bordered",
                             "tone": "contrast",
                             "radius": "lg"
                           },

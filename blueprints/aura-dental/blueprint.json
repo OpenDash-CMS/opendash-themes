@@ -773,12 +773,12 @@
                     {
                       "id": "home-treat-list",
                       "block_id": "core/list",
-                      "props": { "type_key": "treatment", "sort": "id_asc", "page_size": 6, "layout": "grid", "columns": { "desktop": 3, "tablet": 2, "mobile": 1 }, "gap": { "desktop": 24, "tablet": 20, "mobile": 16 }, "show_pagination": false },
+                      "props": { "type_key": "treatment", "sort": "id_asc", "limit": 6, "layout": "grid", "columns": {"desktop": 3, "tablet": 2, "mobile": 1}, "gap": {"desktop": 24, "tablet": 20, "mobile": 16}, "pagination_mode": "none" },
                       "children": [
                         {
                           "id": "home-treat-loop",
                           "block_id": "core/loop-item",
-                          "props": { "surface_style": "unstyled", "padding": { "top": 0, "right": 0, "bottom": 0, "left": 0 } },
+                          "props": { "surface": "none", "padding": {"top": 0, "right": 0, "bottom": 0, "left": 0} },
                           "children": [
                             { "id": "home-treat-card", "block_id": "aura-dental/treatment-card", "props": { "cta_label": "Treatment Details" } }
                           ]
@@ -830,12 +830,12 @@
                     {
                       "id": "home-doc-list",
                       "block_id": "core/list",
-                      "props": { "type_key": "doctor", "sort": "id_asc", "page_size": 4, "layout": "grid", "columns": { "desktop": 4, "tablet": 2, "mobile": 1 }, "gap": { "desktop": 24, "tablet": 20, "mobile": 16 }, "show_pagination": false },
+                      "props": { "type_key": "doctor", "sort": "id_asc", "limit": 4, "layout": "grid", "columns": {"desktop": 4, "tablet": 2, "mobile": 1}, "gap": {"desktop": 24, "tablet": 20, "mobile": 16}, "pagination_mode": "none" },
                       "children": [
                         {
                           "id": "home-doc-loop",
                           "block_id": "core/loop-item",
-                          "props": { "surface_style": "unstyled", "padding": { "top": 0, "right": 0, "bottom": 0, "left": 0 } },
+                          "props": { "surface": "none", "padding": {"top": 0, "right": 0, "bottom": 0, "left": 0} },
                           "children": [
                             { "id": "home-doc-card", "block_id": "aura-dental/doctor-card", "props": { "show_bio": false } }
                           ]
@@ -949,7 +949,7 @@
                     {
                       "id": "home-book-card",
                       "block_id": "core/card",
-                      "props": { "media_position": "none", "surface_style": "elevated", "tone": "default", "radius": "xl", "padding": { "desktop": { "top": 24, "right": 24, "bottom": 24, "left": 24 }, "mobile": { "top": 20, "right": 16, "bottom": 20, "left": 16 } } },
+                      "props": { "media_position": "none", "surface": "elevated", "tone": "default", "radius": "xl", "padding": {"desktop": {"top": 24, "right": 24, "bottom": 24, "left": 24}, "mobile": {"top": 20, "right": 16, "bottom": 20, "left": 16}} },
                       "meta": { "class_name": "aura-card mt-4" },
                       "children": [
                         { "id": "home-book-h3", "block_id": "core/heading", "props": { "level": "h3", "text": "Quick Appointment Request", "size": "xl", "weight": "bold" } },
@@ -1019,12 +1019,12 @@
                     {
                       "id": "loc-team-list",
                       "block_id": "core/list",
-                      "props": { "type_key": "doctor", "sort": "id_asc", "page_size": 4, "layout": "grid", "columns": { "desktop": 4, "tablet": 2, "mobile": 1 }, "gap": { "desktop": 24, "tablet": 20, "mobile": 16 }, "show_pagination": false },
+                      "props": { "type_key": "doctor", "sort": "id_asc", "limit": 4, "layout": "grid", "columns": {"desktop": 4, "tablet": 2, "mobile": 1}, "gap": {"desktop": 24, "tablet": 20, "mobile": 16}, "pagination_mode": "none" },
                       "children": [
                         {
                           "id": "loc-team-loop",
                           "block_id": "core/loop-item",
-                          "props": { "surface_style": "unstyled", "padding": { "top": 0, "right": 0, "bottom": 0, "left": 0 } },
+                          "props": { "surface": "none", "padding": {"top": 0, "right": 0, "bottom": 0, "left": 0} },
                           "children": [
                             { "id": "loc-team-card", "block_id": "aura-dental/doctor-card", "props": { "show_bio": true } }
                           ]
@@ -1081,7 +1081,7 @@
                     {
                       "id": "loc-form-card",
                       "block_id": "core/card",
-                      "props": { "media_position": "none", "surface_style": "elevated", "tone": "default", "radius": "xl", "padding": { "desktop": { "top": 40, "right": 40, "bottom": 40, "left": 40 }, "mobile": { "top": 24, "right": 16, "bottom": 24, "left": 16 } } },
+                      "props": { "media_position": "none", "surface": "elevated", "tone": "default", "radius": "xl", "padding": {"desktop": {"top": 40, "right": 40, "bottom": 40, "left": 40}, "mobile": {"top": 24, "right": 16, "bottom": 24, "left": 16}} },
                       "meta": { "class_name": "aura-card" },
                       "children": [
                         { "id": "loc-form-h2", "block_id": "core/heading", "props": { "level": "h2", "text": "Request an Appointment", "size": "3xl", "weight": "bold" } },
