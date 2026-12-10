@@ -692,19 +692,28 @@
                         "query_mode": "dynamic",
                         "type_key": "furniture_object",
                         "sort": "menu_order_asc",
-                        "page_size": 8,
+                        "limit": 8,
                         "layout": "grid",
-                        "columns": { "desktop": 4, "tablet": 2, "mobile": 1 },
+                        "columns": {
+                          "desktop": 4,
+                          "tablet": 2,
+                          "mobile": 1
+                        },
                         "gap": 0,
-                        "show_pagination": false
+                        "pagination_mode": "none"
                       },
                       "children": [
                         {
                           "id": "home-cat-loop-item",
                           "block_id": "core/loop-item",
                           "props": {
-                            "surface_style": "unstyled",
-                            "padding": { "top": 0, "right": 0, "bottom": 0, "left": 0 }
+                            "surface": "none",
+                            "padding": {
+                              "top": 0,
+                              "right": 0,
+                              "bottom": 0,
+                              "left": 0
+                            }
                           },
                           "children": [
                             {
@@ -1261,11 +1270,18 @@
                       "id": "sr-workshop-gallery",
                       "block_id": "core/gallery",
                       "props": {
-                        "images": ["$media:workshop_bench", "$media:workshop_basalt"],
+                        "images": [
+                          "$media:workshop_bench",
+                          "$media:workshop_basalt"
+                        ],
                         "captions": "FIG. 01 — MORTISE & TENON BENCH\nFIG. 02 — BASALT HAND-HONING",
                         "layout": "grid",
-                        "columns": { "desktop": "2", "tablet": "2", "mobile": "1" },
-                        "gap": "16",
+                        "columns": {
+                          "desktop": 2,
+                          "tablet": 2,
+                          "mobile": 1
+                        },
+                        "gap": 16,
                         "aspect_ratio": "3_4",
                         "radius": "none",
                         "lightbox": true,

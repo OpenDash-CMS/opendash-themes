@@ -942,7 +942,7 @@
                       "id": "home-card-room-1",
                       "block_id": "core/card",
                       "props": {
-                        "surface_style": "bordered",
+                        "surface": "bordered",
                         "tone": "muted",
                         "media_position": "none",
                         "icon": "map-pin",
@@ -977,7 +977,7 @@
                       "id": "home-card-room-2",
                       "block_id": "core/card",
                       "props": {
-                        "surface_style": "bordered",
+                        "surface": "bordered",
                         "tone": "muted",
                         "media_position": "none",
                         "icon": "clock",
@@ -1331,7 +1331,7 @@
                     {
                       "id": "story-roast-card-1",
                       "block_id": "core/card",
-                      "props": { "surface_style": "bordered", "tone": "muted", "media_position": "none", "radius": "lg" },
+                      "props": { "surface": "bordered", "tone": "muted", "media_position": "none", "radius": "lg" },
                       "children": [
                         {
                           "id": "story-roast-1-badge",
@@ -1364,7 +1364,7 @@
                     {
                       "id": "story-roast-card-2",
                       "block_id": "core/card",
-                      "props": { "surface_style": "bordered", "tone": "muted", "media_position": "none", "radius": "lg" },
+                      "props": { "surface": "bordered", "tone": "muted", "media_position": "none", "radius": "lg" },
                       "children": [
                         {
                           "id": "story-roast-2-badge",
@@ -1397,7 +1397,7 @@
                     {
                       "id": "story-roast-card-3",
                       "block_id": "core/card",
-                      "props": { "surface_style": "bordered", "tone": "muted", "media_position": "none", "radius": "lg" },
+                      "props": { "surface": "bordered", "tone": "muted", "media_position": "none", "radius": "lg" },
                       "children": [
                         {
                           "id": "story-roast-3-badge",
@@ -1883,7 +1883,7 @@
                     {
                       "id": "res-private-card",
                       "block_id": "core/card",
-                      "props": { "surface_style": "bordered", "tone": "contrast", "media_position": "none", "radius": "lg" },
+                      "props": { "surface": "bordered", "tone": "contrast", "media_position": "none", "radius": "lg" },
                       "meta": { "class_name": "eh-forest-card" },
                       "children": [
                         {

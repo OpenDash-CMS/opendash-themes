@@ -109,7 +109,7 @@
                   "id": "pat-hero-card",
                   "block_id": "core/card",
                   "props": {
-                    "surface_style": "flat",
+                    "surface": "flat",
                     "tone": "muted",
                     "media_position": "none",
                     "radius": "lg"

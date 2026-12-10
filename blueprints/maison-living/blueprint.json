@@ -360,11 +360,21 @@
           "id": "vh-gallery",
           "block_id": "core/gallery",
           "props": {
-            "images": ["$media:img-45", "$media:img-39", "$media:img-18", "$media:img-41", "$media:img-33"],
+            "images": [
+              "$media:img-45",
+              "$media:img-39",
+              "$media:img-18",
+              "$media:img-41",
+              "$media:img-33"
+            ],
             "captions": "16m Basalt Courtyard Pool & Teak Veranda\nDouble-Height Living Hall\nGarden Pavilion Wing\nPrimary Canopy Suite\nMonsoon Lightwell Court",
             "layout": "grid",
-            "columns": { "desktop": "3", "tablet": "2", "mobile": "1" },
-            "gap": "16",
+            "columns": {
+              "desktop": 3,
+              "tablet": 2,
+              "mobile": 1
+            },
+            "gap": 16,
             "aspect_ratio": "4_3",
             "radius": "md",
             "lightbox": true,

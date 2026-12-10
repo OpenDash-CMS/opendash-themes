@@ -906,12 +906,12 @@
               },
               "props": {
                 "columns": {
-                  "desktop": "3",
-                  "tablet": "2",
-                  "mobile": "1"
+                  "desktop": 3,
+                  "tablet": 2,
+                  "mobile": 1
                 },
                 "aspect_ratio": "4_3",
-                "gap": "16",
+                "gap": 16,
                 "lightbox": true,
                 "images": [
                   "$media:courtyard_joinery",
